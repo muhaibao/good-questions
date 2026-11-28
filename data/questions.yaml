@@ -14634,3 +14634,813 @@
       citation: |-
         Berryman, J. (2015, question). What color is this dress? -- And why do some see it as white and gold and others see it as black and blue? Psychology Stack Exchange. https://psychology.stackexchange.com/questions/9405/what-color-is-this-dress-and-why-do-some-see-it-as-white-and-gold-and-others
       url: https://psychology.stackexchange.com/questions/9405/what-color-is-this-dress-and-why-do-some-see-it-as-white-and-gold-and-others
+- id: 2026-11-29-ai-chinese-room
+  date: '2026-11-29'
+  category: ai
+  title_zh: 一个只按程序操作符号的计算机，能够真正理解吗？（中文房间）
+  title_en: Can a computer that merely manipulates symbols according to a program truly understand? (The
+    Chinese Room)
+  commentary: 把「理解」从行为表现里单独拆出来：若一个人在房间里按规则搬弄他完全看不懂的汉字，输出却能通过测试，程序本身还算不算有心智？
+  source_name: Behavioral and Brain Sciences — Searle (1980)
+  source_url: https://home.csulb.edu/~cwallis/382/readings/482/searle.minds.brains.programs.bbs.1980.pdf
+  author: John R. Searle
+  source_type: curated
+  tags:
+  - 中文房间
+  - 强人工智能
+  - 意向性
+  - 符号操作
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-29'
+    consensus:
+      label: 中文房间思想实验把「程序实现是否足以产生理解」变成了持续至今的核心争议；对思想实验该如何解释，没有共识
+      note: 本题的一手文献是 Searle 刊于 Behavioral and Brain Sciences 的靶子论文，同期即附有大量评论。本次打开并据以摘句的是该刊 1980 年第 3 卷的作者
+        PDF（第 417 页起）。[1] 下文只依据这篇靶子论文及其由 Searle 转述并答复的几种反驳，不把未打开的后来评论当成已核对原文。
+    summary: Searle 把问题收成两个命题：人与动物的意向性来自大脑的因果特性；仅仅例示一个计算机程序，从来不是意向性的充分条件。[1] 他用来建立第二点的，是中文房间：一个不懂中文的人可以仅靠形式规则，对中文输入给出合适的中文输出，却仍然不懂中文。由此他主张：强人工智能若只设计程序，并不能真正制造意向性，而必须复制与人脑相当的因果力。[1]
+      反对者则提出「系统答辩」和「机器人答辩」等路线，认为理解可以归给整个系统，或需要感觉运动的接地。这些反驳与 Searle 的答复同在该文中被陈述，但哪一条成立，仍无定论。
+    definitions:
+    - term: 强人工智能（strong AI）
+      text: 在该文中，指那种认为恰当编程的计算机不仅仅是研究心智的工具，其本身就可以被说成是在理解、具有认知状态的主张。Searle 把它与只把计算机当作模拟工具的用法相对。[1]
+    - term: 意向性（intentionality）
+      text: Searle 用来指心理状态的「关于性」或指向性，例如信念、理解指向某个对象或内容。他的核心论点是：例示程序本身不足以产生这种指向性。[1]
+    milestones:
+    - year: '1980'
+      name: Searle 发表《心智、大脑与程序》
+      explanation: Behavioral and Brain Sciences 第 3 卷，第 417–457 页，含靶子论文与同行评论。作者当时署名为加州大学伯克利分校哲学系。[1]
+    views:
+    - position: 仅仅例示一个计算机程序，从来不是意向性或理解的充分条件；强人工智能不能只靠设计程序来制造心智
+      consensus_role: 该思想实验提出者的核心主张，其后争论多围绕它是否成立而展开
+      evidence:
+        label: 思想实验与概念论证，不是一项新的经验试验
+        note: 论证形式是：展示一个人类主体可以例示该程序，却仍然没有相关的意向性。[1] 其力量取决于读者是否接受「房间里的人不懂中文」以及「程序所做的不过是此人正在做的事」。这不是随机对照或神经测量，不能当成已经观测到的事实。
+      holders:
+      - name: John R. Searle
+        identity: 该文作者，当时署名为加州大学伯克利分校（University of California, Berkeley）哲学系。[1]
+      argument: Searle 先承认大脑过程足以产生意向性，再论证程序本身并不充分：一个不懂中文的人可以被锁在房间里，只凭形式规则处理中文符号并给出得体输出，其内部操作与程序相同，但他并不理解这些符号。若此人没有理解，那么仅做同样形式操作的计算机也没有理解。因此，对「机器能否思维」的回答是：只有脑以及具有与脑相当的内部因果力的机器才能思维；强人工智能谈的是程序，而任何程序本身都不足以构成思维。[1]
+      quotes:
+      - text: Instantiating a computer program is never by itself a sufficient condition of intentionality.
+        text_zh: 仅仅例示一个计算机程序，从来不是意向性的充分条件。
+        attribution: John R. Searle, Minds, Brains, and Programs
+        locator: 摘要命题 (2)，Behavioral and Brain Sciences 3 (1980)，第 417 页
+        ref: 1
+      - text: Any attempt literally to create intentionality artificially (strong AI) could not succeed
+          just by designing programs but would have to duplicate the causal powers of the human brain.
+        text_zh: 任何按字面意义人工地创造意向性的尝试（强人工智能），都不能只靠设计程序而成功，而必须复制人脑的因果力。
+        attribution: John R. Searle, Minds, Brains, and Programs
+        locator: 摘要命题 (5)，Behavioral and Brain Sciences 3 (1980)，第 417 页
+        ref: 1
+    - position: 房间里的个人也许不懂中文，但整个系统（人、规则簿、纸笔与符号库）是理解的
+      consensus_role: Searle 在文中首先转述并反驳的一种有影响的反对意见（他称为伯克利的「系统答辩」）
+      evidence:
+        label: 对该思想实验的一种重新归属，同样是概念论证
+        note: 这段表述出自 Searle 对他人反驳的转述，不是独立论文的原文引语；本次没有打开被转述的具体评论者文本，因此只把它作为该文内部记录的一种立场，不另行指定未核到的持有人姓名。[1]
+      holders:
+      - name: 「系统答辩」（The systems reply）
+        identity: Searle 在文中标明为来自 Berkeley 的反驳路线，并在靶子论文里加以陈述和答复。[1]
+      argument: 按照这一答辩，不懂中文的是被锁在房间里的那个人，但他只是更大系统的一部分：面前有规则账本、演算用的纸笔、以及中文符号的「数据库」。理解被归给整个系统，而不是归给其中任何一个部件。Searle
+        的答复是：即使把账本记在心里、把整个系统「内化」进一个人，这个人仍然只是在按英语规则搬弄对他而言无意义的中文符号，并没有因此获得中文理解。[1] 争论的关键于是变成：理解究竟应该归给哪个层面，以及输入输出等价是否有权让我们把理解归于系统。
+      quotes:
+      - text: While it is true that the individual person who is locked in the room does not understand
+          the story, the fact is that he is merely part of a whole system, and the system does understand
+          the story.
+        text_zh: 诚然，被锁在房间里的那个人并不理解这个故事，但事实上他只是整个系统的一部分，而这个系统是理解这个故事的。
+        attribution: Searle 转述的「系统答辩」（The systems reply, Berkeley），Minds, Brains, and Programs
+        locator: 第 I 节开篇，Behavioral and Brain Sciences 3 (1980)；此次打开的 PDF 正文页。引文是 Searle 对这一反驳的转述，不是单独一篇评论文章的页码。
+        ref: 1
+    open_parts: 「机器人答辩」等路线主张：若程序不仅处理形式符号，还驱动一个在世界中行动的机器人，理解也许能够接地；Searle 在同一篇文章里陈述并拒绝了这一路线，但本次解答没有再对随后四十年的机器人学与大语言模型文献做原文核对，故不把后来的经验进展写成已经解决了该思想实验。[1]
+      中文房间争论的未决之处，仍是「理解」的判准：是功能与行为，还是某种生物因果力。思想实验本身不能替经验科学裁定大脑的哪些因果力是必要的。
+    references:
+    - id: 1
+      citation: Searle, J. R. (1980). Minds, brains, and programs. Behavioral and Brain Sciences, 3(3),
+        417–457. https://doi.org/10.1017/S0140525X00005756  本次打开并核对的 PDF：https://home.csulb.edu/~cwallis/382/readings/482/searle.minds.brains.programs.bbs.1980.pdf
+      url: https://home.csulb.edu/~cwallis/382/readings/482/searle.minds.brains.programs.bbs.1980.pdf
+- id: 2026-11-29-ai-moravec
+  date: '2026-11-29'
+  category: ai
+  title_zh: 为什么对人类而言容易的感知与运动，对人工智能反而更难？（Moravec 悖论）
+  title_en: Why are perception and mobility harder for AI than reasoning tasks that humans find difficult?
+    (Moravec's paradox)
+  commentary: 早期人工智能能证明定理、下跳棋，却难以让机器像婴儿一样看和抓。这倒转了我们对「什么算智能、什么算简单」的直觉。
+  source_name: Moravec (1994) — Robots Inherit Human Minds
+  source_url: https://frc.ri.cmu.edu/~hpm/project.archive/general.articles/1995/RobotMind.talk.html
+  author: Hans Moravec
+  source_type: curated
+  tags:
+  - Moravec悖论
+  - 机器人学
+  - 感知运动
+  - 进化
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-29'
+    consensus:
+      label: 在经典人工智能与早期机器人学的观察上，抽象推理一度明显领先于感知与运动控制；对其进化解释有影响，但「悖论」是否以及如何继续适用于当代视觉与机器人系统，仍需对照后来的经验进展
+      note: 「Moravec 悖论」这一通行名称来自对 Hans Moravec 论述的概括。本次打开并据以摘句的是 Moravec 本人 1994 年的讲稿页面（卡内基梅隆大学机器人研究所存档）以及
+        1988 年与《Mind Children》同时期的文稿 The Slippery Slope to Genetic Takeover。[1][2] 本次没有打开 1988 年哈佛大学出版社《Mind
+        Children》纸书本身，故不从该书页码摘句。
+    summary: 二十世纪中叶以后，计算机在逻辑、几何证明、微积分试题和跳棋等狭窄推理任务上，很快达到大约大学一年级的水平与速度；但把摄像机和机械臂接上去之后，最出色的控制程序也常常要花数小时才能在桌上找到并抓起几块积木，表现远不如六个月大的婴儿。[1]
+      Moravec 把这一反差归因于进化时间的不对称：感觉与肌肉控制系统经过约十亿年的打磨，常识推理也许有百万年，而所谓高深思维只是几千年里文化上发展出来的「客厅把戏」。[2] 这一解释影响深远，但它是对当时技术史与进化史的推断，并不是对当代深度学习视觉或运动控制已经作出的终局判决。
+    definitions:
+    - term: Moravec 悖论（Moravec's paradox）
+      text: 后来文献用来指 Moravec 所描述的反差：对人类困难的抽象推理，机器相对容易；对人类毫不费力的感知与运动，机器却极难。Moravec 1994 年讲稿以亲历的研究史陈述了这一反差，但并未在该页使用「paradox」作为标题术语。[1]
+    milestones:
+    - year: 1960s–1970s
+      name: 推理程序与早期机器人手臂的反差开始显现
+      explanation: Moravec 回顾：McCarthy、Minsky、Newell 与 Simon 的学生在 1965 年前后已做出在几何证明、智力测验与跳棋上达到大学一年级水平的程序；六十年代末
+        MIT 与斯坦福把摄像机和机械臂接到计算机上后，感知–运动表现远落后于推理。[1][2]
+    - year: 1988–1994
+      name: Moravec 给出进化时间尺度的解释
+      explanation: 1988 年文稿与 1994 年讲稿将感觉运动系统、常识推理与「高深思维」放在截然不同的进化时间深度上讨论。[1][2]
+    views:
+    - position: 早期人工智能在狭窄推理任务上已经接近大学一年级水平，但感知与操纵世界的程序表现远不如婴儿；这一反差是真实的技术史事实
+      consensus_role: 提出者对其亲历研究史的概括，是该「悖论」的经验起点
+      evidence:
+        label: 参与者对 1960–1970 年代程序与机器人演示的历史叙述，不是一项新的受控基准测试
+        note: Moravec 当时在卡内基梅隆大学机器人研究所。他比较的是「纯推理程序」与「带摄像机和手臂的控制程序」这一代系统，具体指标（小时级找积木、常完全失败）是定性描述。[1] 本次没有打开被提及的那些原始演示报告来逐项复核耗时数字。
+      holders:
+      - name: Hans Moravec
+        identity: 卡内基梅隆大学机器人研究所（Robotics Institute, Carnegie Mellon University）。1994 年讲稿与 1988 年文稿均以此身份署名。[1][2]
+      argument: Moravec 的对比是内部的：同一研究传统里，「思维」程序在定理、微积分和跳棋上已经像样，但一旦要求程序从真实世界采集信息并行动，表现一落千丈。他称之为「震惊」。问题于是不再是「计算机会不会做智力测验」，而是为什么看起来最低级的看和抓，反而更难自动化。[1]
+      quotes:
+      - text: What a shock! While the pure reasoning programs did their jobs about as well and about as
+          fast as college freshmen, the best robot control programs took hours to find and pick up a few
+          blocks on a table, and often failed completely, giving a performance much worse than a six month
+          old child.
+        text_zh: 多么震惊！纯推理程序把自己的工作做得差不多和大学一年级学生一样好、一样快，而最好的机器人控制程序却要花上数小时才能在桌上找到并抓起几块积木，而且还常常完全失败，表现远不如一个六个月大的孩子。
+        attribution: Hans Moravec, Robots Inherit Human Minds
+        locator: 1994 年 5 月讲稿正文，卡内基梅隆大学存档页
+        ref: 1
+    - position: 这一反差可以用进化时间的不对称来理解：感觉与运动是古老且高度优化的，抽象思维反而是晚近且相对浅薄的
+      consensus_role: Moravec 给出的主要解释，常被转述，但属于进化推断而非直接测量
+      evidence:
+        label: 以进化史时间尺度作的定性推论
+        note: 1988 年文稿给出的「约十亿年 / 约一百万年 / 几千年」是数量级上的叙事，不是一项新的比较神经科学实验。[2] 它解释的是为何人类觉得某些事「容易」，以及为何早期数字计算机在算术等进化上的新技能上可以轻易超过人，但不能自动推出当代视觉系统已经或尚未打破这一反差。
+      holders:
+      - name: Hans Moravec
+        identity: 同上。[2]
+      argument: 若自然选择在感觉与肌肉控制上已经打磨了近十亿年，在常识推理上打磨了也许一百万年，那么这些能力在主观上「毫不费力」，正是因为它们被优化得极深；而所谓高深思维只是文化上几千年的产物，对生物硬件来说甚至有些别扭。计算机可以在人类尚不熟练的智力领域发出挑战，是因为它们能被编得远没有那么浪费——算术是极端例子。[2]
+        按此逻辑，「难」与「易」不该按人类的内省来排序。
+      quotes:
+      - text: While our sensory and muscle control systems have been in development for almost a billion
+          years, and common sense reasoning has been honed for perhaps a million, really high level, deep,
+          thinking is little more than a parlor trick, culturally developed over a few thousand years,
+          which a few humans, operating largely against their natures, can learn.
+        text_zh: 我们的感觉与肌肉控制系统已经发展了将近十亿年，常识推理也许已经被打磨了一百万年，而真正高层次的、深刻的思维，几乎只是一种客厅把戏——在几千年里由文化发展出来，只有少数人大体上违背自己的本性才能学会。
+        attribution: Hans Moravec, Human Culture — A Genetic Takeover Underway
+        locator: 1988 年 7 月文稿，标题为 Easy and Hard 的一节，卡内基梅隆大学存档
+        ref: 2
+    open_parts: Moravec 所描述的是二十世纪后期那一代系统的反差。本次解答没有打开 2010 年代以后大规模视觉、语音与机器人学习的基准论文来逐项评估该反差缩小了多少，因此不把「当代机器已经/仍未克服
+      Moravec 悖论」写成已核对的结论。进化时间解释也仍是推断：它说明了人类主观难度与机器难度为何可能相反，但并不给出可在实验室里直接证伪的单一数值预测。[1][2]
+    references:
+    - id: 1
+      citation: Moravec, H. (1994, May). Robots inherit human minds. Robotics Institute, Carnegie Mellon
+        University. 本次打开并核对的文本：https://frc.ri.cmu.edu/~hpm/project.archive/general.articles/1995/RobotMind.talk.html
+      url: https://frc.ri.cmu.edu/~hpm/project.archive/general.articles/1995/RobotMind.talk.html
+    - id: 2
+      citation: Moravec, H. (1988, July). Human culture — A genetic takeover underway. Robotics Institute,
+        Carnegie-Mellon University. 本次打开并核对的文本：https://frc.ri.cmu.edu/~hpm/project.archive/general.articles/1988/takeover.ltx
+      url: https://frc.ri.cmu.edu/~hpm/project.archive/general.articles/1988/takeover.ltx
+- id: 2026-11-29-biz-swiss-japan
+  date: '2026-11-29'
+  category: business
+  title_zh: 为什么瑞士和日本的许多事物要明显更好？
+  title_en: Why are so many things so much nicer in Switzerland and Japan?
+  commentary: 不是「为什么它们更富」，而是：在公交、廉价旅馆、街头清洁和日常食物这些不起眼的地方，为什么执行质量看起来系统性地更高？
+  source_name: Patrick Collison — Questions
+  source_url: https://patrickcollison.com/questions
+  author: Patrick Collison
+  source_type: curated
+  tags:
+  - 国家能力
+  - 执行质量
+  - 瑞士
+  - 日本
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-29'
+    consensus:
+      label: 这是一个由观察提出的开放问题，还没有一套被广泛接受、可直接度量「日常事物有多好」的标准答案
+      note: 问题来自 Patrick Collison 个人网站上的公开问题清单，不是一篇先给出因果识别的研究论文。[1] Collison 自己已经排除了「只是更富」这种简单解释，并提到经济复杂度等可能相关的现象，但这些都是待检验的线索。本次没有打开他提到的航空评分、经济复杂度指数原始表或凶杀率原始统计来独立复核其具体倍数，故不把这些数字当作已核对的数据，只转述他提出问题的方式。
+    summary: Collison 的观察是：与几乎所有国家（包括美国）相比，瑞士和日本在许多日常事物上似乎有更高的「基准执行质量」——公交更准、低端食物更好吃、廉价旅馆更舒适、街道更干净、不起眼的村庄也更宜停留。[1]
+      他立刻限制了两种直觉解释：这不只是财富，因为日本的人均 GDP 明显落后于美国；也不像只是长期稳定的简单结果。[1] 真正要问的是：这种效应究竟是什么、哪些东西真的更好、瑞士与日本是否出于同一类原因、其他国家能否获得这种「一般执行资本」，以及其中有没有需要付出的代价。[1]
+      目前更稳妥的说法是：问题提得清楚，但还缺少一套把「更宜人、更准时、更干净」统一起来并做因果分解的学术共识。
+    definitions:
+    - term: 基准执行质量（baseline execution quality）
+      text: Collison 的用语，用来概括公交、旅馆、航空、街道、食品零售和普通建筑在日常运营上的整体水准，而不是单指人均收入或某项高科技产出。[1] 它不是一个已标准化的官方统计指标。
+    milestones:
+    - year: 2010s–
+      name: Collison 将此作为公开问题写下
+      explanation: 该问题出现在其个人网站的问题清单中，并附有他排除简单财富解释的几条观察。[1] 具体首次发布日期该页未单独标明，故不杜撰。
+    views:
+    - position: 瑞士与日本在许多日常事物上的「好」是一种需要解释的系统现象，而且不能直接归结为更富裕或更悠久的稳定
+      consensus_role: 提出该问题的观察性起点，不是已经证实的因果结论
+      evidence:
+        label: 个人比较观察，夹有若干可核对但本次未独立打开的外部指标
+        note: Collison 列举的项目（公交准点、廉价旅馆、街道清洁、普通建筑等）大多没有在该页给出可复现的数据表。他提到两国凶杀率约为美国的十分之一、不到英法治德的一半，以及航空评分、经济复杂度指数等，但本次没有打开这些原始数据源，因此不在正文中把倍数写成已核实事实。[1]
+          证据强度明显弱于一项受控的跨国因果研究。
+      holders:
+      - name: Patrick Collison
+        identity: 该公开问题清单的作者，问题刊登于 patrickcollison.com/questions。[1]
+      argument: 如果只是「富就能买到更好的公交和街道」，那么人均更富的美国按理应全面领先；Collison 指出日本并非如此。如果只是「很久没有动荡」，日本近代史也并不支持这种简单说法。[1]
+        于是剩下的是更难的问题：是否存在一种可迁移的执行能力或社会技术，使低端服务和公共空间也维持高标准，以及这种能力是否与某些可观测的生产结构特征有关。清单把问题留给读者，而不是给出定论。
+      quotes:
+      - text: Compared to almost all countries (including the US), Switzerland and Japan seem to possess
+          much higher baseline execution quality in almost everything.
+        text_zh: 与几乎所有国家（包括美国）相比，瑞士和日本似乎在几乎每件事物上都拥有高得多的基准执行质量。
+        attribution: Patrick Collison, Questions
+        locator: 「Why are so many things so much nicer in Switzerland and Japan?」条目首句，https://patrickcollison.com/questions
+        ref: 1
+      - text: 'What''s going on? While wealth is clearly some of the story, it isn''t just a matter of
+          wealth: GDP per capita in Japan substantially lags that of the US.'
+        text_zh: 这到底是怎么回事？财富显然是故事的一部分，但这并不只是财富的问题：日本的人均 GDP 明显落后于美国。
+        attribution: Patrick Collison, Questions
+        locator: 同一条目的解释段，https://patrickcollison.com/questions
+        ref: 1
+    - position: 即便观察成立，其原因也可能是多种不同机制，而不是单一的「瑞士–日本效应」
+      consensus_role: 从该问题自身的追问推出的审慎限制，而非某一派已证实的理论
+      evidence:
+        label: 问题陈述中的开放选项，缺少本次已核对的因果估计
+        note: Collison 明确问：瑞士与日本的效应是否出于同一类现象、是否与它们在经济复杂度指数上的靠前位置有关、其他国家能否获得这种「一般执行资本」，以及其中有没有需要付出的代价。[1]
+          这些都是假设，不是结论。本次没有打开经济复杂度指数的原始方法论文或排名表来核对其名次，故不把「它们位列第一」写成已核对事实。
+      holders:
+      - name: Patrick Collison
+        identity: 同上，作为问题的提出者而非某一因果理论的完成者。[1]
+      argument: 「更好」可能来自制度（规则执行、联邦或地方竞争）、规范（对公共空间和准时的社会期望）、产业组织（高质量的建造与服务惯例），或这些因素的组合；它们在瑞士与日本不必相同。若没有可比较的测量——不只是人均
+        GDP，还包括服务准点、街道清洁、低端消费的质量——就很难知道效应有多大，更难说能否被其他国家习得。把一个印象性的跨国差别直接收成一条国家性格定律，会超出目前能够核对的证据。
+      quotes: []
+    open_parts: 要推进这个问题，至少需要：把「更好」拆成可复现的指标；区分人均收入、密度、城市化与残余的执行质量；并比较瑞士、日本与其他高收入国家，而不是只与美国对照。目前公开的问题清单提出了线索，但没有给出经同行评议的因果分解。[1]
+    references:
+    - id: 1
+      citation: Collison, P. Why are so many things so much nicer in Switzerland and Japan? In Questions.
+        本次打开并核对的页面：https://patrickcollison.com/questions
+      url: https://patrickcollison.com/questions
+- id: 2026-11-29-biz-haircut-gdp
+  date: '2026-11-29'
+  category: business
+  title_zh: 去理一次发，会让 GDP 增加吗？
+  title_en: If someone goes for a haircut, does it increase GDP?
+  commentary: 这道看上去像小学算术的题，其实在逼问 GDP 到底量的是什么：是福利、是市场交易，还是「最终产品与服务」的价值。
+  source_name: Economics Stack Exchange
+  source_url: https://economics.stackexchange.com/questions/39508/if-someone-goes-for-a-haircut-does-it-increase-gdp
+  author: ROHAN PAUL
+  source_type: stackexchange
+  tags:
+  - GDP
+  - 国民核算
+  - 服务业
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-29'
+    consensus:
+      label: 在官方国民核算的定义下，市场上作为最终服务出售的理发计入 GDP；但这不等于生活水平一定因此提高，也不等于所有理发都会被统计到
+      note: 提问由 Economics Stack Exchange 用户 ROHAN PAUL 于 2020 年 9 月 1 日提出。[1] 关于 GDP 是什么，本次打开并依据的是美国经济分析局（BEA）面向公众的官方说明页。[2]
+        Stack Exchange 上的答复有助于把握常见误解，但它们不是官方核算手册，证据层级低于 BEA 的定义陈述。
+    summary: 按美国经济分析局的表述，国内生产总值是美国境内生产的最终产品与服务的价值。[2] 理发是一项最终服务：顾客购买的是服务本身，而不是再拿去加工出售的中间投入。因此，一次在统计范围内按市场价格发生的理发，会增加
+      GDP。[2][1] 需要同时记住两个限制。第一，GDP 度量的是产出的市场价值，不是福利的完美尺度——加倍破坏再加倍修理可以抬高 GDP，却不必让人过得更好，这一逻辑在对该问题的高票答复中被用来提醒读者。[1]
+      第二，官方统计能否捕捉到某一笔理发，还取决于它是否进入被估算的市场交易；灰色或完全不申报的服务，实践中可能被低估。定义上「算不算」与统计上「能否测到」不是同一件事。
+    definitions:
+    - term: 国内生产总值（GDP）
+      text: BEA 的公开表述：美国境内生产的最终产品与服务的价值。BEA 还区分扣除通胀的实际（real / chained）GDP 与按当期市场价格衡量的名义（current-dollar）GDP。[2]
+    - term: 最终产品与服务（final goods and services）
+      text: 进入最终使用、不再作为其他生产过程中间投入的产品与服务。对顾客而言，理发通常是最终服务；理发店购买的洗发水等则属于中间投入，不应被全额重复加进 GDP。
+    milestones:
+    - year: '2020'
+      name: 该问题在 Economics Stack Exchange 被提出
+      explanation: 用户 ROHAN PAUL 于 2020 年 9 月 1 日发问：去理发是否因为消费增加而让 GDP 上升。[1]
+    views:
+    - position: 是：一次进入核算范围的市场理发是最终服务，因而增加 GDP
+      consensus_role: 与官方 GDP 定义相符的主流核算答案
+      evidence:
+        label: 官方统计机构对 GDP 的定义，加上国民核算中把市场服务计入产出的通行做法
+        note: BEA 明确把 GDP 定义为最终产品与服务的价值。[2] 该定义覆盖服务，不限于货物。本次打开的是 BEA 面向公众的说明页，不是《国民账户体系 2008》全文，因此不把未打开的
+          SNA 段落写成已核对引文。
+      holders:
+      - name: U.S. Bureau of Economic Analysis (BEA)
+        identity: '美国商务部下负责国民收入与产品账户（NIPAs）的统计机构。此处依据其「What to know: GDP」公开说明页。[2]'
+      argument: 理发店提供的是当期生产出来、由消费者最终使用的服务。只要这笔交易以市场价格发生并进入统计范围，它就增加「最终产品与服务的价值」。用支出法看，这是个人消费支出；用生产法看，这是理发业的增加值（营业收入减去中间投入）。两种算法在原则上计入的是同一项服务，而不是把顾客付出的每一分钱都当成「凭空多出来的福利」。[2]
+      quotes:
+      - text: The value of the final goods and services produced in the United States is the gross domestic
+          product.
+        text_zh: 在美国生产的最终产品与服务的价值，就是国内生产总值。
+        attribution: U.S. Bureau of Economic Analysis, Gross Domestic Product（公众说明页）
+        locator: 页面开篇第一句，https://www.bea.gov/resources/learning-center/what-to-know-gdp
+        ref: 2
+    - position: GDP 增加并不自动等于生活水平提高，而且并非每一笔理发都会被完整统计到
+      consensus_role: 对上一观点的必要限定，不是否认理发计入 GDP
+      evidence:
+        label: 概念澄清，部分来自对该问题的公开讨论，而不是一项新的官方修订
+        note: 高票答复用互相砸窗户再付钱修理的例子，说明「花得更多」可以与生活水平不变并存；这是教学性例证，不是 BEA 的官方条文。[1] 关于灰色市场与未申报服务可能不被完整计入，同样是该讨论中的实践性提醒，本次没有打开
+          BEA 或 SNA 中关于非观察经济估算的技术章节来逐条核对。
+      holders:
+      - name: stevec 等 Economics Stack Exchange 答者
+        identity: 该问题页面上评分最高的答复作者 stevec（2020）指出 GDP 是粗略的支出度量，并给出生活水平不必同步提高的例子。[1]
+      argument: 把「GDP 增加了」读成「我们一定过得更好了」，是额外的一步，不是定义里自带的。官方统计用 GDP 变化来观察经济活跃程度，但它并不声称自己等于福利。[2][1] 与此同时，若理发发生在完全不进入观察范围的交易里，实践中的
+        GDP 数字也可能漏记。所以对原问的准确回答应是：在定义上，作为最终市场服务的理发计入 GDP；在解释上，由此多出来的 GDP 不等于福利改善的证明。
+      quotes: []
+    open_parts: 本次没有打开 SNA 2008 或 BEA 完整方法论手册中关于家庭自给服务（例如自己给自己理发）是否排除在生产边界之外的段落，因此不把「自己理发绝不计入 GDP」写成已核对的官方引文，尽管这是教科书里常见的说法。对非正式服务的估算方法，也有待直接核对技术文献。
+    references:
+    - id: 1
+      citation: ROHAN PAUL. (2020, September 1). If someone goes for a haircut, does it increase GDP?
+        Economics Stack Exchange. https://economics.stackexchange.com/questions/39508/if-someone-goes-for-a-haircut-does-it-increase-gdp
+      url: https://economics.stackexchange.com/questions/39508/if-someone-goes-for-a-haircut-does-it-increase-gdp
+    - id: 2
+      citation: U.S. Bureau of Economic Analysis. Gross domestic product. 本次打开并核对的页面：https://www.bea.gov/resources/learning-center/what-to-know-gdp
+      url: https://www.bea.gov/resources/learning-center/what-to-know-gdp
+- id: 2026-11-29-sci-origin-life
+  date: '2026-11-29'
+  category: science
+  title_zh: 地球上的生命是如何起源的？
+  title_en: How did life originate on Earth?
+  commentary: 从无机世界到可以复制、代谢的系统，中间缺的不是一个传说，而是一条仍然没有被实验室完全走通的化学与演化路径。
+  source_name: Science — Miller (1953)
+  source_url: https://labs.bio.unc.edu/goldstein/miller1953.pdf
+  author: Stanley L. Miller
+  source_type: curated
+  tags:
+  - 生命起源
+  - 前生物化学
+  - RNA世界
+  - Miller-Urey
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-29'
+    consensus:
+      label: 生命由前生物化学过程在早期地球上产生，是自然科学内部的工作前提；但具体路径——先有遗传分子、先有代谢，还是二者纠缠——仍无共识
+      note: 本题以 Miller 1953 年在 Science 上的实验为经验起点，该实验把 Oparin、Urey 等人关于还原性原始大气可生成有机分子的想法付诸检验。[1] RNA 世界是随后最有影响的一种路径假说，本次打开并核对的是
+        Walter Gilbert 1986 年在 Nature 的短评。[2] 代谢优先等替代路线存在，但本次未能打开其代表性原论文（例如 Wächtershäuser 1988）的全文，故只作为未核对细节的对立假说来提及，不摘句、不补充未核到的实验数据。
+    summary: 1953 年，Miller 在封闭装置中让甲烷、氨、氢和水蒸气循环通过放电，一周后用纸色谱鉴定出甘氨酸、丙氨酸等氨基酸，从而表明：在假定的原始地球条件下，生命所需的某些有机小分子可以非生物地生成。[1]
+      这回答的是「原料从哪来」，不是「生命如何成为生命」。1986 年，Gilbert 在 Cech、Altman 等人发现 RNA 可具催化活性之后提出：可以设想一个只由 RNA 构成的世界，RNA
+      既保存信息、又催化自身的合成，蛋白质与 DNA 是随后才出现的。[2] 这一图景把「先有基因还是先有代谢」中的一条路线说清楚了，但前生物条件下完整的、可持续自我复制的 RNA 系统仍未在实验室中被复现；其他实验室与理论传统则主张代谢或表面化学可能更早。生命起源至今仍是未解的科学问题。
+    definitions:
+    - term: 前生物化学（prebiotic chemistry）
+      text: 在尚无生命的条件下，由无机或简单有机物生成氨基酸、核苷酸等生物相关分子的化学。Miller 的放电实验是这一进路的早期实验室示范。[1]
+    - term: RNA 世界（RNA world）
+      text: Gilbert 的表述是：可以设想一个只包含 RNA 分子的世界，这些 RNA 分子催化自身的合成；若 RNA 酶能够按模板合成新的 RNA，则演化开端不必先有蛋白质酶。[2]
+    milestones:
+    - year: '1953'
+      name: Miller 发表放电合成氨基酸的实验
+      explanation: Science 第 117 卷，第 528–529 页。作者当时在芝加哥大学 G. H. Jones 化学实验室，并致谢 Harold C. Urey 的指导。[1]
+    - year: '1986'
+      name: Gilbert 提出「RNA 世界」这一表述
+      explanation: Nature 第 319 卷，第 618 页的 News and Views 短评。作者当时署名为哈佛大学生物实验室。[2] 其背景是 1980 年代核糖酶（ribozyme）的发现，本次未逐一打开
+        Cech、Altman 的原论文来摘句。
+    views:
+    - position: 在假定的还原性原始大气中，放电等能源可以使氨基酸等生命所需的有机小分子非生物地生成
+      consensus_role: 前生物「原料」问题上影响最大的早期实验示范；对「当时大气是否真是这样」以及「下一步如何变成细胞」并不自动给出答案
+      evidence:
+        label: 一项小型实验室模拟，产物用纸色谱鉴定
+        note: Miller 报告主要鉴定出甘氨酸、α-丙氨酸和 β-丙氨酸，天冬氨酸与 α-氨基正丁酸的鉴定较不确定；氨基酸总产率估计在毫克量级。[1] 实验设计是「尝试复制原始大气」，而不是寻找生成氨基酸的最优条件。[1]
+          后来对早期地球大气成分的修正会限制该装置作为历史重演的直接性，但那是后续文献的问题，本次没有打开这些修正论文，故不把它们的具体结论写成已核对事实。
+      holders:
+      - name: Stanley L. Miller
+        identity: 该文作者，当时署名为芝加哥大学 G. H. Jones Chemical Laboratory；文中注明其为 1952–53 年美国国家科学基金会fellow，并致谢
+          Harold C. Urey 的建议与指导。[1]
+      argument: Oparin、Urey 和 Bernal 提出：构成生命基础的有机化合物，可能形成于甲烷、氨、水和氢组成的大气，而不是后来的二氧化碳、氮、氧与水。[1] Miller 建造装置，让这些气体循环通过放电，以自由自由基化学代替被石英吸收的短波紫外。一周后溶液变深，并检出多种氨基酸，且作者论证它们不是活的微生物污染的产物（实验过程中水在沸腾，分析时又加入氯化汞等）。[1]
+        实验的意义是把「有机分子从哪来」变成可以在实验室里做的事情；它并不声称已经做出了生命。
+      quotes:
+      - text: The idea that the organic compounds that serve as the basis of life were formed when the
+          earth had an atmosphere of methane, ammonia, water, and hydrogen instead of carbon dioxide,
+          nitrogen, oxygen, and water was suggested by Oparin (1) and has been given emphasis recently
+          by Urey (2) and Bernal (3).
+        text_zh: 生命所依赖的有机化合物，是在地球还拥有甲烷、氨、水和氢而非二氧化碳、氮、氧和水的大气时形成的——这一想法由 Oparin 提出，并最近由 Urey 和 Bernal 加以强调。
+        attribution: Stanley L. Miller, A Production of Amino Acids Under Possible Primitive Earth Conditions
+        locator: Science 117 (1953)，正文首段，第 528 页
+        ref: 1
+      - text: In this apparatus an attempt was made to duplicate a primitive atmosphere of the earth,
+          and not to obtain the optimum conditions for the formation of amino acids.
+        text_zh: 在这套装置里，尝试的是复制地球的原始大气，而不是获得生成氨基酸的最佳条件。
+        attribution: Stanley L. Miller, A Production of Amino Acids Under Possible Primitive Earth Conditions
+        locator: Science 117 (1953)，第 529 页
+        ref: 1
+    - position: 早期演化可以先经过一个由 RNA 既担任基因、又担任催化剂的阶段，蛋白质与 DNA 是随后才出现的
+      consensus_role: 遗传优先路线中最有影响的工作假说之一，不是已被实验完全复现的历史重演
+      evidence:
+        label: 基于核糖酶发现的概念综合，发表为 Nature 的短评而非一篇新的实验长文
+        note: Gilbert 的关键条件是：若 RNA 酶中存在能够按模板从前体合成新 RNA 的催化活性，则演化开端不必先有蛋白质酶。[2] 1986 年的文本把这一点表述为可以「设想」的世界，并援引当时已报道的
+          RNA 催化活性；本次没有打开被他引用的 Cech、Altman 原论文来复核实验细节。
+      holders:
+      - name: Walter Gilbert
+        identity: 该短评作者，文末署名为哈佛大学生物实验室（Biological Laboratories, Harvard University），地址 16 Divinity Avenue,
+          Cambridge, Massachusetts 02138。[2]
+      argument: 一旦 RNA 被证明可以做催化，信息大分子与酶不必从一开始就是两种东西。Gilbert 设想：RNA 分子在核苷酸汤中组装自身、以自我复制的模式演化，再利用 RNA 辅因子发展出更广的催化能力，随后才合成蛋白质，再过渡到
+        DNA。[2] 这条路线的吸引力在于它同时处理复制与催化；它的未完成之处在于，前生物条件下足够稳定、足够高效的自我复制 RNA 系统，仍是研究中的目标而不是已交付的历史事实。
+      quotes:
+      - text: One can contemplate an RNA world, containing only RNA molecules that serve to catalyse the
+          synthesis of themselves.
+        text_zh: 可以设想一个 RNA 世界，其中只包含用来催化自身合成的 RNA 分子。
+        attribution: 'Walter Gilbert, Origin of life: The RNA world'
+        locator: Nature 319 (20 February 1986)，第 618 页。本次打开的是含该页的扫描件。
+        ref: 2
+    open_parts: 即便接受氨基酸可以非生物生成，以及 RNA 可能曾经既是基因又是酶，仍然缺少一条从原料到具有细胞结构、能量代谢和可靠遗传的连续路径。代谢优先或表面化学等替代假说认为，复制分子可能出现在已经运转的化学反应网络之后；本次未能打开其代表性原文，故不详述其实验主张。早期地球的实际大气、能量来源和地质环境，也会改写哪一种实验室模拟更有历史相关性。生命起源因此仍是开放的经验问题，而不是已经只差最后一个中间体的定论。
+    references:
+    - id: 1
+      citation: Miller, S. L. (1953). A production of amino acids under possible primitive earth conditions.
+        Science, 117(3046), 528–529. https://doi.org/10.1126/science.117.3046.528  本次打开并核对的 PDF：https://labs.bio.unc.edu/goldstein/miller1953.pdf
+      url: https://labs.bio.unc.edu/goldstein/miller1953.pdf
+    - id: 2
+      citation: 'Gilbert, W. (1986). Origin of life: The RNA world. Nature, 319, 618. https://doi.org/10.1038/319618a0  本次打开并核对的扫描件：https://williams.chemistry.gatech.edu/course_Information/6532_OOL/2026_reading/Chapter_11_RNA.pdf'
+      url: https://williams.chemistry.gatech.edu/course_Information/6532_OOL/2026_reading/Chapter_11_RNA.pdf
+- id: 2026-11-29-phil-life-canon
+  date: '2026-11-29'
+  category: philosophy
+  title_zh: 为什么人生最重要的那些问题没有经典书目？
+  title_en: Why is there no canon for life's most important questions?
+  commentary: 经济学有《国富论》，道德哲学有《正义论》，但选伴侣、择业、做朋友、养孩子，却似乎没有一套「你若认真关心，就该读过」的共同经典。
+  source_name: Patrick Collison — Questions
+  source_url: https://patrickcollison.com/questions
+  author: Patrick Collison
+  source_type: curated
+  tags:
+  - 经典
+  - 人生问题
+  - 知识共同体
+  - 实践智慧
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-29'
+    consensus:
+      label: 这是一个关于知识文化的观察性问题，没有一套已确立的经验结论或标准哲学答案
+      note: 问题来自 Patrick Collison 的公开问题清单。[1] 它本身不是一项对「经典书目是否存在」的计量研究，也不是一篇已完成的哲学论证。本次解答按同一 scholarly
+        格式组织，但必须标明：证据主要是对这一观察的概念澄清，而不是已核对的书目史或读者调查。没有找到、因而也没有引用，任何声称已经测量「人生问题经典化程度」的一手文献。
+    summary: Collison 的对比是：进入经济学，人们很快会碰到斯密与凯恩斯；进入道德哲学，会碰到帕菲特与罗尔斯。但在如何受教育、如何择业、如何选择伴侣、如何做朋友、如何把孩子养好这些「人生最重要的问题」上，并没有同等意义上的经典——不是没有书，而是没有好到或重要到让你假定「关心这些问题的人都会熟悉其思想」的书。[1]
+      他问：是这类问题不可能有「伟大」著作，还是只是还没被写出来？[1] 一种看法是，实践生活的规范与处境差异太大，难以形成像学科那样的共同文本；另一种看法是，缺的不是写作，而是使共同文本得以形成的制度与评价标准。两种说法目前都还是待检验的解释，不是定论。
+    definitions:
+    - term: 经典书目（canon）
+      text: 在 Collison 的用法里，不只是「有很多书」，而是：存在若干足够好或足够重要的文本，使关心同一问题的人可以假定彼此熟悉其中的思想。他举的对照是《国富论》《通论》《理由与人格》《正义论》。[1]
+    milestones:
+    - year: 2010s–
+      name: Collison 将此作为公开问题写下
+      explanation: 该问题出现在其个人网站的问题清单中。[1] 具体首次发布日期该页未单独标明，故不杜撰。
+    views:
+    - position: 在许多人生最重要的实践问题上，并不存在与学科经典相当的共同文本，尽管相关书籍数量并不少
+      consensus_role: 提出该问题的观察，有待书目史与阅读研究检验
+      evidence:
+        label: 对照观察，不是一项系统的书目或引文分析
+        note: Collison 举出的学科经典是真实且广为人知的文本，但「人生问题没有同等经典」是一项判断，本次没有打开图书馆学、出版史或引文数据来证实或推翻它。[1] 不同文化中的宗教律法、家训或智慧书传统，也可能被一些读者视为已经存在的「人生经典」；该页没有处理这些传统，解答也不把未打开的文本算作反证。
+      holders:
+      - name: Patrick Collison
+        identity: 该公开问题清单的作者，问题刊登于 patrickcollison.com/questions。[1]
+      argument: 他的标准很严：不是「有没有人写过择业或教育」，而是有没有文本重要到成为共同参照。学科之所以能有经典，往往因为问题被形式化、共同体共享评价标准、并且文本可以在课堂和引用中反复相遇。人生实践直接关系到不同的家庭、阶层和文化规范，共同参照更难自然出现。这一观察提出了问题，但还没有测量问题的范围。
+      quotes:
+      - text: But for many of life's most important questions, we won't find any similar canon. That is,
+          there are no similarly definitive books about how to navigate your education, how to select
+          a career, how to choose a partner, how to be a good friend, or how to raise your children well.
+          That's not to say that there aren't lots of books on these questions. There are, of course.
+          But there are none that are so good, or important, that you might assume that others interested
+          in the questions will be familiar with their ideas.
+        text_zh: 但在许多人生最重要的问题上，我们找不到任何类似的经典书目。也就是说，并没有同样具有决定性的书，来谈如何安排自己的教育、如何选择职业、如何选择伴侣、如何做一个好朋友，或如何把孩子养好。这并不是说这些问题没有很多书。当然有。但没有哪一本好到或重要到，让你可以假定其他关心这些问题的人都会熟悉其中的思想。
+        attribution: Patrick Collison, Questions
+        locator: 「Why is there no canon for life's most important questions?」条目，https://patrickcollison.com/questions
+        ref: 1
+    - position: 即便观察大致成立，其原因也可能是「这类问题难以经典化」，或只是「伟大的书还没出现」，二者指向不同的前景
+      consensus_role: 该问题自身列出的两个分支，目前都缺少强证据
+      evidence:
+        label: 逻辑上的分叉，而非已经完成的解释性研究
+        note: Collison 以两个问句结束：这类问题是否不可能有「伟大」的书，还是它们只是尚未写成。[1] 本次没有打开关于自助出版、实践伦理学教学或「生活手册」接受史的专门研究来支持其中任何一边。
+      holders:
+      - name: Patrick Collison
+        identity: 同上，作为把两种可能性并列提出的提问者。[1]
+      argument: 若实践问题的正确性高度依赖不可通约的价值与局部处境，那么寻求一本像《通论》那样的共同经典，可能是把学科成功的标准误用到了生活上。若困难主要是激励与评价——写得深不如写得快、缺少共同的批评共同体——那么前景就更乐观：更好的制度或许能产生更好的文本。在没有书目史和读者研究之前，这两种解释都可以讲得通，也就都还不能算答案。
+      quotes:
+      - text: Is it not possible for there to be "great" books about these questions? Or have they just
+          not been written yet?
+        text_zh: 难道不可能有关于这些问题的「伟大」著作吗？还是它们只是尚未被写出来？
+        attribution: Patrick Collison, Questions
+        locator: 同一条目的结尾两问，https://patrickcollison.com/questions
+        ref: 1
+    open_parts: 要认真回答这个问题，需要至少区分：宗教与文学传统中已经存在的生活指导文本、现代自助书市场，以及大学学科内部的经典化机制。还需要说明「经典」是指共同阅读、反复引用，还是指规范上的正确性。目前的公开问题把反差说得很清楚，但还没有进入可检验的研究设计。[1]
+    references:
+    - id: 1
+      citation: Collison, P. Why is there no canon for life's most important questions? In Questions.
+        本次打开并核对的页面：https://patrickcollison.com/questions
+      url: https://patrickcollison.com/questions
+- id: 2026-11-29-phil-gettier
+  date: '2026-11-29'
+  category: philosophy
+  title_zh: 知识等于「得到辩护的真信念」吗？（盖梯尔问题）
+  title_en: Is justified true belief knowledge? (The Gettier problem)
+  commentary: 只需两个极短的思想实验，就让「知识＝真、信、且有辩护」这条看起来最稳妥的分析，不再显得充分。
+  source_name: Analysis — Gettier (1963)
+  source_url: https://www.fhs.unizg.hr/_download/repository/Gettier.pdf
+  author: Edmund L. Gettier
+  source_type: curated
+  tags:
+  - 知识论
+  - 盖梯尔问题
+  - 得到辩护的真信念
+  - 分析哲学
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-29'
+    consensus:
+      label: 「得到辩护的真信念」不足以构成知识，这一判断在分析知识论中被广泛接受；但知识还缺什么、以及能否给出充分必要条件，则严重分裂
+      note: 一手文献是 Gettier 1963 年在 Analysis 上只有三页的短文。[1] 本次打开的是 JSTOR 扫描 PDF。三十多年后，Zagzebski 论证：只要辩护（或任何加在真信念之上的条件）与真理的关系是「紧密但并非不可打破的」，盖梯尔式反例就几乎无法被一种「真信念＋别的东西」的分析逃掉。[2]
+        本次打开并据以摘句的是 The Philosophical Quarterly 1994 年该文的扫描件（经文字识别核对）。
+    summary: Gettier 针对当时常见的知识分析——S 知道 P，当且仅当 P 为真、S 相信 P、且 S 有辩护地相信 P——给出两个反例。[1] 在这些例子里，三项条件都成立，但主体并不知道该命题，因为命题之为真，靠的是他并未掌握的偶然事实，而他的辩护却建立在一个假的中间步骤上。[1]
+      文章极短，却把「JTB 是否充分」变成了知识论的标准问题。一种后来的重要判断是：问题并不限于当初那种「辩护」概念，几乎所有把知识写成「真信念加上某种与真理可分离的额外条件」的分析，都会重新产生同类反例。[2]
+      知识是什么，因此不能再被当作已经完成的三条款定义。
+    definitions:
+    - term: 得到辩护的真信念（justified true belief, JTB）
+      text: Gettier 写为：(a) S 知道 P，当且仅当 (i) P 为真，(ii) S 相信 P，并且 (iii) S 有辩护地相信 P。他同时指出 Chisholm 与 Ayer
+        的表述在把「有辩护」换成「有充分证据」或「有权利确定」后，将受到同一论证打击。[1]
+    - term: 盖梯尔问题（Gettier problem）
+      text: Zagzebski 的概括是：当一个得到辩护的真信念之为真只是出于偶然时，通常便不把它算作知识。[2]
+    milestones:
+    - year: '1963'
+      name: Gettier 发表《得到辩护的真信念是知识吗？》
+      explanation: Analysis 第 23 卷第 6 期，第 121–123 页。文末署名为 Wayne State University。[1]
+    - year: '1994'
+      name: Zagzebski 论证盖梯尔问题几乎无法被标准分析避开
+      explanation: The Philosophical Quarterly 第 44 卷第 174 期，第 65–73 页。[2]
+    views:
+    - position: 「真、信、且有辩护」并不是「知道」的充分条件
+      consensus_role: 该文的结论，其后大多数讨论把它当作出发点而非已推翻的奇谈
+      evidence:
+        label: 两个思想实验，依赖关于「有辩护」与「知道」的日常–哲学判断
+        note: Gettier 先承认两个前提：在「知道」所要求的那种意义上，一个人可以有辩护地相信一个其实为假的命题；并且辩护可以随演绎传递到所蕴涵的命题上。[1] 反例的说服力取决于读者是否接受这两点，以及是否同意主角「并不知道」。这不是调查数据，也不是形式证明。
+      holders:
+      - name: Edmund L. Gettier
+        identity: 该文作者，文末署名为 Wayne State University。[1]
+      argument: 在案例 I 中，Smith 有强证据相信「Jones 将得到那份工作且 Jones 口袋里有十枚硬币」，并由此有辩护地推出「将得到那份工作的人口袋里有十枚硬币」。实际上得到工作的是
+        Smith 自己，而他自己口袋里也恰好有十枚硬币。结论为真，Smith 相信它，也有辩护，但他并不知道，因为结论之真来自他自己口袋里的硬币，而他的辩护却建立在对 Jones 的错误预料上。[1]
+        案例 II 用「Jones 拥有一辆福特，或者 Brown 在巴塞罗那」构造了同样结构：析取式因一个Smith一无所知的巧合而为真。[1]
+      quotes:
+      - text: I shall argue that (a) is false in that the conditions stated therein do not constitute
+          a sufficient condition for the truth of the proposition that S knows that P.
+        text_zh: 我将论证 (a) 是假的，因为其中陈述的条件并不构成「S 知道 P」为真的充分条件。
+        attribution: Edmund L. Gettier, Is Justified True Belief Knowledge?
+        locator: Analysis 23 (1963)，第 121 页正文。JSTOR 扫描件中 sufficient 一词偶有拼合缺损，此处按可读文本与上下文核对为 sufficient。
+        ref: 1
+      - text: But it is equally clear that Smith does not know that (e) is true; for (e) is true in virtue
+          of the number of coins in Smith's pocket, while Smith does not know how many coins are in Smith's
+          pocket, and bases his belief in (e) on a count of the coins in Jones's pocket, whom he falsely
+          believes to be the man who will get the job.
+        text_zh: 但同样清楚的是，Smith 并不知道 (e) 为真；因为 (e) 之为真，是凭着 Smith 自己口袋里的硬币数目，而 Smith 并不知道自己口袋里有多少硬币，他对 (e)
+          的信念却建立在清点 Jones 口袋里硬币的基础之上，并且他错误地以为 Jones 才是将得到那份工作的人。
+        attribution: Edmund L. Gettier, Is Justified True Belief Knowledge?
+        locator: Case I 末段，Analysis 23 (1963)，第 122 页
+        ref: 1
+    - position: 只要知识被分析成「真信念加上某种与真理紧密但并非不可打破的额外条件」，盖梯尔式反例就几乎无法避免
+      consensus_role: 对「再加第四个条件就能解决问题」这一策略的有影响挑战，不是所有知识论者都接受其普遍性
+      evidence:
+        label: 概念论证，针对一大类分析方案，而不是针对某一个新的经验发现
+        note: Zagzebski 的关键假设是：辩护（或 warrant、well-foundedness 等替代项）与真理的关系是紧密的，但并非不可打破。由此，总可以先构造一个「有该条件却为假」的情形，再靠偶然把真理接回来，从而得到一个非知识的真信念。[2]
+          若有人主张某种条件逻辑上保证真理，这一论证就不适用；她把这种保证视为非常强、且与常见分析不一致的出路。
+      holders:
+      - name: Linda Zagzebski
+        identity: 《The Inescapability of Gettier Problems》作者，The Philosophical Quarterly 44 (1994)，第 65–73
+          页。本次依据该文扫描件的文字识别文本；文首署名页未再提供可可靠转写的机构信息，故不补充未核清的头衔。[2]
+      argument: Gettier 之后的常见策略不外两种：在 JTB 之外再加一个条件，或者把「辩护」改写得足以保证知识。Zagzebski 认为，只要额外条件与真理之间仍允许裂缝，裂缝就可以先出现、再被运气补上，于是反例重来；把额外条件换成「保证」或「奠基良好」也一样。[2]
+        如果这一诊断成立，知识论就不能指望靠给三条款定义打补丁来结束问题，而必须重新考虑知识与真信念之间的结构关系。
+      quotes:
+      - text: I conclude that Gettier problems are inescapable for virtually every analysis of knowledge
+          which at least maintains that knowledge is true belief plus something else.
+        text_zh: 我的结论是：对于几乎每一种至少主张「知识是真信念加上某种别的东西」的知识分析来说，盖梯尔问题都是无法逃避的。
+        attribution: Linda Zagzebski, The Inescapability of Gettier Problems
+        locator: The Philosophical Quarterly 44 (1994)，开篇段末，第 65 页附近（扫描件经 OCR 核对）
+        ref: 2
+    open_parts: 此后的知识论发展出可靠主义、真理追踪、安全条件、知识优先等多种路线，有的试图补上第四个条件，有的则放弃「给出充分必要条件」这一目标。本次没有打开 Goldman、Nozick
+      或 Williamson 的原著来摘句，故不把这些后来方案的细节写成已核对的主张。仍然没有定论的是：知识是否必须有一个非运气的分析定义，以及「不可打破地通向真理」的条件是否还能被合理地称为分析。
+    references:
+    - id: 1
+      citation: Gettier, E. L. (1963). Is justified true belief knowledge? Analysis, 23(6), 121–123. https://doi.org/10.1093/analys/23.6.121  本次打开并核对的
+        PDF：https://www.fhs.unizg.hr/_download/repository/Gettier.pdf
+      url: https://www.fhs.unizg.hr/_download/repository/Gettier.pdf
+    - id: 2
+      citation: Zagzebski, L. (1994). The inescapability of Gettier problems. The Philosophical Quarterly,
+        44(174), 65–73. https://doi.org/10.2307/2220147  本次打开并经 OCR 核对的扫描 PDF。
+      url: https://doi.org/10.2307/2220147
+- id: 2026-11-29-psych-replication
+  date: '2026-11-29'
+  category: psychology
+  title_zh: 已发表的心理学研究发现，有多少能够被重复？
+  title_en: Estimating the reproducibility of psychological science
+  commentary: 当一百项已发表的研究被高功效地再做一遍，显著结果的比例从几乎全部掉到大约三分之一——这逼问的不是某一篇论文，而是整个发表体系。
+  source_name: Science — Open Science Collaboration (2015)
+  source_url: https://pure.rug.nl/ws/files/87923937/PSYCHOLOGY._Estimating_the_reproducibility_of_psychological_science.pdf
+  author: Open Science Collaboration
+  source_type: curated
+  tags:
+  - 可重复性
+  - 开放科学
+  - 方法论
+  - 效应量
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-29'
+    consensus:
+      label: 2015 年这项大规模重复为「已发表的心理学结果不能按表面值全部视为可重复」提供了关键证据；对「危机有多严重、应当如何估计」则存在公开争议
+      note: 一手文献是 Open Science Collaboration 发表于 Science 的合作论文，完成了 100 项重复。[1] 本次打开并核对的是格罗宁根大学仓储中的出版社
+        PDF（Version of record）。2016 年 Gilbert、King、Pettigrew 与 Wilson 在 Science 发表技术评论，认为该估计过于悲观；本次打开的是他们为该评论准备的补充附录
+        PDF，因而对评论的转述以附录中能直接读到的内容为限，不从未经打开的正刊短文里摘句。[2]
+    summary: 为估计心理科学的可重复性，Open Science Collaboration 对三本心理学期刊上的 100 项实验与相关研究做了高功效重复，并在可获得时使用原始材料。[1] 重复得到的效应量大约只有原效应的一半，下降幅度相当大。原研究中
+      97% 具有统计显著性，重复中只有 36% 显著；47% 的原效应落在重复效应的 95% 置信区间内；39% 的效应被主观评定为重复成功。[1] 这并不等于「心理学是假的」，但它表明：以显著性和已发表效应量来代表可重复的真实效应，会严重高估。随后的评论则争辩：设计保真度、功效与推断规则都会改变「多少被重复」这个数字，因此把单一百分比当成领域的最终成绩单并不恰当。[2]
+    definitions:
+    - term: 可重复性 / 可再现性（reproducibility）
+      text: 在该文中，指用高功效设计、并在可获得时使用原材料，对已发表研究再做一次后，效应是否仍以显著、效应量接近或主观判定等方式再现。作者把原研究与重复研究的效应量作为推断单位，并公开数据集。[1]
+    milestones:
+    - year: '2015'
+      name: Open Science Collaboration 发表对 100 项心理学研究的重复估计
+      explanation: Science 第 349 卷第 6251 期，文章号 aac4716。合作包含 270 名贡献作者、100 项完成的重复。[1]
+    - year: '2016'
+      name: Gilbert 等人发表对该估计的技术评论
+      explanation: Science 上的 comment，并附有补充附录。本次打开的是附录 PDF。[2]
+    views:
+    - position: 在这项高功效、尽量使用原材料的重复中，已发表心理学结果的再现率明显低于原发表所暗示的水平，且效应量大约减半
+      consensus_role: 该合作项目的主要经验发现，成为后续「可重复性危机」讨论的中心证据之一
+      evidence:
+        label: 对 100 项已发表研究的系统性重复，设计强调高功效与原材料
+        note: 样本来自三本心理学期刊上的实验与相关研究，不是对全部心理学文献的随机普查，因此百分比不能直接外推到所有子领域或所有年份。[1] 「重复成功」本身有多种操作定义（显著性、置信区间覆盖、主观评定），文中并列报告，而不是只给出一个数字。
+      holders:
+      - name: Open Science Collaboration
+        identity: 以合作署名发表的大型作者集体。文中写明：共完成 100 项重复，由 270 名贡献作者完成。[1] 不在此处把任何一位通讯作者单独说成唯一负责人，以免超出文中给出的署名方式。
+      argument: 如果已发表的显著结果大多是稳定的真实效应，那么在高功效重复中，显著结果的比例不应从 97% 大幅下降到 36%，效应量也不应普遍减半。[1] 多种判定标准都指向同一方向：可重复性低于原发表所展现的面貌。合理的解释包括原文献中的发表偏倚、低功效、分析弹性，以及一部分效应确实较小或不稳定。该文提供的是可公开检查的估计，而不是对造假的指控。
+      quotes:
+      - text: We conducted replications of 100 experimental and correlational studies published in three
+          psychology journals using high-powered designs and original materials when available. Replication
+          effects were half the magnitude of original effects, representing a substantial decline.
+        text_zh: 我们对发表于三本心理学期刊的 100 项实验与相关研究进行了重复，采用高功效设计，并在可获得时使用原始材料。重复的效应量是原效应的一半，下降相当可观。
+        attribution: Open Science Collaboration, Estimating the reproducibility of psychological science
+        locator: Science 349 (2015)，摘要。本次打开的出版社 PDF 为双栏排版，此处按左栏连续句子核对。
+        ref: 1
+      - text: Ninety-seven percent of original studies had statistically significant results; Thirty-six
+          percent of replications had statistically significant results; 47% of original effect sizes
+          were in the 95% confidence interval of the replication effect size; 39% of effects were subjectively
+          rated to have replicated the original result.
+        text_zh: 原研究中有百分之九十七具有统计显著性；重复研究中有百分之三十六具有统计显著性；百分之四十七的原效应落在重复效应的 95% 置信区间内；百分之三十九的效应被主观评定为重复了原结果。
+        attribution: Open Science Collaboration, Estimating the reproducibility of psychological science
+        locator: Science 349 (2015)，摘要后续句。双栏 PDF 中「Thirty-six percent」另起一句，这里按文意顺序并列。若需最严格的标点，应以 PDF 摘要栏为准。
+        ref: 1
+    - position: 把该项计划的总百分比直接读成「心理科学只有三分之一可重复」，可能夸大了危机，因为重复的保真度、功效和推断程序都会改变估计
+      consensus_role: 已发表的主要公开批评之一，用来限制对单一数字的过度解读
+      evidence:
+        label: 对 OSC 2015 的技术评论及其补充附录，不是一项对等规模的新重复计划
+        note: 本次打开的是 Gilbert、King、Pettigrew 与 Wilson 为 Science 评论准备的补充附录，作者单位在附录中写为哈佛大学与弗吉尼亚大学。[2] 附录是评论的支撑材料；本次没有打开
+          Science 正刊上那一页 comment 正文的独立 PDF，因此只根据附录能直接读到的内容来概括其立场，不伪称已经逐字核对了正刊短文的每一句。
+      holders:
+      - name: Daniel T. Gilbert、Gary King、Stephen Pettigrew、Timothy D. Wilson
+        identity: 该技术评论补充附录的作者。附录署名：Gilbert、King、Pettigrew 当时署哈佛大学，Wilson 署弗吉尼亚大学。[2]
+      argument: 批评者并不需要否认「不是所有已发表结果都能原样再现」，也能主张：若部分重复在程序上偏离原研究、或对「成功」的统计规则选择不同，总体百分比就会移动。因此，OSC 的数据是重要证据，但「36%」不是一个可以脱离方法选择而单独存在的领域常数。更审慎的读法是：可重复性被高估了，高估多少仍取决于如何定义和应用「重复」。
+      quotes: []
+    open_parts: 即使接受 OSC 的估计是当时最好的大规模快照之一，仍然没有解决：哪些子领域更脆弱、预注册与更大样本能挽回多少、以及「概念重复」与「直接重复」应如何加权。Gilbert 等人的批评提醒读者注意估计方法，但本身也不能给出另一个同等规模的替代百分数。可重复性因此最好被当作持续测量的对象，而不是一个已经关闭的案件。
+    references:
+    - id: 1
+      citation: Open Science Collaboration. (2015). Estimating the reproducibility of psychological science.
+        Science, 349(6251), aac4716. https://doi.org/10.1126/science.aac4716  本次打开并核对的 PDF：https://pure.rug.nl/ws/files/87923937/PSYCHOLOGY._Estimating_the_reproducibility_of_psychological_science.pdf
+      url: https://pure.rug.nl/ws/files/87923937/PSYCHOLOGY._Estimating_the_reproducibility_of_psychological_science.pdf
+    - id: 2
+      citation: Gilbert, D. T., King, G., Pettigrew, S., & Wilson, T. D. (2016). Supplementary appendix
+        for Comment on “Estimating the reproducibility of psychological science.” Science 评论的补充附录。本次打开并核对的
+        PDF：https://www.stephenpettigrew.com/articles/gkpw_2016_science_appendix.pdf
+      url: https://www.stephenpettigrew.com/articles/gkpw_2016_science_appendix.pdf
+- id: 2026-11-29-psych-easterlin
+  date: '2026-11-29'
+  category: psychology
+  title_zh: 经济增长能改善人类的处境吗？（伊斯特林悖论）
+  title_en: Does economic growth improve the human lot? (The Easterlin paradox)
+  commentary: 同一时刻，富人往往比穷人更幸福；可当整个国家随时间变富，平均幸福却未必上升。收入与幸福的关系，从此不再是一句常识。
+  source_name: Easterlin (1974) — Nations and Households in Economic Growth
+  source_url: https://mpra.ub.uni-muenchen.de/111773/
+  author: Richard A. Easterlin
+  source_type: curated
+  tags:
+  - 伊斯特林悖论
+  - 主观幸福感
+  - 经济增长
+  - 收入
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-29'
+    consensus:
+      label: 在同一时点，收入与主观幸福感通常正相关，这一点较少争议；「国家随时间变富之后，平均幸福是否上升」则是持续的经验争论
+      note: Easterlin 1974 年的章节是该问题的起点，本次打开并核对的是 MPRA 提供的该章全文（原刊于纪念 Abramovitz 的论文集）。[1] 2008 年 Stevenson
+        与 Wolfers 用更多数据重估，主张跨国截面与国家内部的时间变化都显示经济增长伴随幸福感上升，且没有明显的饱和点。[2] Easterlin 等人 2010 年在 PNAS 回应：长期（通常十年以上）关系仍接近于零，短期则随扩张与收缩起伏；他们认为相反结论往往混淆了短期与长期，或来自统计假象。[3]
+        Kahneman 与 Deaton 2010 年则在个体层面区分了生活评价与情绪幸福，并报告情绪幸福在约 7.5 万美元年收入以上不再随收入上升。[4]
+    summary: Easterlin 把关键问题写成：把所有人的收入都提高，会不会也提高所有人的幸福？[1] 他在一国之内的截面上看到清晰的正向关系——美国 1970 年调查中，最低收入组自称「非常幸福」的比例只略高于四分之一，最高收入组则几乎高出一倍。[1]
+      真正困难的是时间序列：当整个社会变富，平均幸福是否上升。Stevenson 与 Wolfers 后来用更宽的数据主张：跨国比较与国家内部的收入变化都与主观幸福感正相关，并找不到富裕国家不再改善的饱和点。[2]
+      Easterlin 2010 年则把悖论重新表述为：短期里幸福与收入同向波动，但在十年及以上的长期中，幸福并不随一国收入上升而增加。[3] 与此并行，Kahneman 与 Deaton 提醒：收入买到的更多是生活评价，而不一定是日常情绪，且后者可能在高收入处饱和。[4]
+      因此，问题不能再用一个简单的「能」或「不能」来关闭。
+    definitions:
+    - term: 伊斯特林悖论（Easterlin paradox）
+      text: Easterlin 2010 年的简明表述是：在同一时点，无论在国家之间还是国家内部，幸福都随收入正向变化；但随着时间推移，当一国收入增加时，幸福并不增加。这里的「长期」通常指至少十年。[3]
+    - term: 生活评价与情绪幸福感
+      text: Kahneman 与 Deaton 的区分：情绪幸福感指日常生活体验中喜悦、压力、悲伤等的频率与强度；生活评价指人们如何看待自己的生活。二者与收入的关系不必相同。[4]
+    milestones:
+    - year: '1974'
+      name: Easterlin 发表《经济增长能改善人类的处境吗？》
+      explanation: 收入纪念 Moses Abramovitz 的论文集 Nations and Households in Economic Growth，作者当时署名为宾夕法尼亚大学。[1]
+    - year: '2008'
+      name: Stevenson 与 Wolfers 重估该悖论
+      explanation: Brookings Papers on Economic Activity 上的长文，作者当时均署宾夕法尼亚大学。[2]
+    - year: '2010'
+      name: Easterlin 等人在 PNAS 重申长期关系接近于零；Kahneman 与 Deaton 区分两种幸福
+      explanation: 两篇同年发表、问题相关但层面不同的论文。[3][4]
+    views:
+    - position: 在截面上，更高收入通常伴随更高的幸福报告；但提出「让所有人一起变富，是否让所有人更幸福」之后，长期时间序列并不支持简单的肯定答案
+      consensus_role: 该传统的起点与 Easterlin 本人后来的限定性重述
+      evidence:
+        label: 早期基于美国及若干国际调查的描述性比较，加上 2010 年扩展到更多国家组别的时间序列
+        note: 1974 年文本已经强调时间序列稀缺、题干措辞变化会损害可比性，并把「让所有人收入提高是否提高所有人幸福」引为 Inkeles 1960 年的问句。[1] 2010 年文章把证据扩展到拉美、转型国家和部分发展中国家，并区分短期与长期；本次打开的是
+          PMC 全文页面的摘要与正文开头，摘要中的核心表述已直接核对。[3]
+      holders:
+      - name: Richard A. Easterlin
+        identity: 1974 年章节署名为宾夕法尼亚大学（University of Pennsylvania）。[1] 2010 年 PNAS 文章的通讯作者，当时署名为南加州大学，文中给出邮箱
+          easterl@usc.edu；合作者为 Laura Angelescu McVey、Malgorzata Switek、Onnicha Sawangfa 与 Jacqueline Smith
+          Zweig。[3]
+      argument: 如果幸福只取决于绝对收入，那么一国之内富人更幸福，以及国家变富后平均幸福上升，应当同时成立。Easterlin 在截面上确认了前者，却把后者变成真正要检验的问题。[1] 一种解释是适应与相对比较：当所有人的收入一起提高，参照标准也一起上移，于是平均幸福可以停滞。2010
+        年的重述进一步要求区分周期波动与十年以上的长期：短期里收入与幸福可以同起同落，这并不自动推翻长期接近于零的关系。[3]
+      quotes:
+      - text: 'The crucial question is: "Will raising the incomes of all increase the happiness of all
+          . . . ? " (Inkeles, 1960, p. 18).'
+        text_zh: 关键问题是：「把所有人的收入都提高，会不会也提高所有人的幸福……？」（Inkeles, 1960, 第 18 页）。
+        attribution: Richard A. Easterlin, Does Economic Growth Improve the Human Lot? Some Empirical
+          Evidence
+        locator: 1974 年章节中 “National Time Series” 一节开端附近；MPRA 转载本。引号内问句 Easterlin 标注出自 Inkeles (1960)。
+        ref: 1
+      - text: Of those in the lowest income group, not much more than a fourth report that they are "very
+          happy." In the highest income group the proportion very happy is almost twice as great. In successive
+          income groups from low to high the proportion very happy rises steadily. There is a clear indication
+          here that income and happiness are positively associated.
+        text_zh: 在最低收入组中，自称「非常幸福」的人不过略多于四分之一。在最高收入组中，这一比例几乎高出一倍。从低到高的各个收入组里，「非常幸福」的比例稳步上升。这里有清楚的迹象表明，收入与幸福是正相关的。
+        attribution: Richard A. Easterlin, Does Economic Growth Improve the Human Lot? Some Empirical
+          Evidence
+        locator: 1974 年章节 “Within-Country Comparisons” 一节，讨论 1970 年 12 月美国调查（Table 2）处
+        ref: 1
+      - text: The striking thing about the happiness–income paradox is that over the long-term —usually
+          a period of 10 y or more—happiness does not increase as a country's income rises.
+        text_zh: 幸福–收入悖论最引人注目之处在于：在长期中——通常是十年或更长——幸福并不随一国收入的上升而增加。
+        attribution: Easterlin, Angelescu McVey, Switek, Sawangfa, and Zweig, The happiness–income paradox
+          revisited
+        locator: PNAS 2010 文章摘要首句，PMC 页面
+        ref: 3
+    - position: 用更宽、更新的数据重估后，主观幸福感与人均 GDP 在跨国截面和国家内部的时间变化中都呈正向关系，并且没有清楚的饱和点
+      consensus_role: 对悖论最有影响的系统性质疑之一，直接改变了后来文献的对照基准
+      evidence:
+        label: 对多个大型调查数据集、跨越数十年、覆盖更广国家样本的计量重估
+        note: Stevenson 与 Wolfers 的摘要明确写到：他们建立了平均主观幸福感与人均 GDP 之间清楚的正向联系，未发现更富裕国家不再改善的饱和点，并且在国家内部，经济增长与幸福上升相联系。[2]
+          本次打开的是作者提供的 Brookings 论文 PDF。Easterlin 2010 年认为这类时间序列结论常把短期当成长期；双方的分歧部分是时间窗口与模型设定，而不是简单的数据有无。
+      holders:
+      - name: Betsey Stevenson、Justin Wolfers
+        identity: 该文作者，当时均署名为宾夕法尼亚大学（University of Pennsylvania）。[2]
+      argument: 若只有相对收入起作用，更富的国家不应系统性地更幸福，一国变富也不应提高平均幸福。Stevenson 与 Wolfers 报告的却是相反的模式：截面与时间变化都指向绝对收入的作用，相对比较的作用更有限，并且他们没有找到「再富下去也无益」的饱和点。[2]
+        这意味着 1974 年可用的时间序列也许太短或太少，不足以代表更一般的关系。这一重估并不否认穷人在截面上更不幸福，而是拒绝把「长期增长无益于幸福」当成已确立的事实。
+      quotes:
+      - text: Using recent data on a broader array of countries, we establish a clear positive link between
+          average levels of subjective well-being and GDP per capita across countries, and find no evidence
+          of a satiation point beyond which wealthier countries have no further increases in subjective
+          well-being. [...] Finally, examining the relationship between changes in subjective well-being
+          and income over time within countries, we find economic growth associated with rising happiness.
+        text_zh: 利用关于更广泛国家的近期数据，我们在各国之间建立起平均主观幸福感与人均 GDP 的清楚正向联系，并且没有发现超过某一点后更富裕国家的主观幸福感不再上升的饱和点。[...]
+          最后，在考察各国内部主观幸福感与收入随时间的变化时，我们发现经济增长与幸福上升相联系。
+        attribution: 'Betsey Stevenson and Justin Wolfers, Economic Growth and Subjective Well-Being:
+          Reassessing the Easterlin Paradox'
+        locator: Brookings Papers on Economic Activity (2008)，摘要。PDF 中 find 等词使用连字（ﬁ），此处按单词还原。方括号处省略了关于该关系在多个数据集中一致、且类似于国内收入关系的一句。
+        ref: 2
+    - position: 即使收入与「生活评价」持续正相关，日常情绪幸福感也可能在高收入处饱和，因此「收入是否买到幸福」取决于所问的是哪一种幸福
+      consensus_role: 对「幸福」指标本身的重要澄清，与前两派的国家–时间序列争论互补，而不是直接裁定谁对
+      evidence:
+        label: 对美国盖洛普健康与福祉指数中大量个体观察的分析
+        note: Kahneman 与 Deaton 区分生活评价与情绪幸福感，并报告情绪幸福感在约 7.5 万美元的年收入之上不再随收入进一步上升；生活评价则随对数收入持续上升。[4] 这一饱和阈值针对的是当时美国样本中的个体年收入，不能直接等同于
+          Easterlin 所讨论的国家长期时间序列。
+      holders:
+      - name: Daniel Kahneman、Angus Deaton
+        identity: 该文作者，当时署名为普林斯顿大学健康与福祉中心（Center for Health and Well-being, Princeton University）。文首注明由
+          Daniel Kahneman 于 2010 年 8 月 4 日投稿。[4]
+      argument: 若把幸福只当成一种东西，争论就容易各说各话。一个人可以在生活评价上继续给更高收入打更高分，同时在日常情绪上不再获得同样的增益。Kahneman 与 Deaton 的结论因此更细：高收入买到的是生活满意，而不是他们所称的幸福（日常情绪）；低收入则与两种指标的低下都有关。[4]
+        这对政策含义是：减贫可能同时改善评价与情绪，而在已经很高的收入上继续增长，更多改变的也许是人们对生活的评判，而不是每天过得是否更愉快。
+      quotes:
+      - text: Emotional well-being also rises with log income, but there is no further progress beyond
+          an annual income of ∼$75,000.
+        text_zh: 情绪幸福感也随对数收入上升，但在约 7.5 万美元的年收入之上便不再有进一步改善。
+        attribution: Daniel Kahneman and Angus Deaton, High income improves evaluation of life but not
+          emotional well-being
+        locator: PNAS 107 (2010)，摘要。本次打开的作者 PDF 为双栏，此句位于摘要左栏。
+        ref: 4
+      - text: We conclude that high income buys life satisfaction but not happiness, and that low income
+          is associated both with low life evaluation and low emotional well-being.
+        text_zh: 我们的结论是：高收入买到的是生活满意，而不是幸福；低收入则与低生活评价和低情绪幸福感都有关联。
+        attribution: Daniel Kahneman and Angus Deaton, High income improves evaluation of life but not
+          emotional well-being
+        locator: PNAS 107 (2010)，摘要末句
+        ref: 4
+    open_parts: 争论的未决之处包括：长期应当取多长、幸福测量的工具是否随发展而改变含义、适应与社会比较能解释多少停滞，以及国家级时间序列与个体级饱和是否在谈同一件事。Easterlin 传统强调相对收入与长期适应，Stevenson–Wolfers
+      强调绝对收入的可检测效应，Kahneman–Deaton 则要求先把被解释变量拆开。在这些分歧被新的、预先登记的长期数据进一步约束之前，不宜把「经济增长能否改善人类处境」收成一句口号。
+    references:
+    - id: 1
+      citation: 'Easterlin, R. A. (1974). Does economic growth improve the human lot? Some empirical evidence.
+        In P. A. David & M. W. Reder (Eds.), Nations and households in economic growth: Essays in honor
+        of Moses Abramovitz (pp. 89–125). Academic Press. 本次打开并核对的文本：https://mpra.ub.uni-muenchen.de/111773/'
+      url: https://mpra.ub.uni-muenchen.de/111773/
+    - id: 2
+      citation: 'Stevenson, B., & Wolfers, J. (2008). Economic growth and subjective well-being: Reassessing
+        the Easterlin paradox. Brookings Papers on Economic Activity, 2008(1), 1–102. 本次打开并核对的 PDF：https://betseystevenson.com/papers/economic-growth-subjective-wellbeing-easterlin.pdf'
+      url: https://betseystevenson.com/papers/economic-growth-subjective-wellbeing-easterlin.pdf
+    - id: 3
+      citation: Easterlin, R. A., McVey, L. A., Switek, M., Sawangfa, O., & Zweig, J. S. (2010). The happiness–income
+        paradox revisited. Proceedings of the National Academy of Sciences, 107(52), 22463–22468. https://doi.org/10.1073/pnas.1015962107  本次打开并核对的页面：https://pmc.ncbi.nlm.nih.gov/articles/PMC3012515/
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3012515/
+    - id: 4
+      citation: Kahneman, D., & Deaton, A. (2010). High income improves evaluation of life but not emotional
+        well-being. Proceedings of the National Academy of Sciences, 107(38), 16489–16493. 本次打开并核对的 PDF：https://www.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf
+      url: https://www.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf
