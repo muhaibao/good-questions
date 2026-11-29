@@ -1,0 +1,179 @@
+- id: 2026-11-30-psych-time-age
+  date: '2026-11-30'
+  category: psychology
+  title_zh: 时间知觉如何随年龄变化？
+  title_en: Perception of time as a function of age
+  commentary: >-
+    「年纪越大，时间过得越快」几乎成了谚语，但实验室里的短时距估计、对「此刻时间过得快不快」的判断，以及对「过去十年」的回顾，测的并不是同一件事。把这些测量分开看，民间信念并不被一律证实。
+  source_name: Psychology Stack Exchange
+  source_url: https://psychology.stackexchange.com/questions/129/perception-of-time-as-a-function-of-age
+  author: Piotr Migdal
+  source_type: stackexchange
+  tags:
+  - 时间知觉
+  - 年龄
+  - 心理时间
+  - 主观时间
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-30'
+    consensus:
+      label: >-
+        并没有单一答案：「时间是否随年龄加快」取决于测量的是短时距的持续估计，还是生活中「时间过得快不快」的通行判断，以及问的是正在经过的时间还是回顾中的年月；民间信念并未被现有证据一律证实，结果常常是混合的
+      note: >-
+        本题出自 Psychology Stack Exchange 上 Piotr Migdal 的提问。[6]
+        William James 在 1890 年的《心理学原理》第十五章记载了「同一段时间随着我们变老而显得更短」这一常见观察，并转述 Paul Janet 的比例说法，但明确认为该公式不可能是一条基本的心理定律。[1]
+        Block、Zakay 与 Hancock 对年长与年轻成人持续判断的元分析发现了相当明确的年龄差异，但方向与「生物起搏器变慢因此时光飞逝」的朴素预测相反，而且纳入的效应量全部来自前瞻范式；作者写明，当时没有足够数据评估回溯性的持续判断。[2]
+        Droit-Volet 与 Wearden 用经验取样在日常生活中询问时间流逝快慢，在 14 名年轻学生与 13 名老年人的小样本里，未发现两组在通行判断上的显著差异，并称这一结果与「年纪越大时间过得越快」的通行想法相反。[3]
+        Wittmann 与 Lehnhoff 2005 年问卷研究的摘要报告，瞬间的时间流逝知觉与对过去时段的回溯判断是实足年龄的函数，效应为小到中等、至多解释 10% 的方差，结果大体支持「时间随年龄加快」的通行看法，同时提醒方法限制，解释须谨慎。本次未能打开该文全文，故只依据摘要，不引用正文中的具体量表或分段结果。[4]
+        Friedman 与 Janssen 2010 年研究的摘要（本次打开的是机构页面上的摘要，未能打开全文）称，1865 名 16 至 80 岁、来自两个国家的成人里，各年龄的人都报告时间过得很快，年龄差异非常小，例外是关于「过去十年过得有多快」的问题；发现支持基于时间压力体验的理论。[5]
+    summary: >-
+      讨论年龄与时间知觉，首先要分开几类并不自动等同的判断。[3] 一类是对秒到分钟量级时距的持续判断：用语言估计「刚才过了多久」、去生产一段指定时长，或把刚经历的一段时距再做出来。另一类是对时间流逝快慢的通行判断：此刻、今天、或过去十年「过得快不快」。再一类是对更长人生阶段的回溯印象，也就是 James 所讨论的「日子、月份和年份显得更短」。[1][2][3]
+      在思想史上，最常被提起的是比例或比率观念。James 转述 Janet 的说法：某一人生阶段里，一段间隔的表面长度与已经活过的总长度成比例——10 岁孩子把一年觉得是一生的 1/10，50 岁的人则觉得是 1/50。James 承认这「大致」描写了现象，但否定它是基本心理定律，并主张年份在回顾中被缩短，很大程度上是因为记忆内容变得单调、向后看的视野被简化。[1] 这是一种经典的心理学思辨，不是一项已用现代样本检验过的定律。
+      对实验室短时距，Block 等人 1998 年的元分析纳入 16 篇文章（中位发表年约 1977.5）。他们报告：较年长的成人给出更大的语言估计、做出更短的时距生产，再现时距以及把判断时距与目标时距联系起来的心理物理斜率则没有年龄差异；年长者的估计也更易变。年轻、中年与老年组的平均年龄分别约为 25.1、43.2 与 70.8 岁。就持续判断比率而言，年长者比年轻者大约高出 21%；综合效应量 d+ 为 0.40，被作者称为小到中等，但年龄比率所显示的差别相对可观，而且方向与通常的预测相反。[2] 他们强调，纳入分析的数据都来自前瞻范式（知道自己将被问到时间），当时没有足够的已发表数据来评估回溯性持续判断。[2]
+      对日常生活中「时间过得快不快」，更新的证据并不支持把谚语当成普遍事实。Droit-Volet 与 Wearden 让 27 名被试在五个工作日里随身携带智能手机，每天随机接到八次警报（共 40 次），立刻报告当时时间过得有多快，并完成短时距的语言估计与时距生产。年轻组通行判断均值为 4.75，年长组为 4.49，差异不显著（t = 0.90, p = 0.38）；通行判断与持续判断也没有显著关联，更好的预测变量是当时的情绪和注意力是否被当前活动抓住。[3] 与此对照，Wittmann 与 Lehnhoff 的摘要描述了一项 499 人、年龄 14 至 94 岁的问卷研究，认为瞬间知觉与回溯判断都随年龄变化，但效应最多解释 10% 的方差，且须因方法限制而谨慎解释。[4] Friedman 与 Janssen 的摘要则在更大的跨国土样中报告，除「过去十年」一问外，年龄差异非常小。[5]
+      因此，较稳妥的概括不是「时间知觉随年龄一律加快」，而是：测量不同，结论不同；短时距的前瞻估计呈现出一种与谚语并不同向的模式，生活中的流逝感则在不同研究里或接近无年龄差，或只有小到中等、且限于某些回顾尺度的关联。
+    definitions:
+    - term: 前瞻与回溯的时间判断（prospective vs retrospective timing）
+      text: >-
+        前瞻范式中，人在时距开始时就知道稍后要判断时间；回溯范式中，人预先不知道会被问到时间，判断更依赖对已经过去的事件的记忆。Block 等人指出，他们能够纳入元分析的年龄比较全部来自前瞻范式，并明确说当时没有已发表研究包含足够数据来评估年长与年轻成人的回溯性持续判断。[2] Droit-Volet 与 Wearden 则进一步把「时间流逝的通行判断」与持续判断区分开，认为前者并不等于后者。[3]
+    - term: 持续判断（duration judgments）
+      text: >-
+        对一段客观时距有多长的估计。Block 等人区分三种主要方法：语言估计（用秒或分钟等常规单位说出长度）、生产（去产生一段指定长度的时间）与再现（把刚经历的时距再做一次）。他们的元分析发现，年龄差异出现在前两种「绝对」方法上，而没有出现在再现上。[2]
+    - term: 时间流逝的通行判断（passage-of-time judgments, PoTJs）
+      text: >-
+        Droit-Volet 与 Wearden 用来指人对时间过得比平常更快或更慢的内省判断，而不是对某一刺激持续了多少毫秒的估计。在他们的经验取样研究中，年轻组与老年组在这类判断上没有显著差异，而情绪状态以及对当前活动的注意聚焦可以预测个体差异。[3]
+    - term: 比例 / 比率观念（proportional or ratio idea）
+      text: >-
+        James 转述的 Janet 的提法：在人生某一时刻，一段间隔的表面长度与已经度过的生命总长度成比例。James 认为它大致描写了「年岁越长、回顾中的年份越短」这一现象，但「绝不可能是一条基本的心理定律」，并更强调记忆内容的单调与例行化。[1] 本文把它作为思想史上的假说记录，不把它当作已经证实的事实。
+    milestones:
+    - year: '1890'
+      name: James 在《心理学原理》中讨论年龄与时间估计
+      explanation: >-
+        The Principles of Psychology 第十五章 “The Perception of Time”。本次打开的是 York University “Classics in the History of Psychology” 提供的公共领域文本，保留 1890 年原书页码。James 在约第 624–626 页讨论回顾中时间显得缩短的现象，并引述 Paul Janet。[1]
+    - year: '1998'
+      name: Block、Zakay 与 Hancock 发表成年年龄与持续判断的元分析
+      explanation: >-
+        “Human Aging and Duration Judgments: A Meta-Analytic Review”，Psychology and Aging 第 13 卷第 4 期，第 584–596 页。作者当时的署名单位为：Block，蒙大拿州立大学心理学系；Zakay，特拉维夫大学心理学系；Hancock，Liberty Mutual Research Center（Hopkinton, Massachusetts），并注明 Hancock 随后转至明尼苏达大学 Human Factors Research Laboratory。[2]
+    - year: '2005'
+      name: Wittmann 与 Lehnhoff 发表关于时间知觉之年龄效应的问卷研究
+      explanation: >-
+        “Age Effects in Perception of Time”，Psychological Reports 第 97 卷第 3 期，第 921–935 页。OpenAlex 记录中的作者单位为慕尼黑路德维希－马克西米利安大学（Ludwig-Maximilian University Munich）。本次只打开该文的书目记录与摘要，未打开全文。[4]
+    - year: '2016'
+      name: Droit-Volet 与 Wearden 用经验取样比较年轻与老年的时间流逝判断
+      explanation: >-
+        “Passage of Time Judgments Are Not Duration Judgments: Evidence from a Study Using Experience Sampling Methodology”，Frontiers in Psychology 第 7 卷，文章号 176。Droit-Volet 当时署名为法国克莱蒙奥弗涅大学、CNRS 社会与认知心理学实验室（UMR 6024）；Wearden 署名为英国基尔大学。[3]
+    views:
+    - position: 把「年纪越大、较长的时间段落显得越短」当作一种常见的回顾印象，并用「间隔长度与已度生命成比例」或「后期生活记忆更单调」来解释——这是经典心理学中的思辨，不是一条已被证实的定律
+      consensus_role: 思想史上最有影响的表述之一，今天仍常被用来支持民间信念，但作者本人已限制了它的地位
+      evidence:
+        label: 1890 年的专著章节，依赖内省、例证和对 Janet 的转述
+        note: >-
+          文本来自本次打开的公共领域《心理学原理》第十五章。[1] James 把「同一段时间随着我们变老而显得更短」说成主要适用于日、月、年；小时是否如此存疑，分与秒则「看上去大致保持不变」。[1] Janet 的比例公式是被转述并随即批评的，不是 James 当作定律接受的命题。本次没有打开 Janet 的原文，故只按 James 的转述记录，不给 Janet 原著页码。
+      holders:
+      - name: William James
+        identity: >-
+          《心理学原理》（The Principles of Psychology, 1890）作者。此处依据的是 York University Classics in the History of Psychology 所刊该书第十五章文本，编辑说明为 Christopher D. Green。[1]
+      argument: >-
+        James 先讨论一个更一般的对照：充满变化的时间在经过时显得短、回顾时显得长；空虚单调的时间则相反。回顾中的长度取决于那段时间提供了多少可被唤醒的记忆。[1] 在此背景下，他引入随年龄变老而来的缩短感，并引 Janet 的观察：谁若在记忆里数过许多个五年，只需自问就会发现，最近这五年比前面同样长的时期过得快得多；回忆中小学的八到十年像一个世纪，而最近的八到十年像一个小时。[1]
+        Janet 用比例来解这个谜，James 却立刻说，这种解法「几乎谈不上减少了神秘」。公式可以大致描写现象，但年岁增长带来的年份缩短，至少在很大程度上，是因为记忆内容的单调，以及向后看时视野的简化：青年时期几乎每小时都可能有全新经验，印象鲜明、保持牢固，回忆起来错综而漫长；随后的年份把许多经验变成几乎不被注意的自动例行，于是日与周在回忆中被抚平为没有内容的单位，年份变得空洞并坍缩。[1] 即便作为对回顾印象的假说，它也只覆盖较长的时间尺度，并且有待后来的实证研究来检验，而不是对一切时间知觉的现成答案。
+      quotes:
+      - text: >-
+          The same space of time seems shorter as we grow older -- that is, the days, the months, and the years do so; whether the hours do so is doubtful, and the minutes and seconds to all appearance remain about the same.
+        text_zh: 同一段时间，随着我们变老，显得更短——也就是说，日子、月份和年份是如此；小时是否如此则可疑，而分与秒看上去大致保持不变。
+        attribution: William James, The Principles of Psychology
+        locator: 第十五章 “The Perception of Time”，1890 年版约第 625 页；Classics in the History of Psychology 文本
+        ref: 1
+      - text: >-
+          This formula roughly expresses the phenomena, it is true, but cannot possibly be an elementary psychic law; and it is certain that, in great part at least, the foreshortening of the years as we grow older is due to the monotony of memory's content, and the consequent simplification of the backward-glancing view.
+        text_zh: 这一公式的确大致描写了这些现象，但它绝不可能是一条基本的心理定律；而且可以确定，至少在很大程度上，随着我们变老而来的年份缩短，是由于记忆内容的单调，以及由此而来的、向后看的视野之简化。
+        attribution: William James, The Principles of Psychology
+        locator: 第十五章，1890 年版约第 625 页，评论 Janet 比例公式的段落
+        ref: 1
+    - position: 在以秒到分钟为主的前瞻性持续判断上，年长成人往往给出更大的语言估计、做出更短的时距生产；这并不能支持「内部时钟变慢，所以主观时间飞逝」的简单故事，也不等于已经测量了「生活过得有多快」
+      consensus_role: 对成年年龄与短时距持续判断最常被引用的定量综述立场；其范围仅限于前瞻范式
+      evidence:
+        label: 对 16 篇文章的元分析，全部为被试间设计，无一为纵向研究
+        note: >-
+          14 项实验贡献了关于判断幅度的效应量；加权与未加权的总体年长/年轻持续判断比率分别约为 1.23 与 1.27（表 1 中的总体均值，原文带有作者的标注）。综合 d+ 为 0.40。[2] 再现时距没有年龄差异。作者最倾向于用注意资源与分神来解释：所评实验大多使用「空」时距或简单任务，年长者可能有比日常生活中更多的剩余资源去注意时间，于是体验到的时距被拉长，语言估计变大、生产变短。[2] 他们引用个别使用较难并发任务的研究，提示这一模式可能会消失甚至反转，并呼吁更多此类实验。对回溯范式，他们承认文献不足，故不把结论延伸到「对已经过去的一段时间有多长」的事后估计。[2]
+      holders:
+      - name: Richard A. Block、Dan Zakay、Peter A. Hancock
+        identity: >-
+          该文作者。署名单位分别为蒙大拿州立大学心理学系、特拉维夫大学心理学系，以及 Liberty Mutual Research Center（Hopkinton, Massachusetts）；文中注明 Hancock 其后转至明尼苏达大学。[2]
+      argument: >-
+        若民间理论是「年老后内部的时间起搏变慢，所以客观的一小时在主观上飞驰而过」，人们也许会预期年长者把时距估计得更短。Block 等人得到的主要模式却相反：在前瞻条件下，年长者的语言估计更大，生产更短，也就是把客观时距体验得相对更长。[2] 作者称这一发现令人惊讶，因为它与「生物起搏器随衰老变慢」的预测方向相反，并写到：必须到别处去寻找对「人老了时间过得更快」这一反复出现的想法的解释；James 也许说对了——较短与较长的时间段落上，可能发生不同的、与年龄有关的时间经验。[2]
+        他们倾向的解释并不依赖一个单纯变慢的起搏器，而强调注意：前瞻计时要求在非时间信息与时间信息之间分配注意；若实验时距几乎是空的，年长者反倒比在信息过载的日常生活中更容易注意时间，于是主观时间单位积累得比平时更多。[2] 无论这一解释是否最终成立，元分析已经表明：不能把短时距实验室结果直接读成对「人生过得更快」的证实。Droit-Volet 与 Wearden 后来的经验取样研究，也在另一条线上支持把持续判断与流逝感分开：即便在 500 毫秒生产上看到年长组时距显著更短，通行的流逝判断仍与这些持续判断没有显著关联。[3]
+      quotes:
+      - text: >-
+          The meta-analyses revealed substantial age-related differences. Older adults gave larger verbal estimates and made shorter productions of duration than did younger adults. There were no age-related differences in reproduction of duration or in psyche-physical slope relating judged and target duration. Older adults' duration estimates were more variable than were those of younger ones.
+        text_zh: 这些元分析揭示了相当明确的年龄相关差异。与较年轻的成人相比，较年长的成人给出更大的语言估计，并做出更短的时距生产。在时距再现上，或在把判断时距与目标时距联系起来的心理物理斜率上，没有年龄相关差异。较年长成人的持续估计比年轻人的更易变。
+        attribution: Richard A. Block, Dan Zakay, and Peter A. Hancock, Human Aging and Duration Judgments
+        locator: Psychology and Aging 13(4), 1998, 摘要，第 584 页。原文该处将心理物理斜率排印为 “psyche-physical slope”
+        ref: 2
+      - text: >-
+          The finding that older adults gave a greater duration judgment ratio (larger verbal estimates and shorter productions) than did younger participants is surprising because it is in the opposite direction from what is predicted based on the notion that a biological pacemaker operates more slowly with aging. Existing experimental methodology might have been insufficient to reveal such a biological effect. In any event, an explanation must be sought elsewhere for the oft-repeated idea that time passes more quickly when one ages. James (1890) may have been correct to suggest that different age-related temporal experiences occur over shorter and longer time periods.
+        text_zh: 较年长的成人给出更大的持续判断比率（更大的语言估计与更短的生产），这一发现令人惊讶，因为它与「生物起搏器随衰老而更慢地运转」所预测的方向相反。现有的实验方法也许不足以揭示这样一种生物效应。无论如何，对于「人老了时间过得更快」这一反复出现的想法，必须到别处去寻找解释。James（1890）也许是对的：在较短与较长的时间段落上，会发生不同的、与年龄有关的时间经验。
+        attribution: Richard A. Block, Dan Zakay, and Peter A. Hancock, Human Aging and Duration Judgments
+        locator: Psychology and Aging 13(4), 1998, Conclusions 一节，约第 594 页
+        ref: 2
+    - position: 对日常生活中「时间过得快不快」的通行判断，年龄效应并不统一：有的经验取样研究未发现年轻与老年的显著差异，并把流逝感主要联系到情绪与注意；有的问卷或调查摘要则报告小到中等、或仅限于「过去十年」之类长时段的关联
+      consensus_role: 针对民间信念最直接的当代经验对照，结果混合，必须按研究设计与所问的时间尺度来读
+      evidence:
+        label: 一项已打开全文的小样本经验取样研究，加上两项只打开摘要的较大样本问卷/调查研究
+        note: >-
+          Droit-Volet 与 Wearden（2016）最终样本为 27 人（18 女 9 男）：14 名克莱蒙奥弗涅大学学生（平均年龄 20.50 岁，范围 18.88–22.42）与 13 名老年人（平均年龄 69.46 岁，范围 68.01–71.42）；另有 3 人中途退出未纳入。老年人 MMSE 均分 29.54，两组智商与抑郁量表分数无显著差异。这是小样本、两组年龄范围都较窄的研究，统计检验的效力有限，作者也把它写成对其 2015 年研究的复制。[3] Wittmann 与 Lehnhoff（2005）以及 Friedman 与 Janssen（2010）的全文均未能在本次打开（Sage / Elsevier 页面被拒绝或无开放全文），故只依据已看到的摘要转述，不引用正文中的效应量、分量表或实验操纵细节，也不把摘要写成已经核对过的全文结论。[4][5]
+      holders:
+      - name: Sylvie Droit-Volet、John Wearden
+        identity: >-
+          2016 年该文作者。Droit-Volet 署名为 Laboratoire de Psychologie Sociale et Cognitive, UMR 6024, CNRS, Université of Clermont Auvergne；Wearden 署名为 University of Keele。[3]
+      - name: Marc Wittmann、Sandra Lehnhoff
+        identity: >-
+          2005 年该文作者。OpenAlex 记录给出的单位为慕尼黑路德维希－马克西米利安大学。本次未能打开全文以核对文内署名脚注，身份仅按该记录陈述。[4]
+      - name: William J. Friedman、Steve M. J. Janssen
+        identity: >-
+          2010 年该文作者。Oberlin College 机构库页面将 Friedman 的单位标为 Oberlin College；OpenAlex 记录中 Janssen 的单位包括杜克大学与阿姆斯特丹大学。本次只打开摘要与书目记录。[5]
+      argument: >-
+        若问题问的是「日子是不是越过越快」，最贴近的测量也许不是让人估计 500 毫秒有多长，而是在生活中反复询问此刻时间过得有多快，或让人评价过去一段日子。Droit-Volet 与 Wearden 采用后一种策略中的经验取样：警报到来时立刻作答，以避免事后反思改写印象。[3] 在他们的数据里，年轻与年老两组的通行判断没有显著差异，作者把这一点明确写成与通行观念相反，并认为日常的时间流逝体验并不随年龄波动，而随当时的情绪波动——更快乐时觉得更快，更悲伤时觉得更慢；对当前活动的注意聚焦也与「时间加速」的报告有关。[3] 同一批警报下收集的语言估计与时距生产，并不能预测这种流逝感。[3]
+        较大样本的问卷研究并不必然讲同一个故事，但本次只能读到它们的摘要。Wittmann 与 Lehnhoff 的摘要一方面说瞬间知觉与对过去时段的回溯判断是年龄的函数，并大体支持「时间随年龄加快」，另一方面把效应限制在至多 10% 的方差，并要求对方法限制保持谨慎。[4] Friedman 与 Janssen 的摘要则强调：各年龄的人都觉得时间过得快，年龄差异非常小，只是在「过去十年过得有多快」上出现例外，并认为发现支持时间压力理论。[5] 把这几条放在一起，合理的结论不是挑选其中一条来宣布谚语为真或为假，而是承认：流逝感上的年龄效应即使存在，也可能很小、依赖于所问的时间窗，并且与短时距持续判断不是一回事。
+      quotes:
+      - text: >-
+          The results showed no difference between young and elderly people in judgments of rate of passage of time, a result contrary to the conventional idea that time passes more quickly as we get older. There were also no significant relation between the judgment of passage of time and the judgments of durations.
+        text_zh: 结果显示，年轻人与老年人在时间流逝速度的判断上没有差异，这一结果与「随着我们变老，时间过得更快」的通行想法相反。时间流逝判断与持续判断之间也没有显著关联。
+        attribution: Sylvie Droit-Volet and John Wearden, Passage of Time Judgments Are Not Duration Judgments
+        locator: Frontiers in Psychology 7, Article 176 (2016)，摘要
+        ref: 3
+      - text: >-
+          The results of our study replicated those found by Droit-Volet and Wearden (2015) by demonstrating that PoTJs did not significantly differ between young and elderly people, a result contrary to the conventional idea that time passes more quickly as we get older. Our results confirmed that the experience of time passage in the everyday life did not fluctuate with age but, rather, with the individual’s emotion states.
+        text_zh: 我们的研究结果复制了 Droit-Volet 与 Wearden（2015）的发现，表明年轻人与老年人在时间流逝的通行判断上没有显著差异，这一结果与「随着我们变老，时间过得更快」的通行想法相反。我们的结果确认：日常生活中的时间流逝体验并不随年龄波动，而是随个体的情绪状态波动。
+        attribution: Sylvie Droit-Volet and John Wearden, Passage of Time Judgments Are Not Duration Judgments
+        locator: Frontiers in Psychology 7, Article 176 (2016)，Discussion 开篇
+        ref: 3
+    open_parts: >-
+      最大的未决问题，是如何把不同时间尺度、不同范式上的结果放进同一个理论。Block 等人已经提示，较短与较长段落上的年龄效应可能不是一回事，并且他们的元分析无法处理回溯性持续判断。[2] James 所谈的是回顾中的年与月，Droit-Volet 与 Wearden 所谈的是警报那一刻的流逝感，Wittmann、Friedman 等人的摘要还涉及对过去十年之类长时段的评价——这些判断之间是否共享机制，本次打开的文献并没有给出已经核对过的统一模型。
+      样本与方法限制也很明显。Droit-Volet 与 Wearden 的两组都很小，老年组年龄范围很窄，不能代表「老年」的全部；他们自己也把注意效应与 2015 年研究的不完全一致写成仍待解释。[3] Wittmann 与 Friedman 的全文未能打开，因此不能核对他们如何提问、效应在哪些年龄段出现、以及「至多 10% 的方差」或「除过去十年外差异非常小」在正文里的确切统计含义。[4][5] 在这些全文被直接阅读之前，不应把摘要里的概括写成比它更强的结论。
+      最后，所有这里讨论的研究基本都是横断面比较，而不是同一批人随年龄增长的纵向追踪。横断面上的年龄差异可能混有世代、健康、职业节奏或时间压力的差别。Friedman 与 Janssen 的摘要把时间压力理论列为得到支持的解释，但其实验证据在本次并未打开，故不作进一步转述。[5]
+    references:
+    - id: 1
+      citation: >-
+        James, W. (1890). The principles of psychology (Chap. 15, “The perception of time”). Henry Holt. Public-domain text consulted via Classics in the History of Psychology, York University.
+      url: https://psychclassics.yorku.ca/James/Principles/prin15.htm
+    - id: 2
+      citation: >-
+        Block, R. A., Zakay, D., & Hancock, P. A. (1998). Human aging and duration judgments: A meta-analytic review. Psychology and Aging, 13(4), 584–596.
+      url: https://www.montana.edu/rblock/documents/papers/BlockZakayHancock1998.pdf
+    - id: 3
+      citation: >-
+        Droit-Volet, S., & Wearden, J. (2016). Passage of time judgments are not duration judgments: Evidence from a study using experience sampling methodology. Frontiers in Psychology, 7, Article 176.
+      url: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.00176/full
+    - id: 4
+      citation: >-
+        Wittmann, M., & Lehnhoff, S. (2005). Age effects in perception of time. Psychological Reports, 97(3), 921–935. (Abstract and bibliographic record opened this run; full text not obtained.)
+      url: https://api.openalex.org/works/doi:10.2466/pr0.97.3.921-935
+    - id: 5
+      citation: >-
+        Friedman, W. J., & Janssen, S. M. J. (2010). Aging and the speed of time. Acta Psychologica, 134(2), 130–141. (Abstract opened on institutional pages this run; full text not obtained.)
+      url: https://digitalcommons.oberlin.edu/faculty_schol/2510/
+    - id: 6
+      citation: >-
+        Piotr Migdal. (2012, January 22). Perception of time as a function of age. Psychology Stack Exchange.
+      url: https://psychology.stackexchange.com/questions/129/perception-of-time-as-a-function-of-age

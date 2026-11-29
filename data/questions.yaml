@@ -15444,3 +15444,1444 @@
       citation: Kahneman, D., & Deaton, A. (2010). High income improves evaluation of life but not emotional
         well-being. Proceedings of the National Academy of Sciences, 107(38), 16489–16493. 本次打开并核对的 PDF：https://www.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf
       url: https://www.princeton.edu/~deaton/downloads/deaton_kahneman_high_income_improves_evaluation_August2010.pdf
+
+- id: 2026-11-30-ai-credit
+  date: '2026-11-30'
+  category: ai
+  title_zh: 什么是「信用分配」问题？
+  title_en: What is the credit assignment problem?
+  commentary: 若只把学习看成「最后得到了奖励或惩罚」，就看不清中间哪一步、哪一个部件应当被强化或减弱。把这个问题单独提出来，是理解强化学习何以困难、以及后来的时序差分与资格迹等方法在做什么的起点。
+  source_name: AI Stack Exchange
+  source_url: "https://ai.stackexchange.com/questions/12908/what-is-the-credit-assignment-problem"
+  author: nbro
+  source_type: stackexchange
+  tags:
+  - 信用分配
+  - 强化学习
+  - 时序信用
+  - 结构信用
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-30'
+    consensus:
+      label: 在人工智能与强化学习文献中，「信用分配」是一个标准问题表述：当最终结果延迟出现、或由许多决策与部件共同造成时，应把成功或失败记在哪些行动或结构成分上；这一表述可追溯到 Minsky 1961 年的经典综述，并仍出现在当代教科书中。它并不等于宣称问题已被某种算法彻底解决
+      note: >-
+        本题来自 AI Stack Exchange 上 nbro 的提问，作者显示名已用 Stack Exchange API 核对。[3] 问题的核心定义以本次打开的
+        Minsky,《Steps Toward Artificial Intelligence》, Proceedings of the IRE 49(1),
+        1961, 第 20–21 页为准。[1] Sutton 与 Barto 在 2018 年第二版《Reinforcement Learning: An Introduction》中，用井字棋例子说明只按整局胜负给信用的困难，并在后文明确写出「结构版本的信用分配问题」；资格迹被他们称为强化学习的基本机制之一。[2]
+        本次未能打开 Sutton 1984 年博士论文原文，故不从该论文摘句。
+    summary: >-
+      所谓信用分配，就是在一个复杂过程结束之后，决定把成功（或失败）记在哪些中间步骤或哪些结构成分上。Minsky 在 1961 年把它称作复杂强化学习系统中的「基本信用分配问题」：如下棋或编写程序，最终判据往往只是赢或输、程序是否工作，但过程中包含大量内部决策；若一次运行成功，如何在这许多决策之间分配信用？[1]
+      他同时指出，若只是把总成功均匀分给每一个决策元件，在某些相互独立的情形下也许可行，但解题能力会相应地很弱；而对分层组织的程序来说，信用往往只能赋给子程序一类功能组，而不能指望对单条指令做强化就奏效。[1]
+      这一区分后来在教科书里被说得更清楚。Sutton 与 Barto 用井字棋说明：若只按整局胜负更新策略，则一局中的所有行为都会得到信用，无论某一步是否关键，甚至从未出现的走法也可能被记上一笔；学习价值函数则允许对个别状态分别评价，从而利用对局过程中的信息。[2]
+      他们把时序差分（TD）方法与 Holland 分类器系统中的「桶队」算法都关联到信用分配，并以资格迹作为把晚到的误差信号回传到近期被访问状态或动作上的基本机制；同时又单独提出「结构版本」的信用分配问题：如何在可能参与决策的许多组成结构之间分配成功的信用或失败的责备。[2]
+      因此，信用分配并不是某一个算法的名字，而是强化学习必须面对的一类问题；时序与结构是两个经常被分开讨论的侧面。
+    definitions:
+    - term: 信用分配问题（credit-assignment problem）
+      text: >-
+        Minsky 用来指：在复杂任务中，最终的成功或失败与大量内部决策相连，需要判断其中哪些决策应被赋予信用。[1] 更一般地说，就是决定把结果记在哪些行动、参数或部件上，尤其当结果是延迟的或由多方共同造成的。
+    - term: 时序信用分配（temporal credit assignment）
+      text: >-
+        把延迟出现的结果回传到此前若干时间步的行动或状态上。Sutton 1984 年博士论文即以《强化学习中的时序信用分配》为题（此条仅见于本次打开的 Sutton 与 Barto 书目，未打开论文全文）。[2] 价值函数学习、时序差分与资格迹，都是后来用来处理这一侧面的方法。[2]
+    - term: 结构信用分配（structural credit assignment）
+      text: >-
+        Sutton 与 Barto 的表述是：如何在可能参与产生某一决策的许多组成结构之间，分配成功的信用或失败的责备。[2] 这与 Minsky
+        关于子程序、层级结构中不能只强化单条指令的讨论是同一类困难，只是术语出现在后来的教科书中。[1][2]
+    - term: 资格迹（eligibility trace）
+      text: >-
+        Sutton 与 Barto 所说的强化学习基本机制之一：用一个短期记忆向量记录近期哪些权重成分参与了价值估计；若在该痕迹衰减到零之前出现非零的时序差分误差，相应成分就会发生学习更新。[2]
+    milestones:
+    - year: '1961'
+      name: Minsky 提出「基本信用分配问题」
+      explanation: >-
+        发表于 Proceedings of the IRE 第 49 卷第 1 期，1961 年 1 月；本次打开的重印本页码为第 8–30 页，相关论述在第
+        20–21 页。作者当时的署名单位为 M.I.T. 数学系与电子学研究实验室计算中心（Dept. of Mathematics and Computation
+        Center, Res. Lab. of Electronics）。[1]
+    - year: '2018'
+      name: Sutton 与 Barto《强化学习导论》第二版
+      explanation: >-
+        MIT Press, 2018（本次打开的是作者 2020 年修订后发布的 PDF）。书中以井字棋说明整局结果与单步信用的差别，专章讨论资格迹，并给出结构信用分配的明确表述。[2]
+    views:
+    - position: 信用分配的核心，是最终结果与大量内部决策之间的错位：成功或失败来得晚、又由许多步骤共同造成，不能把总结果简单均分给每一步
+      consensus_role: 该问题最常被引用的经典表述，也是后续强化学习讨论的出发点
+      evidence:
+        label: 一篇 1961 年的综述性长文中的问题陈述与思想实验，不是一篇新的算法论文
+        note: >-
+          Minsky 用下棋、写程序和「一百万个决策」的思想实验来说明困难，并评论当时某些自组织系统与随机神经网络工作似乎并未感到这一问题的紧迫性。[1]
+          文章给出的是问题界定与对当时方法的评估，而不是后来 TD 或资格迹的形式化算法。
+      holders:
+      - name: Marvin Minsky
+        identity: >-
+          该文作者。文末脚注署名为 M.I.T. 数学系与电子学研究实验室计算中心（Cambridge, Mass.）；文中说明相关工作完成于林肯实验室（由
+          M.I.T. 在 Lexington 运营）以及电子学研究实验室，并提及他曾任哈佛大学 Society of Fellows 初级研究员。[1]
+      argument: >-
+        在象棋或跳棋、或编写计算机程序这类任务里，成功判据是清楚的——赢或输、程序是否工作——但每一次最终的成功或失败，都与数量极大的内部决策联系在一起。Minsky
+        问：若这一轮运行成功，如何在这许多决策之间分配信用？[1] 一种朴素想法是把完成任务的信用平均分给每一个决策元件；他承认在元件足够独立的特殊装置里可以这样做，但随之而来的是解题能力很弱。[1]
+        更复杂的情形往往是层级的：一个能工作的程序，其信用通常只能赋给子程序一类功能组；既然这些组件在层级中运行，就不应指望对单条指令的强化会工作得很好。[1]
+        这里已经同时涉及「时间上延迟的结果」和「结构上分布的贡献」，只是他用的标题是「基本信用分配问题」，而没有使用后来教科书中的「时序／结构」标签。
+      quotes:
+      - text: >-
+          In playing a complex game such as chess or checkers, or in writing a computer program, one has a definite success criterion—the game is won or lost. But in the course of play, each ultimate success (or failure) is associated with a vast number of internal decisions. If the run is successful, how can we assign credit for the success among the multitude of decisions?
+        text_zh: >-
+          如下一盘复杂的棋（如国际象棋或跳棋），或编写一个计算机程序，人们有明确的成功判据——棋是赢了还是输了。但在对局过程中，每一次最终的成功（或失败）都与大量内部决策相联系。如果这一轮运行成功，我们如何在这许多决策之间为成功分配信用？
+        attribution: Marvin Minsky, Steps Toward Artificial Intelligence
+        locator: Proceedings of the IRE 49(1), 1961, 第 20 页，D 节「The Basic Credit-Assignment Problem for Complex Reinforcement Learning Systems」起首
+        ref: 1
+      - text: >-
+          The credit for a working program can only be assigned to functional groups of instructions, e.g., subroutines, and as these operate in hierarchies we should not expect individual instruction reinforcement to work well.
+        text_zh: >-
+          一个能工作的程序，其信用只能被分配给指令的功能组，例如子程序；由于这些功能组在层级中运行，我们不应指望对单条指令的强化会工作得很好。
+        attribution: Marvin Minsky, Steps Toward Artificial Intelligence
+        locator: Proceedings of the IRE 49(1), 1961, 第 21 页
+        ref: 1
+    - position: 处理时序信用的一条主要路线，是学习价值函数，并用资格迹这类机制把晚到的误差回传到近期参与估计的状态或动作上
+      consensus_role: 当代强化学习教科书中的标准方法家族，用来应对「只按最终结果给信用」的缺陷，而不是对信用分配问题的一次性彻底解决
+      evidence:
+        label: 一本被广泛使用的教科书中的例证、算法机制说明与历史评述
+        note: >-
+          本次打开的是 Sutton 与 Barto《Reinforcement Learning: An Introduction》第二版的作者发布 PDF（版权页作
+          2018、2020；Internet Archive 保存的 incompleteideas.net 副本，因原站本次返回 HTTP
+          500）。井字棋对比在第 11 页，Holland「桶队」与时序差分的关联在第 19 页，资格迹专章自第 287 页起。[2]
+          该书把资格迹表述为基本机制并解释其计算优点，但并不声称由此消除了所有信用分配困难。
+      holders:
+      - name: Richard S. Sutton
+        identity: >-
+          《Reinforcement Learning: An Introduction》第二版作者之一。序言在致谢中说明，第二版构思与写作期间他得到了阿尔伯塔省政府与加拿大 NSERC
+          的支持，并感谢 DeepMind 在写作最后六个月的支持；未在本次打开的 PDF 中找到单独的职务头衔页，故不另写未核对的头衔。[2]
+      - name: Andrew G. Barto
+        identity: >-
+          同一书的另一位作者。序言回顾两人 1979 年都在马萨诸塞大学（University of Massachusetts）工作，并提及 Barto
+          后来成为副教授、指导过相关研究；本次未打开单独的作者介绍页来核对 2018 年的职务。[2]
+      argument: >-
+        Sutton 与 Barto 用井字棋把问题说得很具体：演化类方法会把策略固定下来打许多局，只用每局的最终胜负；若赢了，则该局中的全部行为都得到信用，不管某一步是否关键，甚至从未出现的走法也可能被记上一笔。价值函数方法则允许对个别状态分别评价，从而利用对局过程中的信息。[2]
+        在历史综述里，他们把 Holland 分类器系统中的「桶队算法」称为一种信用分配算法，并指出它与书中井字棋例子所用、后文将详述的时序差分算法密切相关。[2]
+        资格迹提供了一种实现方式：用一个与长期权重并行的短期痕迹向量，记录哪些成分最近参与了价值估计；痕迹随后衰减，若在衰减到零前出现非零的 TD
+        误差，相应权重就会更新。这样，学习不必等到整段情节结束才进行，也可以避免只保存过去 n 步特征的负担。[2]
+        这些方法针对的是「结果来得晚」的时序侧面；它们把信用分配变成可以逐步更新的计算，但并不取消对表征、探索与离策略修正等其他困难的依赖。
+      quotes:
+      - text: >-
+          But each policy change is made only after many games, and only the final outcome of each game is used: what happens during the games is ignored. For example, if the player wins, then all of its behavior in the game is given credit, independently of how specific moves might have been critical to the win. Credit is even given to moves that never occurred! Value function methods, in contrast, allow individual states to be evaluated.
+        text_zh: >-
+          但每一次策略更改都要等到许多局之后才做，而且只用每局的最终结果：对局过程中发生了什么被忽略了。例如，若棋手赢了，则它在该局中的全部行为都得到信用，无论具体哪些走法对获胜是关键的。甚至从未出现过的走法也会被给予信用。相比之下，价值函数方法允许对个别状态分别评价。
+        attribution: "Richard S. Sutton and Andrew G. Barto, Reinforcement Learning: An Introduction, 2nd ed."
+        locator: "第 11 页，§1.5「An Extended Example: Tic-Tac-Toe」"
+        ref: 2
+      - text: >-
+          Eligibility traces are one of the basic mechanisms of reinforcement learning.
+        text_zh: 资格迹是强化学习的基本机制之一。
+        attribution: "Richard S. Sutton and Andrew G. Barto, Reinforcement Learning: An Introduction, 2nd ed."
+        locator: 第 287 页，第 12 章「Eligibility Traces」开篇
+        ref: 2
+    - position: 信用分配还有结构侧面：即使能处理时间上的延迟，仍需决定把信用分给系统中哪些组件或子决策
+      consensus_role: 与时序问题并列的标准区分；在打开的教科书中有明确表述，但展开篇幅明显少于资格迹专章
+      evidence:
+        label: 教科书中的简短问题陈述，出现在神经科学一章关于向量值奖励预测误差的讨论中
+        note: >-
+          Sutton 与 Barto 在第 386 页把「结构版本的信用分配问题」表述为：如何在可能参与产生某一决策的许多组成结构之间分配成功的信用或失败的责备，并指出后文
+          §15.10 还会再谈。[2] 这是概念界定，不是对该问题已有完整算法解决方案的经验评估。Minsky 1961 年关于子程序与层级的评论可视为同一侧面的早期表述，尽管他未使用「structural
+          credit assignment」这一术语。[1]
+      holders:
+      - name: Richard S. Sutton
+        identity: 同上。[2]
+      - name: Andrew G. Barto
+        identity: 同上。[2]
+      argument: >-
+        若把系统看成由许多部分组成，那么「谁该为一次成功或失败负责」就不只是时间顺序问题。Sutton 与 Barto
+        在讨论多巴胺神经元何以可能向不同结构发送不同的奖励预测误差时，把这一点概括为结构版本的信用分配：当决策可分解为若干子决策，或更一般地，当许多组件都可能参与产生该决策时，信用应如何分配。[2]
+        这与 Minsky 所说「能工作的程序，其信用只能赋给功能组，而不能指望强化单条指令」是同一类困难的不同时代表述。[1]
+        打开的文本对此给出了清楚的问题定义，但没有在同一处提供可与资格迹专章相比的完整算法体系，因此不宜把「结构信用已被同样系统地解决」写成已核对的结论。
+      quotes:
+      - text: >-
+          as a way to address the structural version of the credit assignment problem: How do you distribute credit for success (or blame for failure) of a decision among the many component structures that could have been involved in producing it?
+        text_zh: >-
+          以此作为应对信用分配问题之结构版本的一种方式：你如何在可能参与产生某一决策的许多组成结构之间，分配成功的信用（或失败的责备）？
+        attribution: "Richard S. Sutton and Andrew G. Barto, Reinforcement Learning: An Introduction, 2nd ed."
+        locator: 第 386 页，第 15 章「Neuroscience」，讨论向量值奖励预测误差的段落
+        ref: 2
+    open_parts: >-
+      信用分配作为问题已被清楚地提出，但「何种算法在何种条件下足以分配信用」仍然开放。资格迹和时序差分是被充分形式化并广泛使用的工具，它们并不自动解决表征是否合适、探索是否充分、或离策略更新是否稳定等问题。[2]
+      结构信用分配在打开的教科书中更多是问题陈述，完整的一般解并没有在本次打开的章节里被给出。[2] Sutton 1984
+      年以时序信用分配为题的博士论文本次未能打开，因而其中的原初形式化只能作为书目事实提及，不能当作已核对的定理来转述。把 1961
+      年的问题表述直接等同于当代深度强化学习中的特定技巧，也缺少本次打开的直接文献支持。
+    references:
+    - id: 1
+      citation: >-
+        Minsky, M. (1961). Steps toward artificial intelligence. Proceedings of the IRE, 49(1), 8–30. 本次打开并核对的重印本 PDF：https://www.mit.edu/~kepner/Academic-ML-Papers/Ancient/Minsky1960.pdf
+      url: "https://www.mit.edu/~kepner/Academic-ML-Papers/Ancient/Minsky1960.pdf"
+    - id: 2
+      citation: >-
+        Sutton, R. S., & Barto, A. G. (2018). Reinforcement learning: An introduction (2nd ed.). MIT Press.（版权页同时标注 2018、2020。）作者发布的 PDF 通常位于 http://incompleteideas.net/book/RLbook2020.pdf ；该站本次返回 HTTP 500，故实际打开并核对的是 Internet Archive 副本：https://web.archive.org/web/20200609035745id_/http://incompleteideas.net/book/RLbook2020.pdf
+      url: "https://web.archive.org/web/20200609035745id_/http://incompleteideas.net/book/RLbook2020.pdf"
+    - id: 3
+      citation: >-
+        nbro. (2019, question). What is the credit assignment problem? AI Stack Exchange. https://ai.stackexchange.com/questions/12908/what-is-the-credit-assignment-problem
+      url: "https://ai.stackexchange.com/questions/12908/what-is-the-credit-assignment-problem"
+
+- id: 2026-11-30-ai-singularity
+  date: '2026-11-30'
+  category: ai
+  title_zh: 什么是「技术奇点」？
+  title_en: What is the concept of the technological singularity?
+  commentary: 「奇点」常被当成一个日期或一种必然结局来谈论。把它还原为 Good 的智能爆炸构想和 Vinge 的预测框架，并对照谨慎的哲学分析，有助于分清概念、论证和尚未兑现的预言。
+  source_name: AI Stack Exchange
+  source_url: "https://ai.stackexchange.com/questions/17/what-is-the-concept-of-the-technological-singularity"
+  author: WilliamKF
+  source_type: stackexchange
+  tags:
+  - 技术奇点
+  - 智能爆炸
+  - 超智能
+  - 预测
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-30'
+    consensus:
+      label: 「技术奇点」是一个关于超级智能与历史可预测性的概念和预测争论，不是一项已确立的经验结果；文献中较稳定的是问题的表述，而不是「它是否会发生、将在何时发生」
+      note: 本题来自 AI Stack Exchange 上 WilliamKF 的提问，作者显示名已用 Stack Exchange API 核对。[4]
+        智能爆炸的经典定义来自本次打开的 I. J. Good 1965 年长文，刊于 Advances in Computers 第 6 卷，第 31–88 页。[1]
+        「技术奇点」这一流行表述的关键文本，是 Vernor Vinge 1993 年在 NASA VISION-21 讨论会上的论文。[2]
+        David J. Chalmers 2010 年在《Journal of Consciousness Studies》上把它重构为可反驳的哲学论证，并明确写到：对他所列的几类障碍，并不存在一锤定音的反驳。[3]
+        打开的文献都是推测、预测或概念分析，没有给出可核验的「奇点已发生」或「将于某年发生」的经验定律。Vinge 本人 1993 年的时间判断是预测，不是观察结果。
+    summary: >-
+      「技术奇点」讨论的不是物理学里的时空奇点，而是这样一种前景：一旦出现在智力上超过人类、并能改进自身或设计更强后继者的系统，进步可能进入人类原有模型难以外推的阶段。[1][2]
+      这一想法的核心机制，早已由 I. J. Good 在 1965 年以「超智能机器」和「智能爆炸」说出：一台在一切智力活动上远超任何人的机器，既然机器设计本身也是智力活动，就能设计出更好的机器；于是将无可置疑地出现智能爆炸，人类的智力会被远远抛在后面。因此，第一台超智能机器可能是人类需要做出的最后一项发明——他附加的条件是，这台机器还须足够温顺，能告诉我们如何把它置于控制之下。[1]
+      Vernor Vinge 在 1993 年把这一转变称为奇点：那是原有模型必须被放弃、一种新现实开始起作用的地点；对他而言，超人类智力是奇点的本质，而不仅仅是技术进步加快。[2]
+      他当时的判断是，创造超越人类的智力将发生在此后三十年内，并更具体地写到：若这一事件发生在 2005 年之前或 2030 年之后，他会感到惊讶。[2] 这是 1993 年的个人时间预测；以本文撰写时的 2026 年来看，其中较早的下界已经过去，且并未出现他所描述的那种事件，这一点应被当作预测记录，而不是把任何新的「将于某年发生」的数字写进正文。
+      David J. Chalmers 把「智能爆炸」现在常被称为「奇点」，并将论证整理为：自我放大的认知能力、该能力与其他重要能力的相关、以及这些能力得到显现；若三者同时成立，就会有奇点。[3]
+      他也列出结构障碍、相关障碍与显现障碍，并写明：他认为对这三类障碍都没有一锤定音的反驳，但奇点假说仍值得严肃对待。[3] 因此，这是一场关于可能性、机制与风险的辩论，而不是已经完成的历史分期。
+    definitions:
+    - term: 超智能机器（ultraintelligent machine）
+      text: >-
+        Good 的定义是：一台能够在一切智力活动上远远超越任何一个人——无论此人多么聪明——的机器。[1]
+    - term: 智能爆炸（intelligence explosion）
+      text: >-
+        Good 的推论：既然设计机器也是智力活动，超智能机器就能设计出更好的机器，于是出现智力迅速把人类抛在后面的过程；第一台这样的机器，可能是人类需要做出的最后一项发明。[1]
+        Chalmers 把它概括为：一代机器创造出更智能的后继者，智力水平随之爆炸式上升；他说这一过程现在常被称为「奇点」。[3]
+    - term: 技术奇点（technological singularity）
+      text: >-
+        Vinge 用来指由超越人类的智力所驱动的转变：那是一个原有模型必须被放弃、新的现实开始起作用的点；没有这种超人类性，他认为只会得到无法被妥善消化的技术富集，而不是他所称的奇点。[2]
+    milestones:
+    - year: '1965'
+      name: Good 发表《关于第一台超智能机器的推测》
+      explanation: >-
+        Advances in Computers 第 6 卷，第 31–88 页，Academic Press。[1][2] 作者当时署名为 Trinity College,
+        Oxford，以及 Atlas Computer Laboratory, Chilton, Berkshire。[1] 文首注明：初稿完成于 1963 年 4 月，此处所据的修订稿完成于 1964 年 5 月。[1]
+    - year: '1993'
+      name: Vinge 发表《即将到来的技术奇点》
+      explanation: >-
+        为 NASA Lewis Research Center 与 Ohio Aerospace Institute 主办的 VISION-21 讨论会（1993 年 3 月 30–31 日）而作，收入
+        NASA CP-10129。作者当时署名为圣迭戈州立大学数学科学系。[2]
+    - year: '2010'
+      name: Chalmers 发表《奇点：一项哲学分析》
+      explanation: >-
+        Journal of Consciousness Studies 第 17 卷，第 7–65 页。[3] 本次打开的作者自存 PDF 未在篇首给出机构署名，故身份只按其论文作者书写。[3]
+    views:
+    - position: 一旦出现远超人类的「超智能机器」，它将能设计更好的机器，从而引发把人类智力抛在后面的「智能爆炸」
+      consensus_role: 后续奇点讨论最常追溯的机制表述；其原文把自己明确标为推测，并含有作者自己的或然判断
+      evidence:
+        label: 一篇 1965 年的长篇推测性专论，而不是一项实验或定理
+        note: >-
+          Good 在引言中说，设计超智能机器仍处于早期，因此推测的比重必须很高，他不为文本的推测性质道歉。[1] 第 33 页给出定义与智能爆炸推论；第 78 页「结论」一节开头即声明，这些结论主要是作者的意见，在当时也只能如此。[1]
+          他在结论中还写到：在他看来，二十世纪之内造出超智能机器、并且它将成为人类需要做出的最后一项发明，其可能性大于不可能。[1] 这一时间判断并未实现，应被如实记录，而不能改写成新的日期。
+      holders:
+      - name: Irving John Good
+        identity: >-
+          该文作者。篇首署名为 Trinity College, Oxford, England 与 Atlas Computer Laboratory, Chilton, Berkshire, England。[1]
+      argument: >-
+        Good 先定义超智能机器，再做一步关键推论：设计机器属于智力活动，因此这样的机器能够设计出更好的机器；于是将无可置疑地出现智能爆炸，人类智力会被远远抛在后面。所以，第一台超智能机器是人类需要做出的最后一项发明——前提是它还足够温顺，能告诉我们如何保持对它的控制。[1]
+        整篇文章的大部分篇幅用于他的「子组装」神经理论和其他设计推测，而不是为智能爆炸提供经验证明。他自己把文本定位为早期阶段的推测，结论也标明是作者意见。[1]
+        因此，应把这段话当作后来讨论的概念源头，而不是已经应验的历史定律。他关于二十世纪之内即可造成此类机器的判断，尤其需要与后来的事实分开看待。
+      quotes:
+      - text: >-
+          Let an ultraintelligent machine be defined as a machine that can far surpass all the intellectual activities of any man however clever. Since the design of machines is one of these intellectual activities, an ultraintelligent machine could design even better machines; there would then unquestionably be an “intelligence explosion,” and the intelligence of man would be left far behind (see for example refs. [22], [34], [44]). Thus the first ultraintelligent machine is the last invention that man need ever make, provided that the machine is docile enough to tell us how to keep it under control.
+        text_zh: >-
+          且让我们把超智能机器定义为：一台能够在一切智力活动上远远超越任何一个人——无论此人多么聪明——的机器。既然设计机器也是这些智力活动之一，超智能机器就能设计出更好的机器；于是将无可置疑地出现一场「智能爆炸」，人类的智力会被远远抛在后面。因此，第一台超智能机器是人类需要做出的最后一项发明——前提是这台机器还足够温顺，能告诉我们如何把它置于控制之下。
+        attribution: I. J. Good, Speculations Concerning the First Ultraintelligent Machine
+        locator: Advances in Computers 第 6 卷（1965），第 33 页，第 2 节「Ultraintelligent Machines and Their Value」起首
+        ref: 1
+    - position: 由超越人类的智力所驱动的转变，可以称为「奇点」：到达那一点后，原有模型必须被放弃，人类事务将进入难以用旧规则外推的阶段
+      consensus_role: 「技术奇点」这一流行名称与图像的主要来源之一；其中的时间表是 1993 年的预测，不是观察结果
+      evidence:
+        label: 一篇会议论文中的概念界定与个人时间判断
+        note: >-
+          文本为 VISION-21 / NASA CP-10129 而作，作者允许全文转载。Vinge 把超人类智力视为奇点的本质，并引用了 Good 的智能爆炸段落。[2]
+          关于时间，他写到：主要依据计算机硬件的既有趋势，他认为创造超越人类的智力将发生在此后三十年内；为避免相对时间的含糊，他更具体地表示，若该事件发生在 2005 年之前或 2030 年之后，他会感到惊讶。[2]
+          本次不把这一区间改写成新的「共识日期」，也不补充未打开的调查数据。
+      holders:
+      - name: Vernor Vinge
+        identity: 该文作者。篇首署名为 Department of Mathematical Sciences, San Diego State University。[2]
+      argument: >-
+        Vinge 认为，本世纪技术进步的加速，正把人类带到一次可与地球上人类生命兴起相比的变化边缘；其直接原因是技术即将造出智力高于人类的实体。[2]
+        他列举了若干可能途径：觉醒而具有超人类智力的计算机、大型网络连同其使用者「醒来」、人机接口紧密到使用者可被视为超人类，以及生物学途径增强人类智力。[2]
+        当高于人类的智力开始驱动进步时，进步本身很可能包含在更短时间尺度上创造更智能的实体；从人类的角度看，这像是抛弃过去的规则，甚至可能是失控的指数逃逸。[2]
+        他把这一事件称为奇点：模型必须被放弃，新的现实开始统治。他强调，超人类性才是本质；若没有它，只会有无法被好好吸收的技术丰裕。[2]
+        至于「我们如何知道已经到达」，原文给出的并不是一份可操作的观测清单，而是相反的判断：它可能仍是巨大的未知，甚至对当事人也显得突然。这与把奇点写成一个已标定的测量点，不是同一回事。
+      quotes:
+      - text: >-
+          I think it's fair to call this event a singularity ("the Singularity" for the purposes of this paper). It is a point where our models must be discarded and a new reality rules.
+        text_zh: >-
+          我认为，把这一事件称为奇点是公平的（在本文中称作「奇点」）。它是一个我们的模型必须被放弃、一种新的现实开始起作用的点。
+        attribution: Vernor Vinge, The Coming Technological Singularity
+        locator: 1993 年 VISION-21 / NASA CP-10129 文本，节标题 “What is The Singularity?” 之后、讨论该事件后果的段落
+        ref: 2
+      - text: >-
+          Based largely on this trend, I believe that the creation of greater than human intelligence will occur during the next thirty years. (Charles Platt [19] has pointed out the AI enthusiasts have been making claims like this for the last thirty years. Just so I'm not guilty of a relative-time ambiguity, let me more specific: I'll be surprised if this event occurs before 2005 or after 2030.)
+        text_zh: >-
+          主要依据这一趋势，我相信创造超越人类的智力将发生在此后三十年内。（Charles Platt 指出，人工智能热衷者在过去三十年里一直在做这类宣称。为避免相对时间上的含糊，让我说得更具体些：若这一事件发生在 2005 年之前或 2030 年之后，我会感到惊讶。）
+        attribution: Vernor Vinge, The Coming Technological Singularity
+        locator: 同上，节标题 “What is The Singularity?” 中关于硬件趋势与时间判断的段落
+        ref: 2
+    - position: 智能爆炸论证可以被写成可反驳的前提，但对这些前提的障碍并不存在一锤定音的反驳，因而奇点假说值得认真对待，却远非既成事实
+      consensus_role: 对该争论的一种谨慎哲学重构；既不把奇点写成必然，也不把它斥为无须分析的科幻
+      evidence:
+        label: 一篇发表于同行期刊的长篇哲学分析，而不是预测研究或调查
+        note: >-
+          Chalmers 在开篇即把「奇点」用作智能爆炸的通行名称，并完整引用了 Good 1965 年的定义段落。[3] 第 4 节把可能的失败方式分为结构障碍、相关障碍与显现障碍，并说他不认为对其中任何一类存在 knockdown
+          论证；他倾向于认为显现障碍最严重。[3] 在该节末尾，他以第一人称写到：结构与相关障碍提出了真正的问题，但在不存在挫败因素时，若干重要认知能力将会「爆炸」，至少有表面上的理由；最可能的挫败因素是动机性的，而是否会有挫败因素远非显然，因此这一假说应被非常认真地对待。[3]
+          文中没有提供「多少比例的专家同意」的调查数字，本次也不编造。
+      holders:
+      - name: David J. Chalmers
+        identity: >-
+          《The Singularity: A Philosophical Analysis》一文作者；篇首脚注说明该文发表于 Journal of Consciousness Studies
+          17:7–65, 2010。本次打开的作者自存 PDF 未在标题页列出机构职务，故不补写未出现的头衔。[3]
+      argument: >-
+        Chalmers 把关键思路写成：比人类更聪明的机器，将比人类更善于设计机器，因而若它本身由人类设计，就应能设计出比自己更聪明的机器；如此反复，便应出现一个越来越聪明的机器序列。[3]
+        他又区分了「速度爆炸」：若处理速度按固定间隔翻倍，且达到人类水平的人工智能能够设计新处理器，则设计周期可能越来越短。他强调，智能爆炸与速度爆炸在逻辑上彼此独立，但合在一起时尤其强烈；即便物理定律会加上限制，仍有理由认为速度与智力可能被推向远超人类的水平。[3]
+        更精炼的表述是：自我放大，加上相关，加上显现，等于奇点。由此即可看出失败的方式：也许没有有趣的自我放大能力，也许它与其他重要能力并不相关，也许存在挫败因素使这些能力得不到显现。[3]
+        他并不宣称已经排除这些障碍，只是认为，在认真看待这些反对意见之后，假说仍然值得严肃讨论。这对于把奇点当成既成时间表、或当成无须分析即可取消的话题，都是一种校正。
+      quotes:
+      - text: >-
+          What happens when machines become more intelligent than humans? One view is that this event will be followed by an explosion to ever-greater levels of intelligence, as each generation of machines creates more intelligent machines in turn. This intelligence explosion is now often known as the “singularity”.
+        text_zh: >-
+          当机器变得比人类更聪明时，会发生什么？一种看法是，这一事件之后将出现通向越来越高智力水平的爆炸，因为每一代机器又会造出更聪明的机器。这一智能爆炸现在常被称为「奇点」。
+        attribution: "David J. Chalmers, The Singularity: A Philosophical Analysis"
+        locator: Journal of Consciousness Studies 17 (2010)，第 1 页，第 1 节起首
+        ref: 3
+      - text: >-
+          I do not think that there are knockdown arguments against any of these three sorts of obstacles. I am inclined to think that manifestation obstacles are the most serious obstacle, however.
+        text_zh: >-
+          我并不认为，对这三类障碍中的任何一类，都存在一锤定音的反驳。不过，我倾向于认为，显现障碍是其中最严重的。
+        attribution: "David J. Chalmers, The Singularity: A Philosophical Analysis"
+        locator: Journal of Consciousness Studies 17 (2010)，第 19 页，第 4 节「Obstacles to the Singularity」
+        ref: 3
+      - text: >-
+          Speaking for myself, I think that while structural and correlational obstacles (especially the proportionality thesis) raise nontrivial issues, there is at least a prima facie case that absent defeaters, a number of interesting cognitive capacities will explode. I think the most likely defeaters are motivational. But I think that it is far from obvious that there will be defeaters. So I think that the singularity hypothesis is one that we should take very seriously.
+        text_zh: >-
+          就我自己而言，我认为：尽管结构障碍和相关障碍（尤其是比例性命题）提出了真正的问题，但至少有表面上的理由认为，在不存在挫败因素时，若干有趣的认知能力将会爆炸式增长。我认为最可能的挫败因素是动机性的。但我认为，将会存在挫败因素远非显然。因此，我认为奇点假说是一个我们应当非常认真对待的假说。
+        attribution: "David J. Chalmers, The Singularity: A Philosophical Analysis"
+        locator: Journal of Consciousness Studies 17 (2010)，第 22 页，第 4 节末
+        ref: 3
+    open_parts: >-
+      打开的文献都没有回答「奇点是否已经发生」或「将在哪一年发生」。Good 把文本标为推测，并做过一个未被二十世纪的历史兑现的时间判断。[1]
+      Vinge 的 2005–2030 区间是 1993 年的个人预期，其中较早的下界已经过去。[2] Chalmers 提供的是论证结构与障碍分类，而不是一份时间表；他明确拒绝声称这些障碍已被排除。[3]
+      是否可能造出通用或超人类人工智能、自我改进是否会遇到收益递减、以及若出现此类系统其动机与可控性如何，仍然是未决问题。本次没有打开专门的专家调查，因此不报告任何「支持者百分比」。把奇点与核技术、基因工程等其他高风险技术做对比的讨论，也不在本次打开的这三篇主要文本的证明范围之内展开。
+    references:
+    - id: 1
+      citation: >-
+        Good, I. J. (1965). Speculations concerning the first ultraintelligent machine. In F. L. Alt & M. Rubinoff (Eds.), Advances in Computers (Vol. 6, pp. 31–88). Academic Press. https://doi.org/10.1016/S0065-2458(08)60418-0  卷次与页码亦见于 Vinge 1993 年论文参考文献 [10]。本次打开并核对的章节 PDF：https://languagelog.ldc.upenn.edu/myl/Good1964.pdf
+      url: "https://languagelog.ldc.upenn.edu/myl/Good1964.pdf"
+    - id: 2
+      citation: >-
+        Vinge, V. (1993). The coming technological singularity: How to survive in the post-human era. In Vision-21: Interdisciplinary Science and Engineering in the Era of Cyberspace (NASA Conference Publication 10129). 作者当时署名为 Department of Mathematical Sciences, San Diego State University。本次打开并核对的官方 PDF：https://ntrs.nasa.gov/api/citations/19940022856/downloads/19940022856.pdf ；并对照作者自存文本：https://edoras.sdsu.edu/~vinge/misc/singularity.html
+      url: "https://ntrs.nasa.gov/api/citations/19940022856/downloads/19940022856.pdf"
+    - id: 3
+      citation: >-
+        Chalmers, D. J. (2010). The singularity: A philosophical analysis. Journal of Consciousness Studies, 17, 7–65. 本次打开并核对的作者自存 PDF：https://consc.net/papers/singularity.pdf
+      url: "https://consc.net/papers/singularity.pdf"
+    - id: 4
+      citation: >-
+        WilliamKF. (2016, question). What is the concept of the technological singularity? AI Stack Exchange. https://ai.stackexchange.com/questions/17/what-is-the-concept-of-the-technological-singularity
+      url: "https://ai.stackexchange.com/questions/17/what-is-the-concept-of-the-technological-singularity"
+
+- id: 2026-11-30-biz-debt-growth
+  date: '2026-11-30'
+  category: business
+  title_zh: 美国能否靠增长走出债务？
+  title_en: Can America grow its way out of debt?
+  commentary: 债务可持续与否，并不只是「债多了会不会还得起」的口号，而是利率、增长率与初级赤字如何共同决定债务比率的路径。把「靠增长走出债务」写成可以核对的公共财政问题，才能看清增长帮得上多少、又补不上什么。
+  source_name: Marginal Revolution
+  source_url: https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html
+  author: Tyler Cowen
+  source_type: rss
+  tags:
+  - 公共债务
+  - 经济增长
+  - 债务可持续
+  - 利率
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-30'
+    consensus:
+      label: 这是一场仍在进行的政策辩论，而不是已有定论的经验问题：增长可以通过扩大分母、并可能改善初级余额来降低债务比率，但现行法律下的官方基线仍显示债务上升，增长单独是否足够取决于 r 与 g 的关系、初级赤字路径，以及政策会不会把增长带来的财政改善花掉
+      note: >-
+        本题出自 Tyler Cowen 2026 年 11 月 29 日在 Marginal Revolution 的评论文章，他不同意 Justin Wolfers 的否定判断，并援引 Dynan、Elmendorf 与 Sheiner 的研究；该帖是评论来源，不是一手公共财政证据。[5] 解答依据本次打开的
+        Domar 1944 年论文、Blanchard 2019 年彼得森研究所工作论文（基于当年 AEA 主席演讲、为《美国经济评论》准备，并非已核对页码的 AER 排印本）、CBO 2026 年 2 月《预算与经济展望：2026–2036》执行摘要，以及 Dynan、Elmendorf 与 Sheiner 的
+        NBER 工作论文 35437（2026 年 7 月）。[1][2][3][4] Cowen 文中的若干数字来自他所谓的
+        GPT 摘要，本次不以该摘要为据，数字一律回到已打开的官方文本与论文。
+    summary: >-
+        公共债务的「负担」首先应相对于国民收入来看，而不是看债务的绝对规模。Domar 在 1944 年指出：若收入按一个恒定的百分率
+        r 增长、政府按收入的一个比例持续借款，则债务对收入的比率会趋于 a/r，利息税负近似与 a、i 成正比、与 r 成反比；要把负担保持得轻，收入就必须较快上升。[1]
+        这一逻辑在当代被改写成债务动态中的 r−g：若安全利率低于增长率，滚动续借债务、而不在事后增税，在算术上可以是可行的。Blanchard 强调，就美国历史而言，安全利率低于增长率更多是常态而非例外；但他同时声明，讲座的目的绝不是主张更高的债务本身，并且即便没有财政成本，债务仍可能通过挤出资本积累而带来福利成本，还须面对多重均衡等反证。[2]
+        把这套逻辑接到当前美国数字上：CBO 在 2026 年 2 月的执行摘要中，按现行法律基线预测，公众持有的联邦债务将从 2026 年的 GDP 的 101% 升至 2036 年的 120%，并写明在随后二十年里，不断扩大的赤字会把联邦债务推到 GDP 的 175%（附图横轴延伸至 2056 年）。[3]
+        Dynan、Elmendorf 与 Sheiner 在 CBO 这一延伸基线之上估计：若非农企业全要素生产率的年均增速再高出 0.5 个百分点，三十年结束时公众持有债务对 GDP 的比率会比延伸基线低 39 个百分点，大约抵消该基线所预测升幅的一半——因而增长有帮助，但并不会在现行法律下把债务比率压回起点。[4]
+        他们还提醒：这种改善很大一部分来自非利息支出相对 GDP 下降，若决策者选择维持若干支出类别与 GDP 的历史关系，账面改善可能至少部分是表面的。[4] 因此，「靠增长走出债务」既不是不可能，也不能被写成不必进行任何财政调整的承诺。
+    definitions:
+    - term: 债务对 GDP（或对国民收入）比率
+      text: >-
+        Domar 强调，债务增长的影响应就其与国民收入等变量的关系来评价，而不是看绝对数额；在收入按恒定百分率 r 增长的情形下，债务对收入的比率在极限上等于借款比例 a 除以 r。[1]
+    - term: 初级赤字（primary deficit）
+      text: >-
+        CBO 将其定义为不包括净利息支出的赤字。该机构 2026 年 2 月的执行摘要写明：2026 年初级赤字为 GDP 的 2.6%，到 2036 年降至 2.1%；同期总赤字却因净利息上升（从 GDP 的 3.3% 升至 4.6%）而从 5.8% 扩大到 6.7%。[3]
+    - term: r−g 与债务滚动（debt rollover）
+      text: >-
+        若政府支付的安全利率 r 低于经济增长率 g，债务对 GDP 的比率在初级余额为零时也可以随时间下降。Blanchard 把「债务滚动」表述为：发行债务并实现债务对 GDP 比率下降，而事后不必增税；若未来像过去一样，他认为美国政府能够这样做的概率很高。这些判断写于 2019 年的工作论文，其中的当时利率与增长预测不能当作 2026 年的官方数字。[2]
+    milestones:
+    - year: '1944'
+      name: Domar 发表《债务的「负担」与国民收入》
+      explanation: >-
+        American Economic Review 第 34 卷第 4 期，第 798–827 页。文首脚注写明作者当时在美国联邦储备体系理事会（Board of Governors of the Federal Reserve System），意见不代表理事会立场。[1]
+    - year: '2019'
+      name: Blanchard 发表关于低利率与公共债务的主席演讲文稿
+      explanation: >-
+        本次打开的是彼得森国际经济研究所工作论文 19-4（2019 年 2 月）。作者说明该文基于 2019 年 1 月的 AEA 主席演讲，并为《美国经济评论》准备；作者当时署名为该所 C. Fred Bergsten 高级研究员、麻省理工学院 Robert M. Solow 经济学荣休教授。[2] 已排印的 AER 109(4), 1197–1229 页本次未能作为 PDF 打开，故不引用其期刊页码。
+    - year: '2026'
+      name: CBO 发布《预算与经济展望：2026 至 2036》
+      explanation: >-
+        2026 年 2 月执行摘要（出版物 61882）给出现行法律下未来十年的赤字、债务与利息路径，并附带说明其后二十年债务可升至 GDP 的 175%。[3] Dynan、Elmendorf 与 Sheiner 的 NBER 工作论文 35437 于 2026 年 7 月发布，在这一延伸基线上估计更快生产率增长对债务比率的影响。[4]
+    views:
+    - position: 若收入（或 GDP）增长足够快，持续借款也不必然使债务负担（税负或债务比率）趋向失控；在 r 低于 g 时，甚至可能滚动债务而不必事后增税
+      consensus_role: 公共财政中关于债务动态的经典分析框架，也是当代「低利率使债务财政成本可能较小」论的直接来源；它说明的是可能性与机制，而不是对任何一年政策的推荐
+      evidence:
+        label: 一篇 1944 年的理论与算术论文，加上一篇 2019 年的主席演讲工作论文；二者都不是对 2020 年代美国财政路径的计量预测
+        note: >-
+          Domar 明确讨论的是私人投资长期不足以吸收计划储蓄、因而须持续赤字融资的「较不乐观」情形，并假定利息由税收支付、价格水平不变。[1] Blanchard 使用的是截至约 2018 年的美国利率与增长史，并列出扭曲、未来可能不同于过去、以及多重均衡等反证；他写道，这些反证「的确成立」，并可能意味着更大的财政与福利成本。[2] 这两篇都不能单独回答「2026 年起美国能否只靠趋势增长就把债务稳住」。
+      holders:
+      - name: Evsey D. Domar
+        identity: 该文作者；文首脚注写明当时在美国联邦储备体系理事会任职，并声明意见不代表理事会立场。[1]
+      - name: Olivier Blanchard
+        identity: 本次打开的工作论文作者简介为彼得森国际经济研究所 C. Fred Bergsten 高级研究员、麻省理工学院 Robert M. Solow 经济学荣休教授；曾任国际货币基金组织经济顾问兼研究部主任。[2]
+      argument: >-
+        Domar 要把「负担」从债务的绝对水平，改写为为支付利息所需的税率，并证明该税率并不必然随连续借款而上升。[1] 在收入按恒定百分率增长的核心情形（他的 Case 3）中，债务对收入的极限比率是 a/r，近似税率是 (a/r)·i；因此负担与借款比例、利率成正比，与增长率成反比，「若负担要轻（在给定的 a 与 i 下），就必须有迅速上升的收入」。[1]
+        Blanchard 把同一算术推进到 r < g 的经验判断：若未来像过去，美国政府进行债务滚动——发行债务并实现债务对 GDP 比率下降、而事后不必增税——的概率很高；但他立刻补充，可行并不等于可欲，因为债务仍会影响资本积累与福利，并在结论中声明讲座的目的「绝不是主张更高的债务本身」，而是为了更丰富地讨论债务政策与规则。[2]
+        这一观点能够支持的是：更快的增长，尤其当它伴随 r 持续低于 g 时，可以显著改善债务比率的轨迹。它不能支持的是：增长会自动取消对初级余额的任何关注。
+      quotes:
+      - text: >-
+          Expression (8) clearly shows that the burden of the debt is directly
+          proportional to α and i and inversely to r. If the burden is to be light
+          (with given α and i), there must be a rapidly rising income.
+        text_zh: 表达式（8）清楚地表明，债务负担与 α 和 i 成正比，与 r 成反比。若负担要轻（在给定的 α 与 i 下），就必须有迅速上升的收入。
+        attribution: Evsey D. Domar, The "Burden of the Debt" and the National Income
+        locator: American Economic Review 34(4), 1944, 第 816 页，第 IV 节，表达式（8）之后
+        ref: 1
+      - text: >-
+          If the future is like the past, the probability that the U.S. government can
+          do a debt rollover—that it can issue debt and achieve a decreasing debt to GDP
+          ratio without ever having to raise taxes later—is high.
+        text_zh: 若未来像过去一样，美国政府能够进行债务滚动——即发行债务并实现债务对 GDP 比率下降，而事后不必增税——的概率很高。
+        attribution: Olivier Blanchard, Public Debt and Low Interest Rates
+        locator: 彼得森国际经济研究所工作论文 19-4（2019 年 2 月），导论中「Section 1」的预告段落
+        ref: 2
+      - text: >-
+          The purpose of this lecture is most definitely not to argue for higher debt
+          per se, but to allow for a richer discussion of debt policy and appropriate
+          debt rules than is currently the case.
+        text_zh: 本次讲座的目的绝不是主张更高的债务本身，而是为了使关于债务政策与适当债务规则的讨论，比当前的情形更为丰富。
+        attribution: Olivier Blanchard, Public Debt and Low Interest Rates
+        locator: 同一工作论文，第 VII 节「Conclusions」末句（文稿在句中分页）
+        ref: 2
+    - position: 在现行法律与官方基线下，趋势增长并不足以阻止美国公众持有债务对 GDP 的比率继续上升；更快的生产率增长可以抵消部分升幅，但未必能「走出」债务，且账面改善可能部分取决于支出与税收如何随收入调整
+      consensus_role: 与官方基线预测及近期情景分析相一致的审慎立场：增长有帮助，但不是在不必调整政策的前提下保证债务稳定的充分条件
+      evidence:
+        label: CBO 2026 年 2 月执行摘要中的现行法律基线，以及一篇 2026 年 7 月的 NBER 工作论文对「再快 0.5 个百分点的全要素生产率增长」所做的情景推算
+        note: >-
+          CBO 执行摘要覆盖的正式预测期是 2026–2036 年；「随后二十年债务升至 GDP 的 175%」写在同一摘要的债务图说中，附图横轴延伸至 2056 年，但更完整的长期数据表（Dynan 等人所称的 CBO 2026d）本次没有作为独立文件打开。[3][4]
+          Dynan 等人的 39 个百分点与「约一半」是作者把 CBO 较早的敏感性分析应用到 2026 年延伸基线上的估计，论文写明情景不是具体预测，也未分配概率。[4] 若利率完全不因更快增长而上升，他们估计债务到三十年结束时还会再低 GDP 的 12 个百分点；这一点对利率假设敏感。[4]
+      holders:
+      - name: Congressional Budget Office
+        identity: 美国国会预算办公室；本次打开的是其 2026 年 2 月《预算与经济展望：2026 至 2036》执行摘要。[3]
+      - name: Karen Dynan
+        identity: NBER 工作论文 35437 作者之一，署名为哈佛大学经济系与 NBER。[4]
+      - name: Douglas Elmendorf
+        identity: 同一论文作者之一，署名为哈佛大学肯尼迪学院与 NBER。[4]
+      - name: Louise Sheiner
+        identity: 同一论文作者之一，署名为布鲁金斯学会（The Brookings Institution）。[4]
+      argument: >-
+        CBO 的十年基线已经把问题说得很硬：即便初级赤字相对 GDP 略有下降，净利息仍从 GDP 的 3.3% 升至 4.6%，总赤字扩大，公众持有债务从 GDP 的 101% 升至 120%，并超过 1946 年 106% 的前高点；摘要进而写明，在随后二十年，不断扩大的赤字会把联邦债务推到 GDP 的 175%。[3]
+        这是「现行法律大体不变」下的基线，不是对立法将如何改变的预测，但它足以表明：把目前的增长轨迹称作已经足够「走出债务」，与这份官方基线不符。
+        Dynan、Elmendorf 与 Sheiner 则问：若人工智能使全要素生产率再快 0.5 个百分点，情况会好多少。他们估计，三十年结束时债务比率会比延伸基线低 39 个百分点；按他们所引的 CBO 延伸基线（从 2026 年的 101% 升至三十年后的 175%）计算，这一增幅大约被抵消一半，也就是说债务仍可能落在远高于起点的水平上（175% 减去 39 个百分点为 136%）。[4]
+        更关键的保留是机制，而不是这一个算术结果：他们发现这 39 个百分点里约有 30 个来自非利息支出相对 GDP 下降，而这在相当程度上依赖现行法律与 CBO 方法使部分支出跟不上收入；若决策者像过去那样把若干支出和收入类别维持在相对 GDP 稳定的水平上，「看起来自然来自更快 TFP 增长的预算改善，最终可能至少部分是表面的」。[4]
+        因此，增长是债务动态中的一个强大变量，但把「美国能否靠增长走出债务」理解成「不必调整初级余额、只等生产率」——官方基线与这篇情景分析都不支持这样的充分性宣称。
+      quotes:
+      - text: >-
+          Debt held by the public rises each year of the projection period, from 101
+          percent of GDP this year to 120 percent in 2036—higher than at any point in
+          the nation’s history. Over the following two decades, growing deficits push
+          federal debt to 175 percent of GDP.
+        text_zh: 在预测期内，公众持有的债务逐年上升，从今年 GDP 的 101% 升至 2036 年的 120%——高于美国历史上的任何时点。在随后的二十年里，不断扩大的赤字将把联邦债务推到 GDP 的 175%。
+        attribution: "Congressional Budget Office, The Budget and Economic Outlook: 2026 to 2036, Executive Summary"
+        locator: 2026 年 2 月执行摘要第 4 页，「Federal Debt Held by the Public」图说；附图横轴标注至 2056 年
+        ref: 3
+      - text: >-
+          Taking these channels together, we estimate that 0.5 percentage points of
+          additional annual TFP growth would lower the ratio of publicly held federal
+          debt to GDP by 39 percentage points relative to the extended baseline at the
+          end of three decades, as shown in Table 2. CBO’s (2026d) extended baseline
+          shows federal debt rising from 101 percent of GDP in 2026 to 175 percent in
+          three decades, so this hypothesized increase in growth would offset roughly
+          half of that projected rise, as can be seen by comparing the
+          bold line and the thin solid line in Figure 1.
+        text_zh: 把这些渠道合在一起，我们估计：每年额外 0.5 个百分点的全要素生产率增长，会在三十年结束时使公众持有的联邦债务对 GDP 的比率相对延伸基线降低 39 个百分点，见表 2。CBO（2026d）的延伸基线显示联邦债务从 2026 年 GDP 的 101% 升至三十年后的 175%，因此这一假设的增长提高大约会抵消该预测升幅的一半。
+        attribution: Karen Dynan, Douglas Elmendorf, and Louise Sheiner, How Might Fiscal Policy Respond to the Rise of Artificial Intelligence?
+        locator: NBER Working Paper 35437, 2026 年 7 月，第 8–9 页，情景一的债务效应段落
+        ref: 4
+    open_parts: >-
+      未被关闭的首先是经验路径，而不是公式本身。r 是否会在高债务、战争、或增长加快后持续低于 g，是 Blanchard 已列出、但无法事先裁定的反证；CBO 执行摘要给出了 2026–2036 年的名义利率方向（例如十年期国债利率在 2026–2036 年间逐渐上升），但本次没有从这份摘要中抽出一个已核对的 r−g 时序，故不编造当前的 r−g 数值。[2][3]
+      Dynan 等人只分析了若干说明性情景，并写明不试图为人工智能的效果分配概率；若更快增长把利率推得更高，或决策者把支出按 GDP 比例补回去，39 个百分点的改善就会缩小。[4]
+      Cowen 的评论还提出债务货币化、把国债置换为对公司税收入的权益等「其他政策工具」，这些主张本次没有打开其理论基础文本，故不展开。[5]
+      「走出债务」本身也可以指不同的目标——稳住比率、降回某一历史水平、还是避免危机——目标不同，对增长需要多快、初级余额需要调整多少的答案也会不同。这仍是开放的政策判断，而不是已经由某一篇论文结算的事实。
+    references:
+    - id: 1
+      citation: >-
+        Domar, E. D. (1944). The "burden of the debt" and the national income. American Economic Review, 34(4), 798–827. 本次打开并核对的是 Internet Archive 所藏 1944 年 12 月号全文扫描件：https://archive.org/download/sim_american-economic-review_1944-12_34_4/sim_american-economic-review_1944-12_34_4.pdf
+      url: https://archive.org/download/sim_american-economic-review_1944-12_34_4/sim_american-economic-review_1944-12_34_4.pdf
+    - id: 2
+      citation: >-
+        Blanchard, O. (2019). Public debt and low interest rates (PIIE Working Paper 19-4, February). Peterson Institute for International Economics. 作者说明该文基于 2019 年 1 月 AEA 主席演讲，并为 American Economic Review 准备。本次打开的是该工作论文 PDF，不是已排印的 AER 109(4), 1197–1229 页。https://www.piie.com/sites/default/files/documents/wp19-4.pdf
+      url: https://www.piie.com/sites/default/files/documents/wp19-4.pdf
+    - id: 3
+      citation: >-
+        Congressional Budget Office. (2026, February). The budget and economic outlook: 2026 to 2036. Executive summary. https://www.cbo.gov/publication/61882  官方 PDF 为 https://www.cbo.gov/system/files/2026-02/61882-Executive-Summary.pdf ；本次对 cbo.gov 的直接抓取返回 HTTP 403，打开并核对的是 Internet Archive Wayback Machine 上该文件的副本（CDX 显示 2026-02-14 起已有 HTTP 200 快照）。
+      url: https://www.cbo.gov/publication/61882
+    - id: 4
+      citation: >-
+        Dynan, K., Elmendorf, D., & Sheiner, L. (2026). How might fiscal policy respond to the rise of artificial intelligence? (NBER Working Paper No. 35437, July). https://www.nber.org/papers/w35437  本次打开并核对的 PDF：https://www.nber.org/system/files/working_papers/w35437/w35437.pdf
+      url: https://www.nber.org/system/files/working_papers/w35437/w35437.pdf
+    - id: 5
+      citation: >-
+        Cowen, T. (2026, November 29). Can America grow its way out of debt? Marginal Revolution. https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html
+      url: https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html
+
+- id: 2026-11-30-biz-bank-deposits
+  date: '2026-11-30'
+  category: business
+  title_zh: 如果银行放贷并不需要先有存款，那银行为什么还要吸收存款？
+  title_en: Why do banks take deposits if they do not need them to make loans?
+  commentary: 教科书里的货币乘数，常把存款写成可供贷出的前提库存；英格兰银行等官方文献则说，发放贷款会同时创造出存款。若后一种机制成立，银行为什么还要争相吸收存款，就变成一个需要单独回答的问题，而不能想当然地取消存款的角色。
+  source_name: Economics Stack Exchange
+  source_url: https://economics.stackexchange.com/questions/39242/why-do-banks-take-deposits-if-they-do-not-need-them-to-make-loans
+  author: Flux
+  source_type: stackexchange
+  tags:
+  - 货币创造
+  - 银行
+  - 存款
+  - 内生货币
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-30'
+    consensus:
+      label: 就「现代经济中贷款会创造存款、货币乘数不是对银行实务的准确描述」而言，英格兰银行 2014 年的官方解释是清晰且有影响的出发点；但这并不等于「银行从不需要存款」，该文本身也说明个别银行仍须吸收存款或其他负债，以管理准备金、流动性与盈利
+      note: >-
+        本题由 Flux 在 Economics Stack Exchange 提出，提问者引用了英格兰银行季报的表述后追问：若银行不需要存款才能放贷，为何还要吸收存款。[2] 解答的一手依据是本次打开的
+        McLeay、Radia 与 Thomas，《Money creation in the modern economy》，Bank of England Quarterly Bulletin 2014 Q1，第 14–27 页。[1]
+        教科书乘数观点在本文中按该文对「一些经济学教科书」的转述来陈述，本次没有另开一本教科书的章节 PDF。同行评议文献中是否仍有人把乘数当作对当代实务的字面描述，本次未打开其辩护论文，故不把「学界已完全放弃乘数」写成已核对的共识调查。
+    summary: >-
+        英格兰银行 2014 年的解释文章把现代货币创造的主要方式，写成商业银行发放贷款。银行发放贷款时，通常不是付出一叠钞票，而是在借款人账户上贷记一笔同等规模的存款，从而同时创造新的货币。[1]
+        因此，该文明确反对两种常见误解：银行只是把储蓄者存入的既有存款转贷出去；以及中央银行先固定准备金数量，再由银行按货币乘数「放大」成贷款与存款。[1]
+        文章同时划出界限：商业银行并不能不受限制地创造货币。个别银行必须在竞争市场中保持贷款盈利，并管理与放贷相关的风险；审慎监管约束银行活动；得到新贷款所创造货币的家庭与企业，也可能用它来偿还既有债务，从而「销毁」货币。货币政策——在正常时期主要通过设定准备金利率——构成货币创造的最终限制。[1]
+        正是在这些限制里，吸收存款仍然有明确的理由。就银行体系整体而言，贷款可以创造存款；就某一家银行而言，新发放的贷款所创造的存款，很可能在支付后转到别家银行，从而使该行失去准备金。因此银行会试图吸收或留住额外负债来为新贷款配套：吸收新存款可以在不消耗准备金的情况下扩大贷款，也可以借入同业或其他负债；无论通过存款还是其他负债，「银行为了继续扩大贷款，必须确保自己正在吸收并留住某种资金」。[1]
+        银行还借相对稳定、不易大规模提取的存款来降低流动性风险。把「贷款创造存款」读成「银行从不需要存款」，并不符合这篇官方文献自己的表述。
+    definitions:
+    - term: 贷款创造存款（lending creates deposits）
+      text: >-
+        英格兰银行的表述是：商业银行发放贷款时，同时在借款人账户上创造出一笔匹配的存款，从而创造新货币；就银行体系整体而言，不是先有一笔既有存款库存再被「贷出去」。[1]
+    - term: 货币乘数（money multiplier）
+      text: >-
+        该文所转述的教科书理论要求：准备金数量构成放贷的约束，并且中央银行直接决定准备金的数量。文章认为，这一理论可以是教科书中引入货币与银行的有用方式，但并不是对现实中货币如何被创造的准确描述；当代央行通常设定的是准备金的价格（利率），而不是其数量。[1]
+    - term: 流动性风险（liquidity risk）
+      text: >-
+        在该文的用法中：若银行持有的存款多为可即时提取的活期账户，而贷款期限以月、年计，则可能无法应对短期内的大量提取。银行为降低这种风险，会设法吸收在一定期限内固定的存款，但这类负债通常更昂贵，从而限制其放贷意愿。[1]
+    milestones:
+    - year: '2014'
+      name: 英格兰银行发表《现代经济中的货币创造》
+      explanation: >-
+        Bank of England Quarterly Bulletin 2014 年第 1 期，第 14–27 页。作者 Michael McLeay、Amar Radia 与 Ryland Thomas，文中署名为该行 Monetary Analysis Directorate。[1] 同期另有一篇导论性的姊妹文章《Money in the modern economy: an introduction》，本次已打开 PDF，但其主要作用是概述货币类型；关于贷款如何创造存款、以及银行为何仍须吸收负债的论证，以这篇专题文章为准。
+    views:
+    - position: 在现代经济中，货币主要是银行存款；其主要创造方式是商业银行发放贷款，而不是把储蓄者已经存入的存款再贷出去，也不是把央行准备金按乘数放大
+      consensus_role: 英格兰银行这篇官方解释文章的核心主张，并被广泛用来纠正教科书式的中介与乘数图景；它描述的是机制，不是「银行可以任意创造无限货币」
+      evidence:
+        label: 一篇中央银行季报中的解释文章，辅以资产负债表示意图，而不是一篇新的计量估计
+        note: >-
+          作者明确把货币乘数称为「一些经济学教科书」中的描述，并说明该理论要成立，准备金必须是放贷的约束、且央行直接决定准备金数量；他们判断这两点在现实中都不成立。[1]
+          本次没有打开被他们作为对照的某一本具体教科书，因此不把任何一本教材的原句写成已核对引文。文章也指出，银行并不能不受限制地放贷，盈利、监管与货币持有者的行为都会限制货币存量。[1]
+      holders:
+      - name: Michael McLeay, Amar Radia, and Ryland Thomas
+        identity: 该文作者，署名为英格兰银行 Monetary Analysis Directorate。[1]
+      argument: >-
+        提问者的困惑，正是把「贷款创造存款」误读成「银行放贷完全不需要存款」。英格兰银行首先要纠正的是创造机制：就银行体系整体而言，发放抵押贷款时，银行通常是在借款人账户上贷记存款，而不是支付现钞；「在那一刻，新的货币就被创造出来」。[1]
+        家庭把更多货币存入银行，本身并不会在总量上创造出可供贷出的新存款来源，因为那些存款往往只是本来会付给企业的存款换了持有人。中央银行在正常时期也不通过固定准备金数量来决定贷款规模；相反，银行先根据有利可图的放贷机会（关键取决于政策利率）决定贷多少，这些放贷决定再决定银行体系创造出多少存款，然后才影响银行希望持有多少准备金，并在正常时期由英格兰银行按需供给。[1]
+        这一图景推翻的是「存款是必须先存在、再被贷出的库存」以及「准备金乘数决定贷款」这两条教科书捷径，而不是推翻银行仍须管理负债与结算。
+      quotes:
+      - text: >-
+          Whenever a bank makes a loan, it simultaneously creates a matching deposit
+          in the borrower’s bank account, thereby creating new money.
+        text_zh: 每当银行发放一笔贷款，它就同时在借款人的银行账户中创造出一笔匹配的存款，从而创造新的货币。
+        attribution: Michael McLeay, Amar Radia and Ryland Thomas, Money creation in the modern economy
+        locator: Bank of England Quarterly Bulletin 2014 Q1, 第 14 页，Overview 第二句
+        ref: 1
+      - text: >-
+          While the money multiplier theory can be a useful way of introducing money
+          and banking in economic textbooks, it is not an accurate description of how
+          money is created in reality.
+        text_zh: 尽管货币乘数理论可以是经济学教科书中引入货币与银行的一种有用方式，但它并不是对现实中货币如何被创造的准确描述。
+        attribution: Michael McLeay, Amar Radia and Ryland Thomas, Money creation in the modern economy
+        locator: Bank of England Quarterly Bulletin 2014 Q1, 第 15 页，讨论货币乘数的段落
+        ref: 1
+    - position: 即使贷款在体系层面创造存款，个别银行仍然要吸收存款或其他负债，以便结算准备金、控制流动性风险，并在竞争中保持放贷盈利；因此「不需要先有一笔存款库存才能放贷」不等于「银行不必吸收存款」
+      consensus_role: 同一官方文献中对「银行为何仍要拉存款」的直接回答，用来约束对前一主张的过度引申
+      evidence:
+        label: 同一篇文章中对个别银行资产负债表与准备金结算的机制说明
+        note: >-
+          这一部分是对单一银行在支付发生后如何补足准备金、以及如何管理期限错配的解释，不是对吸收存款成本的计量估计。[1]
+          文章也写明，银行可以暂时从其他银行借款或吸收其他形式的负债，因此存款不是唯一的资金来源，但「无论通过存款还是其他负债」，继续扩大贷款都需要吸收并留住某种资金。[1] 不要把这一点夸张成「没有存款就绝对无法发放任何一笔贷款」。
+      holders:
+      - name: Michael McLeay, Amar Radia, and Ryland Thomas
+        identity: 同上。[1]
+      argument: >-
+        就银行体系整体画的图（贷款与存款同时增加）并不意味着任何一家银行都可以无限制地放贷并创造货币。一家银行一旦发放贷款，借款人很可能把新存款支付给在另一家银行开户的卖方，贷款行就必须以准备金与对方银行结算；若所有新贷款都这样结算，该行很快会耗尽准备金。[1]
+        因此银行会设法吸收或留住额外负债，为新贷款配套。吸收新存款是一种方式：文章写明，通过吸收新存款，银行可以在不消耗准备金的情况下增加贷款；也可以至少暂时向其他银行借款或吸收其他负债。但无论哪一种，银行「必须确保自己正在吸收并留住某种资金，才能继续扩大贷款」，并且要把这笔资金成本与贷款预期收益加以比较——后者又取决于英格兰银行设定的 Bank Rate。[1]
+        此外，银行还须管理放贷带来的流动性风险：若存款全是可即时支取的活期账户，而贷款期限很长，就可能无法应对短期内的大量提取。银行为此会设法吸收在一定期限内固定的存款；这类负债通常更昂贵，从而构成对放贷规模的又一项限制。[1]
+        所以，存款在这篇官方叙述里仍然重要：不是作为必须事先堆好、再被「贷出去」的库存，而是作为便宜、相对稳定、并能带来准备金流入的负债。把英格兰银行的文章读成「银行不需要存款」，是提问里出现过、但并不被该文支持的推论。
+      quotes:
+      - text: >-
+          By attracting new deposits, the bank can increase its lending without running
+          down its reserves, as shown in the third row of Figure 2. Alternatively, a
+          bank can borrow from other banks or attract other forms of liabilities, at
+          least temporarily. But whether through deposits or other liabilities, the
+          bank would need to make sure it was attracting and retaining some kind of
+          funds in order to keep expanding lending.
+        text_zh: 通过吸收新存款，银行可以在不消耗其准备金的情况下增加贷款，如图 2 第三行所示。或者，银行至少可以暂时向其他银行借款，或吸收其他形式的负债。但无论是通过存款还是其他负债，银行为了继续扩大贷款，都必须确保自己正在吸收并留住某种资金。
+        attribution: Michael McLeay, Amar Radia and Ryland Thomas, Money creation in the modern economy
+        locator: Bank of England Quarterly Bulletin 2014 Q1, 第 18 页，讨论个别银行如何为新贷款配套负债的段落（原文对“attracting and retaining some kind of funds”等处有强调）
+        ref: 1
+    open_parts: >-
+      这篇英格兰银行文献回答的是机制与约束，而不是某一时期某国银行体系中存款、批发融资与资本的精确成本比较。不同监管下的准备金要求、流动性覆盖率、存款保险与「大到不能倒」的资金优势，都会改变银行为何偏爱零售存款，但这些后续规则本次没有作为独立文献打开。
+      货币乘数作为教学法工具是否仍有价值，文章给予有限肯定，同时否定它作为对现实的描述；若要评价后来教科书是否已改写，需要打开那些教材本身。同业中是否仍有研究者把乘数或可贷资金存量当作对当代银行的字面理论，本次未打开其代表论文，故不代其发言。
+      提问来自论坛，答案的学术依据是官方解释文章，而不是一篇已结算争论的综述。
+    references:
+    - id: 1
+      citation: >-
+        McLeay, M., Radia, A., & Thomas, R. (2014). Money creation in the modern economy. Bank of England Quarterly Bulletin, 2014 Q1, 14–27. https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy  本次打开并核对的 PDF：https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-creation-in-the-modern-economy.pdf
+      url: https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-creation-in-the-modern-economy.pdf
+    - id: 2
+      citation: >-
+        Flux. (2020, question). Why do banks take deposits if they do not need them to make loans? Economics Stack Exchange. https://economics.stackexchange.com/questions/39242/why-do-banks-take-deposits-if-they-do-not-need-them-to-make-loans
+      url: https://economics.stackexchange.com/questions/39242/why-do-banks-take-deposits-if-they-do-not-need-them-to-make-loans
+
+- id: 2026-11-30-sci-bigbang-point
+  date: '2026-11-30'
+  category: science
+  title_zh: 大爆炸是发生在某一点上的吗？
+  title_en: Did the Big Bang happen at a point?
+  commentary: 纪录片里的火球很容易让人以为宇宙是从空间中某个定点炸开的。这道题的价值，正在于把这个流传极广的图像，和宇宙学实际在说的事情区分开来。
+  source_name: Physics Stack Exchange
+  source_url: https://physics.stackexchange.com/questions/136860/did-the-big-bang-happen-at-a-point
+  author: John Rennie
+  source_type: stackexchange
+  tags:
+  - 大爆炸
+  - 宇宙学
+  - 膨胀
+  - 奇点
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-30'
+    consensus:
+      label: 在现代宇宙学的标准表述中，热大爆炸不是预先存在的空间里某一点上的爆炸，宇宙也没有一个可作为「爆炸中心」的特殊地点；「发生在某一点上」是非常常见的通俗图像错误
+      note: >-
+        本题在任务说明中给出的网址使用了问题编号 136160，但 Stack Exchange API 显示该编号对应的是另一道题（「Why is the Earth's moon so big?」，提问者 Bryson
+        S.）。与标题「Did the Big Bang happen at a point?」相符的是问题 136860，提问者为 John Rennie；作者显示名已用 API 核对，本条采用这一正确条目作为 source_url。[5]
+        关于「不是空间中一点上的爆炸、也没有膨胀中心」这一纠正，出现在 NASA Wilkinson Microwave Anisotropy Probe（WMAP）官方解说页（本次打开的是 2011 年存档，因为现行
+        map.gsfc.nasa.gov 相应地址已重定向到概述页）、Ned Wright 的 UCLA 宇宙学 FAQ，以及 Lineweaver 与 Davis 2005 年在《Scientific American》上的专文。[1][2][3][4]
+        这些文本是官方科普或面向公众的专业文章，不是奇点定理的原文；本次未打开 Hawking–Penrose 论文，故不把「奇点就是空间中的一个点」或相反的数学断言写成已核对的定理。
+    summary: >-
+      标准的热大爆炸图景描述的是一个曾经更热、更密、并在膨胀与冷却中演化的宇宙，而不是一枚在预先空着的空间里从某个定点炸开的炸弹。[1][3][4]
+      NASA WMAP 的官方解说把这一点写得很直接：大爆炸并不是作为一次「爆炸」发生在空间中的单一地点；它更应被理解为空间在宇宙中处处同时出现。无论可观测范围之外的全部空间现在是无限还是有限，都不存在一个可被称为「膨胀中心」、宇宙从那里向外退行的点。[1]
+      Edward L. Wright 的宇宙学 FAQ 同样写到：大爆炸没有中心，它不是从一点向外辐射的爆炸；所有位置在宇宙学原理下是等效的。[2]
+      Lineweaver 与 Davis 把常见误解概括为：不要把「大爆炸」这四个字太按字面理解。它不是在宇宙中心起爆、把物质抛进预先存在的虚空里的炸弹，而是空间本身的膨胀，发生在所有地方，就像气球表面的膨胀发生在整个表面上。[4]
+      需要分开的是另一句话：我们今天能看到的那部分宇宙，过去可以变得非常小，甚至被说成「不比一个点大」；但这说的是可观测宇宙，而不是「整个宇宙曾经是一个点」。若全部空间现在是无限的，它在过去也可以是无限的。[1][3]
+      至于时间开端处的时空奇点、以及它是否会被量子引力所取代，已超出热大爆炸模型本身的范围。WMAP 页与 Lineweaver、Davis 都强调：该模型描述的是「之后」发生了什么，对「大爆炸由什么引起」并没有检验过的答案。[1][4]
+    definitions:
+    - term: 热大爆炸模型（hot Big Bang model）
+      text: >-
+        把膨胀和冷却当作宇宙学统一线索的标准图景：宇宙从更热、更密的早期状态演化至今。Lineweaver 与 Davis 写到，严格说来，这一模型关于「大爆炸本身」说得很少，它描述的是那之后发生的事情。[4]
+    - term: 宇宙学原理（cosmological principle）
+      text: >-
+        WMAP 解说页所用的工作假定：在大尺度上，物质的分布是均匀且各向同性的；在广义相对论下，由此只能得到有限的几种时空几何。[1] Wright 则强调，所有位置等效、宇宙是均匀的，是该原理的一部分，因而没有一个特殊的中心。[2]
+    - term: 可观测宇宙（observable universe）
+      text: >-
+        受宇宙年龄限制、我们目前能够看到的那部分空间。WMAP 页与 Wright 的 FAQ 都用它来澄清：变得「像一个点那样小」的，是这一可见区域，不必是全部空间。[1][3]
+    milestones:
+    - year: '2005'
+      name: Lineweaver 与 Davis 发表《关于大爆炸的误解》
+      explanation: >-
+        Scientific American, 2005 年 3 月，第 36–45 页。文中作者介绍写：两人当时是位于澳大利亚堪培拉附近 Mount Stromlo
+        Observatory 的天文学家。[4]
+    views:
+    - position: 大爆炸不是预先存在的空间中某一点上的爆炸，宇宙也没有一个空间中的「爆炸中心」或独一无二的膨胀起点
+      consensus_role: 官方宇宙学解说与专业科普中反复给出的标准纠正，用来反对非常流行的火球图像
+      evidence:
+        label: 空间任务官方解说页、长期维护的大学宇宙学 FAQ，以及一篇科学杂志上的专业科普文章
+        note: >-
+          WMAP「Big Bang Concepts」页把「不是空间中单一点上的爆炸、不存在膨胀中心」列为需要避免的重要误解。[1] Wright 的 FAQ 条目「Where was the center of the Big
+          Bang?」从相对速度的对称性说明，任何星系上的观测者都会看到同样的退行图样，因而不能同时把两个地点都叫做中心。[2]
+          Lineweaver 与 Davis 给出「错误／正确」对照：错误图像是炸弹在先前的空空间里某一位置起爆；正确的说法是空间本身在膨胀，这次「爆炸」没有中心，它发生在所有地方。[4]
+          这些文本旨在纠正概念，而不是发布一项新的观测发现。现行 NASA 站点上的旧 WMAP 路径已重定向，故本文引用的是本次实际打开的 2011 年存档。
+      holders:
+      - name: NASA / Wilkinson Microwave Anisotropy Probe (WMAP)
+        identity: >-
+          NASA 威尔金森微波各向异性探测器任务的官方宇宙学解说页「WMAP Big Bang Concepts」。本次打开的是 2011 年 5 月 14 日 Internet Archive 存档的
+          http://map.gsfc.nasa.gov/universe/bb_concepts.html。[1]
+      - name: Edward L. Wright
+        identity: >-
+          UCLA 页面「Frequently Asked Questions in Cosmology」的作者；该站版权行作 “© 1996–2013 Edward L. Wright”，并链向
+          “Ned Wright's Home Page”。本次打开的是其中「Where was the center of the Big Bang?」等条目。[2][3]
+      - name: Charles H. Lineweaver
+        identity: >-
+          2005 年该文共同作者。文末介绍写：他与 Tamara M. Davis 当时是 Mount Stromlo Observatory（堪培拉附近）的天文学家；并提及他 1990 年代初在加州大学伯克利分校期间曾参与
+          COBE 团队。[4]
+      - name: Tamara M. Davis
+        identity: >-
+          同一篇文章的共同作者；文末介绍同样写为 Mount Stromlo Observatory 的天文学家，并提及她当时参与 SuperNova/Acceleration Probe
+          空间观测站的设计工作。[4]
+      argument: >-
+        把大爆炸想成炸弹，是因为日常的膨胀都有中心和边缘，并且要占到周围的空间。Lineweaver 与 Davis 指出，宇宙看起来并没有边缘、中心或外部；较贴切的类比是气球表面：面上各点之间的距离在增加，但面上并没有一个特殊的膨胀中心，星系也不是「大爆炸炸弹」的碎片在预先存在的空间里飞散。[4]
+        Wright 用相对速度说明同一件事：从星系 A 看来，退行速度好像指向 A，但从星系 B 看来，图样完全一样，所以 A 和 B 不能同时是中心；没有中心，是因为所有位置等效。[2]
+        WMAP 页给出官方表述：大爆炸应被理解为空间在宇宙中处处同时出现，不存在一个宇宙从那里向外膨胀的点；在气球类比里，膨胀的是球面，球的内部不应被当成宇宙的一部分。[1]
+        由此得到的直接推论是：宇宙不是「往什么东西里面」胀，至少热大爆炸模型并不需要一个外部空间来容纳这场膨胀。[1][4]
+      quotes:
+      - text: >-
+          The Big Bang did not occur at a single point in space as an "explosion." It is better thought of as the simultaneous appearance of space everywhere in the universe.
+        text_zh: >-
+          大爆炸并不是作为一次「爆炸」发生在空间中的单一地点。它更应被理解为空间在宇宙中处处同时出现。
+        attribution: NASA / WMAP, Big Bang Concepts
+        locator: WMAP 官方解说页「Foundations of Big Bang Cosmology」中「important points to avoid misconceptions about the Big Bang and expansion」一条；本次打开的是 2011-05-14 存档
+        ref: 1
+      - text: The Big Bang has no center. It is not an explosion radiating from a point.
+        text_zh: 大爆炸没有中心。它不是从一点向外辐射的爆炸。
+        attribution: Edward L. Wright, Cosmology FAQ
+        locator: 条目 “Where was the center of the Big Bang?” 开篇，https://www.astro.ucla.edu/~wright/nocenter.html
+        ref: 2
+      - text: >-
+          The key to avoiding the misunderstandings is not to take the term “big bang” too literally. The big bang was not a bomb that went off in the center of the universe and hurled matter outward into a preexisting void. Rather it was an explosion of space itself that happened everywhere, similar to the way the expansion of the surface of a balloon happens everywhere on the surface.
+        text_zh: >-
+          避免误解的关键，是不要把「大爆炸」这个词太按字面理解。大爆炸不是在宇宙中心起爆、把物质抛进预先存在的虚空里的炸弹。相反，它是空间本身的膨胀，发生在所有地方，就像气球表面的膨胀发生在整个表面上。
+        attribution: Charles H. Lineweaver and Tamara M. Davis, Misconceptions about the Big Bang
+        locator: Scientific American, 2005 年 3 月，第 38 页，文首要点框
+        ref: 4
+      - text: >-
+          The space we inhabit is itself expanding. There was no center to this explosion; it happened everywhere.
+        text_zh: 我们所居住的空间本身在膨胀。这场爆炸没有中心；它发生在所有地方。
+        attribution: Charles H. Lineweaver and Tamara M. Davis, Misconceptions about the Big Bang
+        locator: Scientific American, 2005 年 3 月，第 39 页，「What Kind of Explosion Was the Big Bang?」图说「RIGHT」一侧
+        ref: 4
+    - position: 「曾经像一个点」若要说得准确，指的是我们的可观测宇宙曾经被压缩到极小；不能由此推断整个宇宙是空间中的一个点，也不能自动推出存在一个独特的中心
+      consensus_role: 对「那么宇宙不是从一点开始的吗」这一追问的标准澄清，与上一观点互补而不是对立
+      evidence:
+        label: 同一组官方解说与 FAQ 中的区分，以及同一篇 2005 年文章对「葡萄柚大小」这类说法的限定
+        note: >-
+          WMAP 页写到：我们视界之内的那部分空间，过去的确可以「不比一个点大」；但若全部空间（视界内外）现在是无限的，它就是以无限的方式诞生的；若宇宙是封闭而有限的，则它从零体积生长而来。无论哪一种，都没有膨胀中心。[1]
+          Wright 的条目标题即是问题本身：「如果宇宙在大爆炸时都集中到一个点上，它怎么可能是无限的？」他的回答是：整个宇宙在大爆炸时并非集中于一个点，但可观测宇宙是。[3]
+          Lineweaver 与 Davis 也写到，宇宙学家有时说宇宙曾经有葡萄柚那么大，意思是我们现在能看到的那一部分曾经如此；可观测区域可以重叠，全部空间仍可以是无限的，「大爆炸是小的」这种说法容易误导。[4]
+          这些都是概念澄清。本次未打开讨论宇宙是否在全局上有限或无限的观测论文，故不把「宇宙实际上无限」写成已核对的定论；WMAP 页本身也把视界以外写成模型不必描述的区域。[1]
+      holders:
+      - name: NASA / WMAP
+        identity: 同上。[1]
+      - name: Edward L. Wright
+        identity: 同上；本条依据其 FAQ 条目 “How can the Universe be infinite if it was all concentrated into a point at the Big Bang?”。[3]
+      - name: Charles H. Lineweaver
+        identity: 同上。[4]
+      - name: Tamara M. Davis
+        identity: 同上。[4]
+      argument: >-
+        通俗叙述里的「点」，常常把两件不同的事叠在一起。一件事是：把时钟倒回去，我们今天能看到的那块区域会越缩越小，小到可以用「点」来形容；WMAP 与 Wright 都承认这件事。[1][3]
+        另一件事是：把这块可观测区域的过去，写成「整个宇宙等于空间中的一个点，并且从那里向外炸开」。后一句并不被这些文本支持。Wright 明确说，集中到一个点上的是可观测宇宙，不是整个宇宙；若空间是无限的，一个固定的大盒子始终被装满，它始终只是无限宇宙里微不足道的一部分。[3]
+        Lineweaver 与 Davis 用「一堆相互重叠的葡萄柚向各个方向无限延伸」来说明早期宇宙的图像：别人也有自己的可观测宇宙，各自都可以曾经很小，但这并不给出一个唯一的中心，也不迫使全部空间是「小的」。[4]
+        即使宇宙是封闭而有限、因而可以从零体积生长，WMAP 页仍然强调：这也不产生一个「宇宙从那里膨胀离开」的中心。[1] 所以，纠正「发生在某一点上」，并不要求否认早期极高的密度，只是要求把「可观测区域曾经极小」和「空间中有一个爆炸原点」分开。
+      quotes:
+      - text: >-
+          That region of space that is within our present horizon was indeed no bigger than a point in the past. Nevertheless, if all of space both inside and outside our horizon is infinite now, it was born infinite. If it is closed and finite, then it was born with zero volume and grew from that. In neither case is there a "center of expansion" - a point from which the universe is expanding away from.
+        text_zh: >-
+          我们目前视界之内的那部分空间，过去的确不比一个点更大。尽管如此，若视界内外的全部空间现在是无限的，它就是以无限的方式诞生的。若它是封闭而有限的，则它从零体积诞生并由此生长。无论哪一种情形，都不存在一个「膨胀中心」——即宇宙从那里向外膨胀离开的一个点。
+        attribution: NASA / WMAP, Big Bang Concepts
+        locator: 与上一条同一节，紧接「不是空间中单一点上的爆炸」之后；2011-05-14 存档
+        ref: 1
+      - text: >-
+          The Universe was not concentrated into a point at the time of the Big Bang. But the observable Universe was concentrated into a point.
+        text_zh: 在大爆炸时，宇宙并没有被集中到一个点上。但可观测宇宙是被集中到一个点上的。
+        attribution: Edward L. Wright, Cosmology FAQ
+        locator: 条目 “How can the Universe be infinite if it was all concentrated into a point at the Big Bang?” 开篇，https://www.astro.ucla.edu/~wright/infpoint.html
+        ref: 3
+    open_parts: >-
+      「不是空间中某一点上的爆炸」这一纠正，在打开的官方解说与专业科普中是清楚的；仍未在本次打开的文献里被写成已解决的，是时间开端本身的性质。WMAP 页声明：大爆炸模型的范围之外，既包括宇宙在向什么之中膨胀这类问题，也包括「是什么引起了大爆炸」；后一问题上存在若干推测性理论，但当时还没有可切实检验的预言。[1]
+      Lineweaver 与 Davis 也说，严格说来该模型关于大爆炸本身说得很少，它描述的是之后发生的事情。[4]
+      广义相对论的宇宙学解在形式上将尺度因子推向零时，会出现被称为奇点的边界；这与「空间中的一个爆炸原点」不是同一句话。本次未打开 Hawking、Penrose 或其他关于奇点定理的论文，因此不把奇点的数学含义、或它是否会被量子引力所取代，写成已核对的定理。宇宙在视界以外究竟有限还是无限，也仍依赖于超出本次打开文本的观测与假定。
+    references:
+    - id: 1
+      citation: >-
+        NASA / Wilkinson Microwave Anisotropy Probe. (n.d.). WMAP Big Bang Concepts. 现行 map.gsfc.nasa.gov/universe/bb_concepts.html 已重定向到 WMAP 概述页，不再承载本次所引段落。本文打开并核对的是 2011 年 5 月 14 日存档：https://web.archive.org/web/20110514230541/http://map.gsfc.nasa.gov/universe/bb_concepts.html
+      url: https://web.archive.org/web/20110514230541/http://map.gsfc.nasa.gov/universe/bb_concepts.html
+    - id: 2
+      citation: >-
+        Wright, E. L. (1996–2013). Where was the center of the Big Bang? In Frequently Asked Questions in Cosmology. UCLA. https://www.astro.ucla.edu/~wright/nocenter.html
+      url: https://www.astro.ucla.edu/~wright/nocenter.html
+    - id: 3
+      citation: >-
+        Wright, E. L. (1996–2013). How can the Universe be infinite if it was all concentrated into a point at the Big Bang? In Frequently Asked Questions in Cosmology. UCLA. https://www.astro.ucla.edu/~wright/infpoint.html
+      url: https://www.astro.ucla.edu/~wright/infpoint.html
+    - id: 4
+      citation: >-
+        Lineweaver, C. H., & Davis, T. M. (2005, March). Misconceptions about the Big Bang. Scientific American, March 2005, pp. 36–45. 作者当时的公开 PDF 通常位于 https://www.mso.anu.edu.au/~charley/papers/LineweaverDavisSciAm.pdf ；该地址本次直接访问失败，故实际打开并核对的是 Internet Archive 副本：https://web.archive.org/web/20060527202701id_/http://www.mso.anu.edu.au/~charley/papers/LineweaverDavisSciAm.pdf
+      url: https://web.archive.org/web/20060527202701id_/http://www.mso.anu.edu.au/~charley/papers/LineweaverDavisSciAm.pdf
+    - id: 5
+      citation: >-
+        Rennie, J. (2014, question). Did the Big Bang happen at a point? Physics Stack Exchange. https://physics.stackexchange.com/questions/136860/did-the-big-bang-happen-at-a-point （任务说明中的编号 136160 经 API 核对应为另一道题，见 SOURCES 说明。）
+      url: https://physics.stackexchange.com/questions/136860/did-the-big-bang-happen-at-a-point
+
+- id: 2026-11-30-phil-free-will
+  date: '2026-11-30'
+  category: philosophy
+  title_zh: 一个行动要被看作自由选择，需要哪些必要条件？
+  title_en: What are the necessary conditions for an action to be regarded as a free choice?
+  commentary: 人们争论「有没有自由意志」，却常常还没有说清：一个行动要被算作自由选择，究竟必须满足哪些条件。把必要条件问题单独提出来，才能避免把定义、决定论与道德责任缠成一团。
+  source_name: Philosophy Stack Exchange
+  source_url: https://philosophy.stackexchange.com/questions/966/what-are-the-necessary-conditions-for-an-action-to-be-regarded-as-a-free-choice
+  author: Speldosa
+  source_type: stackexchange
+  tags:
+  - 自由意志
+  - 决定论
+  - 可替代可能性
+  - 道德责任
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-30'
+    consensus:
+      label: 哲学里并不存在一份已被普遍接受的、足以充当「自由选择」充要条件的清单，更没有一个像决定论的形式定义那样无争议的「数学定义」；争论首先发生在这些候选条件本身——尤其是「本来还能另做他事」是否必要，以及自由是否与决定论相容
+      note: >-
+        本题由 Speldosa 于 2011 年 8 月 5 日在 Philosophy Stack Exchange 提出，要求的是自由选择的必要条件，乃至一种可在可能世界中实现的形式化说明；它本身不是一套理论。[5]
+        解答依据本次打开的 Frankfurt 1969 年论文、Hume《人类理解研究》第 8 章的公开学术文本、van Inwagen 后来重述「后果论证」的文章，以及斯坦福哲学百科「Free Will」条目对问题范围的概述。[1][2][3][4]
+        条目作者 Timothy O’Connor 与 Christopher Franklin 在 2022 年 11 月 3 日的实质性修订本中开篇即把自由意志写成对行动的一种控制，并列举「另做他事的自由」与「自我决定的能力」等仍在争论的候选要素；这支持「没有一份已结算清单」的判断，但不能代替对原论文的引用。[4]
+    summary: >-
+        若把「自由选择」理解成对行动的一种有道德分量的控制，历史上最常被当作必要条件的，是所谓可替代可能性原则：一个人对其所做之事负道德责任，仅当他本来还能另做他事。[1]
+        Frankfurt 把这一原则写成当时探讨中几乎无人否认的共同出发点，并主张它是假的：一个人即使本来不能另做他事，仍可能对其所做之事负道德责任。[1]
+        与之相对，Hume 在《人类理解研究》第 8 章「论自由与必然」中，把这场争论首先写成用词之争。他把应用于自愿行动的自由，定义为一种按意志的决定去行动或不去行动的能力——若我们选择静止就可以静止，选择运动也可以运动——并称这种「假设的自由」普遍被承认属于一切并非囚徒、并非身披锁链的人；在他看来，如此理解的自由与必然（齐一性与由此而来的推断）并不冲突，甚至为道德所需要。[2]
+        van Inwagen 则以「后果论证」为不相容论提供了一个有影响的形式轮廓：若决定论为真，则我们的行动是自然律与遥远过去的后果；过去与自然律都不由我们做主，因而这些后果（包括我们现在的行动）也不由我们做主。[3] 若该论证成立，则「自由意志」（在「有些事情由我们做主、我们能够另做他事」的意义上）与决定论不能两立；自由选择若要存在，决定论就必须是假的——但这并不自动给出一份与 Frankfurt、Hume 共享的必要条件清单。
+        因此，对原问题的负责任回答是：候选条件很多，而且相互冲突；不能假装哲学已经提出了一组唯一的必要条件，尤其不能假装已经有一个与决定论的形式定义相对称的、无争议的数学定义。
+    definitions:
+    - term: 可替代可能性原则（principle of alternate possibilities, PAP）
+      text: >-
+        Frankfurt 的表述是：一个人对其所做之事负道德责任，仅当他本来还能另做他事。他指出，该原则的精确含义——尤其是接受它是否便承诺了责任与决定论不相容——仍有争议，但当时几乎无人倾向否认它为真。[1]
+    - term: Hume 所谓的假设的自由（hypothetical liberty）
+      text: >-
+        Hume 写到，应用于自愿行动的自由，只能指一种按意志的决定去行动或不去行动的能力；这种假设的自由被普遍承认为属于一切并非囚徒、并非身披锁链的人。[2]
+    - term: 决定论与不相容论（determinism; incompatibilism）
+      text: >-
+        在 van Inwagen「后果论证」文的用法中，决定论是指过去与自然律一起决定一个唯一的未来。不相容论则是该论证的结论：若决定论为真，则自由意志不存在——没有人能够做出与其实际所做恰不相同的事情。[3] 他在 2008 年的另一篇文章中写明自己是不相容论者；该文并未在本次打开的文本中把决定论本身断言为真。[3]
+    milestones:
+    - year: '1777'
+      name: Hume《人类理解研究》第 8 章的标准后期文本
+      explanation: >-
+        Hume Texts Online 将 An Enquiry concerning Human Understanding 标为 1748、1777 年文本。本次打开并引用的是第 8 章「Of Liberty and Necessity」，段落编号 E 8.23，Selby-Bigge/Nidditch 页码 SBN 95。[2] 1748 年初版与 1777 年文本之间的逐字对勘，以该站标注为准，本次不另开纸本。
+    - year: '1969'
+      name: Frankfurt 发表《可替代可能性与道德责任》
+      explanation: >-
+        The Journal of Philosophy 第 66 卷第 23 期，第 829–839 页。文末署名为 The Rockefeller University。[1]
+    - year: '1983'
+      name: van Inwagen 在《自由意志论》中提出「后果论证」的经典表述
+      explanation: >-
+        1983 年原书 An Essay on Free Will（牛津 Clarendon Press）本次并未打开。van Inwagen 在后来收入 Metaphysics: The Big Questions 的文章「The Consequence Argument」中，把那段简要表述重述为他「曾经写过的一本关于自由意志的书」里、在若干更精细陈述之前给出的提要；本次引用的是这篇已打开的后来文本，而不是未打开原书的页码。[3] 作者在 2008 年发表于 Journal of Ethics 的 How to Think about the Problem of Free Will 中，署名为 University of Notre Dame 哲学系。[3]
+    views:
+    - position: 一个行动要被看作（至少在道德责任所要求的意义上）自由的，必须满足可替代可能性：行动者本来还能另做他事
+      consensus_role: 长期被当作讨论自由意志与责任的共同出发点；自 Frankfurt 之后，它是否仍是必要条件本身成为争论的核心，而不是一项已结算的公理
+      evidence:
+        label: 这一原则在 Frankfurt 1969 年论文中被作为他要反驳的主流原则来陈述，而不是一篇为 PAP 作独立辩护的长文
+        note: >-
+          Frankfurt 写到，该原则显得如此有说服力，以致有些哲学家甚至称之为先验真理，而立场严重对立的人也能把它当作共同地基。[1]
+          本次没有另开一篇以辩护 PAP 为宗旨的经典文本（例如对 Frankfurt 案例的早期反批评），因此把 PAP 作为「有影响的候选必要条件」来介绍，依据的是 Frankfurt 对当时讨论状况的陈述，以及该原则在随后争论中的持续角色。SEP「Free Will」把「另做他事的自由」列为仍在追问的控制要素之一，但这是概述，不是新的证明。[4]
+      holders:
+      - name: Harry G. Frankfurt
+        identity: 在陈述并反驳该原则的 1969 年论文文末，署名为 The Rockefeller University。[1]
+      argument: >-
+        原问题要的是「自由选择」的必要条件。若把自由与道德责任连在一起——许多讨论正是这样做的——则最常被提出的条件就是：行动者必须本来还能另做他事。没有这项条件，决定论似乎会立刻威胁自由：若过去与定律已经确定了唯一的未来，行动者便不能另做他事，也就不能对其行动负责任。
+        Frankfurt 正是因为看到这一原则被当作几乎无可置疑的共同出发点，才把它单独提出来检验。[1] 他并不否认该原则「精确含义」仍有争议，尤其是接受它是否便承诺了责任与决定论不相容；他否认的是：无论把「本来还能另做他事」理解成何种通常含义，它都是责任的必要条件。[1]
+        把 PAP 写成唯一正确的清单，既不是 Frankfurt 的结论，也不是一种已经没有对手的共识。它仍然是必须认真对待的候选条件，因为它抓住了「选择」一词最直观的对比含义：若在那个时刻并不存在开放的替代项，称之为自由选择就需要额外的辩护。
+      quotes:
+      - text: >-
+          This principle states that a person is morally responsible for what he has
+          done only if he could have done otherwise.
+        text_zh: 这一原则说的是：一个人对其所做之事负道德责任，仅当他本来还能另做他事。
+        attribution: Harry G. Frankfurt, Alternate Possibilities and Moral Responsibility
+        locator: The Journal of Philosophy 66(23), 1969, 第 829 页，对「principle of alternate possibilities」的陈述
+        ref: 1
+    - position: 可替代可能性并不是道德责任的必要条件；一个人即使本来不能另做他事，仍可能对其所做之事负责
+      consensus_role: 当代相容论与责任理论中影响极大的挑战性主张，开启了所谓 Frankfurt 风格的案例传统；它否定的是 PAP 的必要性，而不是提供一份完整的自由选择定义
+      evidence:
+        label: 一篇概念分析论文，依赖思想实验与对「只是因为不能另做他事才去做」这一借口的直观，而不是经验调查
+        note: >-
+          Frankfurt 设计的是这样一些情形：某些充分条件使行动者不能另做他事，但这些条件实际上并不推动他行动；他认为，对这类情形的道德直观不利于 PAP。[1]
+          后来文献对这些案例是否成功、PAP 应如何修正，有大量争论；本次没有打开这些后续论文，故不把「PAP 已被驳倒」写成已结算的结果。Frankfurt 自己在文末提出的修正原则是：若一个人做某事只是因为他不能另做他事，则他对此不负道德责任；他并认为这一修正不必与决定论下的责任不相容。[1]
+      holders:
+      - name: Harry G. Frankfurt
+        identity: 同上。[1]
+      argument: >-
+        若 PAP 为假，则「本来还能另做他事」就不能再被不加限制地列为自由或责任的必要条件。Frankfurt 的策略是把「不能另做他事」与「被那些使你不能另做他事的因素推动去行动」区分开来：一个人可能在事实上没有开放的替代项，但其行动仍出自他真正想做的事，而不是只因为别无选择。[1]
+        他因此建议用另一条原则替换 PAP：若一个人做某事只是因为他不能另做他事，则他对此不负道德责任。在他看来，这样修正后的原则并不与「道德责任可以与决定论相容」相冲突。[1]
+        对原问题而言，这意味着：一份只包含「必须有开放的替代可能性」的必要条件清单，至少是不完整的，并且可能是错的。即便接受 Frankfurt 的反例，我们仍须另寻：究竟是何种对行动的控制——认同、理由反应，还是别的——在替代项缺失时仍然构成自由选择。1969 年这篇论文本身并没有给出那份完整清单。
+      quotes:
+      - text: >-
+          But the principle of alternate possibilities is false. A person may well be
+          morally responsible for what he has done even though he could not have done
+          otherwise.
+        text_zh: 但是，可替代可能性原则是假的。一个人即使本来不能另做他事，仍很可能对其所做之事负道德责任。
+        attribution: Harry G. Frankfurt, Alternate Possibilities and Moral Responsibility
+        locator: The Journal of Philosophy 66(23), 1969, 第 829–830 页，原则陈述之后的转折句（句跨页）
+        ref: 1
+    - position: 自由选择所要求的，是按意志的决定去行动或不行动的能力（不受强制），而这与把人类行动置于齐一的因果推断之下的「必然」可以并存，甚至为道德责任所需要
+      consensus_role: 经典相容论的标准表述之一，把自由与强制相对，而不是与因果必然相对
+      evidence:
+        label: 《人类理解研究》第 8 章中的概念论证，而不是对决定论物理学或当代神经科学的经验主张
+        note: >-
+          Hume 认为，一旦给出他所谓合理的定义，全人类在自由与必然问题上其实意见一致，争论「迄今只是字词之争」。[2] 这是一项和解性的哲学诊断，不是一项已由后来学界投票确认的共识。他的「必然」指的是相似对象的恒常会合，以及知性由此做的推断，而不是一种在经验中还可再发现的隐秘力量。[2]
+      holders:
+      - name: David Hume
+        identity: An Enquiry concerning Human Understanding 的作者；本次打开的是 Hume Texts Online 所收第 8 章「Of Liberty and Necessity」（站点将该书标为 1748、1777 年文本）。[2]
+      argument: >-
+        若原问题要的是「自由」的可理解条件，Hume 给出的不是一份与决定论为敌的清单，而是一种重新定义。他否认，应用于自愿行动的自由能够指行动与动机、倾向、情境几乎没有齐一联系；因为这些联系是公认的事实。剩下的，只能是按意志的决定去行动或不行动的能力，即他所谓假设的自由，并为一切并非囚徒、并非身披锁链的人所拥有。[2]
+        在这一用法下，「自由选择」的必要条件更接近：行动出自行动者的意志决定，且不受外在强制——而不是：行动处于因果齐一性之外。Hume 在第 8 章第二部分进一步主张，如此理解的必然与自由不仅与道德相容，而且为道德所必需，因为若行动并不出自性格与倾向中持久的东西，赏罚与责备就会失去对象。[2]
+        这一相容论方案直接回应了原问题里「自由与决定论迎头相撞」的设定：碰撞也许来自对「自由」的定义，而不是来自一个已证明的不相容性。它是否成功，取决于人们是否接受把自由写成这种假设的、与强制相对的能力；不相容论者正是拒绝这一写法。
+      quotes:
+      - text: >-
+          By liberty, then, we can only mean a power of acting or not acting, according
+          to the determinations of the will; that is, if we chuse to remain at rest, we
+          may; if we chuse to move, we also may. Now this hypothetical liberty is
+          universally allowed to belong to every one, who is not a prisoner and in chains.
+        text_zh: 因此，所谓自由，我们只能指一种按意志的决定去行动或不去行动的能力；也就是说，若我们选择保持静止，我们可以如此；若我们选择运动，我们也可以如此。这种假设的自由，被普遍承认为属于每一个并非囚徒、并非身披锁链的人。
+        attribution: David Hume, An Enquiry concerning Human Understanding, Section 8, “Of Liberty and Necessity”
+        locator: Hume Texts Online 文本，段落 E 8.23，SBN 95；拼写 chuse 依 1777 年文本
+        ref: 2
+    - position: 若决定论为真，则没有什么是由我们做主的，因而自由意志不存在；在「能够另做他事、有些事情由我们做主」的意义上，自由选择与决定论不相容
+      consensus_role: 当代不相容论最有影响的论证轮廓之一；它是一项条件式结论（若决定论为真，则无自由意志），本身并不等于强硬决定论，也不自动证明自由意志存在
+      evidence:
+        label: 对「后果论证」的概念与模态论证，其关键推理规则（尤其是关于「不可触及」真理的条件规则）本身仍是批评焦点
+        note: >-
+          本次打开的是 van Inwagen 后来对那段简要表述的重述，以及他在文中给出的更形式的「不可触及」说法；1983 年原书未打开，故不引用其页码。[3]
+          作者在文末写明：多数批评者与许多辩护者都把条件规则的有效性视为该论证的薄弱点，因而相容性问题「归根结底」取决于这条规则是否有效。[3] 这是作者自己的方法论判断，不是一项已关闭的证明。
+      holders:
+      - name: Peter van Inwagen
+        identity: "「The Consequence Argument」一文的作者。其 2008 年论文 How to Think about the Problem of Free Will（Journal of Ethics 12: 327–341）署名为 Department of Philosophy, University of Notre Dame, Notre Dame, IN 46556, USA；他在该文中写明「I am an incompatibilist」。[3]"
+      argument: >-
+        van Inwagen 把自由意志写成：有些事情由我们做主，我们能够做出与实际所做不同的事情。后果论证则试图表明，决定论会把所有真理变成「不可触及的」——没有任何人类能够或曾经能够去做的事情，可能会使它为假。[3]
+        其简要表述是：若决定论为真，则我们的行动是自然律与遥远过去之事件的后果；但我们出生以前的事情不由我们做主，自然律也不由我们做主，因此这些事情的后果（包括我们现在的行动）不由我们做主。[3] 若这一步成立，则在他所使用的意义上，自由意志与决定论不能并存。
+        对原问题而言，不相容论给出的不是一份与 Hume 共享的「意志不受强制即可」的清单，而是一项限制：若自由选择包含「另做他事由我们做主」，则一个完全由过去与定律决定的世界里，就不存在自由选择。要挽救自由，就必须否认决定论，或否认论证中的某条规则（或对「不可触及」「由我们做主」的理解）。van Inwagen 并未在本次打开的文本中声称已经证明决定论为假，或已经给出一种在非决定论世界里如何「实现」自由选择的数学构造——而这正是原提问所额外要求、却尚未被哲学以无争议方式交付的东西。
+      quotes:
+      - text: >-
+          If determinism is true, then our acts are the consequences of the laws of
+          nature and events in the remote past. But it is not up to us what went on
+          before we were born, and neither is it up to us what the laws of nature are.
+          Therefore, the consequences of these things (including our present acts) are
+          not up to us.
+        text_zh: 若决定论为真，则我们的行动是自然律与遥远过去之事件的后果。但我们出生以前发生了什么，并不由我们做主；自然律是什么，同样不由我们做主。因此，这些事情的后果（包括我们现在的行动）并不由我们做主。
+        attribution: Peter van Inwagen, The Consequence Argument
+        locator: >-
+          作者在该文开篇把他「曾经写过的一本关于自由意志的书」中的简要表述重新写出；1983 年原书本次未打开，故不标注该书页码。打开的文本见 https://andrewmbailey.com/pvi/Consequence_Argument.doc
+        ref: 3
+    open_parts: >-
+      原问题还希望有一种可在某一可能世界中实现的、近乎数学的说明，以便与「决定论过程」的形式定义相对称。本次打开的文献给出的是相互竞争的概念条件，而不是一个已被接受的形式实现。非决定论本身是否足以构成自由（而非只是随机性），Hume 已表示怀疑，当代相容论与自由论也仍在争论；本次没有打开事件因果或行动者因果的代表论文，故不详述其技术主张。
+      Frankfurt 1969 年论文处理的是道德责任与 PAP，并不等于已经定义了「自由选择」的全部必要与充分条件；他后来关于二阶意志与人格认同的工作本次未打开，不能在此代替原文。理由反应等后续相容论方案，亦仅能作为未核对细节的方向被提及。
+      强硬决定论（承认不相容论并否认自由意志）是逻辑上可占据的位置，但本次没有打开其代表原著，故不把它写成已引用的独立理论。SEP「Free Will」有助于定位这些选项，却不能充当一份已结算的必要条件表。[4]
+    references:
+    - id: 1
+      citation: >-
+        Frankfurt, H. G. (1969). Alternate possibilities and moral responsibility. The Journal of Philosophy, 66(23), 829–839. 本次打开并核对的是教学用 JSTOR 扫描 PDF：https://personal.lse.ac.uk/ROBERT49/teaching/ph103/pdf/Frankfurt1969.pdf （扫描件为图像，引文经 OCR 并对照页面图像核对。）
+      url: https://personal.lse.ac.uk/ROBERT49/teaching/ph103/pdf/Frankfurt1969.pdf
+    - id: 2
+      citation: >-
+        Hume, D. An Enquiry concerning Human Understanding, Section 8, “Of Liberty and Necessity.” Hume Texts Online 将该书标为 1748、1777 年文本。本次打开并核对：https://davidhume.org/texts/e/8 （段落 E 8.23，SBN 95）。目录页：https://davidhume.org/texts/e/
+      url: https://davidhume.org/texts/e/8
+    - id: 3
+      citation: >-
+        van Inwagen, P. The consequence argument. In P. van Inwagen & D. Zimmerman (Eds.), Metaphysics: The Big Questions (2nd ed.). 作者在文中说明，此文是应第一版教材使用者之请，对后果论证作更直白的陈述。本次打开并核对的是作者论文页上的 Word 文稿：https://andrewmbailey.com/pvi/Consequence_Argument.doc  作者身份与「我是不相容论者」的自我说明，核自同一站点上的 van Inwagen, P. (2008). How to think about the problem of free will. Journal of Ethics, 12, 327–341. https://andrewmbailey.com/pvi/How_to_Think_About_Free_Will.pdf
+      url: https://andrewmbailey.com/pvi/Consequence_Argument.doc
+    - id: 4
+      citation: >-
+        O’Connor, T., & Franklin, C. Free will. The Stanford Encyclopedia of Philosophy. First published 7 January 2002; substantive revision 3 November 2022. https://plato.stanford.edu/entries/freewill/
+      url: https://plato.stanford.edu/entries/freewill/
+    - id: 5
+      citation: >-
+        Speldosa. (2011, August 5, question). What are the necessary conditions for an action to be regarded as a free choice? Philosophy Stack Exchange. https://philosophy.stackexchange.com/questions/966/what-are-the-necessary-conditions-for-an-action-to-be-regarded-as-a-free-choice
+      url: https://philosophy.stackexchange.com/questions/966/what-are-the-necessary-conditions-for-an-action-to-be-regarded-as-a-free-choice
+
+- id: 2026-11-30-phil-hume-passions
+  date: '2026-11-30'
+  category: philosophy
+  title_zh: 休谟说「理性是激情的奴隶」，这句话是什么意思？
+  title_en: What did David Hume mean when he said that "reason is a slave to the passions"?
+  commentary: >-
+    这句被反复摘引的口号，若不放回《人性论》第二卷关于「意志之影响动机」的论证里，很容易被说成「感情永远压过理智」，或被直接翻译成「科学不能回答道德问题」。把原文前后句打开，才能看出休谟到底在否认什么、又给理性留下了什么职务。
+  source_name: Philosophy Stack Exchange
+  source_url: https://philosophy.stackexchange.com/questions/132/what-did-david-hume-mean-when-he-said-that-reason-is-a-slave-to-the-passions
+  author: Uticensis
+  source_type: stackexchange
+  tags:
+  - 休谟
+  - 理性
+  - 激情
+  - 实践理性
+  - 道德心理学
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-30'
+    consensus:
+      label: >-
+        就《人性论》原文而言，学界对这句口号的字面主张相当清楚：单凭理性不能产生或阻止意志行动，目的由激情给出，理性只发现达到这些目的的手段与因果关系；但这句话是否还意味着一种「工具理性」规范，抑或休谟其实对实践理性持怀疑态度，则仍有认真的解释分歧
+      note: >-
+        本题出自 Philosophy Stack Exchange 上 Uticensis 的提问。[3] 口号所在的一手文本是本次打开的 Hume Texts Online 所载《人性论》第二卷第三部分第三节「论意志之影响动机」（T 2.3.3），该站点将著作年代标为 1739–40 年，并同时给出段落号与 Selby-Bigge/Nidditch（SBN）页码。[1]
+        Rachel Cohon 为《斯坦福哲学百科》撰写的条目「Hume’s Moral Philosophy」（2004 年首次发布，本次打开的页面注明实质性修订日期为 2026 年 11 月 22 日）把「单凭理性不能成为意志的动机，理性反而是激情的奴隶」列为休谟伦理学最广为人知的论题之一，并明确记载：解释者在「工具主义还是对实践理性的怀疑」上存在进一步分歧。[2]
+        本次未打开《道德原则研究》全文，故不从第二部《研究》中摘句；Cohon 指出该部著作虽然断言了同一学说，但并未给出《人性论》中的那些论证。[2]
+    summary: >-
+      休谟这句常被单独引用的话，出现在他反对「激情与理性相互争战、人应让理性主宰激情」这一古老道德哲学图景的地方。[1] 他给自己规定的两个证明目标是：第一，单凭理性永远不能成为任何意志行动的动机；第二，单凭理性也永远不能在意志的方向上反对激情。[1] 「奴隶」一喻紧接在这一推论之后：既然理性本身不能产生冲动，它也就不能靠自己挡住冲动，于是只能「服务并服从」已经存在的激情。[1]
+      这并不是说理性对行动毫无作用。休谟把知性的运作分成两类：关于观念之抽象关系的证明推理，以及关于对象之因果关系、只由经验提供信息的或然推理。前者本身几乎不引发行动；后者可以发现手段与结果的联系，从而改变行动的方向，但冲动本身来自对苦乐的预期所引起的厌恶或倾向，而不是来自推理。[1] 用他自己的话说，在这种情形里，「冲动并非起于理性，而只是由它来引导」。[1]
+      他进一步主张，严格说来，激情本身谈不上与真理或理性相矛盾，因为它是一种「原始的存在」，并不作为他物的摹本而去符合或不符合对象。[1] 人们日常所说的「不合理的激情」，只出现在两种不严格的意义上：激情建立在关于对象是否存在的错误假定上，或者在行动中选择了不足以达到既定目的的手段。[1] 一旦错误判断被纠正，激情会「不加反抗地」让步；除此之外，甚至「宁要毁灭全世界，也不愿手指被刮伤」也不违反理性。[1]
+      因此，把这句口号理解成「理性只能引导激情，而不能独自规定目的」，是贴近原文的；但不宜把它现代化成某种二十一世纪的动机心理学结论，也不宜直接等同于「科学不能回答道德问题」——后者涉及的是后来更广为人知的是与应当问题，超出本节的论证范围。[1][2] 在这一字面主张之后，当代解释者仍争论：休谟是否承认「已知手段而不去采取」违反理性，从而给理性留下真正的实践规范作用。[2]
+    definitions:
+    - term: 激情（passions）
+      text: >-
+        在休谟的心灵理论中，激情属于印象而非观念，也就是生动、原始、并非从其他知觉摹写而来的知觉。Cohon 说明，直接激情包括欲望、厌恶、希望、恐惧、悲伤与喜悦等，由我们经验到或预期中的苦乐引起；某些本能（如身体欲求，以及希望所爱之人得福、所恨之人受害）也被归入此类。[2] 在 T 2.3.3 里，休谟强调激情是「原始的存在」，并不含有使之成为其他存在之摹本的表象性质。[1]
+    - term: 理性 / 知性（reason / understanding）
+      text: >-
+        本节中的理性，主要指知性的两种运作：证明推理（关于观念的抽象关系）与或然/因果推理（关于经验所揭示的对象关系）。休谟的论点是：这两种推理单独都不能产生行动动机；因果推理只在我们已经对某些对象有所关心时，才通过指出原因与结果来引导冲动的方向。[1]
+    - term: 工具主义的实践理性（instrumental practical reason）
+      text: >-
+        Cohon 用来概括一种解释选项：把「理性是激情的奴隶」读成——理性不仅发现达到目的的有效手段（这仍是理论性的因果推理），而且还要求我们采取这些手段。若「已知手段而不采取」被休谟视为违反理性，则理性就具有真正的实践方面，可以把某些行动归为不合理。[2] 对立的怀疑论读法则否认理性对行动施加任何要求，包括采取已知、可及手段这一要求。[2]
+    - term: 平静的激情（calm passions）
+      text: >-
+        休谟指出，有些真实的欲望与倾向几乎不在心灵中产生可感的骚动，更多地由其效果而非当下感觉被认识，因而常被误当成理性的决定。它们包括某些被植入的本能（如仁慈、愤恨、爱惜生命、对子女的慈爱），以及对善的一般欲求和对恶的一般厌恶。[1] 所谓「心志坚强」（strength of mind），在他看来是指平静的激情压过激烈的激情，而不是理性单独战胜了激情。[1]
+    milestones:
+    - year: '1739'
+      name: 《人性论》第一、二卷出版
+      explanation: >-
+        Hume Texts Online 将 Book 2, Of the Passions 标为 1739 年。口号所在的第二卷第三部分第三节标题为 “Of the influencing motives of the will.”[1]
+    - year: '1740'
+      name: 《人性论》第三卷「论道德」出版
+      explanation: >-
+        同一站点将 Book 3, Of Morals 标为 1740 年。Cohon 指出，休谟后来在 T 3.1.1 中把「表象论证」扩展到意愿与行动，用来支持伦理上的反理性主义；本次解答的引文以已打开的 T 2.3.3 为主，不从第三卷未在本次逐段核对的段落中摘句。[1][2]
+    views:
+    - position: 单凭理性不能产生或阻止意志行动；目的由激情设定，理性只发现并引导通向这些目的的因果手段，因此「是、而且只应当是激情的奴隶」
+      consensus_role: 对 T 2.3.3 文本最直接、也最广为接受的字面读法
+      evidence:
+        label: 一手文本中的论证，辅以权威哲学百科对同一段落的标准转述
+        note: >-
+          原文与段落定位均来自本次打开的 davidhume.org 文本（T 2.3.3.1–10，SBN 413–418）。[1] Cohon 的条目把这一主张概括为：理性单独只是激情的奴隶，即理性追求抽象关系与因果关系的知识，仅仅是为了实现激情的目标，自身并不提供动机。[2] 这是对文本的解释性综述，不是一项新的文本发现。
+      holders:
+      - name: David Hume
+        identity: >-
+          《人性论》（A Treatise of Human Nature, 1739–40）作者；此处依据的是 Hume Texts Online 所载 Book II, Part III, Section III 的文本。[1]
+      - name: Rachel Cohon
+        identity: >-
+          奥尔巴尼大学（University at Albany）哲学系教授，该校官方教师页写明其著有 Hume’s Morality: Feeling and Fabrication（牛津大学出版社，2008），并撰写了《斯坦福哲学百科》中关于休谟道德与政治哲学的条目。[2]
+      argument: >-
+        休谟先指出一种「哲学里甚至日常生活里都极为常见」的说法：人只在遵从理性时才有德，若有别的动机来争夺行为的主导，就应当反对它，直到它完全被制服或至少与理性一致。[1] 他认为这整个图景是谬误，并分两步反驳。第一步针对动机：证明推理处理的是观念世界，而意志把我们置于实在世界，因而本身几乎不引发行动；算术与机械学只有在已有某种目的时才有用。[1] 当我们预期某对象会带来苦乐，便产生厌恶或倾向，并环顾与之有因果关系的事物；推理的任务是发现这种关系，行动随之改变，但「冲动并非起于理性，而只是由它来引导」。若原因与结果对我们都无关紧要，知道它们如何联结也不会使我们关心。[1]
+        第二步是推论：既然后者不能产生意愿，它也不能靠自己阻止意愿。能够反对或延缓激情冲动的，只能是另一种相反的冲动；若这种相反冲动来自理性，理性就必须本来就能影响意志——而这已被否认。[1] 因此，与激情作战的那个原则，严格说来并不是理性，只是被不恰当地称作理性。紧接着出现那句名言：理性「是、而且只应当是激情的奴隶，永远不能僭称任何其他职务，而只能服务并服从它们」。[1]
+        「应当」在这里不是一条独立的道德命令，而是对他刚刚论证的职能划分的规范表述：理性不应被设想成另一个可以自行设定目的、并与激情对垒的官能。把这句口号从前后文里抽出来，当作「感情总是战胜理智」的心理学谚语，或当作「科学不能回答道德问题」的现代口号，都超出了本节实际写下的内容。
+      quotes:
+      - text: >-
+          In order to shew the fallacy of all this philosophy, I shall endeavour to prove first, that reason alone can never be a motive to any action of the will; and secondly, that it can never oppose passion in the direction of the will.
+        text_zh: 为了指出这整套哲学的谬误，我将首先努力证明：单凭理性永远不能成为任何意志行动的动机；其次，它也永远不能在意志的方向上反对激情。
+        attribution: David Hume, A Treatise of Human Nature
+        locator: T 2.3.3.1, SBN 413；Hume Texts Online, https://davidhume.org/texts/t/2/3/3
+        ref: 1
+      - text: >-
+          But 'tis evident in this case, that the impulse arises not from reason, but is only directed by it.
+        text_zh: 但在这种情形里显然可见：冲动并非起于理性，而只是由它来引导。
+        attribution: David Hume, A Treatise of Human Nature
+        locator: T 2.3.3.3, SBN 414
+        ref: 1
+      - text: >-
+          We speak not strictly and philosophically when we talk of the combat of passion and of reason. Reason is, and ought only to be the slave of the passions, and can never pretend to any other office than to serve and obey them.
+        text_zh: 当我们谈论激情与理性的争战时，我们说得既不严格，也不符合哲学。理性是、而且只应当是激情的奴隶，永远不能僭称任何其他职务，而只能服务并服从它们。
+        attribution: David Hume, A Treatise of Human Nature
+        locator: T 2.3.3.4, SBN 414–415
+        ref: 1
+    - position: 即便接受「理性不能评价目的」这一共同前提，解释者仍分歧于：休谟究竟是工具主义者——认为不采取已知手段便违反理性——还是对实践理性持怀疑态度，否认理性对行动施加任何要求
+      consensus_role: 当代休谟解释中的标准分歧，不是文本字面上已经关闭的结论
+      evidence:
+        label: 权威综述对解释选项的清理，而非一次新的文本考据裁决
+        note: >-
+          这一分歧的表述取自本次打开的 Cohon 条目第 3 节末段。[2] 她强调两种读法都承认：理性不能评价人们为自己设定的目的，只有激情选择目的，理性不能评价激情。[2] 她同时指出，休谟从未明确说「不采取已知、可及的手段」究竟违反还是不违反理性；表象论证的归类性结论偏向怀疑论读法，但该论证并未出现在道德《研究》中。[2] 本次未打开专门讨论这一分歧的期刊论文（例如条目文献中的 Bricke、Brown 等），故不转述那些论文的独立论证。
+      holders:
+      - name: Rachel Cohon
+        identity: 同上；此处转述的是她在 SEP 条目中对既有解释选项的分疏，而不是宣布其中一方已经获胜。[2]
+      argument: >-
+        休谟承认，若激情建立在虚假假定上，或选择了不足以达到既定目的的手段，我们可以不严格地称之为不合理；但即使在这两种情形里，严格说来不合理的也是判断，而不是激情本身。[1] 纠正错误之后，「我们的激情会不加反抗地向理性让步」，因此仍然没有激情与理性的战斗。[1] 工具主义读法把这一点向上推一步：理性不仅发现手段，还要求我们采取手段，从而可以对某些行动作合理/不合理的分类。[2]
+        怀疑论读法则抓住休谟那组极端例证，以及「激情、意愿与行动并非那种可与理性相矛盾的东西」这一表象论证：连「选择自己承认的较小之善、而不要较大之善」都不违反理性，更难说理性还保留着「必须采取已知手段」这类实践要求。[1][2] Cohon 提醒，那组极端例证里并没有直接列出「已知手段而不采取」这一条，因此文本并没有替任何一方把话说死。[2]
+        对原问题而言，这意味着：把口号理解成「理性服务于既定目的、不能独自设定目的」，有坚实的文本依据；但若再把它说成一种已经完成的工具理性理论，或说成彻底取消一切实践合理性标准，则是在进入休谟没有明确替我们裁定的解释争论。
+      quotes:
+      - text: >-
+          Interpreters further disagree as to whether Hume is an instrumentalist or a skeptic about practical reason. Either way, Hume denies that reason can evaluate the ends people set themselves; only passions can select ends, and reason cannot evaluate passions.
+        text_zh: 解释者进一步分歧于：休谟究竟是实践理性上的工具主义者，还是实践理性上的怀疑论者。无论取哪一边，休谟都否认理性能够评价人们为自己设定的目的；只有激情选择目的，理性不能评价激情。
+        attribution: Rachel Cohon, “Hume’s Moral Philosophy,” Stanford Encyclopedia of Philosophy
+        locator: 第 3 节 “The Influencing Motives of the Will” 末段；https://plato.stanford.edu/entries/hume-moral/（页面注明实质性修订于 2026-11-22）
+        ref: 2
+      - text: >-
+          'Tis not contrary to reason to prefer the destruction of the whole world to the scratching of my finger. 'Tis not contrary to reason for me to chuse my total ruin, to prevent the least uneasiness of an Indian or person wholly unknown to me. 'Tis as little contrary to reason to prefer even my own acknowledg'd lesser good to my greater, and have a more ardent affection for the former than the latter.
+        text_zh: 宁要毁灭全世界，也不愿我的手指被刮伤，这并不违反理性。我选择彻底毁灭自己，以防止一个与我完全不相识的印第安人或陌生人受到最轻微的不安，这也不违反理性。甚至宁可要我自己也承认的较小之善，而不要较大之善，并对前者怀有更热烈的爱，同样一点儿也不违反理性。
+        attribution: David Hume, A Treatise of Human Nature
+        locator: T 2.3.3.6, SBN 415–416
+        ref: 1
+    open_parts: >-
+      本节文本足以排除两种常见的简化：它既不是主张「人从不思考手段」，也不是一套关于现代实验室里动机如何产生的心理学理论。它留下的主要争议，是「奴隶」一喻是否还包含对实践理性的规范要求，尤其是对已知手段的要求；Cohon 把这一点明确标为解释者之间的分歧，而不是已决问题。[2]
+      休谟还用「平静的激情」解释人们何以误以为理性在与激情作战：当某些真实的激情不引发明显骚动时，它们会被当成理性的裁决；所谓心志坚强，是平静的激情压过激烈的激情，而且没有人能在一切场合都做到这一点。[1] 平静与激烈激情如何具体划分、这是否削弱了「理性毫无动机作用」的锋芒，属于需要结合第二卷其他章节来讨论的问题，本次没有逐段打开那些相邻章节来裁断。
+      此外，道德区分是否源出理性、是与应当的关系，属于《人性论》第三卷及道德《研究》中的后续论题。本次解答只依据已打开的 T 2.3.3 与 Cohon 条目中与该节直接相关的部分，不把那些后续论题写成已经在本节中得到证明。
+    references:
+    - id: 1
+      citation: >-
+        Hume, D. (1739–40). A Treatise of Human Nature, Book II, Part III, Section III, “Of the influencing motives of the will.” Hume Texts Online (paragraph numbers T 2.3.3.1–10; SBN 413–418).
+      url: https://davidhume.org/texts/t/2/3/3
+    - id: 2
+      citation: >-
+        Cohon, R. (2026). Hume’s moral philosophy. The Stanford Encyclopedia of Philosophy. First published 29 October 2004; substantive revision 22 November 2026.
+      url: https://plato.stanford.edu/entries/hume-moral/
+    - id: 3
+      citation: >-
+        Uticensis. (2011, June 8). What did David Hume mean when he said that “reason is a slave to the passions”? Philosophy Stack Exchange.
+      url: https://philosophy.stackexchange.com/questions/132/what-did-david-hume-mean-when-he-said-that-reason-is-a-slave-to-the-passions
+
+- id: 2026-11-30-psych-spaced
+  date: '2026-11-30'
+  category: psychology
+  title_zh: 间隔重复的闪卡真的有助于学习吗？
+  title_en: Are spaced flashcards effective for learning?
+  commentary: >-
+    许多学习软件把卡片按遗忘曲线反复推送，听起来既科学又省心；但实验室里「间隔优于集中」的稳健结论，并不能自动变成「任何科目上的 Anki 都有效」。需要分清间隔效应、提取练习，以及真正用闪卡做的实验各自测了什么。
+  source_name: Psychology Stack Exchange
+  source_url: https://psychology.stackexchange.com/questions/480/are-spaced-flashcards-effective-for-learning
+  author: Chris S
+  source_type: stackexchange
+  tags:
+  - 间隔效应
+  - 闪卡
+  - 记忆
+  - 学习
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-30'
+    consensus:
+      label: >-
+        在语词回忆等实验室任务以及若干偏教育情境的材料上，间隔练习与提取练习（测验效应）的证据相当强；专门用闪卡程序比较「大牌堆间隔」与「小牌堆集中/考前突击」的实验也支持间隔，但这些结果不能无条件外推到一切科目、一切软件算法或无限延长的间隔
+      note: >-
+        本题出自 Psychology Stack Exchange 上 Chris S 的提问，原问关心的是按错误程度加密重复的闪卡系统（如 SuperMemo）是否有严谨的经验支持、以及它们是否利用了已知的记忆机制。[5]
+        Cepeda、Pashler、Vul、Wixted 与 Rohrer 对语词回忆任务中分散练习的元分析（184 篇文章、317 项实验、839 次评估）表明：间隔学习相对集中学习稳定有益，且使保持最大化的学习间隔（ISI）会随保持间隔的延长而增大。[1]
+        Roediger 与 Karpicke 用短文材料表明，测验本身能提高长期保持，而且这种益处不能还原为测验提供了额外复习机会。[2]
+        Kornell 用基于网络的 GRE 式同义闪卡，在较接近真实使用的程序里比较大牌堆与小牌堆、以及跨日间隔与考前突击，同样得到间隔优势；但材料是同义对，被试主要是加州大学洛杉矶分校学生。[3]
+        间隔与提取练习的实验室证据强，不等于已经证明每一种商业间隔重复算法、或闪卡在一切学科上的迁移效果。
+    summary: >-
+      「间隔重复的闪卡是否有助于学习」，至少包含两层已经分开研究过的机制，以及一层更贴近原问的应用问题。[5] 第一层是间隔效应或分散练习：把同一材料的学习时段分开，通常比把它们挤在一起（集中练习）更有利于随后的回忆。Cepeda 等人的定量综述发现，这一效应在语词记忆任务中反复出现；不仅「隔开」优于「紧挨着」，在一定范围内拉长两次学习之间的间隔（滞后效应）也会提高成绩，但过长之后可能不再增益甚至下降，而且最佳 ISI 取决于你打算隔多久再来检验。[1]
+      第二层是提取练习或测验效应。闪卡之所以不同于单纯重读，是因为使用者往往要先尝试回忆再翻看答案。Roediger 与 Karpicke 让大学生学习科学短文：在五分钟后的即时测验上，反复学习还优于反复测验；但在两天或一周后，先前接受测验（即使没有反馈）的保持明显更好。在他们的实验 2 中，一周后重复测验组回忆出约 61%，重复学习组约 40%，尽管后者在学习阶段把材料读了更多遍，并且对自己一周后的记忆更有信心。[2]
+      第三层才是「闪卡」本身。Kornell 指出，许多间隔实验里的「集中」条件并不像真实使用闪卡：真实使用者很少把同一张卡片连续看两遍，而更常决定的是牌堆该有多大、各次学习该不该分在不同天。[3] 他让被试用网络程序学习 40 对 GRE 式同义词，20 对放在一个大牌堆里（间隔），20 对分成四个小牌堆（相对集中）。实验 1（20 名 UCLA 学生，约 24 小时后测验）中间隔组回忆 49%，集中组 36%。实验 2 与 3（各 25 人，学习跨越多日）中间隔相对集中的优势分别约为 33 与 31 个百分点；间隔也优于把材料集中到考前那天突击。把三次实验共 70 名被试合在一起，90% 的人在间隔条件下学得更好；然而在第一次学习结束时，做出偏向判断的人里有 72% 相信集中学习更有效。[3]
+      因此，对「这类闪卡系统有没有经验支持」的审慎回答是：间隔与提取练习本身有很强的实验基础，而且至少在同义词汇这类配对联想材料上，接近真实的闪卡程序也复制了间隔优势。但这仍是语词/短文记忆与大学生样本上的证据；最佳间隔随保持时间而变，扩展间隔是否优于固定间隔在 Cepeda 等人看来仍数据不足——尽管一些软件已假定扩展间隔更优。[1] 原问所举的 SuperMemo 式「错得越狠、重复越密」的具体公式，不能从这些综述里直接得到验证。
+    definitions:
+    - term: 分散练习 / 间隔效应（distributed practice / spacing effect）
+      text: >-
+        Cepeda 等人把分散练习效应定义为学习间隔（ISI，即同一材料不同学习时段之间的间隔）对随后测验成绩的影响。他们把「集中学习」限于同一项目的两次呈现之间相隔 0 个项目、且时间滞后小于 1 秒的情形；间隔效应指间隔学习相对于这种集中学习的增益，滞后效应则指「隔得更开」相对于「隔得较近」（但仍是间隔）的差异。[1]
+    - term: 学习间隔与保持间隔（ISI and retention interval）
+      text: >-
+        ISI 是两次学习同一材料之间的时间；保持间隔是最后一次学习与后来测验之间的时间。该综述的核心经验结论是：两者共同起作用，使保持最大化的 ISI 会随保持间隔的延长而增大。例如，保持间隔不到 1 分钟时，小于 1 分钟的 ISI 最好；保持间隔达 6 个月或更长时，至少 1 个月的 ISI 才最大化保持。[1]
+    - term: 测验效应 / 提取练习（testing effect / retrieval practice）
+      text: >-
+        指参加记忆测验不仅评估已有知识，还能提高随后的保持。Roediger 与 Karpicke 强调，这一效应不能简单归因于测验提供了再学习机会：他们的短文实验中，测验没有反馈，重学组在学习阶段接触到全部材料，但在延迟测验上仍不如先接受测验的被试。[2]
+    - term: 集中练习与考前突击（massing and cramming）
+      text: >-
+        在 Kornell 的闪卡实验里，「集中」并不是同一张卡片连续出现两次，而是把材料分成较小的牌堆，从而缩短一次学习会话内部两次见到同一张卡片的间隔；「突击」则指把等量学习集中到测验前最后一天。他发现，较大牌堆的间隔学习既优于小牌堆，也优于这种考前突击。[3]
+    milestones:
+    - year: '1885'
+      name: Ebbinghaus 发表《记忆》
+      explanation: >-
+        Hermann Ebbinghaus 的 Memory: A Contribution to Experimental Psychology（1885；本次打开的是 1913 年 Ruger 与 Bussenius 的英译本）用无意义音节在他本人身上做了精确测量。在讨论重复学习的一节里，他比较了把重复分布在若干天与把重复集中在前一天，并认为即便考虑到自己样本很小，差异也大到值得注意：适当的时间分布明显比一次集中更有利。这是间隔研究的历史起点，材料与程序都不是现代闪卡，也不能当作闪卡有效的主要证据。[4]
+    - year: '2006'
+      name: Cepeda 等人发表语词回忆中分散练习的定量综述
+      explanation: >-
+        Psychological Bulletin 第 132 卷第 3 期，第 354–380 页。作者当时的署名单位为：Cepeda，加州大学圣地亚哥分校与科罗拉多大学博尔德分校；Pashler、Vul 与 Wixted，加州大学圣地亚哥分校；Rohrer，南佛罗里达大学。通讯作者为 Cepeda。[1]
+    - year: '2006'
+      name: Roediger 与 Karpicke 发表短文材料上的测验效应实验
+      explanation: >-
+        “Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention”，Psychological Science 第 17 卷第 3 期，第 249–255 页。两位作者当时署名为华盛顿大学圣路易斯分校。[2]
+    - year: '2009'
+      name: Kornell 发表闪卡情境中的间隔与突击实验
+      explanation: >-
+        “Optimising Learning Using Flashcards: Spacing Is More Effective Than Cramming”，Applied Cognitive Psychology 第 23 卷，第 1297–1317 页。通讯信息写明作者当时在加州大学洛杉矶分校心理学系。[3]
+    views:
+    - position: 在语词回忆任务中，间隔学习相对集中学习有稳定益处，但最佳学习间隔取决于打算保持多久，并非「隔得越开越好」
+      consensus_role: 学习与记忆文献中最为稳健的经验概括之一，也是闪卡软件所援引的主要实验室基础
+      evidence:
+        label: 针对语词回忆任务的大型定量综述，不是对闪卡软件或课堂成绩的直接元分析
+        note: >-
+          纳入 184 篇文章中的 317 项实验、839 次评估；分析区分了间隔效应与滞后效应，并考察扩展 ISI 的证据。[1] 作者提醒：约 85% 的成绩差异数据来自 18–35 岁的年轻成人；关于儿童在一天或更长保持间隔上的证据仍不足，他们明确说，在以月或年为保持间隔、以日或月为 ISI 的条件下，当时没有可用数据来断言儿童的长期记忆一定受益于分散练习。[1] 对教育上相关的周、月、年尺度，他们也呼吁更多研究。在保持间隔超过一个月的那些被讨论的研究中，分散练习相对集中练习的平均观察收益为 15%。[1] 文件抽屉问题被承认，但作者认为，在效应较大时，需要极高比例的未发表零结果才能推翻结论。[1]
+      holders:
+      - name: Nicholas J. Cepeda、Harold Pashler、Edward Vul、John T. Wixted、Doug Rohrer
+        identity: >-
+          该文作者。署名单位分别为：Cepeda，加州大学圣地亚哥分校与科罗拉多大学博尔德分校心理学系（通讯地址在博尔德）；Pashler、Vul、Wixted，加州大学圣地亚哥分校心理学系；Rohrer，南佛罗里达大学心理学系。[1]
+      argument: >-
+        这篇综述要回答的不是「闪卡好不好用」，而是：在语词回忆传统里，把学习时间怎样排开才会改变后来的测验成绩。[1] 他们的总括是：间隔相对集中的益处一再出现，且不取决于保持间隔的长短；在一定范围内，拉长学习之间的时间滞后还会带来额外好处；可是一旦学习会话之间的间隔变得相当长，再增加间隔对后来测验要么没有作用，要么会损害记忆。[1] 使成绩最高的那个 ISI，本身会随保持间隔变长而变长，因此不存在一个对所有使用情境都最优的单一间隔。[1]
+        对教育实践，他们明确肯定：把既定量的学习分配到不同天，而不是挤在同一天，会大大改善在较长时期内的保持，并认为文献已经提示这种分配很可能显著改善学生对课程材料的保持。[1] 但他们同时写到，扩展间隔（越记越牢就隔得越久）总体上或有益处、或与固定间隔相似，而损害与获益的例子都存在，现有数据还不足以断定它是否真有帮助——尽管有些软件开发者已经假定扩展间隔优于固定间隔，并举 SuperMemo 相关工作为例。[1] 这一点直接关系到原问里那种「错得越狠、重复越密」的算法：机制上它利用的是间隔与提取，但其具体公式并不能从这篇综述得到检验。
+      quotes:
+      - text: >-
+          More than 100 years of distributed practice research have demonstrated that learning is powerfully affected by the temporal distribution of study time. More specifically, spaced (vs. massed) learning of items consistently shows benefits, regardless of retention interval, and learning benefits increase with increased time lags between learning presentations. On the other hand, it seems clear that once the interval between learning sessions reaches some relatively long amount of time, further increases either have no effect upon or decrease memory as measured in a later test.
+        text_zh: 一百多年的分散练习研究已经表明，学习受到学习时间之时间分布的有力影响。更具体地说，项目的间隔学习（相对集中学习）稳定地显示出益处，无论保持间隔如何，而且学习之间的时间滞后增加时，学习收益也会增加。另一方面，似乎可以清楚看到：一旦学习会话之间的间隔达到某个相当长的时间，再增加间隔对后来测验所测的记忆要么没有作用，要么会使之下降。
+        attribution: Cepeda, Pashler, Vul, Wixted, and Rohrer, Distributed Practice in Verbal Recall Tasks
+        locator: Psychological Bulletin 132(3), 2006, Summary 一节，约第 370–371 页
+        ref: 1
+    - position: 提取练习（测验）能提高长期保持，其作用超过单纯的额外学习；这是闪卡可能有效的第二条机制，但所证明的是对短文的自由回忆，而不是闪卡软件本身
+      consensus_role: 测验效应文献中的经典实验示范，常被用来解释「为何翻卡片比重读更有用」
+      evidence:
+        label: 两项以教育相关短文为材料、无反馈自由回忆测验的实验室实验
+        note: >-
+          实验 1 有 120 名华盛顿大学本科生，在五分钟、两天或一周后测验；五分钟时重学优于测验（81% 对 75%），两天后则为 68% 对 54%，一周后 56% 对 42%。实验 2 有 180 名 18 至 24 岁的华盛顿大学本科生，比较 SSSS、SSST 与 STTT，五分钟或一周后测验。[2] 材料是两篇科学主题短文，不是闪卡或词对；测验没有反馈。作者也讨论了边界条件，但本文只依据这篇已打开的报告，不转述其中仅作为引文出现、本次未打开的后续研究的具体数字。
+      holders:
+      - name: Henry L. Roediger, III、Jeffrey D. Karpicke
+        identity: 该文作者，当时署名为华盛顿大学圣路易斯分校（Washington University in St. Louis）。通讯地址为华盛顿大学心理学系。[2]
+      argument: >-
+        如果闪卡只是把材料再展示一遍，那么它的好处也许不过是多读了几次。Roediger 与 Karpicke 正是要排除这种解释：测验组在测验阶段得不到反馈，因而并不重新看到全部短文，而重学组可以再次经历 100% 的材料。[2] 结果却出现交叉：刚学完时，读得越多记得越多；隔两天或一周再测，先前被要求回忆的人忘得更少。实验 2 把这一模式表现得更清楚——一周后，重复测验组回忆约 61%，只测一次的组约 56%，四次都在学习的组约 40%；按比例计算，SSSS 组忘掉约 52%，SSST 组约 28%，STTT 组约 14%。[2] 与此同时，重复学习组对一周后成绩的信心反而更高。[2]
+        这对闪卡的含义是机制性的，而不是对某一款软件的产品评估：要求自己先提取、再核对，可能比反复阅读更能抵抗遗忘。它并不自动证明，所有使用闪卡的科目、题型或评分标准都会得到同样大的效应，因为这里测量的是对短文意元的自由回忆。
+      quotes:
+      - text: >-
+          Taking a memory test not only assesses what one knows, but also enhances later retention, a phenomenon known as the testing effect. We studied this effect with educationally relevant materials and investigated whether testing facilitates learning only because tests offer an opportunity to restudy material. In two experiments, students studied prose passages and took one or three immediate free-recall tests, without feedback, or restudied the material the same number of times as the students who received tests. Students then took a final retention test 5 min, 2 days, or 1 week later. When the final test was given after 5 min, repeated studying improved recall relative to repeated testing. However, on the delayed tests, prior testing produced substantially greater retention than studying, even though repeated studying increased students’ confidence in their ability to remember the material.
+        text_zh: 参加记忆测验不仅评估一个人知道什么，还能增强随后的保持，这一现象被称为测验效应。我们用与教育相关的材料研究这一效应，并考察测验促进学习是否仅仅因为测验提供了重新学习材料的机会。在两项实验中，学生先学习散文短文，再接受一次或三次即时的、无反馈的自由回忆测验，或者把材料重新学习与接受测验的学生相同的次数。然后他们在五分钟、两天或一周后接受最终保持测验。当最终测验在五分钟后进行时，重复学习相对重复测验提高了回忆。然而在延迟测验上，先前的测验带来了比学习明显更大的保持，尽管重复学习提高了学生对自己记住该材料之能力的信心。
+        attribution: Henry L. Roediger, III, and Jeffrey D. Karpicke, Test-Enhanced Learning
+        locator: Psychological Science 17(3), 2006, 摘要，第 249 页
+        ref: 2
+    - position: 在接近真实使用的词汇闪卡程序中，较大牌堆带来的间隔优于小牌堆集中，也优于考前突击；但学习者常常误以为集中学习更有效
+      consensus_role: 直接用闪卡程序检验间隔与突击的关键实验证据，范围限于 GRE 式同义对与大学生样本
+      evidence:
+        label: 三项被试内的网络闪卡实验，材料为 40 对同义词
+        note: >-
+          实验 1：20 名 UCLA 学生，只操纵一次会话内部的牌堆大小，约 24 小时后测验，间隔 49%（SD 27）对集中 36%（SD 26），d = 0.48；两组学习时间无显著差异。[3] 实验 2：25 名 UCLA 学生，学习跨四天，第五天测验，间隔 54%（SD 35）对集中 21%（SD 19），d = 1.18；间隔也优于第四天突击（34%）。[3] 实验 3：25 名 UCLA 本科生在线参与，四天学习后第五天有总复习、第六天测验，间隔 65%（SD 28）对集中 34%（SD 28）；相对第四天首次学习的突击项目为 37%。[3] 合在一起 70 人中 90% 间隔更好。这些是配对联想词汇，不是概念理解、问题解决或运动技能；也不是对 Anki 或 SuperMemo 算法的产品试验。Kornell 还指出，集中条件并不是同一张卡片连续出现两次，时间由被试自定步调。[3]
+      holders:
+      - name: Nate Kornell
+        identity: >-
+          该文唯一作者；通讯信息为加州大学洛杉矶分校心理学系（Department of Psychology, University of California, Los Angeles）。[3]
+      argument: >-
+        Kornell 的出发点，正是实验室间隔效应与真实学习行为之间的缝隙：间隔效应已被数百项实验证明，却迟迟进不了教室与自学，部分原因是许多实验的「集中」条件并不像学生实际使用闪卡的方式。[3] 他因此比较两种学生真会做的决定——一次拿多少张卡片、要不要把学习分到不同天——并另设考前突击对照。三次实验都显示大牌堆（间隔）优于小牌堆；在跨日程序里，间隔也优于把同等时间压到测验前一天。[3]
+        同样重要的是元认知：第一次学习结束时，被试常常预测集中条件会记得更多，而这与后来的真实成绩相反。实验 3 中，间隔条件的最终成绩比集中高出 31 个百分点，被试却预测间隔会低 14 个百分点。[3] 一个自然的解释是：小牌堆里重复来得快，当时提取更流利，于是被误当成长期学会了。[3] 所以，即使「间隔闪卡有效」在这类词汇任务上得到支持，使用者的直觉仍可能把他们推向更无效的小牌堆或突击。
+      quotes:
+      - text: >-
+          The spacing effect—that is, the benefit of spacing learning events apart rather than massing them together—has been demonstrated in hundreds of experiments, but is not well known to educators or learners. I investigated the spacing effect in the realistic context of flashcard use. Learners often divide flashcards into relatively small stacks, but compared to a large stack, small stacks decrease the spacing between study trials. In three experiments, participants used a web-based study programme to learn GRE-type word pairs. Studying one large stack of flashcards (i.e. spacing) was more effective than studying four smaller stacks of flashcards separately (i.e. massing). Spacing was also more effective than cramming—that is, massing study on the last day before the test. Across experiments, spacing was more effective than massing for 90% of the participants, yet after the first study session, 72% of the participants believed that massing had been more effective than spacing.
+        text_zh: 间隔效应——即把学习事件隔开、而不是把它们集中在一起所带来的益处——已在数百项实验中得到证明，但并不为教育者或学习者所熟知。我在闪卡使用这一现实情境中考察了间隔效应。学习者常常把闪卡分成较小的牌堆，但与一个大牌堆相比，小牌堆会缩短各次学习尝试之间的间隔。在三项实验中，被试使用一个基于网络的学习程序来学习 GRE 类型的词对。学习一整大叠闪卡（即间隔）比把闪卡分成四小叠分别学习（即集中）更有效。间隔也比突击更有效——所谓突击，就是把学习集中在测验前最后一天。在各项实验中，对 90% 的被试而言间隔比集中更有效，然而在第一次学习会话之后，72% 的被试相信集中比间隔更有效。
+        attribution: Nate Kornell, Optimising Learning Using Flashcards
+        locator: Applied Cognitive Psychology 23 (2009)，摘要，第 1297 页
+        ref: 3
+    open_parts: >-
+      上述证据支持的是「间隔」与「先提取再核对」这两条机制，以及它们在语词回忆、科学短文和 GRE 式同义闪卡上的表现，而不是一个关于所有间隔重复软件、所有科目的普遍定理。[1][2][3] 原问所举的 SuperMemo 一类系统还包含特定的扩展间隔公式；Cepeda 等人明确认为，扩展间隔是否优于均匀间隔，在教育上相关的长保持间隔上仍数据不足，不能因为软件已经采用某种「通用公式」就当作已证实。[1]
+      迁移与边界条件仍然开放。Cepeda 等人的材料以语词回忆为主，并区分了配对联想与词表回忆在分析清晰度上的差异；Roediger 与 Karpicke 测的是短文意元的自由回忆；Kornell 测的是同义对的线索回忆。对数学推导、概念迁移、运动技能或理解性论述，本次没有打开相应的专项实验来给出数字。最佳 ISI 随保持间隔变化，意味着「隔得越开越好」并不成立；若间隔大到无法成功提取，益处也可能消失——Kornell 与 Cepeda 的讨论都指向这一点，但具体的失败阈值要由特定材料与测验来决定。[1][3]
+      此外，这些实验大多是年轻人、短期或中等延迟、在受控或半受控程序中完成的。把它们说成「每天使用闪卡应用程序就一定能学会任何东西」，是把证据推得过远。
+    references:
+    - id: 1
+      citation: >-
+        Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., & Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. Psychological Bulletin, 132(3), 354–380.
+      url: https://escholarship.org/content/qt3rr6q10c/qt3rr6q10c.pdf
+    - id: 2
+      citation: >-
+        Roediger, H. L., III, & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. Psychological Science, 17(3), 249–255.
+      url: https://learninglab.psych.purdue.edu/downloads/2006/2006_Roediger_Karpicke_PsychSci.pdf
+    - id: 3
+      citation: >-
+        Kornell, N. (2009). Optimising learning using flashcards: Spacing is more effective than cramming. Applied Cognitive Psychology, 23, 1297–1317.
+      url: https://web.williams.edu/Psychology/Faculty/Kornell/Publications/Kornell.2009b.pdf
+    - id: 4
+      citation: >-
+        Ebbinghaus, H. (1913). Memory: A contribution to experimental psychology (H. A. Ruger & C. E. Bussenius, Trans.). Teachers College, Columbia University. (Original work published 1885)
+      url: https://archive.org/details/memorycontributi00ebbiuoft
+    - id: 5
+      citation: >-
+        Chris S. (2012). Are spaced flashcards effective for learning? Psychology Stack Exchange.
+      url: https://psychology.stackexchange.com/questions/480/are-spaced-flashcards-effective-for-learning
+
+- id: 2026-11-30-psych-time-age
+  date: '2026-11-30'
+  category: psychology
+  title_zh: 时间知觉如何随年龄变化？
+  title_en: Perception of time as a function of age
+  commentary: >-
+    「年纪越大，时间过得越快」几乎成了谚语，但实验室里的短时距估计、对「此刻时间过得快不快」的判断，以及对「过去十年」的回顾，测的并不是同一件事。把这些测量分开看，民间信念并不被一律证实。
+  source_name: Psychology Stack Exchange
+  source_url: https://psychology.stackexchange.com/questions/129/perception-of-time-as-a-function-of-age
+  author: Piotr Migdal
+  source_type: stackexchange
+  tags:
+  - 时间知觉
+  - 年龄
+  - 心理时间
+  - 主观时间
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-30'
+    consensus:
+      label: >-
+        并没有单一答案：「时间是否随年龄加快」取决于测量的是短时距的持续估计，还是生活中「时间过得快不快」的通行判断，以及问的是正在经过的时间还是回顾中的年月；民间信念并未被现有证据一律证实，结果常常是混合的
+      note: >-
+        本题出自 Psychology Stack Exchange 上 Piotr Migdal 的提问。[6]
+        William James 在 1890 年的《心理学原理》第十五章记载了「同一段时间随着我们变老而显得更短」这一常见观察，并转述 Paul Janet 的比例说法，但明确认为该公式不可能是一条基本的心理定律。[1]
+        Block、Zakay 与 Hancock 对年长与年轻成人持续判断的元分析发现了相当明确的年龄差异，但方向与「生物起搏器变慢因此时光飞逝」的朴素预测相反，而且纳入的效应量全部来自前瞻范式；作者写明，当时没有足够数据评估回溯性的持续判断。[2]
+        Droit-Volet 与 Wearden 用经验取样在日常生活中询问时间流逝快慢，在 14 名年轻学生与 13 名老年人的小样本里，未发现两组在通行判断上的显著差异，并称这一结果与「年纪越大时间过得越快」的通行想法相反。[3]
+        Wittmann 与 Lehnhoff 2005 年问卷研究的摘要报告，瞬间的时间流逝知觉与对过去时段的回溯判断是实足年龄的函数，效应为小到中等、至多解释 10% 的方差，结果大体支持「时间随年龄加快」的通行看法，同时提醒方法限制，解释须谨慎。本次未能打开该文全文，故只依据摘要，不引用正文中的具体量表或分段结果。[4]
+        Friedman 与 Janssen 2010 年研究的摘要（本次打开的是机构页面上的摘要，未能打开全文）称，1865 名 16 至 80 岁、来自两个国家的成人里，各年龄的人都报告时间过得很快，年龄差异非常小，例外是关于「过去十年过得有多快」的问题；发现支持基于时间压力体验的理论。[5]
+    summary: >-
+      讨论年龄与时间知觉，首先要分开几类并不自动等同的判断。[3] 一类是对秒到分钟量级时距的持续判断：用语言估计「刚才过了多久」、去生产一段指定时长，或把刚经历的一段时距再做出来。另一类是对时间流逝快慢的通行判断：此刻、今天、或过去十年「过得快不快」。再一类是对更长人生阶段的回溯印象，也就是 James 所讨论的「日子、月份和年份显得更短」。[1][2][3]
+      在思想史上，最常被提起的是比例或比率观念。James 转述 Janet 的说法：某一人生阶段里，一段间隔的表面长度与已经活过的总长度成比例——10 岁孩子把一年觉得是一生的 1/10，50 岁的人则觉得是 1/50。James 承认这「大致」描写了现象，但否定它是基本心理定律，并主张年份在回顾中被缩短，很大程度上是因为记忆内容变得单调、向后看的视野被简化。[1] 这是一种经典的心理学思辨，不是一项已用现代样本检验过的定律。
+      对实验室短时距，Block 等人 1998 年的元分析纳入 16 篇文章（中位发表年约 1977.5）。他们报告：较年长的成人给出更大的语言估计、做出更短的时距生产，再现时距以及把判断时距与目标时距联系起来的心理物理斜率则没有年龄差异；年长者的估计也更易变。年轻、中年与老年组的平均年龄分别约为 25.1、43.2 与 70.8 岁。就持续判断比率而言，年长者比年轻者大约高出 21%；综合效应量 d+ 为 0.40，被作者称为小到中等，但年龄比率所显示的差别相对可观，而且方向与通常的预测相反。[2] 他们强调，纳入分析的数据都来自前瞻范式（知道自己将被问到时间），当时没有足够的已发表数据来评估回溯性持续判断。[2]
+      对日常生活中「时间过得快不快」，更新的证据并不支持把谚语当成普遍事实。Droit-Volet 与 Wearden 让 27 名被试在五个工作日里随身携带智能手机，每天随机接到八次警报（共 40 次），立刻报告当时时间过得有多快，并完成短时距的语言估计与时距生产。年轻组通行判断均值为 4.75，年长组为 4.49，差异不显著（t = 0.90, p = 0.38）；通行判断与持续判断也没有显著关联，更好的预测变量是当时的情绪和注意力是否被当前活动抓住。[3] 与此对照，Wittmann 与 Lehnhoff 的摘要描述了一项 499 人、年龄 14 至 94 岁的问卷研究，认为瞬间知觉与回溯判断都随年龄变化，但效应最多解释 10% 的方差，且须因方法限制而谨慎解释。[4] Friedman 与 Janssen 的摘要则在更大的跨国土样中报告，除「过去十年」一问外，年龄差异非常小。[5]
+      因此，较稳妥的概括不是「时间知觉随年龄一律加快」，而是：测量不同，结论不同；短时距的前瞻估计呈现出一种与谚语并不同向的模式，生活中的流逝感则在不同研究里或接近无年龄差，或只有小到中等、且限于某些回顾尺度的关联。
+    definitions:
+    - term: 前瞻与回溯的时间判断（prospective vs retrospective timing）
+      text: >-
+        前瞻范式中，人在时距开始时就知道稍后要判断时间；回溯范式中，人预先不知道会被问到时间，判断更依赖对已经过去的事件的记忆。Block 等人指出，他们能够纳入元分析的年龄比较全部来自前瞻范式，并明确说当时没有已发表研究包含足够数据来评估年长与年轻成人的回溯性持续判断。[2] Droit-Volet 与 Wearden 则进一步把「时间流逝的通行判断」与持续判断区分开，认为前者并不等于后者。[3]
+    - term: 持续判断（duration judgments）
+      text: >-
+        对一段客观时距有多长的估计。Block 等人区分三种主要方法：语言估计（用秒或分钟等常规单位说出长度）、生产（去产生一段指定长度的时间）与再现（把刚经历的时距再做一次）。他们的元分析发现，年龄差异出现在前两种「绝对」方法上，而没有出现在再现上。[2]
+    - term: 时间流逝的通行判断（passage-of-time judgments, PoTJs）
+      text: >-
+        Droit-Volet 与 Wearden 用来指人对时间过得比平常更快或更慢的内省判断，而不是对某一刺激持续了多少毫秒的估计。在他们的经验取样研究中，年轻组与老年组在这类判断上没有显著差异，而情绪状态以及对当前活动的注意聚焦可以预测个体差异。[3]
+    - term: 比例 / 比率观念（proportional or ratio idea）
+      text: >-
+        James 转述的 Janet 的提法：在人生某一时刻，一段间隔的表面长度与已经度过的生命总长度成比例。James 认为它大致描写了「年岁越长、回顾中的年份越短」这一现象，但「绝不可能是一条基本的心理定律」，并更强调记忆内容的单调与例行化。[1] 本文把它作为思想史上的假说记录，不把它当作已经证实的事实。
+    milestones:
+    - year: '1890'
+      name: James 在《心理学原理》中讨论年龄与时间估计
+      explanation: >-
+        The Principles of Psychology 第十五章 “The Perception of Time”。本次打开的是 York University “Classics in the History of Psychology” 提供的公共领域文本，保留 1890 年原书页码。James 在约第 624–626 页讨论回顾中时间显得缩短的现象，并引述 Paul Janet。[1]
+    - year: '1998'
+      name: Block、Zakay 与 Hancock 发表成年年龄与持续判断的元分析
+      explanation: >-
+        “Human Aging and Duration Judgments: A Meta-Analytic Review”，Psychology and Aging 第 13 卷第 4 期，第 584–596 页。作者当时的署名单位为：Block，蒙大拿州立大学心理学系；Zakay，特拉维夫大学心理学系；Hancock，Liberty Mutual Research Center（Hopkinton, Massachusetts），并注明 Hancock 随后转至明尼苏达大学 Human Factors Research Laboratory。[2]
+    - year: '2005'
+      name: Wittmann 与 Lehnhoff 发表关于时间知觉之年龄效应的问卷研究
+      explanation: >-
+        “Age Effects in Perception of Time”，Psychological Reports 第 97 卷第 3 期，第 921–935 页。OpenAlex 记录中的作者单位为慕尼黑路德维希－马克西米利安大学（Ludwig-Maximilian University Munich）。本次只打开该文的书目记录与摘要，未打开全文。[4]
+    - year: '2016'
+      name: Droit-Volet 与 Wearden 用经验取样比较年轻与老年的时间流逝判断
+      explanation: >-
+        “Passage of Time Judgments Are Not Duration Judgments: Evidence from a Study Using Experience Sampling Methodology”，Frontiers in Psychology 第 7 卷，文章号 176。Droit-Volet 当时署名为法国克莱蒙奥弗涅大学、CNRS 社会与认知心理学实验室（UMR 6024）；Wearden 署名为英国基尔大学。[3]
+    views:
+    - position: 把「年纪越大、较长的时间段落显得越短」当作一种常见的回顾印象，并用「间隔长度与已度生命成比例」或「后期生活记忆更单调」来解释——这是经典心理学中的思辨，不是一条已被证实的定律
+      consensus_role: 思想史上最有影响的表述之一，今天仍常被用来支持民间信念，但作者本人已限制了它的地位
+      evidence:
+        label: 1890 年的专著章节，依赖内省、例证和对 Janet 的转述
+        note: >-
+          文本来自本次打开的公共领域《心理学原理》第十五章。[1] James 把「同一段时间随着我们变老而显得更短」说成主要适用于日、月、年；小时是否如此存疑，分与秒则「看上去大致保持不变」。[1] Janet 的比例公式是被转述并随即批评的，不是 James 当作定律接受的命题。本次没有打开 Janet 的原文，故只按 James 的转述记录，不给 Janet 原著页码。
+      holders:
+      - name: William James
+        identity: >-
+          《心理学原理》（The Principles of Psychology, 1890）作者。此处依据的是 York University Classics in the History of Psychology 所刊该书第十五章文本，编辑说明为 Christopher D. Green。[1]
+      argument: >-
+        James 先讨论一个更一般的对照：充满变化的时间在经过时显得短、回顾时显得长；空虚单调的时间则相反。回顾中的长度取决于那段时间提供了多少可被唤醒的记忆。[1] 在此背景下，他引入随年龄变老而来的缩短感，并引 Janet 的观察：谁若在记忆里数过许多个五年，只需自问就会发现，最近这五年比前面同样长的时期过得快得多；回忆中小学的八到十年像一个世纪，而最近的八到十年像一个小时。[1]
+        Janet 用比例来解这个谜，James 却立刻说，这种解法「几乎谈不上减少了神秘」。公式可以大致描写现象，但年岁增长带来的年份缩短，至少在很大程度上，是因为记忆内容的单调，以及向后看时视野的简化：青年时期几乎每小时都可能有全新经验，印象鲜明、保持牢固，回忆起来错综而漫长；随后的年份把许多经验变成几乎不被注意的自动例行，于是日与周在回忆中被抚平为没有内容的单位，年份变得空洞并坍缩。[1] 即便作为对回顾印象的假说，它也只覆盖较长的时间尺度，并且有待后来的实证研究来检验，而不是对一切时间知觉的现成答案。
+      quotes:
+      - text: >-
+          The same space of time seems shorter as we grow older -- that is, the days, the months, and the years do so; whether the hours do so is doubtful, and the minutes and seconds to all appearance remain about the same.
+        text_zh: 同一段时间，随着我们变老，显得更短——也就是说，日子、月份和年份是如此；小时是否如此则可疑，而分与秒看上去大致保持不变。
+        attribution: William James, The Principles of Psychology
+        locator: 第十五章 “The Perception of Time”，1890 年版约第 625 页；Classics in the History of Psychology 文本
+        ref: 1
+      - text: >-
+          This formula roughly expresses the phenomena, it is true, but cannot possibly be an elementary psychic law; and it is certain that, in great part at least, the foreshortening of the years as we grow older is due to the monotony of memory's content, and the consequent simplification of the backward-glancing view.
+        text_zh: 这一公式的确大致描写了这些现象，但它绝不可能是一条基本的心理定律；而且可以确定，至少在很大程度上，随着我们变老而来的年份缩短，是由于记忆内容的单调，以及由此而来的、向后看的视野之简化。
+        attribution: William James, The Principles of Psychology
+        locator: 第十五章，1890 年版约第 625 页，评论 Janet 比例公式的段落
+        ref: 1
+    - position: 在以秒到分钟为主的前瞻性持续判断上，年长成人往往给出更大的语言估计、做出更短的时距生产；这并不能支持「内部时钟变慢，所以主观时间飞逝」的简单故事，也不等于已经测量了「生活过得有多快」
+      consensus_role: 对成年年龄与短时距持续判断最常被引用的定量综述立场；其范围仅限于前瞻范式
+      evidence:
+        label: 对 16 篇文章的元分析，全部为被试间设计，无一为纵向研究
+        note: >-
+          14 项实验贡献了关于判断幅度的效应量；加权与未加权的总体年长/年轻持续判断比率分别约为 1.23 与 1.27（表 1 中的总体均值，原文带有作者的标注）。综合 d+ 为 0.40。[2] 再现时距没有年龄差异。作者最倾向于用注意资源与分神来解释：所评实验大多使用「空」时距或简单任务，年长者可能有比日常生活中更多的剩余资源去注意时间，于是体验到的时距被拉长，语言估计变大、生产变短。[2] 他们引用个别使用较难并发任务的研究，提示这一模式可能会消失甚至反转，并呼吁更多此类实验。对回溯范式，他们承认文献不足，故不把结论延伸到「对已经过去的一段时间有多长」的事后估计。[2]
+      holders:
+      - name: Richard A. Block、Dan Zakay、Peter A. Hancock
+        identity: >-
+          该文作者。署名单位分别为蒙大拿州立大学心理学系、特拉维夫大学心理学系，以及 Liberty Mutual Research Center（Hopkinton, Massachusetts）；文中注明 Hancock 其后转至明尼苏达大学。[2]
+      argument: >-
+        若民间理论是「年老后内部的时间起搏变慢，所以客观的一小时在主观上飞驰而过」，人们也许会预期年长者把时距估计得更短。Block 等人得到的主要模式却相反：在前瞻条件下，年长者的语言估计更大，生产更短，也就是把客观时距体验得相对更长。[2] 作者称这一发现令人惊讶，因为它与「生物起搏器随衰老变慢」的预测方向相反，并写到：必须到别处去寻找对「人老了时间过得更快」这一反复出现的想法的解释；James 也许说对了——较短与较长的时间段落上，可能发生不同的、与年龄有关的时间经验。[2]
+        他们倾向的解释并不依赖一个单纯变慢的起搏器，而强调注意：前瞻计时要求在非时间信息与时间信息之间分配注意；若实验时距几乎是空的，年长者反倒比在信息过载的日常生活中更容易注意时间，于是主观时间单位积累得比平时更多。[2] 无论这一解释是否最终成立，元分析已经表明：不能把短时距实验室结果直接读成对「人生过得更快」的证实。Droit-Volet 与 Wearden 后来的经验取样研究，也在另一条线上支持把持续判断与流逝感分开：即便在 500 毫秒生产上看到年长组时距显著更短，通行的流逝判断仍与这些持续判断没有显著关联。[3]
+      quotes:
+      - text: >-
+          The meta-analyses revealed substantial age-related differences. Older adults gave larger verbal estimates and made shorter productions of duration than did younger adults. There were no age-related differences in reproduction of duration or in psyche-physical slope relating judged and target duration. Older adults' duration estimates were more variable than were those of younger ones.
+        text_zh: 这些元分析揭示了相当明确的年龄相关差异。与较年轻的成人相比，较年长的成人给出更大的语言估计，并做出更短的时距生产。在时距再现上，或在把判断时距与目标时距联系起来的心理物理斜率上，没有年龄相关差异。较年长成人的持续估计比年轻人的更易变。
+        attribution: Richard A. Block, Dan Zakay, and Peter A. Hancock, Human Aging and Duration Judgments
+        locator: Psychology and Aging 13(4), 1998, 摘要，第 584 页。原文该处将心理物理斜率排印为 “psyche-physical slope”
+        ref: 2
+      - text: >-
+          The finding that older adults gave a greater duration judgment ratio (larger verbal estimates and shorter productions) than did younger participants is surprising because it is in the opposite direction from what is predicted based on the notion that a biological pacemaker operates more slowly with aging. Existing experimental methodology might have been insufficient to reveal such a biological effect. In any event, an explanation must be sought elsewhere for the oft-repeated idea that time passes more quickly when one ages. James (1890) may have been correct to suggest that different age-related temporal experiences occur over shorter and longer time periods.
+        text_zh: 较年长的成人给出更大的持续判断比率（更大的语言估计与更短的生产），这一发现令人惊讶，因为它与「生物起搏器随衰老而更慢地运转」所预测的方向相反。现有的实验方法也许不足以揭示这样一种生物效应。无论如何，对于「人老了时间过得更快」这一反复出现的想法，必须到别处去寻找解释。James（1890）也许是对的：在较短与较长的时间段落上，会发生不同的、与年龄有关的时间经验。
+        attribution: Richard A. Block, Dan Zakay, and Peter A. Hancock, Human Aging and Duration Judgments
+        locator: Psychology and Aging 13(4), 1998, Conclusions 一节，约第 594 页
+        ref: 2
+    - position: 对日常生活中「时间过得快不快」的通行判断，年龄效应并不统一：有的经验取样研究未发现年轻与老年的显著差异，并把流逝感主要联系到情绪与注意；有的问卷或调查摘要则报告小到中等、或仅限于「过去十年」之类长时段的关联
+      consensus_role: 针对民间信念最直接的当代经验对照，结果混合，必须按研究设计与所问的时间尺度来读
+      evidence:
+        label: 一项已打开全文的小样本经验取样研究，加上两项只打开摘要的较大样本问卷/调查研究
+        note: >-
+          Droit-Volet 与 Wearden（2016）最终样本为 27 人（18 女 9 男）：14 名克莱蒙奥弗涅大学学生（平均年龄 20.50 岁，范围 18.88–22.42）与 13 名老年人（平均年龄 69.46 岁，范围 68.01–71.42）；另有 3 人中途退出未纳入。老年人 MMSE 均分 29.54，两组智商与抑郁量表分数无显著差异。这是小样本、两组年龄范围都较窄的研究，统计检验的效力有限，作者也把它写成对其 2015 年研究的复制。[3] Wittmann 与 Lehnhoff（2005）以及 Friedman 与 Janssen（2010）的全文均未能在本次打开（Sage / Elsevier 页面被拒绝或无开放全文），故只依据已看到的摘要转述，不引用正文中的效应量、分量表或实验操纵细节，也不把摘要写成已经核对过的全文结论。[4][5]
+      holders:
+      - name: Sylvie Droit-Volet、John Wearden
+        identity: >-
+          2016 年该文作者。Droit-Volet 署名为 Laboratoire de Psychologie Sociale et Cognitive, UMR 6024, CNRS, Université of Clermont Auvergne；Wearden 署名为 University of Keele。[3]
+      - name: Marc Wittmann、Sandra Lehnhoff
+        identity: >-
+          2005 年该文作者。OpenAlex 记录给出的单位为慕尼黑路德维希－马克西米利安大学。本次未能打开全文以核对文内署名脚注，身份仅按该记录陈述。[4]
+      - name: William J. Friedman、Steve M. J. Janssen
+        identity: >-
+          2010 年该文作者。Oberlin College 机构库页面将 Friedman 的单位标为 Oberlin College；OpenAlex 记录中 Janssen 的单位包括杜克大学与阿姆斯特丹大学。本次只打开摘要与书目记录。[5]
+      argument: >-
+        若问题问的是「日子是不是越过越快」，最贴近的测量也许不是让人估计 500 毫秒有多长，而是在生活中反复询问此刻时间过得有多快，或让人评价过去一段日子。Droit-Volet 与 Wearden 采用后一种策略中的经验取样：警报到来时立刻作答，以避免事后反思改写印象。[3] 在他们的数据里，年轻与年老两组的通行判断没有显著差异，作者把这一点明确写成与通行观念相反，并认为日常的时间流逝体验并不随年龄波动，而随当时的情绪波动——更快乐时觉得更快，更悲伤时觉得更慢；对当前活动的注意聚焦也与「时间加速」的报告有关。[3] 同一批警报下收集的语言估计与时距生产，并不能预测这种流逝感。[3]
+        较大样本的问卷研究并不必然讲同一个故事，但本次只能读到它们的摘要。Wittmann 与 Lehnhoff 的摘要一方面说瞬间知觉与对过去时段的回溯判断是年龄的函数，并大体支持「时间随年龄加快」，另一方面把效应限制在至多 10% 的方差，并要求对方法限制保持谨慎。[4] Friedman 与 Janssen 的摘要则强调：各年龄的人都觉得时间过得快，年龄差异非常小，只是在「过去十年过得有多快」上出现例外，并认为发现支持时间压力理论。[5] 把这几条放在一起，合理的结论不是挑选其中一条来宣布谚语为真或为假，而是承认：流逝感上的年龄效应即使存在，也可能很小、依赖于所问的时间窗，并且与短时距持续判断不是一回事。
+      quotes:
+      - text: >-
+          The results showed no difference between young and elderly people in judgments of rate of passage of time, a result contrary to the conventional idea that time passes more quickly as we get older. There were also no significant relation between the judgment of passage of time and the judgments of durations.
+        text_zh: 结果显示，年轻人与老年人在时间流逝速度的判断上没有差异，这一结果与「随着我们变老，时间过得更快」的通行想法相反。时间流逝判断与持续判断之间也没有显著关联。
+        attribution: Sylvie Droit-Volet and John Wearden, Passage of Time Judgments Are Not Duration Judgments
+        locator: Frontiers in Psychology 7, Article 176 (2016)，摘要
+        ref: 3
+      - text: >-
+          The results of our study replicated those found by Droit-Volet and Wearden (2015) by demonstrating that PoTJs did not significantly differ between young and elderly people, a result contrary to the conventional idea that time passes more quickly as we get older. Our results confirmed that the experience of time passage in the everyday life did not fluctuate with age but, rather, with the individual’s emotion states.
+        text_zh: 我们的研究结果复制了 Droit-Volet 与 Wearden（2015）的发现，表明年轻人与老年人在时间流逝的通行判断上没有显著差异，这一结果与「随着我们变老，时间过得更快」的通行想法相反。我们的结果确认：日常生活中的时间流逝体验并不随年龄波动，而是随个体的情绪状态波动。
+        attribution: Sylvie Droit-Volet and John Wearden, Passage of Time Judgments Are Not Duration Judgments
+        locator: Frontiers in Psychology 7, Article 176 (2016)，Discussion 开篇
+        ref: 3
+    open_parts: >-
+      最大的未决问题，是如何把不同时间尺度、不同范式上的结果放进同一个理论。Block 等人已经提示，较短与较长段落上的年龄效应可能不是一回事，并且他们的元分析无法处理回溯性持续判断。[2] James 所谈的是回顾中的年与月，Droit-Volet 与 Wearden 所谈的是警报那一刻的流逝感，Wittmann、Friedman 等人的摘要还涉及对过去十年之类长时段的评价——这些判断之间是否共享机制，本次打开的文献并没有给出已经核对过的统一模型。
+      样本与方法限制也很明显。Droit-Volet 与 Wearden 的两组都很小，老年组年龄范围很窄，不能代表「老年」的全部；他们自己也把注意效应与 2015 年研究的不完全一致写成仍待解释。[3] Wittmann 与 Friedman 的全文未能打开，因此不能核对他们如何提问、效应在哪些年龄段出现、以及「至多 10% 的方差」或「除过去十年外差异非常小」在正文里的确切统计含义。[4][5] 在这些全文被直接阅读之前，不应把摘要里的概括写成比它更强的结论。
+      最后，所有这里讨论的研究基本都是横断面比较，而不是同一批人随年龄增长的纵向追踪。横断面上的年龄差异可能混有世代、健康、职业节奏或时间压力的差别。Friedman 与 Janssen 的摘要把时间压力理论列为得到支持的解释，但其实验证据在本次并未打开，故不作进一步转述。[5]
+    references:
+    - id: 1
+      citation: >-
+        James, W. (1890). The principles of psychology (Chap. 15, “The perception of time”). Henry Holt. Public-domain text consulted via Classics in the History of Psychology, York University.
+      url: https://psychclassics.yorku.ca/James/Principles/prin15.htm
+    - id: 2
+      citation: >-
+        Block, R. A., Zakay, D., & Hancock, P. A. (1998). Human aging and duration judgments: A meta-analytic review. Psychology and Aging, 13(4), 584–596.
+      url: https://www.montana.edu/rblock/documents/papers/BlockZakayHancock1998.pdf
+    - id: 3
+      citation: >-
+        Droit-Volet, S., & Wearden, J. (2016). Passage of time judgments are not duration judgments: Evidence from a study using experience sampling methodology. Frontiers in Psychology, 7, Article 176.
+      url: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.00176/full
+    - id: 4
+      citation: >-
+        Wittmann, M., & Lehnhoff, S. (2005). Age effects in perception of time. Psychological Reports, 97(3), 921–935. (Abstract and bibliographic record opened this run; full text not obtained.)
+      url: https://api.openalex.org/works/doi:10.2466/pr0.97.3.921-935
+    - id: 5
+      citation: >-
+        Friedman, W. J., & Janssen, S. M. J. (2010). Aging and the speed of time. Acta Psychologica, 134(2), 130–141. (Abstract opened on institutional pages this run; full text not obtained.)
+      url: https://digitalcommons.oberlin.edu/faculty_schol/2510/
+    - id: 6
+      citation: >-
+        Piotr Migdal. (2012, January 22). Perception of time as a function of age. Psychology Stack Exchange.
+      url: https://psychology.stackexchange.com/questions/129/perception-of-time-as-a-function-of-age

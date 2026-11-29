@@ -1,0 +1,242 @@
+- id: 2026-11-24-phil-omni-god
+  date: '2026-11-24'
+  category: philosophy
+  title_zh: 「全知、全能、全在」的上帝定义是自洽的吗？
+  title_en: Is the "omniscient-omnipotent-omnipresent" definition of God consistent?
+  commentary: >-
+    把「无限知识、无限能力、无处不在」捆成一个定义，会把至少四类不同的一致性问题叠在一起。先把问题拆开，比急于给出一个「自洽」或「悖论」的总判决更重要。
+  source_name: Philosophy Stack Exchange
+  source_url: https://philosophy.stackexchange.com/questions/300/is-the-omniscient-omnipotent-omnipresent-definition-of-god-consistent
+  author: AIB
+  source_type: stackexchange
+  tags:
+  - 全能
+  - 全知
+  - 全在
+  - 恶的问题
+  - 自由意志
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-24'
+    consensus:
+      label: >-
+        没有单一、被普遍接受的裁决。标题里捆在一起的至少是四类不同问题：全能自身（如「石头悖论」）、全能与全善（以及全知）在恶的问题中是否逻辑相容、无误预知与自由意志、以及作为另一属性的全在。答案高度依赖于如何定义这些属性——尤其是全能究竟指「能做任何事」，还是「能做一切绝对可能的事」
+      note: >-
+        SEP「Omnipotence」把全能理解为极大的能力，并开篇提出：是否存在对全能的一致分析、这一分析对上帝本性意味着什么；若全能被发现不可理解，或与道德完美不相容，则传统西方有神论为假。[1]
+        该条目用「石头悖论」展示表面上无论怎样回答都会失去「全能」，随后给出在「本质地全能」与「偶性地全能」下的不同消解，其前提是全能者不必能实现不可能的事态。[1]
+        这一限定与 Aquinas 将全能理解为能做一切「绝对可能」之事、而不包括自相矛盾之事的经典路线一致。[2]
+        Mackie 则把恶的问题写成一个逻辑问题：在补充「善者会尽力消除恶」与「全能者的能力没有限制」之后，一个全能且全善的存在与恶的存在不相容；他认为所考察的解决方案无一站得住，除非以严重改动有神论核心命题的方式修改其中至少一项。[3]
+        预知与自由是另一条独立文献：SEP「Foreknowledge and Free Will」将神学宿命论表述为——若有存在无误地知道全部未来，则无人的行动是自由的——并记录相容论与不相容论的长期争论，同时强调该论证是否可靠并不显而易见。[5]
+        全在被同一传统列为神圣属性，但 SEP「Omnipresence」指出它所吸引的哲学注意少于全能、全知或永恒，其核心困难是非物质的上帝如何在空间中在场，而不是石头悖论那种同一形式的二难。[6]
+        本次未找到可核对的哲学家民意调查数字，因此不虚构赞成或反对「该定义自洽」的比例。
+    summary: >-
+      原问题由 AIB 于 2011 年在 Philosophy Stack Exchange 提出。提问者把上帝「通常」定义为全知（无限知识）、全能（不受限制的能力）、全在（无处不在）的存在，并举出两类悖论：一是「上帝是否知道自己明天要做什么，若知道，还能不能做别的」；二是「全能者能否造出一块自己举不起的石头」。他问：这是否意味着这个常见定义在逻辑上不一致。[本次经 Stack Exchange 官方 API 核对题名与提问者显示名；页面 HTML 对简单抓取返回 403。]
+      这四个词并不是同一个问题。石头悖论首先挑战的是「全能」这一属性单独是否可理解。[1]
+      恶的问题则把全能与「全善」（提问标题未写，但论证中常被一并引入）以及恶的存在放在一起，问它们是否逻辑相容；全知在标准表述里也会进入：若上帝知道恶的存在，又有能力并有意愿消除它，为何恶仍在。[3][4]
+      「知道明天要做什么、还能不能做别的」以及「无误预知与人的自由」，属于预知—自由意志文献，即使把石头悖论按 Aquinas 的方式消解，这一问题仍然存在。[5]
+      全在是另一项传统属性，主要困难在于：一个无身体、非物质的存在如何谈得上位于各处；它并不自动产生「举不起的石头」那种形式的矛盾，但也不应被默认为已经清楚。[6]
+      因而，对「这个定义是否自洽」的审慎答复是：在把全能限制于逻辑上可能之事的定义下，许多哲学家认为石头悖论可以被消解；恶的问题与预知问题则仍是开放且分裂的争论；全在需要单独分析。把三者写成一个已证明自相矛盾、或已证明毫无问题的模块，都不符合已打开的文献。
+    definitions:
+    - term: 全能（omnipotence）
+      text: >-
+        SEP 将全能定义为极大的能力（maximal power），并指出极大的伟大或完美包含全能；传统西方有神论因此把上帝理解为全能。[1]
+        一种有影响的限定（Aquinas）是：所谓「上帝能做一切事」，应理解为能做一切绝对可能的事；蕴含矛盾的并不在神圣全能的范围之内，最好说「这样的事不能被做」，而不是「上帝不能做它们」。[2]
+    - term: 全知（omniscience）
+      text: >-
+        SEP 将全知定义为完备或极大的知识，并把它与全能、完美的善一并列为通常意义上的核心神圣属性。[7]
+    - term: 全在（omnipresence）
+      text: >-
+        即上帝无处不在。SEP 指出，相关经文既被读成上帝真正位于诸特定处所，也被读成没有一处上帝不在；经典有神论同时主张上帝是非物质的，于是产生「无身体者如何在空间中定位」的问题。[6]
+    - term: 神学宿命论（theological fatalism）
+      text: >-
+        SEP「Foreknowledge and Free Will」的用法：宿命论是指人的行动出于必然因而并不自由；神学宿命论则是指，对一项人类行动的无误预知使该行动成为必然，因而使之不自由。若有一个存在无误地知道全部未来，则无人的行动是自由的。[5]
+    milestones:
+    - year: 1265–1274
+      name: Aquinas《神学大全》讨论「上帝是否全能」
+      explanation: >-
+        在 Prima Pars 第 25 题第 3 条，Aquinas 把「上帝能做一切事」解释为能做一切绝对可能之事，并主张蕴含词项矛盾的并不属于神圣全能的范围。本次打开并引用的是 New Advent 所刊英译。[2]
+    - year: 1955
+      name: Mackie 发表 “Evil and Omnipotence”
+      explanation: >-
+        在 Mind 新序列第 64 卷第 254 期，Mackie 把传统的恶的问题表述为有神论核心命题之间的逻辑不一致，并讨论包括全能悖论在内的相关困难。[3]
+    - year: 1965
+      name: Pike 对预知与自由之两难的表述激发大量后续文献
+      explanation: >-
+        SEP 将 Nelson Pike 1965 年的讨论，记为以清晰有力的方式提出这一两难、并引出相容论者与不相容论者大量工作的关键节点。本次未打开 Pike 原文，仅依据该条目的记述。[5]
+    views:
+    - position: 若把全能理解为「能实现一切绝对可能的事态」，而不是「能做自相矛盾的事」，则石头悖论可以被消解；但这已经放弃了「毫无限制的能力」这一字面读法
+      consensus_role: >-
+        西方有神论哲学中处理全能悖论的经典与当代主流路线之一；与「上帝也能创造或推翻逻辑必然真理」的少数更强读法相对
+      evidence:
+        label: 已打开的 Aquinas 英译，以及 SEP 对石头悖论及其两种消解的形式化讨论
+        note: >-
+          Aquinas 的关键限定来自 New Advent 所刊《神学大全》I, q. 25, a. 3 英译。SEP 对石头悖论的「是／否」二难，以及「本质地全能」与「偶性地全能」两种回应，来自 Hoffman 与 Rosenkrantz 撰写的条目；这是概念分析，不是实证研究。该条目也列出「上帝能否创造或推翻逻辑与数学的必然真理」作为另一个仍被追问的问题，说明「逻辑可能性限制」并非唯一被讨论的定义。[1][2]
+      holders:
+      - name: Thomas Aquinas
+        identity: 《神学大全》（Summa Theologiae）第一部第 25 题作者；此处依据 New Advent 所刊英译文本。[2]
+      - name: Joshua Hoffman、Gary Rosenkrantz
+        identity: Stanford Encyclopedia of Philosophy 条目「Omnipotence」作者。该条目首次发布于 2002 年 5 月 21 日，本次打开的文本标明实质性修订日期为 2026 年 5 月 21 日。[1]
+      argument: >-
+        石头悖论的表面结构是：若全能者 Jane 能造出一块她搬不动的石头，则有她不能实现的事态（那块石头移动）；若她不能造出这样的石头，则同样有她不能实现的事态（存在着一块她搬不动的石头）。无论怎样回答，似乎都有某种可能事态是全能者不能实现的，于是显得悖谬。[1]
+        SEP 给出的第一条出路适用于本质地全能的行动者：Jane 处于非全能是不可能的，而全能者必然能移动任何石头，因此「存在着一块 Jane 搬不动的石头」这一事态本身是不可能的；但全能者不被要求能够实现不可能的事态。[1]
+        若 Jane 只是偶性地全能，则她可以在某一时刻造出并移动石头，再在另一时刻使自己不再全能从而搬不动它；两个事态必须在不同时间获得。[1]
+        这两条出路都依赖于：全能不是「连逻辑不可能也做得到」。Aquinas 把这一点说得很干脆：仔细想来，「上帝能做一切事」应指能做一切可能之事；绝对的可能与不可能，取决于词项之间是否相容。蕴含同时是而又不是的，并不在神圣全能范围之内，不是因为上帝的能力有缺陷，而是因为那种对象没有「可被做成」的本性。「因此，更好的说法是：这样的事不能被做，而不是上帝不能做它们。」[2]
+        对原问题而言，这意味着：若「全能」被读成提问者括号里的「不受限制的能力」，石头悖论确实构成严重压力；若采用 Aquinas—SEP 这条限定，许多讨论者认为该悖论不再证明「全能」一词自相矛盾。但限定本身已经改变了定义，不能再被说成是对「绝对字面全能」的挽救。
+      quotes:
+      - text: >-
+          Therefore, everything that does not imply a contradiction in terms, is
+          numbered amongst those possible things, in respect of which God is
+          called omnipotent: whereas whatever implies contradiction does not
+          come within the scope of divine omnipotence, because it cannot have
+          the aspect of possibility. Hence it is better to say that such things
+          cannot be done, than that God cannot do them.
+        text_zh: 因此，凡不蕴含词项矛盾的，都被列入那些绝对可能的事物之中，上帝正是就此而被称为全能的；而凡蕴含矛盾的，并不进入神圣全能的范围，因为它不能具有可能性这一面相。所以，更好的说法是：这样的事不能被做，而不是上帝不能做它们。
+        attribution: Thomas Aquinas，Summa Theologiae I, q. 25, a. 3（New Advent 英译）
+        locator: Prima Pars, Question 25, Article 3, “I answer that…” 一段的收束部分；https://www.newadvent.org/summa/1025.htm
+        ref: 2
+      - text: >-
+          The intelligibility of the notion of omnipotence has been challenged
+          by the so-called paradox or riddle of the stone. Can an omnipotent
+          agent, Jane, bring it about that there is a stone of some mass,
+          m, which Jane cannot move? If the answer is
+          ‘yes’, then there is a state of affairs that Jane cannot
+          bring about, namely, (S1) that a stone of mass m moves. On
+          the other hand, if the answer is ‘no’, then there is
+          another state of affairs that Jane cannot bring about, namely, (S2)
+          that there is a stone of mass m which Jane cannot move. Thus,
+          it seems that whether or not Jane can make the stone in question,
+          there is some possible state of affairs that an omnipotent agent
+          cannot bring about. And this appears to be paradoxical.
+        text_zh: 所谓石头悖论或谜题，向来被用来质疑全能概念是否可理解。一个全能的行动者 Jane，能否使存在一块质量为 m、而她搬不动的石头？若答「能」，则有一种她不能实现的事态，即（S1）这块质量为 m 的石头在移动。若答「不能」，则另有一种她不能实现的事态，即（S2）存在着一块质量为 m、而 Jane 搬不动的石头。于是，无论她能否造出这块石头，似乎都有某种可能事态是全能者不能实现的。这显得悖谬。
+        attribution: Joshua Hoffman 与 Gary Rosenkrantz，SEP 条目 Omnipotence
+        locator: 第 2 节 “The Scope of Omnipotence” 开篇
+        ref: 1
+    - position: 即使把石头悖论放下，把上帝理解为全能且全善（并通常也是全知），仍会与恶的存在形成逻辑压力；要消除矛盾，往往得修改有神论的某一核心命题
+      consensus_role: >-
+        这是恶的问题的「不相容」表述中最常被引用的当代出发点之一；它并不等于已经结束的争论，因为「何为适当的修改」以及自由意志进路是否成功，仍严重分裂
+      evidence:
+        label: 已打开的 Mackie 1955 年论文，辅以 SEP「The Problem of Evil」对不相容论证与自由意志进路的综述
+        note: >-
+          Mackie 的逻辑表述与结论来自本次打开的 Mind 64(254) JSTOR 数字化转载本。Tooley 条目把 Mackie 写成不相容论证的辩护者之一，并另设专节讨论自由意志进路；该条目最近一次标明的实质性修订是 2015 年 3 月 3 日。Alvin Plantinga 的 God, Freedom, and Evil 等书本次未打开，因此不引用其页码或未在 SEP 中出现的原句，也不把 Tooley 对「自由意志进路」的三点概括直接写成已核对的 Plantinga 原文。[3][4]
+      holders:
+      - name: J. L. Mackie
+        identity: “Evil and Omnipotence”（Mind, 1955）作者。所打开文本在文末标明 University of Sydney。[3]
+      - name: Michael Tooley
+        identity: Stanford Encyclopedia of Philosophy 条目「The Problem of Evil」作者。该条目首次发布于 2002 年 9 月 16 日，本次打开的文本标明实质性修订日期为 2015 年 3 月 3 日。[4]
+      argument: >-
+        Mackie 明确把问题限定为：只对那些相信存在一位既全能又全善的上帝的人，恶才构成此处所说的问题；而且这是一个澄清并调和若干信念的逻辑问题，不是再观察或再做一个决定就能解决的科学或实践问题。[3]
+        其最简形式是：上帝全能；上帝全善；然而恶存在。任意两句为真，第三句似乎就为假。但三者又都被他称为大多数神学立场的本质部分。矛盾并非立刻出现，还需要补充前提：善与恶相对立，因而善的事物会尽其所能消除恶；以及全能者的能力没有限制。由此推出：一个全能的善者会把恶完全消除，于是「存在全能的善者」与「恶存在」不相容。[3]
+        Mackie 区分「适当的」解决方案与不适当的方案：若有人愿意说上帝并非全善、并非真正全能、恶并不存在，或全能者的能力其实有限制，则问题对这个人不再发生。他的判断是，所考察的方案无一经得起批评；这一研究强烈暗示，不存在既不修改至少一项构成命题、又不严重触及有神论核心的有效解决。[3]
+        他还说，即便撤开恶的问题，全能悖论也已经表明上帝的全能必须以某种方式受到限制，不能把不受限定的全能归给任何贯穿时间而持续的存在。[3]
+        SEP 把后来的讨论进一步分成不相容论证与证据性论证，并介绍「自由意志」作为一种重要的神义论进路：自由意志（在不受行动者之外原因决定的意义上）被认为极有价值；即连上帝也不能使一个人既自由又必然行义；因此，创造一个具有这种自由、即使可能被滥用的世界，被认为优于创造一个没有这种自由的世界。[4]
+        Tooley 随即列举强硬反驳，包括：有价值并不蕴涵永不干预；自由不必包含造成极大伤害的能力；地震与疾病一类自然恶并不显然来自道德上错误的行动。这些反驳是否决定性，本身仍在争论中；它们足以说明：Mackie 式的不一致指控并未被哲学共同体当作已经结案，但也不能被「自由意志」四个字轻易取消。[4]
+        对原问题而言，恶的问题所挑战的，已经不只是「全知—全能—全在」三个词的组合，而是这个组合在传统中几乎必然带上的全善，以及世界里可观察的恶。把标题里的三个前缀写成「已经自洽」或「已经破产」，都会漏掉这一层。
+      quotes:
+      - text: >-
+          In its simplest form the problem is this : God is omnipotent ;
+          God is wholly good ; and yet evil exists. There seems to be
+          some contradiction between these three propositions, so that if
+          any two of them were true the third would be false. But at the
+          same time all three are essential parts of most theological
+          positions : the theologian, it seems, at once must adhere and
+          cannot consistently adhere to all three.
+        text_zh: 其最简形式是这样的：上帝是全能的；上帝是全然善的；然而恶存在着。这三句命题之间似乎有某种矛盾，以致若任意两句为真，第三句便为假。但与此同时，三者又都是大多数神学立场的本质部分：神学家似乎既必须坚持这三者，又不能一致地坚持这三者。
+        attribution: J. L. Mackie，Evil and Omnipotence
+        locator: Mind, New Series, Vol. 64, No. 254 (April 1955), 第 200 页正文对问题的「最简形式」陈述；本次打开的是 JSTOR 数字化转载本
+        ref: 3
+      - text: >-
+          Of the proposed solutions of the problem of evil which we have
+          examined, none has stood up to criticism. There may be other
+          solutions which require examination, but this study strongly
+          suggests that there is no valid solution of the problem which does not
+          modify at least one of the constituent propositions in a way which
+          would seriously affect the essential core of the theistic position.
+        text_zh: 在我们所考察的、针对恶的问题而提出的解决方案中，没有一个经受住了批评。也许还有其他方案需要考察，但本研究强烈暗示：不存在这样一种有效的解决——它不必以一种将严重触及有神论立场之本质核心的方式，修改构成命题中的至少一项。
+        attribution: J. L. Mackie，Evil and Omnipotence
+        locator: 文末 “Conclusion” 一节，Mind 64(254), 1955, 第 212 页；本次打开的是 JSTOR 数字化转载本。转写时按印刷单词连续阅读，不保留扫描分词造成的异常空格
+        ref: 3
+    - position: 无误的预知与人类自由意志是否相容，是另一个未决的一致性问题，不能被石头悖论或恶的问题的结论代替
+      consensus_role: >-
+        当代分析的宗教哲学中持续活跃的专门争论；相容论者与不相容论者都有大量文献，条目作者强调其论证是否可靠并不显而易见
+      evidence:
+        label: 一篇已打开的 SEP 长条目，梳理神学宿命论论证及主要回应类型
+        note: >-
+          Pike 1965 年论文、Ockham 式「软事实」、Boethius／Aquinas 的永恒方案以及开放有神论等，本次均未打开其原始文本；下文只按 Hunt 与 Zagzebski 条目已写出的结构来介绍，不添加未在该条目中出现的论证步骤或页码。[5]
+      holders:
+      - name: David Hunt、Linda Zagzebski
+        identity: Stanford Encyclopedia of Philosophy 条目「Foreknowledge and Free Will」作者。该条目首次发布于 2004 年 7 月 6 日，本次打开的文本标明实质性修订日期为 2026 年 2 月 17 日。版权栏给出 Hunt 的联系邮箱为 dhunt@whittier.edu。[5]
+      argument: >-
+        原问题里的第一个例子——「上帝是否知道自己明天要做什么；若知道，还能不能做别的」——把全知与全能缠在一起，并且把上帝放进时间里的「明天」。SEP 所处理的标准神学宿命论，则更常以「无误预知与人的自由」为轴，但其结构十分接近：对过去信念无法现在加以改变，加上该信念无误，似乎推出你不能做与被预知者不同的事；若不能另做他事，该行动便不自由。[5]
+        条目给出的非正式推理是：对于你将要做的任何未来行动，若某存在过去无误地相信该行动会发生，你现在既不能改变他曾如此相信（无人能控制过去），也不能使他的信念为假（他是无误的）；因此你不能做与他所信不同的事；若你不能另做他事，你就不是自由地做这件事。若有一个存在无误地知道全部未来，则没有人能控制未来。[5]
+        Hunt 与 Zagzebski 强调，关于这一论证是否可靠的争论历史很长，因而其可靠性一定不是显而易见的。他们把 Pike 1965 年的表述记为激发相容论与不相容论大量后续工作的关键节点。[5]
+        相容论者必须指出前提为假，或指出结论并不由此推出；不相容论者接受无误预知与（论证所针对的那种）自由不相容，从而放弃其中一侧。条目列举的相容论回应包括：否认关于偶然未来的命题已有真值、把上帝置于时间之外（永恒方案）、把上帝过去的预知信念视为关于过去的「软事实」，以及其他关于必然性传递的质疑。[5]
+        这些策略没有一项被写成已经获胜。对原问题而言，关键是：即使采用 Aquinas 对全能的逻辑限制，从而避开石头悖论，「预知是否取消自由（或取消上帝自己的行动自由）」仍需单独回答；把上帝移出时间，或许缓解「明天祂还能否做别的」，但又会回到 Mackie 已经触及的疑问：对一个不在时间中的存在，还能不能有意义地谈论能力与行动。[3][5]
+      quotes:
+      - text: >-
+          Theological fatalism is the thesis that infallible
+          foreknowledge of a human act makes the act necessary and hence unfree.
+          If there is a being who knows the entire future infallibly, then no
+          human act is free.
+        text_zh: 神学宿命论是这样一种论题：对一项人类行动的无误预知，使该行动成为必然，因而使之不自由。若有一个存在无误地知道全部未来，则没有人的行动是自由的。
+        attribution: David Hunt 与 Linda Zagzebski，SEP 条目 Foreknowledge and Free Will
+        locator: 条目开篇定义段
+        ref: 5
+    - position: 全在是一项需要单独分析的神圣属性，其主要困难是非物质的上帝如何「在」空间之中；它通常并不与石头悖论或恶的问题构成同一个形式矛盾
+      consensus_role: >-
+        经典有神论的标准属性之一，但当代哲学对它的讨论明显少于全能与全知；文献重点在定位与「全然在场」，而不是三属性的联合不一致证明
+      evidence:
+        label: 已打开的 SEP「Omnipresence」对概念、历史线索与问题结构的概述
+        note: >-
+          条目对 Augustine、Anselm 的引述来自该文已写出的英文；本次未打开 Letter 187、Monologion 等原书去核对页码，故不以那些原书页码作为定位。该条目并不试图用全在推出「全知—全能—全在」定义整体不一致。[6]
+      holders:
+      - name: Edward Wierenga
+        identity: Stanford Encyclopedia of Philosophy 条目「Omnipresence」以及「Omniscience」作者。「Omnipresence」首次发布于 2005 年 7 月 15 日，本次打开的文本标明实质性修订日期为 2026 年 6 月 1 日。[6][7]
+      argument: >-
+        提问者把 omnipresent 解释为「无处不在」，这与 SEP 的工作定义一致。但经典有神论同时主张上帝是非物质的，于是立刻出现一个与石头、与恶都不同的问题：一个没有（或不具有）身体的东西，如何位于空间之中？[6]
+        早期讨论通常一开始就把上帝在空间中的在场，与物质身体的在场区分开。条目引 Augustine 之说：我们虽说上帝无处在场，却必须抵制肉体性的想像，不能把上帝想成像土、水、气、光那样以某种广延的大小分布在万物之中。[6]
+        该传统还强调两个进一步要点：上帝是「全然」在他所在之处，而不像有部分的物体只把部分放在空间的各部分；上帝也不被任何处所包围或限制。[6]
+        这些是关于神圣在场之方式的概念困难，它们当然可能与全知（上帝对各地的认知）或全能（上帝对各地的作用）发生关联，但并不自动生成「既全能又不能」或「既全善又允许恶」那种直接的形式矛盾。因此，即令有人认为石头悖论或恶的问题已经显示定义破裂，把「全在」当作同一破裂的第三个症状，是一种尚未被这篇文献承担起来的跳跃；反之，若有人认为前两类问题都已解决，全在仍有其自身的工作要做。[6]
+      quotes:
+      - text: >-
+          This is the claim that God is omnipresent. Divine
+          omnipresence is thus one of the traditional divine attributes, although
+          it has attracted less philosophical attention than such attributes as
+          omnipotence, omniscience, or being eternal.
+        text_zh: 这就是上帝全在的主张。因此，神圣的全在是传统神圣属性之一，尽管它所吸引的哲学注意，少于全能、全知或永恒这类属性。
+        attribution: Edward Wierenga，SEP 条目 Omnipresence
+        locator: 条目导论，在引述诗篇 139:7–8 并说明「无处不在」这一主张之后
+        ref: 6
+    open_parts: >-
+      「全能」要不要受逻辑可能性约束，本身仍是定义之争：SEP 仍把「能否创造或推翻逻辑与数学必然真理」列为开放问题；若拒绝这一约束，石头悖论与「全能者能否使 2+2=4 为假」会重新变得尖锐。[1]
+      恶的问题已从 Mackie 式的不相容论证，扩展到证据性论证、辩护（defense）与神义论（theodicy）的精细区分；自由意志进路的形而上学负担（何为自由、如何处理自然恶）仍有力地争论着。Plantinga 等关键原书本次未打开，不能在此代表其完整方案。[3][4]
+      预知与自由的各种方案（永恒、软事实、开放有神论、放弃无误预知或放弃该种自由）没有公认赢家。[5]
+      全在与时间性、知识、能力如何互相约束，以及「全知、全能、全在」加上全善是否构成一个极大且共可能的属性集，仍取决于所采用的完美存在神学，而非一个已经完成的一致性证明。[1][6][7]
+    references:
+    - id: 1
+      citation: >-
+        Hoffman, J., & Rosenkrantz, G. Omnipotence. The Stanford Encyclopedia of Philosophy. First published 21 May 2002; substantive revision 21 May 2026. 本次打开并核对的是 https://plato.stanford.edu/entries/omnipotence/ 。
+      url: https://plato.stanford.edu/entries/omnipotence/
+    - id: 2
+      citation: >-
+        Aquinas, T. Summa Theologiae, Prima Pars, Question 25 (“The power of God”), Article 3 (“Whether God is omnipotent?”). 本次打开并核对的是 New Advent 所刊英译：https://www.newadvent.org/summa/1025.htm 。
+      url: https://www.newadvent.org/summa/1025.htm
+    - id: 3
+      citation: >-
+        Mackie, J. L. (1955). Evil and Omnipotence. Mind, New Series, 64(254), 200–212. 本次打开并核对的是 JSTOR 数字化转载本 https://joelvelasco.net/teaching/hum9/mackie55-evilomnipotence.pdf ；另以 https://jwood.faculty.unlv.edu/unlv/Articles/evilomnipotence.pdf 作交叉核对。期刊官方页面未作为本次引文的阅读本。
+      url: https://joelvelasco.net/teaching/hum9/mackie55-evilomnipotence.pdf
+    - id: 4
+      citation: >-
+        Tooley, M. The Problem of Evil. The Stanford Encyclopedia of Philosophy. First published 16 September 2002; substantive revision 3 March 2015. 本次打开并核对的是 https://plato.stanford.edu/entries/evil/ 。
+      url: https://plato.stanford.edu/entries/evil/
+    - id: 5
+      citation: >-
+        Hunt, D., & Zagzebski, L. Foreknowledge and Free Will. The Stanford Encyclopedia of Philosophy. First published 6 July 2004; substantive revision 17 February 2026. 本次打开并核对的是 https://plato.stanford.edu/entries/free-will-foreknowledge/ 。
+      url: https://plato.stanford.edu/entries/free-will-foreknowledge/
+    - id: 6
+      citation: >-
+        Wierenga, E. Omnipresence. The Stanford Encyclopedia of Philosophy. First published 15 July 2005; substantive revision 1 June 2026. 本次打开并核对的是 https://plato.stanford.edu/entries/omnipresence/ 。
+      url: https://plato.stanford.edu/entries/omnipresence/
+    - id: 7
+      citation: >-
+        Wierenga, E. Omniscience. The Stanford Encyclopedia of Philosophy. First published 1 February 2010; substantive revision 10 May 2025. 本次打开并核对的是 https://plato.stanford.edu/entries/omniscience/ 。
+      url: https://plato.stanford.edu/entries/omniscience/

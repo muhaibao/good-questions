@@ -1,0 +1,175 @@
+- id: 2026-11-24-sci-yang-mills
+  date: '2026-11-24'
+  category: science
+  title_zh: 杨–米尔斯理论是否存在质量间隙？
+  title_en: Yang–Mills Existence and Mass Gap
+  commentary: >-
+    经典杨–米尔斯方程描述的是以光速传播的无质量波，强相互作用却是短程的、粒子带有正质量。把这个「质量间隙」从实验与模拟写成四维量子规范理论的数学存在性定理，既是量子场论的基础问题，也是千禧年难题所要的那一跃。
+  source_name: Clay Mathematics Institute — Millennium Problems
+  source_url: https://www.claymath.org/millennium/yang-mills-the-maths-gap/
+  author: Clay Mathematics Institute
+  source_type: curated
+  tags:
+  - 杨–米尔斯
+  - 质量间隙
+  - 千禧年难题
+  - 量子场论
+  - 规范理论
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-24'
+    consensus:
+      label: >-
+        这是一个尚未被证明的数学问题，也是 Clay 数学研究所千禧年七题之一。官方条目页写明：实验和计算机模拟暗示量子杨–米尔斯方程的解中存在「质量间隙」，但这一性质尚无证明。官方问题陈述要求证明：对任意紧致单规范群 G，在四维欧氏/闵氏时空 R^4 上存在非平凡的量子杨–米尔斯理论，并且具有质量间隙 Δ > 0。物理上的成功与格点模拟不能替代这一数学存在性证明。本次未找到可核对的系统民意调查数字，因此不虚构「百分之多少的数学物理学家相信它可被证明」的比例
+      note: >-
+        Clay 官方页面把问题概括为：量子杨–米尔斯理论已是多数基本粒子理论的基础，其预言在许多实验中得到检验，但数学基础仍不清楚；它在强相互作用上的成功依赖于一种微妙的量子性质，即「质量间隙」——量子粒子具有正质量，尽管经典波以光速传播。这一性质由物理学家从实验中发现、并由计算机模拟确认，但尚未从理论的角度被理解；要确立杨–米尔斯理论与质量间隙的存在，需要在物理和数学中引入根本性的新思想。[1]
+        Jaffe 与 Witten 撰写的官方问题陈述把「质量间隙」写成精确的谱条件，并给出上述存在性命题；他们同时写明：目前还不知道任何满足 Wightman（或任何其他合理）公理的非平凡四维相对论性场论。[2]
+        这些都是官方陈述中的定性判断，不是抽样调查。格点规范理论和实验对量子色动力学（QCD）的支持，被作者用作物理动机，而不是已经完成的数学证明。[1][2]
+    summary: >-
+      Clay 数学研究所把「杨–米尔斯存在性与质量间隙」列为千禧年难题。官方条目的现行地址是 https://www.claymath.org/millennium/yang-mills-the-maths-gap/ （短地址 /millennium/yang-mills/ 会重定向至此；建议书中的 …/yang-mills-the-mass-gap/ 本次返回 HTTP 404）。页面把问题标为未解决，并指出：实验和计算机模拟暗示量子杨–米尔斯方程的解中存在质量间隙，但尚无证明。[1]
+      所谓经典杨–米尔斯理论，是把电磁学中的阿贝尔规范群 U(1) 换成一个紧致规范群 G 之后得到的非阿贝尔规范理论。Jaffe 与 Witten 写出，曲率成为 F = dA + A ∧ A，运动方程由杨–米尔斯拉氏量导出；与麦克斯韦方程不同，这些方程是非线性的，但它们同样给出以光速传播的无质量波的经典描述。[2]
+      把这一经典理论量子化之后，情况会发生变化。对弱相互作用，人们借助 Higgs 场等额外结构来避免经典波的无质量性；对强相互作用，关键则被归于量子杨–米尔斯理论自身的性质，尤其是渐近自由，以及在长距离上与经典图像截然不同的量子行为。若要用量子色动力学（规范群为 SU(3) 的非阿贝尔规范理论，再加上夸克场）成功地描述强力，Jaffe 与 Witten 要求它在量子层面具备三项与经典理论迥异的性质：质量间隙、夸克禁闭，以及手征对称性破缺。其中第一项被用来解释核力为何既强又短程：真空的每个激发都应具有某个正的最低能量 Δ。[2]
+      千禧年问题所要的，不只是把这幅物理图像说圆，而是给出四维量子规范理论的一个数学上完备的例子。作者写明：经典规范理论已在数学可达的范围内，并在三、四维流形的研究中起过重要作用；但人们还没有一个四维时空中数学上完备的量子规范理论例子，甚至还没有四维量子规范理论的精确定义。[2]
+      官方命题因而有两个彼此扣在一起的部分。存在性：定义一个满足至少与 Wightman 以及 Osterwalder–Schrader 公理同样强的公理性质的量子场论，其局域算子与曲率及其协变导数的规范不变多项式相对应，并且短距离上的关联函数应与渐近自由和微扰重整化的预言一致。质量间隙：哈密顿量 H 的谱在区间 (0, Δ) 中为空，对某个 Δ > 0；真空是零能量的、庞加莱不变的本征态，并且要求质量有限。[2]
+      「构造性量子场论」（constructive quantum field theory, CQFT）正是为把这类存在性从物理论证变成数学定理而发展起来的工作整体。它在二、三维的标量场和其他模型上取得了大量成果，也对圆周率化的四维杨–米尔斯给出过部分估计；但官方陈述的判断是：这些答案仍是部分的，现有方法既没有指出如何建立对体积一致的质量间隙，也没有指出如何得到从四维环面到 R^4 的无限体积极限。需要新的思想。[2]
+    definitions:
+    - term: 经典杨–米尔斯理论（classical Yang–Mills theory）
+      text: >-
+        把电磁学的规范群 U(1) 换成紧致规范群 G 后得到的非阿贝尔规范理论。曲率取 F = dA + A ∧ A，场方程由杨–米尔斯拉氏量的变分得到。Jaffe 与 Witten 强调：这些方程是非线性的，但在经典层面上仍然描述以光速传播的无质量波。[2]
+    - term: 质量间隙（mass gap）
+      text: >-
+        在官方陈述中有两层紧密相关的说法。对 QCD 的物理要求是：存在常数 Δ > 0，使真空的每个激发都至少具有能量 Δ，用以解释核力的短程性。[2]
+        写成量子场论的谱条件则是：哈密顿量 H 在区间 (0, Δ) 中没有谱；这类 Δ 的上确界是质量 m，并要求 m 有限。有质量间隙的一个重要推论是聚类（clustering）：适当中心化的局域算子的关联在空间中以指数速度衰减。[2]
+    - term: 构造性量子场论（constructive quantum field theory, CQFT）
+      text: >-
+        Jaffe 与 Witten 用来统称如下工作传统的名称：不满足于形式微扰，而是通过求解一列近似问题并证明其收敛，在数学上构造满足公理的非线性量子场论。其已知成果多在较低维时空或紧致近似（如环面）上；官方陈述认为，它为千禧年问题提供了部分答案，但还不是四维杨–米尔斯在 R^4 上带一致质量间隙的完整构造。[2]
+    milestones:
+    - year: 1954
+      name: Yang 与 Mills 提出非阿贝尔规范理论
+      explanation: >-
+        Jaffe 与 Witten 将杨–米尔斯理论的发现指向 C. N. Yang 与 R. L. Mills, Physical Review 96 (1954) 191–195。本次未打开该原文，年份与出处仅按官方陈述文末文献表第 50 项记录，不转述其原文句子。[2]
+    - year: 1960s–1970s
+      name: 渐近自由与量子色动力学
+      explanation: >-
+        官方陈述把强相互作用中「经典杨–米尔斯波无质量」这一障碍的解决，归于量子杨–米尔斯理论本身的渐近自由等性质，以及随后以 SU(3) 为规范群的量子色动力学。本次未打开渐近自由的原始论文，叙述仅依据 Jaffe 与 Witten 的综述性说明。[2]
+    - year: 2000
+      name: Clay 千禧年问题正式提出
+      explanation: >-
+        Clay 数学研究所将「杨–米尔斯存在性与质量间隙」列为七道千禧年难题之一。官方问题陈述由 Arthur Jaffe 与 Edward Witten 撰写，现行官方 PDF 由条目页以 Official Problem Description 为题给出。[1][2]
+    views:
+    - position: 需要证明的是一个精确的数学命题：对任意紧致单规范群 G，R^4 上存在非平凡的量子杨–米尔斯理论，并且具有质量间隙 Δ > 0；存在性须达到至少与既有公理体系同样强的标准
+      consensus_role: Clay 官方问题陈述，是讨论该问题的基准表述
+      evidence:
+        label: 官方条目页与官方问题陈述 PDF
+        note: >-
+          命题的精确措辞、公理要求、质量间隙的谱定义以及「非平凡」的短距离渐近自由条件，均以打开的官方 PDF 为准。[2]
+          条目页提供物理动机与「尚无证明」的公开表述，但不替代 PDF 中的形式命题。[1]
+          PDF 文件元数据中的 CreationDate 为 2006 年 8 月 5 日；它由现行官方条目页以 Official Problem Description by Arthur Jaffe and Edward Witten 为链接给出。
+      holders:
+      - name: Arthur Jaffe、Edward Witten
+        identity: >-
+          Clay 官方条目页将现行问题说明书标注为 Official Problem Description by Arthur Jaffe and Edward Witten。本次打开的 PDF 题为 QUANTUM YANG–MILLS THEORY，署名为这两位作者。打开的官方页面与 PDF 正文均未写明其当时所属机构，故不以未核对的职衔或单位称呼。[1][2]
+      argument: >-
+        官方陈述首先把「何谓四维量子规范理论存在」写具体。人们应定义一个量子场论，其局域场算子与曲率 F 及其协变导数的规范不变局域多项式相对应；这些算子的关联函数在短距离上应与渐近自由和教科书中的微扰重整化预言一致，其中包括应力张量和算子乘积展开，以及由渐近自由所规定的局域奇性。[2]
+        在此之上再加质量间隙。真空向量 Ω 是庞加莱不变的，因而 HΩ = 0。正能量公理说 H 的谱落在 [0, ∞) 中。若对某个 Δ > 0，H 在 (0, Δ) 中没有谱，就称该理论具有质量间隙 Δ；这类 Δ 的上确界是质量 m，并要求 m < ∞。[2]
+        形式命题只有一句：证明对任意紧致单规范群 G，R^4 上存在非平凡的量子杨–米尔斯理论，并且具有质量间隙 Δ > 0。所谓存在，包括建立至少与 Streater–Wightman 以及 Osterwalder–Schrader 所引公理同样强的公理性质。[2]
+        作者还指出一些自然的延伸（孤立的单粒子态、禁闭、把存在定理从 R^4 推到任意四维流形等），但明确说：即使只解决上面这一陈述，也会成为数学上理解量子场论的一个转折点。[2]
+      quotes:
+      - text: >-
+          Yang–Mills Existence and Mass Gap. Prove that for any compact simple gauge
+          group G, a non-trivial quantum Yang–Mills theory exists on R^4 and has a mass gap
+          Δ > 0. Existence includes establishing axiomatic properties at least as strong as
+          those cited in [45, 35].
+        text_zh: 杨–米尔斯存在性与质量间隙。证明：对任意紧致单规范群 G，R^4 上存在非平凡的量子杨–米尔斯理论，并且具有质量间隙 Δ > 0。所谓存在，包括建立至少与所引文献 [45, 35] 中公理同样强的公理性质。
+        attribution: Arthur Jaffe 与 Edward Witten, Quantum Yang–Mills Theory（Clay 官方问题陈述）
+        locator: 第 4 节 “The Problem”，第 6 页。公式中的 R^4、Δ 按原文写出；原文所标文献 45 为 Streater 与 Wightman (1964)，文献 35 为 Osterwalder 与 Schrader 的公理体系。
+        ref: 2
+      - text: >-
+          A quantum field theory has a mass gap Δ if H has no spectrum in the interval (0, Δ) for some Δ > 0.
+          The supremum of such Δ is the mass m, and we require m < ∞.
+        text_zh: 若对某个 Δ > 0，哈密顿量 H 在区间 (0, Δ) 中没有谱，则称该量子场论具有质量间隙 Δ。这类 Δ 的上确界是质量 m，并且我们要求 m < ∞。
+        attribution: Arthur Jaffe 与 Edward Witten, Quantum Yang–Mills Theory
+        locator: 第 4 节，第 6 页
+        ref: 2
+    - position: 实验与计算机模拟为量子色动力学中的质量间隙提供了物理上的鼓励，但这不等于已经有一个令人信服的、更不必说数学上完备的理论计算；经典无质量波与量子带质量粒子之间的差别，正是问题的物理核心
+      consensus_role: 官方陈述给出的物理动机，也是条目页对公众的概括
+      evidence:
+        label: 官方条目页与官方陈述中对实验、模拟和「尚未被理论理解」的判断
+        note: >-
+          条目页与 PDF 都把质量间隙说成已由实验发现、并由计算机模拟确认，但尚未从理论观点上被理解。[1][2]
+          PDF 对 QCD 三项性质的判断更审慎：它们在某种程度上可以在高度简化的模型（如强耦合格点规范理论）中被看到，但并不存在一个令人信服的——无论是否数学上完备的——理论计算，在 QCD 本身而非其严重简化的截断中证明其中任何一项。[2]
+          具体实验数字、格点论文的数据，本次均未打开，故不转述。
+      holders:
+      - name: Clay Mathematics Institute
+        identity: 千禧年难题官方条目页的发布者；页面将问题标为 Unsolved。[1]
+      - name: Arthur Jaffe、Edward Witten
+        identity: 同上，官方问题陈述第 1 节对 QCD 三项性质的讨论。[2]
+      argument: >-
+        经典杨–米尔斯波以光速传播、因而是无质量的，这曾经是把该理论用于弱力和核力的严重障碍：这两种力是短程的，而且许多粒子是有质量的。[2]
+        官方条目用一句话抓住后来的转折：杨–米尔斯理论能够成功描述基本粒子的强相互作用，依赖于一种微妙的量子力学性质，即「质量间隙」——量子粒子具有正质量，尽管经典波以光速传播。[1]
+        对 QCD，Jaffe 与 Witten 把质量间隙列为三项必需的量子性质之首，并解释其物理功能：它是为了说明核力为何既强又短程。他们承认，实验——因为 QCD 在与实验的对照中有许多成功——以及自 1970 年代末以来的计算机模拟，都强烈鼓励人们相信 QCD 具备这些性质；但他们紧接着写明，这些性质尚未被充分从理论上理解，也不存在一个令人信服的理论计算，在 QCD 本身中证明其中任何一项。[2]
+        因此，把「质量间隙是否存在」理解成一个已经由对撞机或格点计算关闭的物理问题，并不符合官方陈述的层次：物理图像可以很有说服力，千禧年问题要的却是数学上的存在性与谱间隙。
+      quotes:
+      - text: >-
+          Experiment and computer simulations suggest the existence of a “mass gap” in the solution to the quantum versions of the Yang-Mills equations. But no proof of this property is known.
+        text_zh: 实验和计算机模拟暗示，量子版本的杨–米尔斯方程的解中存在「质量间隙」。但这一性质尚无证明。
+        attribution: Clay Mathematics Institute, Yang-Mills & the Mass Gap 官方条目
+        locator: 条目页开篇导语，https://www.claymath.org/millennium/yang-mills-the-maths-gap/ ，本次按 2026-11-24 打开的页面核对
+        ref: 1
+      - text: >-
+          The successful use of Yang-Mills theory to describe the strong interactions of elementary particles depends on a subtle quantum mechanical property called the “mass gap”: the quantum particles have positive masses, even though the classical waves travel at the speed of light.
+        text_zh: 杨–米尔斯理论能够成功描述基本粒子的强相互作用，依赖于一种微妙的量子力学性质，即所谓「质量间隙」：量子粒子具有正质量，尽管经典波以光速传播。
+        attribution: Clay Mathematics Institute, Yang-Mills & the Mass Gap 官方条目
+        locator: 条目页概述正文，同上 URL
+        ref: 1
+      - text: >-
+          It must have a “mass gap;” namely there must be some constant Δ > 0
+          such that every excitation of the vacuum has energy at least Δ.
+        text_zh: 它必须具有「质量间隙」；也就是说，必须存在某个常数 Δ > 0，使得真空的每个激发都至少具有能量 Δ。
+        attribution: Arthur Jaffe 与 Edward Witten, Quantum Yang–Mills Theory
+        locator: 第 1 节对 QCD 三项量子性质的第 (1) 条，第 3 页
+        ref: 2
+    - position: 构造性量子场论已经在较低维和某些简化模型中证明了非线性量子场的存在与质量间隙，但对四维杨–米尔斯在 R^4 上给出带一致质量间隙的完整构造，现有方法尚未指出道路
+      consensus_role: 官方陈述对二十世纪数学进展的自我估价，也是「为何问题仍然开放」的直接说明
+      evidence:
+        label: 官方问题陈述第 6 节对 CQFT 的综述
+        note: >-
+          有关二维、三维标量场、二维 Higgs 模型以及 Balaban 在三、四维格点上的工作，均按 Jaffe 与 Witten 的转述记录；本次未打开这些原始论文，因而不引用其定理编号或页码，也不把官方综述写成对这些工作的独立复核。[2]
+          官方陈述对「尚未有非平凡四维 Wightman 理论」「对体积一致的质量间隙尚无现成思路」的判断，是本文关于未解部分的直接依据。[2]
+      holders:
+      - name: Arthur Jaffe、Edward Witten
+        identity: 同上；第 6 节 “Mathematical Perspective” 及第 6.5 节对杨–米尔斯构造的讨论。[2]
+      argument: >-
+        Jaffe 与 Witten 把 Wightman 等人约五十年来的追问写成：数学上定义良好的相对论性非线性量子场论究竟是否存在。他们给出的部分答案是：随着构造性量子场论这一整套工作的出现，非线性量子场论的存在性与物理性质已经被大量证明。[2]
+        说「部分」，是因为这些理论多半把四维闵氏时空换成了二维或三维，或换成环面之类的紧致近似。作者提到，关于四维环面 T^4 上的杨–米尔斯已有一些结果，并且有充分迹象表明已知方法可以延伸到在 T^4 上构造该理论；但即便如此，他们接着写的是一个更强的否定：目前还不知道任何满足 Wightman（或任何其他合理）公理的非平凡四维相对论性场论。即便完成紧致空间上杨–米尔斯的详细数学构造，也会是重大突破；可即便做到了，也还没有现成的想法指出如何建立对体积一致的质量间隙，或如何得到 T^4 → R^4 的无限体积极限。[2]
+        在方法上，CQFT 被描述为通过一列近似问题的收敛来得到非线性问题的精确解，其分析工具包括关联不等式、对称性和所谓集团展开。官方陈述回顾了 1970 年代起在 R^2 上带小多项式非线性的场论（先有限体积，再无限体积极限）如何被证明满足 Wightman 公理并给出非平凡散射，以及后来在三维和其他相互作用上的延伸；也提到二维阿贝尔 Higgs 模型是当时唯一被完整构造、满足公理且具有质量间隙的相互作用规范理论例子。把这些结论推到哪怕是二维的非阿贝尔 Higgs 模型，在他们看来也已是定性上的进展。[2]
+        针对杨–米尔斯，Wilson 的格点方案被写成一条重要路径：在紧致规范群和紧致时空上，泛函积分变成有限维积分，然后必须证明格距趋于零、体积趋于无穷时，规范不变观测量的期望存在极限。Balaban 在三维周期格点以及随后在四维上的工作，被作者视为朝向紧致时空上连续极限的重要步骤，尤其是对渐近自由的分析；但这些结果仍有待延伸到规范不变函数的期望。官方陈述的结语是：要证明对时空体积一致的质量间隙，需要新的思想；而这样的结果大概才能使人着手研究 T^4 → R^4 的极限。[2]
+      quotes:
+      - text: >-
+          In fact, at present we do not know any non-trivial relativistic field theory that
+          satisfies the Wightman (or any other reasonable) axioms in four dimensions.
+        text_zh: 事实上，目前我们还不知道任何在四维中满足 Wightman（或任何其他合理）公理的非平凡相对论性场论。
+        attribution: Arthur Jaffe 与 Edward Witten, Quantum Yang–Mills Theory
+        locator: 第 6 节开篇，第 7 页
+        ref: 2
+      - text: >-
+          New ideas are needed to prove the existence of a mass gap that is uniform in
+          the volume of space-time.
+        text_zh: 要证明存在一个对时空体积一致的质量间隙，需要新的思想。
+        attribution: Arthur Jaffe 与 Edward Witten, Quantum Yang–Mills Theory
+        locator: 第 6.5 节末尾，第 12 页
+        ref: 2
+    open_parts: >-
+      官方命题至今仍是开放的：它要求的是 R^4 上非平凡量子杨–米尔斯理论的数学存在，加上质量间隙，而不是对简化模型或有限体积近似的部分结果。[1][2]
+      Jaffe 与 Witten 自己列出了若干未被本题正式要求、但自然相关的延伸：孤立单粒子态（在质量间隙之上再要一个上间隙）、禁闭、手征对称性破缺、以及其他保持渐近自由的四维规范理论中的动力学问题，并把存在定理从 R^4 推到任意四维流形。[2] 这些都比原命题更强，不能把其中任何一项的进展自动算成对千禧年问题的解答。
+      官方陈述还提到一些可能的思路——例如非经典的变量替换或对偶、大 N 展开与弦论描述、以及超对称理论中的质量间隙——但均被写成推测或仅在带物质场的特定系统中有进展，而不是对无费米子纯规范理论的现成证明。[2] 本次未打开这些被引文献，故不转述其具体结果。
+      自该官方陈述（现行 PDF 元数据时间为 2006 年）以来是否出现了改变问题地位的新证明，需要另以此后经过同行评议的文献为准；本文只依据 2026-11-24 打开的官方条目（仍标为 Unsolved）和官方问题陈述，不把未被打开的后续主张写进结论。
+    references:
+    - id: 1
+      citation: >-
+        Clay Mathematics Institute. Yang-Mills & the Mass Gap. Millennium Problems. 本次按 2026-11-24 打开的官方条目页核对，现行 URL 为 https://www.claymath.org/millennium/yang-mills-the-maths-gap/ （注意 slug 中为 maths，页面标题为 Yang-Mills & the Mass Gap）。短地址 https://www.claymath.org/millennium/yang-mills/ 会 301 重定向至上述页面；https://www.claymath.org/millennium/yang-mills-the-mass-gap/ 本次返回 HTTP 404。
+      url: https://www.claymath.org/millennium/yang-mills-the-maths-gap/
+    - id: 2
+      citation: >-
+        Jaffe, A., & Witten, E. Quantum Yang–Mills Theory. Official problem description, Clay Mathematics Institute. 由官方条目页以 Official Problem Description by Arthur Jaffe and Edward Witten 为题链接。本次打开的 PDF 为 https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf （HTTP 200，application/pdf，14 页，195,976 字节；PDF 元数据 CreationDate 为 2006 年 8 月 5 日）。
+      url: https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf

@@ -1,0 +1,99 @@
+- id: 2026-11-25-phil-absolute-proof
+  date: '2026-11-25'
+  category: philosophy
+  title_zh: 是否存在所谓「绝对的证明」？
+  title_en: Is there such a thing as absolute proof?
+  commentary: >-
+    「你能绝对证明吗」经常被用来结束讨论，却很少被说明「绝对」到底指不可错、不可修正，还是只指相对于给定前提的有效推导。把证明、确定性与知识分开，这个问题才不会在口号里打转。
+  source_name: Philosophy Stack Exchange
+  source_url: https://philosophy.stackexchange.com/questions/77/is-there-such-a-thing-as-absolute-proof
+  author: John M.
+  source_type: stackexchange
+  tags:
+  - 证明
+  - 确定性
+  - 知识论
+  - 怀疑论
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-25'
+    consensus:
+      label: >-
+        当代知识论里一个相当普遍的做法，是把确定性与知识区分开，并承认我们很少、甚至从不拥有那种「绝对的」确定性；但这并不等于承认我们的信念没有任何认识上的价值。至于数学证明是否算「绝对证明」，则取决于是否把绝对性理解成相对于公理与规则的有效性，还是理解成对公理本身的不可错保证——后者远更有争议
+      note: >-
+        Baron Reed 为 *Stanford Encyclopedia of Philosophy* 撰写的条目 “Certainty”（2022 年 2 月 21 日实质性修订）指出：确定性在哲学史上扮演中心角色；有人把数学知识所特有的那种确定性当作哲学应追求的目标，但也有不同的确定性模型。该条目明确写到：尽管有人认为知识与确定性没有分别，但越来越常见的是把二者区分开来；允许存在低于确定性的知识，其主要动机之一是：怀疑论论证往往被看作成功地表明我们很少或从不拥有确定的信念，却并未表明这些信念全然没有认识价值。[1]
+        本次打开的是这一条权威综述，以及它对 Descartes、Plato 等人的转述。本次没有重新打开 Descartes 或 Plato 的原书页来核对这些转述中的引语，因此下面只引用 Reed 条目里可以在页面上直接核对的句子，不把条目中的二手引语再当作已核对的一手引文。
+    summary: >-
+      「绝对的证明」并不是一个已经定义清楚的技术术语。它有时指一种心理上的确定感，有时指原则上不可被修正的保证，有时只指在给定前提和推理规则下不再有缝隙的推导。
+      Reed 的条目从确定性入手，而不是从「proof」这个词的日常用法入手。他指出，追求确定性在哲学史上地位重要：有些哲学家把数学知识那种确定性当作哲学应当瞄准的目标；另一些人则采用别的模型来理解确定性。[1]
+      一个对原问题直接有用的区分是：知识与确定性不必是一回事。条目写明，越来越常见的看法是把它们分开，并把确定性视为最高形式的知识，或视为比知识更高的认识性质。允许「低于确定性的知识」存在，是因为许多哲学家认为怀疑论成功地打击了确定性，却没有把信念的认识价值一并取消。[1]
+      若「绝对证明」指的是这种最高的确定性，那么按照上述相当流行的图景，答案倾向于：我们很少或从不拥有它，尤其是在经验事务上；但这不一定意味着「什么都没被证明」或「什么都不算知识」。[1]
+      若「绝对证明」指的是数学里相对于公理的证明，那么它当然存在，作为形式或半形式的推导实践；可它仍然相对于所接受的公理、规则与元理论，并不自动提供对那些出发点本身的绝对保证。后者已经越出「有没有证明」而进入「证明证明了什么」。
+    definitions:
+    - term: 确定性（certainty）
+      text: >-
+        Reed 把它说成信念的一种认识性质（也可派生地说成主体的性质：S 确定 p，当且仅当 S 对 p 的信念是确定的）。它可以是最高形式的知识，或是比知识更高的认识性质；分析起来并不容易，因为存在不同种类的确定性，并且其全部价值很难被刻画。[1]
+    - term: 低于确定性的知识
+      text: >-
+        条目所称越来越常见的图景：知识不必达到确定性。其动机是：怀疑论论证往往被看作表明我们很少或从不拥有确定的信念，却并未表明这些信念全无认识价值。[1]
+    - term: 相对于前提的证明
+      text: >-
+        一种不把「绝对」读成「对出发点也不可错」的用法：一旦公理或前提被接受，推导可以是完备的。这一用法能说明数学证明的严格性，但不能单独回答前提本身是否绝对。
+        这一界定是为澄清原问题而作的概念区分，不是 Reed 条目里的专名定义。
+    views:
+    - position: 确定性曾经是、也仍然可以是哲学的一个理想，其典范常被设想为数学知识那种确定
+      consensus_role: 哲学史上有深远影响的理想，但不是当代知识论唯一的工作标准
+      evidence:
+        label: 权威百科条目对历史立场的综述
+        note: >-
+          Reed 在开篇把「获得确定性的尝试」称为哲学史上的中心角色，并概述了以数学为范本以及另一些模型。[1]
+          条目中出现的 Plato、Descartes 引语，是该条目的转述；本次未打开对应原著来逐字核对，故不把那些句子再引为已核对引文。
+      holders:
+      - name: Baron Reed
+        identity: >-
+          *Stanford Encyclopedia of Philosophy* 条目 “Certainty” 的作者。本次打开的页面写明：该条目首次发布于 2008 年 2 月 2 日，实质性修订于 2022 年 2 月 21 日；页面提供的作者联系域名为 northwestern.edu。[1]
+      argument: >-
+        如果「绝对证明」被理解成「达到哲学曾经追求的那种确定性」，那么这个问题首先是历史性的：确实有一条重要传统，把数学式的确定当作哲学方法应当接近的标准。Reed 把这一点作为条目的起笔，而不是当作已经被放弃的古董。[1]
+        但同一条目立刻补充：并非所有哲学家都采用这一种确定性模型，例如有人强调科学说明，有人强调宗教实践，也有经验主义者到知觉经验的基本信念中去寻找经验事务上的确定性。[1]
+        因此，即便承认「绝对证明」作为一种理想曾经被认真对待，也不能直接推出：只存在一种被所有传统接受的绝对性标准。
+      quotes:
+      - text: >-
+          Certainty, or the attempt to obtain certainty, has played a central role in the history of philosophy. Some philosophers have taken the kind of certainty characteristic of mathematical knowledge to be the goal at which philosophy should aim.
+        text_zh: >-
+          确定性，或获得确定性的尝试，在哲学史上扮演了中心角色。一些哲学家把数学知识所特有的那种确定性，当作哲学应当追求的目标。
+        attribution: Baron Reed，Stanford Encyclopedia of Philosophy 条目 “Certainty”
+        locator: 条目开篇第一段，页面标明实质性修订于 2022 年 2 月 21 日
+        ref: 1
+    - position: 即使怀疑论成功地表明我们很少或从不拥有确定性，也不必否认我们仍有知识或仍有认识上的价值；因此「没有绝对证明」不等于「什么都没被证实」
+      consensus_role: 当代知识论中相当常见的分层图景
+      evidence:
+        label: 权威综述对文献态势的判断，不是一项新的民意调查
+        note: >-
+          Reed 写明「越来越常见」的是区分知识与确定性，并给出这一区分的主要动机。他同时注明仍有人主张知识要求确定性（并认为我们能够拥有它），以及有人主张怀疑论会摧毁信念的一切认识地位。[1]
+          因此这是有竞争力的主流图景，不是无异议的定理。
+      holders:
+      - name: Baron Reed
+        identity: >-
+          同上，SEP 条目 “Certainty” 作者。[1]
+      argument: >-
+        原问题里的「绝对」很容易把讨论推向全有或全无：要么有一种不再可能出错的证明，要么一切都只是意见。Reed 概述的图景提供了第三种位置。
+        确定性可以是最高的认识性质；知识则可以在达不到这种性质时仍然成立。允许这种「低于确定性的知识」，正是为了吸收怀疑论对确定性的打击，而不把认识规范一起取消。[1]
+        在经验科学里，这一分层尤其自然：我们通常不声称对理论有了不可修正的绝对证明，但仍可以有强弱不等的证据。在数学里，则可以把「证明」保留给相对于公理的推导，而把「公理本身是否绝对确定」另案处理。
+        条目也提醒：并非所有人都接受这种分层。有人认为知识必须包含确定性，有人认为怀疑论会削弱一切认识地位。原问题之所以难，部分就是因为「绝对证明」没有事先声明自己属于哪一种标准。[1]
+      quotes:
+      - text: >-
+          Although some philosophers have thought that there is no difference between knowledge and certainty, it has become increasingly common to distinguish them. On this conception, then, certainty is either the highest form of knowledge or is the only epistemic property superior to knowledge. One of the primary motivations for allowing kinds of knowledge less than certainty is the widespread sense that skeptical arguments are successful in showing that we rarely or never have beliefs that are certain [...] but do not succeed in showing that our beliefs are altogether without epistemic worth.
+        text_zh: >-
+          尽管有些哲学家认为知识与确定性之间没有分别，但把二者区分开来已经变得越来越常见。按照这种构想，确定性要么是最高形式的知识，要么是唯一高于知识的认识性质。允许存在低于确定性的知识，其主要动机之一是：人们普遍感到，怀疑论论证成功地表明我们很少或从不拥有确定的信念，[…] 却并没有成功地表明我们的信念全然没有认识价值。
+        attribution: Baron Reed，Stanford Encyclopedia of Philosophy 条目 “Certainty”
+        locator: 条目导论中区分知识与确定性的段落
+        ref: 1
+    open_parts: >-
+      「绝对的证明」本身没有被该条目当作一个单一技术术语来定义；把日常问题翻译成「是否存在确定性」「知识是否要求确定性」「数学证明相对于什么而成立」，答案会分开。
+      数学基础中的形式证明、不完全性、以及公理选择，会进一步限制「数学证明 = 绝对证明」这种简单等式；这些问题与本站已收录的哥德尔相关条目相邻，本次没有把不完全性定理的原始论文重新作为本题的核对对象。
+      Reed 提到的 Descartes、Plato 原句以及其他竞争性理论（例如主张知识必须包含确定性的立场），需要打开相应原著或专文才能作为已核对引语使用。
+    references:
+    - id: 1
+      citation: >-
+        Reed, B. (2022). Certainty. In E. N. Zalta & U. Nodelman (Eds.), The Stanford Encyclopedia of Philosophy. 页面标明首次发布于 2008 年 2 月 2 日，实质性修订于 2022 年 2 月 21 日。本次按 2026-11-25 打开的页面核对。https://plato.stanford.edu/entries/certainty/
+      url: https://plato.stanford.edu/entries/certainty/

@@ -1,0 +1,199 @@
+- id: 2026-11-24-ai-variable-input
+  date: '2026-11-24'
+  category: ai
+  title_zh: 神经网络如何处理长度或尺寸不固定的输入？
+  title_en: How can neural networks deal with varying input sizes?
+  commentary: >-
+    许多重要问题的输入天然没有固定长度或尺寸。若把神经网络理解成「第一层必须是固定宽度的向量」，就很难解释它如何处理一句话、一张任意大小的图，或一个元素个数不预先给定的集合——这不是实现细节，而是架构本身要回答的问题。
+  source_name: AI Stack Exchange
+  source_url: https://ai.stackexchange.com/questions/2008/how-can-neural-networks-deal-with-varying-input-sizes
+  author: Asciiom
+  source_type: stackexchange
+  tags:
+  - 神经网络
+  - 可变长度输入
+  - 循环网络
+  - 卷积网络
+  - 集合模型
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-24'
+    consensus:
+      label: >-
+        不存在单一技巧，但有几类已被论文明确写出的机制：用递归/循环按时间一步一步吃进序列，从而使权重不依赖于序列长度；用全卷积网络处理任意空间尺寸的图像并输出相应尺寸的结果；用对集合元素先逐个变换再求和的架构处理元素个数可变、且应与排列无关的输入。注意力模型则对序列中的位置做运算，序列长度不必等于某个固定的第一层宽度
+      note: >-
+        原问题（2016 年由 Asciiom 提出）的直觉是对的：若输入层神经元数目固定，变长文本不能靠简单地增删文字来「缩放」成固定向量，否则会改变原意。本次解答不以该问答中的技术细节为证据，而只依据实际打开的论文。
+        Elman 批评把时间展开成固定长度向量的做法，并给出一步一输入的简单循环网络。[1]
+        Sutskever、Vinyals 与 Le 明确指出，普通深度网络只能用于能被编码成固定维向量的输入与目标，并给出用 LSTM 把变长序列映射到固定维向量、再解码出目标序列的方法。[3]
+        Long、Shelhamer 与 Darrell 把「接受任意尺寸输入并产生相应尺寸输出」写成全卷积网络的关键洞见。[5]
+        Zaheer 等人给出在可数论域上、对排列不变的集合函数的分解定理，并由此设计可在集合上运算的网络。[4]
+        Vaswani 等人的 Transformer 以注意力取代循环与卷积，编码器中每个位置可以关注输入序列的所有位置；文中写到的「masking」是为了保持解码器的自回归性质，本次打开的文本并未把 padding mask 写成处理变长输入的正式方法，故不把后者算作该文的结果。[6]
+    summary: >-
+      若一种网络的第一层是「固定长度向量乘以固定大小的权重矩阵」，那么输入长度一变，这个矩阵就对不上。许多任务却正是这种情形：句子可长可短，图像可大可小，集合的元素个数也可以事先未知。Sutskever、Vinyals 与 Le 把这一限制写得很直白：尽管深度网络灵活而强大，它们只能被用在输入和目标都能被合理地编码成固定维向量的问题上；语音识别、机器翻译和问答，都是长度事先未知的序列问题。[3]
+      一条历史更早的出路，是不再把整段时间「摊开」成一个超长向量，而是让网络在时间中运行。Elman 指出，用输入层为最长可能模式预留位置的做法，既强加了时长上限，又暗示所有输入向量应同样长，这在语言这类希望对可变长度模式有可比表示的领域尤其麻烦。他给出的替代是让时间通过它对加工过程的影响被表示出来，也就是给系统以动态记忆：隐层模式被反馈给自己，当前内部表示因而处在先前内部状态的语境之中。[1]
+      Hochreiter 与 Schmidhuber 的 LSTM 把这类循环网络推进到可以跨越很长的时间间隔；Sutskever 等人则把它做成编码器–解码器：一只 LSTM 按时间步读入输入序列，得到一个大的固定维向量，另一只 LSTM 再从该向量抽出输出序列。输入和输出的长度因此都不必在架构里被写成一个固定数字。[2][3]
+      图像上的对应想法是卷积。Long、Shelhamer 与 Darrell 表明，把分类网络改写成全卷积网络后，它们可以从任意尺寸的输入预测密集输出，从而不必先把图像强制重采样到某个固定边长再送进全连接层。[5]
+      若输入根本不是有序序列，而是一个集合，关键约束就变成排列不变性。Zaheer 等人证明：在可数论域上，一个作用在集合上的函数是排列不变的，当且仅当它可以写成 ρ（对集合中每个元素的 φ 再求和）的形式；把 φ 和 ρ 换成神经网络，就得到可以对可变基数集合运算的 Deep Sets。[4]
+      Transformer 不再依赖循环，但对序列位置做自注意力，编码器中每个位置可以关注输入序列的所有位置；位置信息则由位置编码提供。序列长度因此仍然可以变化，只是计算方式与循环不同。需要分清的是：该文中明确写出的 mask，是为了阻止解码器看到未来位置，以保持自回归性质，而不是一篇关于批处理补零的说明书。[6]
+    definitions:
+    - term: 循环 / 递归加工（recurrent processing）
+      text: >-
+        不把整段输入一次展开成固定长度的向量，而是按时间步读入，并用反馈连接把近期输入的表示保存在激活之中。Elman 称之为动态记忆；Hochreiter 与 Schmidhuber 把这种「短期记忆」与缓慢变化的权重所体现的「长期记忆」相对照。[1][2]
+    - term: 序列到序列学习（sequence to sequence learning）
+      text: >-
+        Sutskever、Vinyals 与 Le 给出的端到端方法：用一层或多层 LSTM 把输入序列映射为固定维向量，再用另一只深度 LSTM 从该向量解码出目标序列，从而对输入和输出的长度都只做很少的先验假定。[3]
+    - term: 全卷积网络（fully convolutional network, FCN）
+      text: >-
+        Long、Shelhamer 与 Darrell 所说的、由卷积层组成、不依赖固定尺寸全连接输入层的网络：它接受任意尺寸的输入，并产生相应尺寸的输出，用于像素级预测等空间密集型任务。[5]
+    - term: 排列不变的集合函数（permutation-invariant function on sets）
+      text: >-
+        对集合元素的次序不敏感的函数。Zaheer 等人在可数论域上证明，这类函数可以分解为「先对每个元素做变换 φ，再求和，最后用 ρ 读出」；这一结构使同一个网络可以处理元素个数不同的集合。[4]
+    milestones:
+    - year: 1990
+      name: Elman 的简单循环网络
+      explanation: >-
+        Jeffrey L. Elman 在 Cognitive Science 发表《Finding Structure in Time》，批评把时间展开为固定长度向量的做法，并发展以隐状态反馈为动态记忆的循环架构，用于加工时间序列。[1]
+    - year: 1997
+      name: LSTM
+      explanation: >-
+        Sepp Hochreiter 与 Jürgen Schmidhuber 提出 Long Short-Term Memory，用恒定误差流和门控来缓解常规循环反向传播中误差消失或爆炸的问题，使网络能够跨越很长的时间间隔。[2]
+    - year: 2014–2015
+      name: 序列到序列学习与全卷积网络
+      explanation: >-
+        Sutskever、Vinyals 与 Le 给出用 LSTM 做一般序列到序列学习的方法（arXiv:1409.3215v3，2014 年 12 月）。Long、Shelhamer 与 Darrell 则给出接受任意尺寸输入的全卷积语义分割网络（arXiv:1411.4038v2，2015 年 3 月）。[3][5]
+    - year: 2017
+      name: Deep Sets 与 Transformer
+      explanation: >-
+        Zaheer 等人给出排列不变集合函数的结构和相应网络（NIPS 2017；本次打开 arXiv:1703.06114v3）。Vaswani 等人提出完全基于注意力、不再使用循环与卷积的 Transformer（本次打开 arXiv:1706.03762v7）。[4][6]
+    views:
+    - position: 对有序、长度不固定的序列，循环网络按时间步共享同一组权重，用隐状态（以及后来的编码器–解码器）吸收可变长度
+      consensus_role: 处理变长语言和序列的经典路径，也被后来的序列到序列学习直接继承
+      evidence:
+        label: 原论文中的问题陈述与方法描述
+        note: >-
+          Elman 明确把「输入层必须为最长模式预留位置、并暗示所有向量等长」列为空间化时间的缺陷，并针对可变长度的语言单位给出替代架构。[1]
+          Sutskever 等人把「DNN 只能用于固定维输入和输出」写成要克服的限制，并给出 LSTM 编码器–解码器。[3]
+          LSTM 原文的重点是长时程误差流，而不是「变长」这一命题本身，但它把循环网写成对时间变化输入与输入序列的加工，是后文能够处理任意长度序列的前提。[2]
+      holders:
+      - name: Jeffrey L. Elman
+        identity: >-
+          《Finding Structure in Time》（Cognitive Science, 14, 179–211, 1990）作者。本次打开的公开转载首页将作者写作 Jeffrey L. Elman；通信地址为 Center for Research in Language, C-008, University of California, La Jolla, CA 92093。作者页列出的官方 PDF 地址本次未能打开（HTTP 500/404），引文取自实际打开的公开转载。[1]
+      - name: Sepp Hochreiter、Jürgen Schmidhuber
+        identity: >-
+          《Long Short-Term Memory》（Neural Computation 9(8):1735–1780, 1997）作者。本次打开的作者机构副本写明：Hochreiter 当时在 Technische Universität München 的 Fakultät für Informatik；Schmidhuber 当时在瑞士卢加诺的 IDSIA。[2]
+      - name: Ilya Sutskever、Oriol Vinyals、Quoc V. Le
+        identity: >-
+          《Sequence to Sequence Learning with Neural Networks》（arXiv:1409.3215v3, 14 Dec 2014）作者。文首三人所属均署为 Google。[3]
+      argument: >-
+        Elman 的出发点，正是原问题里那种「固定输入层」的困难。若把时间写成向量的下标，第一个事件占据第一个分量，第二个事件占据第二个分量，整个向量再被模型并行加工，那么输入层必须按可能出现的最长模式来设计，并且会暗示所有输入应一样长。对语音中的音段和句子来说，人们恰恰希望可变长度的模式仍有可比的表示。Elman 的替代是让时间通过它对加工的影响被表示：在每个时刻读入当前输入，并把隐层模式反馈给自己，从而使内部表示处在先前状态的语境里。长度于是不再是第一层的宽度，而是运行了多少步。[1]
+        LSTM 保留了「按时间步运行、权重在时间上共享」这一前提，并处理常规循环反向传播中误差沿时间指数吹大或消失的问题。它被设计成即使在有噪声、不可压缩的输入序列上，也能跨越超过 1000 步的时间间隔。[2]
+        Sutskever 等人把这一能力用到输入和输出长度都可以变的任务上。他们的方法几乎不对序列结构做假定：一只多层 LSTM 逐步读完输入，得到固定维向量，另一只深度 LSTM 再从该向量生成目标序列。这样，变长对变长被分解成「变长到固定维」再「固定维到变长」，而两端的长度都不必在权重矩阵的形状里被写死。[3]
+      quotes:
+      - text: >-
+          Second, the shift register imposes a rigid limit on the duration of patterns
+          (since the input layer must provide for the longest possible pattern), and
+          furthermore, suggests that all input vectors be the same length. These problems
+          are particularly troublesome in domains such as language, where one
+          would like comparable representations for patterns that are of variable
+          length.
+        text_zh: 其次，移位寄存器对模式的持续时间施加了刚性限制（因为输入层必须为可能的最长模式预留位置），并且还暗示所有输入向量应具有相同长度。这些问题在语言这类领域尤其麻烦：人们希望对可变长度的模式仍有可比的表示。
+        attribution: Jeffrey L. Elman, Finding Structure in Time
+        locator: 第 181 页，「The Problem with Time」一节。本次打开的是公开转载，页码与 Cognitive Science 14 (1990) 的期刊页码一致。
+        ref: 1
+      - text: >-
+          Despite their flexibility and power, DNNs can only be applied to problems whose inputs and targets
+          can be sensibly encoded with vectors of fixed dimensionality. It is a significant limitation, since
+          many important problems are best expressed with sequences whose lengths are not known a-priori.
+        text_zh: 尽管深度神经网络灵活而强大，它们却只能被用于输入和目标都能被合理地编码成固定维向量的问题。这是一个重要限制，因为许多重要问题最好被表达为长度事先未知的序列。
+        attribution: Ilya Sutskever、Oriol Vinyals 与 Quoc V. Le, Sequence to Sequence Learning with Neural Networks
+        locator: 第 1 节，第 1 页，arXiv:1409.3215v3
+        ref: 3
+      - text: >-
+          Our method uses a multilayered Long Short-Term Memory (LSTM) to map the input sequence
+          to a vector of a fixed dimensionality, and then another deep LSTM to decode the target sequence from the vector.
+        text_zh: 我们的方法用一个多层长短期记忆网络（LSTM）把输入序列映射到一个固定维的向量，然后再用另一个深度 LSTM 从该向量解码出目标序列。
+        attribution: Ilya Sutskever、Oriol Vinyals 与 Quoc V. Le, Sequence to Sequence Learning with Neural Networks
+        locator: 摘要，arXiv:1409.3215v3
+        ref: 3
+    - position: 对空间尺寸不固定的图像，卷积核可以按输入大小被反复施用；全卷积网络因此能接受任意尺寸输入并给出相应尺寸的输出
+      consensus_role: 计算机视觉里处理可变分辨率与密集预测的标准架构思路
+      evidence:
+        label: 打开的全卷积网络论文中的明确陈述
+        note: >-
+          Long、Shelhamer 与 Darrell 在摘要和后文中反复写明「任意尺寸输入 / 相应尺寸输出」这一性质，并把它作为把既有分类网络改写成全卷积形式的要点。[5]
+          本次未能打开 Goodfellow、Bengio 与 Courville《Deep Learning》第 9 章的独立 PDF（官方 PDF 链接返回 404）；官方 HTML 虽已下载，但为便于核对的精确页码引文，本文不以该书为引用来源。
+      holders:
+      - name: Jonathan Long、Evan Shelhamer、Trevor Darrell
+        identity: >-
+          《Fully Convolutional Networks for Semantic Segmentation》（arXiv:1411.4038v2, 8 Mar 2015）作者。文首所属署为 UC Berkeley；文内标注 Long 与 Shelhamer 贡献相等。[5]
+      argument: >-
+        图像的宽和高常常不固定。若网络末端是按某一固定边长设计的全连接层，实践中往往先把图像重采样到这个尺寸，而这正是原问题里对文本不可行、对图像也并不总是无害的做法。全卷积网络的想法是：卷积本身并不要求输入具有预先规定的宽高——核在空间上被施用的次数可以随输入而变，输出的空间尺寸随之缩放。[5]
+        Long 等人把既有分类网络「卷积化」：全连接层被改写成卷积，从而使同一个网络既能在任意尺寸的输入上做前向计算，又能输出空间对应的类别图。他们的关键洞见被直接写在摘要里：建造接受任意尺寸输入、并产生相应尺寸输出的全卷积网络，以便高效地进行推断和学习。[5]
+        这一机制与循环网络处理变长序列是平行的：共享的是局部运算（卷积核或循环权重），变化的是运算被重复的次数，而不是第一层权重矩阵的形状。
+      quotes:
+      - text: >-
+          Our key insight is to build “fully convolutional” networks that take input of arbitrary size and produce
+          correspondingly-sized output with efficient inference and learning.
+        text_zh: 我们的关键洞见是建造「全卷积」网络：它们接受任意尺寸的输入，并产生相应尺寸的输出，同时进行高效的推断与学习。
+        attribution: Jonathan Long、Evan Shelhamer 与 Trevor Darrell, Fully Convolutional Networks for Semantic Segmentation
+        locator: 摘要，第 1 页，arXiv:1411.4038v2
+        ref: 5
+    - position: 对无固定次序、元素个数也可变的输入，应当使用排列不变（或等变）的集合架构，而不是假装它们是某个固定长度的向量
+      consensus_role: 针对「变长且无自然顺序」这一情形的代表性理论结果
+      evidence:
+        label: 带有明确定理陈述的会议论文（NIPS 2017 / 打开的 arXiv v3）
+        note: >-
+          主定理（Theorem 2）在可数论域上给出充分必要条件；对不可数论域（如实数集合），作者只证明了固定大小集合上的分解，并猜想一般情形仍成立。引用时需要保持这一限定，不能把定理说成已对任意不可数集合、任意基数完成证明。[4]
+      holders:
+      - name: Manzil Zaheer、Satwik Kottur、Siamak Ravanbakhsh、Barnabás Póczos、Ruslan Salakhutdinov、Alexander J. Smola
+        identity: >-
+          《Deep Sets》（arXiv:1703.06114v3, 14 Apr 2018；文首标明 31st Conference on Neural Information Processing Systems, NIPS 2017）作者。文首所属署为 Carnegie Mellon University，其中 Zaheer 与 Smola 同时署 Amazon Web Services。[4]
+      argument: >-
+        并非所有可变大小的输入都是序列。一组标签、一朵点云、一个顾客集合，往往不具有应被网络利用的次序；这时，正确的不变性不是「对长度变化保持可运行」，而是「对元素的排列保持不变」。Zaheer 等人把传统机器学习算法写成针对固定维实例而设计，并指出把它们扩展到排列不变的集合上并不平凡。[4]
+        在可数论域上，他们证明：一个作用在集合 X 上的函数是排列不变的，当且仅当它可以分解为 ρ（∑_{x∈X} φ(x)）。含义很具体：先用同一个变换 φ 处理每一个元素，再把结果加起来（求和与次序无关，也与有多少个元素无关），最后用 ρ 读出集合级的结果。把 φ 和 ρ 换成恰当的网络，就得到 Deep Sets。[4]
+        需要同时记下限定：对不可数的 X（例如 X = ℝ），他们只证明了这一分解在固定大小的集合上成立，并猜想一般情形仍为等式。因此，把 Deep Sets 写成「已彻底解决任意连续域上任意基数集合的表示」，超过了本文打开的定理范围。[4]
+      quotes:
+      - text: >-
+          In contrast to traditional approach of operating on fixed dimensional vectors,
+          we consider objective functions defined on sets that are invariant to permutations.
+        text_zh: 与在固定维向量上运算的传统路径相对，我们考虑定义在集合上、且对排列保持不变的目标函数。
+        attribution: Manzil Zaheer 等, Deep Sets
+        locator: 摘要，arXiv:1703.06114v3，第 1 页
+        ref: 4
+      - text: >-
+          Property 1 A function f : 2^X → Y acting on sets must be permutation invariant to the order of
+          objects in the set, i.e. for any permutation π : f ({x1 , . . . , xM }) = f ({xπ(1) , . . . , xπ(M) }).
+        text_zh: '性质 1：一个作用在集合上的函数 f : 2^X → Y 必须对集合中对象的次序保持排列不变，亦即对任意排列 π，有 f({x1, …, xM}) = f({xπ(1), …, xπ(M)})。'
+        attribution: Manzil Zaheer 等, Deep Sets
+        locator: 第 2 节 Property 1，第 2 页，arXiv:1703.06114v3。公式中的指数与下标按原文写出；2^X 对应原文的 2X。
+        ref: 4
+    open_parts: >-
+      这几类机制回答的是不同的结构假定：序列有次序，图像有空间网格，集合没有应被尊重的次序。把其中任何一种说成「神经网络处理变长输入的方法」，都会掩盖这种差别。
+      原问答里常被提到的零填充（zero-padding），是一种常见的工程做法，用来把不同长度的例子补齐以便成批计算；本次打开的上述论文并未把「补零加 mask」写成一条被证明的一般方法。Vaswani 等人文中的 masking，明确是为了阻止解码器关注后续位置、以保持自回归性质，不应被改写成变长批处理的补零说明书。[6]
+      Transformer 能够处理不同长度的序列，是因为它对位置做注意力和按位置共享的前馈运算，而不是因为第一层具有固定宽度；但原文并没有单独给出一条「变长输入定理」，对位置编码在极长序列上的外推等问题，需要另找专门文献，不能由本文代为断言。
+      递归神经网络（把树或句子按句法递归地归约）在原问答中也被提及，但本次未打开相关原论文，故不转述其技术细节。
+    references:
+    - id: 1
+      citation: >-
+        Elman, J. L. (1990). Finding structure in time. Cognitive Science, 14, 179–211. 作者页列出的官方 PDF（http://crl.ucsd.edu/~elman/Papers/fsit.pdf）本次请求失败。实际打开并据以核对引文的是公开转载 https://papers.baulab.info/papers/Elman-1990.pdf （亦下载了 https://jontallen.ece.illinois.edu/Public/Elman-FindingStructureinTime.90.pdf 作为对照）。
+      url: https://papers.baulab.info/papers/Elman-1990.pdf
+    - id: 2
+      citation: >-
+        Hochreiter, S., & Schmidhuber, J. (1997). Long short-term memory. Neural Computation, 9(8), 1735–1780. 本次打开的是作者机构提供的 PDF：https://ml.jku.at/publications/older/2604.pdf 。
+      url: https://ml.jku.at/publications/older/2604.pdf
+    - id: 3
+      citation: >-
+        Sutskever, I., Vinyals, O., & Le, Q. V. (2014). Sequence to sequence learning with neural networks. arXiv:1409.3215v3 [cs.CL].
+      url: https://arxiv.org/pdf/1409.3215
+    - id: 4
+      citation: >-
+        Zaheer, M., Kottur, S., Ravanbakhsh, S., Póczos, B., Salakhutdinov, R., & Smola, A. J. (2017). Deep sets. arXiv:1703.06114v3 [cs.LG]. 文首标明 31st Conference on Neural Information Processing Systems (NIPS 2017)。本次未打开会议正式版的单独页码，故页码以打开的 arXiv v3 为准。
+      url: https://arxiv.org/pdf/1703.06114
+    - id: 5
+      citation: >-
+        Long, J., Shelhamer, E., & Darrell, T. (2015). Fully convolutional networks for semantic segmentation. arXiv:1411.4038v2 [cs.CV].
+      url: https://arxiv.org/pdf/1411.4038
+    - id: 6
+      citation: >-
+        Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., & Polosukhin, I. (2017/2023). Attention is all you need. arXiv:1706.03762v7 [cs.CL] (2 Aug 2023). 用于说明注意力对序列位置运算以及文中 masking 的含义；不以该文未写出的 padding 方案为据。
+      url: https://arxiv.org/pdf/1706.03762

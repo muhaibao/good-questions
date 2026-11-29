@@ -1,0 +1,134 @@
+- id: 2026-11-30-phil-hume-passions
+  date: '2026-11-30'
+  category: philosophy
+  title_zh: 休谟说「理性是激情的奴隶」，这句话是什么意思？
+  title_en: What did David Hume mean when he said that "reason is a slave to the passions"?
+  commentary: >-
+    这句被反复摘引的口号，若不放回《人性论》第二卷关于「意志之影响动机」的论证里，很容易被说成「感情永远压过理智」，或被直接翻译成「科学不能回答道德问题」。把原文前后句打开，才能看出休谟到底在否认什么、又给理性留下了什么职务。
+  source_name: Philosophy Stack Exchange
+  source_url: https://philosophy.stackexchange.com/questions/132/what-did-david-hume-mean-when-he-said-that-reason-is-a-slave-to-the-passions
+  author: Uticensis
+  source_type: stackexchange
+  tags:
+  - 休谟
+  - 理性
+  - 激情
+  - 实践理性
+  - 道德心理学
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-30'
+    consensus:
+      label: >-
+        就《人性论》原文而言，学界对这句口号的字面主张相当清楚：单凭理性不能产生或阻止意志行动，目的由激情给出，理性只发现达到这些目的的手段与因果关系；但这句话是否还意味着一种「工具理性」规范，抑或休谟其实对实践理性持怀疑态度，则仍有认真的解释分歧
+      note: >-
+        本题出自 Philosophy Stack Exchange 上 Uticensis 的提问。[3] 口号所在的一手文本是本次打开的 Hume Texts Online 所载《人性论》第二卷第三部分第三节「论意志之影响动机」（T 2.3.3），该站点将著作年代标为 1739–40 年，并同时给出段落号与 Selby-Bigge/Nidditch（SBN）页码。[1]
+        Rachel Cohon 为《斯坦福哲学百科》撰写的条目「Hume’s Moral Philosophy」（2004 年首次发布，本次打开的页面注明实质性修订日期为 2026 年 11 月 22 日）把「单凭理性不能成为意志的动机，理性反而是激情的奴隶」列为休谟伦理学最广为人知的论题之一，并明确记载：解释者在「工具主义还是对实践理性的怀疑」上存在进一步分歧。[2]
+        本次未打开《道德原则研究》全文，故不从第二部《研究》中摘句；Cohon 指出该部著作虽然断言了同一学说，但并未给出《人性论》中的那些论证。[2]
+    summary: >-
+      休谟这句常被单独引用的话，出现在他反对「激情与理性相互争战、人应让理性主宰激情」这一古老道德哲学图景的地方。[1] 他给自己规定的两个证明目标是：第一，单凭理性永远不能成为任何意志行动的动机；第二，单凭理性也永远不能在意志的方向上反对激情。[1] 「奴隶」一喻紧接在这一推论之后：既然理性本身不能产生冲动，它也就不能靠自己挡住冲动，于是只能「服务并服从」已经存在的激情。[1]
+      这并不是说理性对行动毫无作用。休谟把知性的运作分成两类：关于观念之抽象关系的证明推理，以及关于对象之因果关系、只由经验提供信息的或然推理。前者本身几乎不引发行动；后者可以发现手段与结果的联系，从而改变行动的方向，但冲动本身来自对苦乐的预期所引起的厌恶或倾向，而不是来自推理。[1] 用他自己的话说，在这种情形里，「冲动并非起于理性，而只是由它来引导」。[1]
+      他进一步主张，严格说来，激情本身谈不上与真理或理性相矛盾，因为它是一种「原始的存在」，并不作为他物的摹本而去符合或不符合对象。[1] 人们日常所说的「不合理的激情」，只出现在两种不严格的意义上：激情建立在关于对象是否存在的错误假定上，或者在行动中选择了不足以达到既定目的的手段。[1] 一旦错误判断被纠正，激情会「不加反抗地」让步；除此之外，甚至「宁要毁灭全世界，也不愿手指被刮伤」也不违反理性。[1]
+      因此，把这句口号理解成「理性只能引导激情，而不能独自规定目的」，是贴近原文的；但不宜把它现代化成某种二十一世纪的动机心理学结论，也不宜直接等同于「科学不能回答道德问题」——后者涉及的是后来更广为人知的是与应当问题，超出本节的论证范围。[1][2] 在这一字面主张之后，当代解释者仍争论：休谟是否承认「已知手段而不去采取」违反理性，从而给理性留下真正的实践规范作用。[2]
+    definitions:
+    - term: 激情（passions）
+      text: >-
+        在休谟的心灵理论中，激情属于印象而非观念，也就是生动、原始、并非从其他知觉摹写而来的知觉。Cohon 说明，直接激情包括欲望、厌恶、希望、恐惧、悲伤与喜悦等，由我们经验到或预期中的苦乐引起；某些本能（如身体欲求，以及希望所爱之人得福、所恨之人受害）也被归入此类。[2] 在 T 2.3.3 里，休谟强调激情是「原始的存在」，并不含有使之成为其他存在之摹本的表象性质。[1]
+    - term: 理性 / 知性（reason / understanding）
+      text: >-
+        本节中的理性，主要指知性的两种运作：证明推理（关于观念的抽象关系）与或然/因果推理（关于经验所揭示的对象关系）。休谟的论点是：这两种推理单独都不能产生行动动机；因果推理只在我们已经对某些对象有所关心时，才通过指出原因与结果来引导冲动的方向。[1]
+    - term: 工具主义的实践理性（instrumental practical reason）
+      text: >-
+        Cohon 用来概括一种解释选项：把「理性是激情的奴隶」读成——理性不仅发现达到目的的有效手段（这仍是理论性的因果推理），而且还要求我们采取这些手段。若「已知手段而不采取」被休谟视为违反理性，则理性就具有真正的实践方面，可以把某些行动归为不合理。[2] 对立的怀疑论读法则否认理性对行动施加任何要求，包括采取已知、可及手段这一要求。[2]
+    - term: 平静的激情（calm passions）
+      text: >-
+        休谟指出，有些真实的欲望与倾向几乎不在心灵中产生可感的骚动，更多地由其效果而非当下感觉被认识，因而常被误当成理性的决定。它们包括某些被植入的本能（如仁慈、愤恨、爱惜生命、对子女的慈爱），以及对善的一般欲求和对恶的一般厌恶。[1] 所谓「心志坚强」（strength of mind），在他看来是指平静的激情压过激烈的激情，而不是理性单独战胜了激情。[1]
+    milestones:
+    - year: '1739'
+      name: 《人性论》第一、二卷出版
+      explanation: >-
+        Hume Texts Online 将 Book 2, Of the Passions 标为 1739 年。口号所在的第二卷第三部分第三节标题为 “Of the influencing motives of the will.”[1]
+    - year: '1740'
+      name: 《人性论》第三卷「论道德」出版
+      explanation: >-
+        同一站点将 Book 3, Of Morals 标为 1740 年。Cohon 指出，休谟后来在 T 3.1.1 中把「表象论证」扩展到意愿与行动，用来支持伦理上的反理性主义；本次解答的引文以已打开的 T 2.3.3 为主，不从第三卷未在本次逐段核对的段落中摘句。[1][2]
+    views:
+    - position: 单凭理性不能产生或阻止意志行动；目的由激情设定，理性只发现并引导通向这些目的的因果手段，因此「是、而且只应当是激情的奴隶」
+      consensus_role: 对 T 2.3.3 文本最直接、也最广为接受的字面读法
+      evidence:
+        label: 一手文本中的论证，辅以权威哲学百科对同一段落的标准转述
+        note: >-
+          原文与段落定位均来自本次打开的 davidhume.org 文本（T 2.3.3.1–10，SBN 413–418）。[1] Cohon 的条目把这一主张概括为：理性单独只是激情的奴隶，即理性追求抽象关系与因果关系的知识，仅仅是为了实现激情的目标，自身并不提供动机。[2] 这是对文本的解释性综述，不是一项新的文本发现。
+      holders:
+      - name: David Hume
+        identity: >-
+          《人性论》（A Treatise of Human Nature, 1739–40）作者；此处依据的是 Hume Texts Online 所载 Book II, Part III, Section III 的文本。[1]
+      - name: Rachel Cohon
+        identity: >-
+          奥尔巴尼大学（University at Albany）哲学系教授，该校官方教师页写明其著有 Hume’s Morality: Feeling and Fabrication（牛津大学出版社，2008），并撰写了《斯坦福哲学百科》中关于休谟道德与政治哲学的条目。[2]
+      argument: >-
+        休谟先指出一种「哲学里甚至日常生活里都极为常见」的说法：人只在遵从理性时才有德，若有别的动机来争夺行为的主导，就应当反对它，直到它完全被制服或至少与理性一致。[1] 他认为这整个图景是谬误，并分两步反驳。第一步针对动机：证明推理处理的是观念世界，而意志把我们置于实在世界，因而本身几乎不引发行动；算术与机械学只有在已有某种目的时才有用。[1] 当我们预期某对象会带来苦乐，便产生厌恶或倾向，并环顾与之有因果关系的事物；推理的任务是发现这种关系，行动随之改变，但「冲动并非起于理性，而只是由它来引导」。若原因与结果对我们都无关紧要，知道它们如何联结也不会使我们关心。[1]
+        第二步是推论：既然后者不能产生意愿，它也不能靠自己阻止意愿。能够反对或延缓激情冲动的，只能是另一种相反的冲动；若这种相反冲动来自理性，理性就必须本来就能影响意志——而这已被否认。[1] 因此，与激情作战的那个原则，严格说来并不是理性，只是被不恰当地称作理性。紧接着出现那句名言：理性「是、而且只应当是激情的奴隶，永远不能僭称任何其他职务，而只能服务并服从它们」。[1]
+        「应当」在这里不是一条独立的道德命令，而是对他刚刚论证的职能划分的规范表述：理性不应被设想成另一个可以自行设定目的、并与激情对垒的官能。把这句口号从前后文里抽出来，当作「感情总是战胜理智」的心理学谚语，或当作「科学不能回答道德问题」的现代口号，都超出了本节实际写下的内容。
+      quotes:
+      - text: >-
+          In order to shew the fallacy of all this philosophy, I shall endeavour to prove first, that reason alone can never be a motive to any action of the will; and secondly, that it can never oppose passion in the direction of the will.
+        text_zh: 为了指出这整套哲学的谬误，我将首先努力证明：单凭理性永远不能成为任何意志行动的动机；其次，它也永远不能在意志的方向上反对激情。
+        attribution: David Hume, A Treatise of Human Nature
+        locator: T 2.3.3.1, SBN 413；Hume Texts Online, https://davidhume.org/texts/t/2/3/3
+        ref: 1
+      - text: >-
+          But 'tis evident in this case, that the impulse arises not from reason, but is only directed by it.
+        text_zh: 但在这种情形里显然可见：冲动并非起于理性，而只是由它来引导。
+        attribution: David Hume, A Treatise of Human Nature
+        locator: T 2.3.3.3, SBN 414
+        ref: 1
+      - text: >-
+          We speak not strictly and philosophically when we talk of the combat of passion and of reason. Reason is, and ought only to be the slave of the passions, and can never pretend to any other office than to serve and obey them.
+        text_zh: 当我们谈论激情与理性的争战时，我们说得既不严格，也不符合哲学。理性是、而且只应当是激情的奴隶，永远不能僭称任何其他职务，而只能服务并服从它们。
+        attribution: David Hume, A Treatise of Human Nature
+        locator: T 2.3.3.4, SBN 414–415
+        ref: 1
+    - position: 即便接受「理性不能评价目的」这一共同前提，解释者仍分歧于：休谟究竟是工具主义者——认为不采取已知手段便违反理性——还是对实践理性持怀疑态度，否认理性对行动施加任何要求
+      consensus_role: 当代休谟解释中的标准分歧，不是文本字面上已经关闭的结论
+      evidence:
+        label: 权威综述对解释选项的清理，而非一次新的文本考据裁决
+        note: >-
+          这一分歧的表述取自本次打开的 Cohon 条目第 3 节末段。[2] 她强调两种读法都承认：理性不能评价人们为自己设定的目的，只有激情选择目的，理性不能评价激情。[2] 她同时指出，休谟从未明确说「不采取已知、可及的手段」究竟违反还是不违反理性；表象论证的归类性结论偏向怀疑论读法，但该论证并未出现在道德《研究》中。[2] 本次未打开专门讨论这一分歧的期刊论文（例如条目文献中的 Bricke、Brown 等），故不转述那些论文的独立论证。
+      holders:
+      - name: Rachel Cohon
+        identity: 同上；此处转述的是她在 SEP 条目中对既有解释选项的分疏，而不是宣布其中一方已经获胜。[2]
+      argument: >-
+        休谟承认，若激情建立在虚假假定上，或选择了不足以达到既定目的的手段，我们可以不严格地称之为不合理；但即使在这两种情形里，严格说来不合理的也是判断，而不是激情本身。[1] 纠正错误之后，「我们的激情会不加反抗地向理性让步」，因此仍然没有激情与理性的战斗。[1] 工具主义读法把这一点向上推一步：理性不仅发现手段，还要求我们采取手段，从而可以对某些行动作合理/不合理的分类。[2]
+        怀疑论读法则抓住休谟那组极端例证，以及「激情、意愿与行动并非那种可与理性相矛盾的东西」这一表象论证：连「选择自己承认的较小之善、而不要较大之善」都不违反理性，更难说理性还保留着「必须采取已知手段」这类实践要求。[1][2] Cohon 提醒，那组极端例证里并没有直接列出「已知手段而不采取」这一条，因此文本并没有替任何一方把话说死。[2]
+        对原问题而言，这意味着：把口号理解成「理性服务于既定目的、不能独自设定目的」，有坚实的文本依据；但若再把它说成一种已经完成的工具理性理论，或说成彻底取消一切实践合理性标准，则是在进入休谟没有明确替我们裁定的解释争论。
+      quotes:
+      - text: >-
+          Interpreters further disagree as to whether Hume is an instrumentalist or a skeptic about practical reason. Either way, Hume denies that reason can evaluate the ends people set themselves; only passions can select ends, and reason cannot evaluate passions.
+        text_zh: 解释者进一步分歧于：休谟究竟是实践理性上的工具主义者，还是实践理性上的怀疑论者。无论取哪一边，休谟都否认理性能够评价人们为自己设定的目的；只有激情选择目的，理性不能评价激情。
+        attribution: Rachel Cohon, “Hume’s Moral Philosophy,” Stanford Encyclopedia of Philosophy
+        locator: 第 3 节 “The Influencing Motives of the Will” 末段；https://plato.stanford.edu/entries/hume-moral/（页面注明实质性修订于 2026-11-22）
+        ref: 2
+      - text: >-
+          'Tis not contrary to reason to prefer the destruction of the whole world to the scratching of my finger. 'Tis not contrary to reason for me to chuse my total ruin, to prevent the least uneasiness of an Indian or person wholly unknown to me. 'Tis as little contrary to reason to prefer even my own acknowledg'd lesser good to my greater, and have a more ardent affection for the former than the latter.
+        text_zh: 宁要毁灭全世界，也不愿我的手指被刮伤，这并不违反理性。我选择彻底毁灭自己，以防止一个与我完全不相识的印第安人或陌生人受到最轻微的不安，这也不违反理性。甚至宁可要我自己也承认的较小之善，而不要较大之善，并对前者怀有更热烈的爱，同样一点儿也不违反理性。
+        attribution: David Hume, A Treatise of Human Nature
+        locator: T 2.3.3.6, SBN 415–416
+        ref: 1
+    open_parts: >-
+      本节文本足以排除两种常见的简化：它既不是主张「人从不思考手段」，也不是一套关于现代实验室里动机如何产生的心理学理论。它留下的主要争议，是「奴隶」一喻是否还包含对实践理性的规范要求，尤其是对已知手段的要求；Cohon 把这一点明确标为解释者之间的分歧，而不是已决问题。[2]
+      休谟还用「平静的激情」解释人们何以误以为理性在与激情作战：当某些真实的激情不引发明显骚动时，它们会被当成理性的裁决；所谓心志坚强，是平静的激情压过激烈的激情，而且没有人能在一切场合都做到这一点。[1] 平静与激烈激情如何具体划分、这是否削弱了「理性毫无动机作用」的锋芒，属于需要结合第二卷其他章节来讨论的问题，本次没有逐段打开那些相邻章节来裁断。
+      此外，道德区分是否源出理性、是与应当的关系，属于《人性论》第三卷及道德《研究》中的后续论题。本次解答只依据已打开的 T 2.3.3 与 Cohon 条目中与该节直接相关的部分，不把那些后续论题写成已经在本节中得到证明。
+    references:
+    - id: 1
+      citation: >-
+        Hume, D. (1739–40). A Treatise of Human Nature, Book II, Part III, Section III, “Of the influencing motives of the will.” Hume Texts Online (paragraph numbers T 2.3.3.1–10; SBN 413–418).
+      url: https://davidhume.org/texts/t/2/3/3
+    - id: 2
+      citation: >-
+        Cohon, R. (2026). Hume’s moral philosophy. The Stanford Encyclopedia of Philosophy. First published 29 October 2004; substantive revision 22 November 2026.
+      url: https://plato.stanford.edu/entries/hume-moral/
+    - id: 3
+      citation: >-
+        Uticensis. (2011, June 8). What did David Hume mean when he said that “reason is a slave to the passions”? Philosophy Stack Exchange.
+      url: https://philosophy.stackexchange.com/questions/132/what-did-david-hume-mean-when-he-said-that-reason-is-a-slave-to-the-passions

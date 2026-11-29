@@ -1,0 +1,116 @@
+- id: 2026-11-25-psych-retinal
+  date: '2026-11-25'
+  category: psychology
+  title_zh: 大脑为什么要把眼睛形成的倒像再「翻正」？
+  title_en: Why would the brain flip the images perceived by your eyes?
+  commentary: >-
+    晶体把视网膜上的像倒过来，这是光学事实；可「再由大脑翻正」却偷偷假定脑子里还有一位在看屏幕的小人。把这幅内在屏幕拆掉，问题就从「如何翻正」变成「正立的视觉究竟依赖什么」。
+  source_name: Psychology Stack Exchange
+  source_url: https://psychology.stackexchange.com/questions/337/why-would-the-brain-flip-the-images-perceived-by-your-eyes
+  author: Steven Jeuris
+  source_type: stackexchange
+  tags:
+  - 视觉
+  - 视网膜倒像
+  - 知觉
+  - 适应
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-25'
+    consensus:
+      label: >-
+        视网膜因眼的光学而形成倒像，这是没有争议的；但「大脑必须把这幅倒像再翻正，我们才能看见正立的世界」并不是当代知觉理论的必要步骤。至少有一条重要的实验传统表明：视网膜像的倒立并不是「正立视觉」所必需的
+      note: >-
+        George M. Stratton 在 1897 年发表于 *The Psychological Review* 的长文《Vision without inversion of the retinal image》中，用透镜改变视网膜像的方向，并在第二部分的结论里写明：视网膜像的倒立位置因此并非「正立视觉」所必需，因为它并非触觉与视觉之间和谐所必需；实验表明，视与触的和谐并不依赖于视网膜像的倒立。[1][2]
+        原问题预设了「大脑会翻转图像」。这一预设把视网膜当成一幅有待被内部观察者观看的图画。Stratton 要检验的，是方向和谐是否要求某一特定的视网膜朝向，而不是为「内部翻正机制」提供一份电路图。
+        本次打开并 OCR 核对了该文的上下两篇（第 341–360 页与第 463–481 页）。未能打开后来关于倒转眼镜的现代脑成像研究（如 Linden 等），故不引用未核到的后继实验结果。
+    summary: >-
+      眼睛的屈光系统会在视网膜上生成倒像，这只是几何光学。由此并不能推出：知觉要「看起来正」，就必须在某处再做一次几何上的翻转。
+      「大脑把图像翻正」这种说法，暗含一幅容易引起误解的图画：视网膜上有一张照片，脑子里还有一个小人在看这张照片，于是照片必须先被摆正。可视觉系统并不是在看自己的视网膜，它是在通过视网膜活动来对世界作出反应。需要解释的是视觉方向如何与触摸、行动和身体感觉相一致，而不是谁在内部把画面转了 180 度。
+      Stratton 自己用一套透镜装置，使右眼通过透镜看世界，并把实验持续约八天（扣除蒙眼时间后净约 87 小时）。他要问的是更宽的问题：在人为改变视网膜像方向之后，上下、左右的方向重建如何发生，视与触的定位如何相互影响。[1]
+      在论文的收束处，他把关键结论写得很明确：视网膜像的倒立并不是「正立视觉」的必要条件，因为它不是视与触和谐的必要条件；实验表明，这种和谐并不依赖于视网膜像的倒立。视觉位置与触觉位置能够同一，并不要求对象在视野中处于某个特殊方向，或先经过一次视觉上的对调。[2]
+      因此，对原问题更妥当的回答不是「大脑用某某机制翻正」，而是：这个问题本身多半问错了。正立的视觉是一套跨感觉的和谐与行动的成功，而不是对一张内在照片的摆正；倒立的视网膜像也不是这套和谐必须缴纳的光学税。[2]
+    definitions:
+    - term: 视网膜倒像（inverted retinal image）
+      text: >-
+        由眼的光学造成的、相对于外部场景上下（以及相应方向上）颠倒的视网膜投影。Stratton 的实验通过透镜改变这一关系，从而检验倒立是否为「正立视觉」所必需。[1][2]
+    - term: 正立视觉（upright vision）
+      text: >-
+        Stratton 所讨论的并不是「脑子里的照片是否摆正」，而是视觉与触觉等感觉之间能否重新和谐，使我们在看见的位置上摸到、在摸到的位置上看到。[2]
+    - term: 局部标记的对应（correspondence of local signs）
+      text: >-
+        Stratton 用来解释视触和谐如何形成、以及为何可以重新协调的学说：某一触觉位置之所以「意味着」某一视觉位置，是因为二者长期一道出现，而不是因为两种「空间」之间有不可更改的先天对应。[2]
+    milestones:
+    - year: '1897'
+      name: Stratton 的「无视网膜倒像之视觉」实验
+      explanation: >-
+        George M. Stratton 在 *The Psychological Review* 分两期发表完整报告（第 4 卷第 341–360 页、第 463–481 页）。他本人既是实验者又是观察者，使用安置在右眼前的透镜管，并把实验从第一日中午持续到第八日中午。[1]
+        署名单位为 University of California。[1]
+    views:
+    - position: 视网膜像的倒立并不是正立视觉的必要条件；视与触的和谐来自长期一起出现的感觉对应，这种对应可以在新的视网膜朝向下重新建立
+      consensus_role: 知觉史上的经典实验结论，直接反驳「必须先把倒像翻正」的预设
+      evidence:
+        label: 单被试、自我观察的长期穿戴实验，报告详尽，但不是大样本对照试验
+        note: >-
+          依据是本次打开并 OCR 核对的 1897 年全文。实验只有 Stratton 本人一名观察者，许多记录依赖内省与行为描述，这是该证据的真实限度；它仍然足以打击「某一特定视网膜朝向对正立视觉必不可少」的强主张。[1][2]
+      holders:
+      - name: George M. Stratton
+        identity: >-
+          该文署名 “Professor George M. Stratton, University of California”。[1]
+      argument: >-
+        原问题里的「为什么」预设了大脑确实在做一次翻转。Stratton 把需要检验的命题换成：对象是否必须在视野中的某个特定位置上出现，视与触才能合一。
+        他的结论是：实验清楚地表明，视与触的和谐并不依赖于视网膜像的倒立。一个对象在视觉中的位置与它在触觉中的位置要成为同一个位置，并不要求先有一次视觉上的对调，也不要求它在视野中取某个特殊方向。[2]
+        他用来解释这一点的，是局部标记的对应，而不是一种先天固定的「触觉空间」与「视觉空间」关系。某一触觉经验所提示的视觉位置，取决于我们在拥有那种触觉时经常在哪里看见该对象；如果这种触觉经验转而一律伴随另一种视觉位置，两种感觉报告就会意味着同一件事，其位置也会同一。[2]
+        因此，「大脑翻正图像」既不是对光学事实的必要补充，也不是对 Stratton 结果的良好摘要。更好的说法是：正立是学会了的、可重新协调的跨感觉一致，而不是对一张内在照片的几何矫正。
+      quotes:
+      - text: >-
+          The inverted position of the retinal image is, therefore, not essential to ‘upright vision,’ for it is not essential to a harmony between touch and sight
+        text_zh: >-
+          因此，视网膜像的倒立位置并非「正立视觉」所必需，因为它并非触觉与视觉之间的和谐所必需。
+        attribution: George M. Stratton，Vision without inversion of the retinal image
+        locator: Psychological Review, 1897, 第 475 页，第二部分即将转入第 476 页处的结论句
+        ref: 2
+      - text: >-
+          The experiment makes it clear that the harmony between sight and touch does not depend on the inversion of the retinal image. The spatial identity of tactual and visual objects evidently does not require that there should be a visual transposition of objects or that they should be given some special direction in the visual field.
+        text_zh: >-
+          实验清楚地表明，视觉与触觉之间的和谐并不依赖于视网膜像的倒立。触觉对象与视觉对象在空间上的同一性，显然并不要求对象先经过一次视觉上的对调，或在视野中被赋予某个特殊方向。
+        attribution: George M. Stratton，同上
+        locator: 同文第 480 页，“But to return to the more significant features of the experiment” 之后
+        ref: 2
+
+    - position: 「大脑必须先把视网膜上的倒像翻正，我们才能看见正立的世界」把视网膜当成一幅有待内部观察者观看的图画；这一预设既非光学事实所强制，也被 Stratton 的实验所削弱
+      consensus_role: 常见的直观说法，是原问题的预设，而不是一条已证实的知觉机制
+      evidence:
+        label: 概念批评，加上 Stratton 对「投影理论」之主要理由已被实验拿走的判断
+        note: >-
+          光学上的倒像是事实，但「因此必须再翻一次」是推论。Stratton 在结论中写道，实验去掉了投影理论存在的主要理由；他同时反对把头部或眼动的「绝对」肌肉方向当作理解视触和谐的决定性证据。[2]
+          本次没有打开一篇独立捍卫「内部翻正」机制的现代论文，故把这一观点写成有待检验、并已被该经典实验削弱的直观预设，而不是某个仍占主流的实验室学说。
+      holders:
+      - name: George M. Stratton
+        identity: >-
+          同上。此处依据的是他对投影理论以及「必须先做视觉对调」这一要求的否定，而不是另一位被核对手稿的持有者。[2]
+      argument: >-
+        原问题中的「为什么」已经把「大脑会翻转图像」当成事实。可如果视觉系统并不是在观看自己的视网膜，而是用视网膜活动来引导行动并与触摸相协调，那么就不需要一位内部观察者先把照片摆正。
+        Stratton 认为，视觉对象与触觉对象在空间上的同一性，并不要求先有一次视觉上的对调，或要求对象在视野中占据某个特殊方向。他还写：实验因此拿走了投影理论存在的主要理由。[2]
+        这一观点作为「被拒绝的预设」仍然值得单独写出，因为它解释了问题为什么会以这种形式被提出，以及为什么回答不能从「寻找翻正回路」开始。
+      quotes:
+      - text: >-
+          The chief reason for the existence of the projection theory is therefore taken away.
+        text_zh: >-
+          因此，投影理论得以存在的主要理由就被拿走了。
+        attribution: George M. Stratton，Vision without inversion of the retinal image
+        locator: Psychological Review, 1897, 第 480 页，在说明和谐不依赖视网膜倒立之后
+        ref: 2
+    open_parts: >-
+      单被试的十九世纪实验不能回答现代问题：适应主要是感觉运动的重新校准，还是也包括「世界看起来重新正过来了」的现象体验？后来的倒转眼镜研究对此有分歧，本次未能打开那些全文，故不转述其结果。
+      Stratton 自己也讨论了摘下透镜后的后效、声音定位以及身体运动如何使新经验更和谐，这些细节表明适应是逐步、可逆、且依赖行动的，而不是一次开关式的「翻正」。[2]
+      「图像在视网膜上是倒的」这一光学事实仍然成立；被拒绝的只是「因此大脑必须再翻一次」这一推论。
+    references:
+    - id: 1
+      citation: >-
+        Stratton, G. M. (1897). Vision without inversion of the retinal image. Psychological Review, 4, 341–360. 本次打开并经 OCR 核对的是 Wikimedia Commons 提供的扫描件（File:Stratton.1897a.pdf）：https://commons.wikimedia.org/wiki/Special:FilePath/Stratton.1897a.pdf
+      url: https://commons.wikimedia.org/wiki/Special:FilePath/Stratton.1897a.pdf
+    - id: 2
+      citation: >-
+        Stratton, G. M. (1897). Vision without inversion of the retinal image (concluded). Psychological Review, 4, 463–481. 本次打开并经 OCR 核对的是 Wikimedia Commons 提供的扫描件（File:Stratton.1897b.pdf）：https://commons.wikimedia.org/wiki/Special:FilePath/Stratton.1897b.pdf
+      url: https://commons.wikimedia.org/wiki/Special:FilePath/Stratton.1897b.pdf

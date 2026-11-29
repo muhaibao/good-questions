@@ -1,0 +1,223 @@
+- id: 2026-11-23-biz-minimum-wage
+  date: '2026-11-23'
+  category: business
+  title_zh: 提高最低工资的经济目的是什么？
+  title_en: What is the economic purpose of increasing the minimum wage?
+  commentary: 这道题把「目的」和「效果」分开了：即便就业效应仍有争论，也仍要问提高工资下限究竟想解决什么问题——减贫、再分配，还是矫正买方垄断。把「经济学家早已意见一致」当成前提，本身就需要核对。
+  source_name: Economics Stack Exchange
+  source_url: https://economics.stackexchange.com/questions/429/what-is-the-economic-purpose-of-increasing-the-minimum-wage
+  author: Mathematician
+  source_type: stackexchange
+  tags:
+  - 最低工资
+  - 就业
+  - 买方垄断
+  - 贫困
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-23'
+    consensus:
+      label: 提高最低工资的常见政策目标是提高低工资劳动者的收入并减轻贫困；但在竞争性劳动市场模型中，有效的工资下限会导致部分低效率劳动者失业。这一教科书预测与较新的实证结果长期对立，学界并没有单一结论
+      note: >-
+        原问题把「经济学家普遍认为最低工资扭曲均衡、增加非熟练劳动力失业」当作既定前提，再问提高它有何经济理由。[0]
+        这一前提并不成立。Stigler 1946 年的经典分析把大众目标写成消除极端贫困，同时在竞争性条件下预言：若最低工资生效，边际产品低于下限的工人会被解雇。[1]
+        Card 与 Krueger 对 1992 年新泽西最低工资上调的快餐店前后对照，没有发现就业下降的迹象，结论段甚至报告就业增加，并写明这与教科书的中心预测相反。[2]
+        Neumark 与 Wascher 的长篇综述则明确写到：文献估计区间很宽，因而对低工资就业的总体效应缺乏共识；但他们同时认为，「新近研究不再支持传统的就业下降观点」这一说法显然不正确，他们视为最可信的研究绝大多数指向负向就业效应。[3]
+        Dube、Lester 与 Reich 用跨州相邻县比较，报告在其所考察的美国最低工资上调幅度内，没有可检出的就业损失。[4]
+        美国国会预算办公室（CBO）2019 年官方报告同时给出了收入上升、部分家庭脱贫，以及中位估计下的就业减少，并强调就业效应的不确定性很大。[5]
+        2013 年 IGM/Clark Center 对顶尖学术经济学家的调查，也显示出对「提到 9 美元是否会明显增加低技能者就业难度」存在明显分歧。[6]
+    summary: >-
+      原题问的不是「该不该涨」，而是：在承认价格下限会干扰供需的教科书图像之后，提高最低工资是否仍有严格的经济理由。[0]
+      把「目的」和「效果」分开，有助于看清争论。就目的而言，Stigler 写得很清楚：最低工资立法的流行目标——消除极端贫困——本身几乎不必争论；真正要问的是它是否减少贫困，以及是否存在更有效的替代政策。他自己的答案是「否」与「是」。[1]
+      就机制而言，竞争性劳动市场给出的预测也很明确：每个工人得到其边际产品的价值；若最低工资生效，则服务价值低于下限的工人会被解雇，或转入未受管制的部门、失业或退出劳动力。[1] 同一篇文章也已经指出另一种理论可能：若雇主对给定质量的劳动具有显著的工资决定权，设定得当的最低工资可以提高工资和就业，并使工资更接近边际产品价值；但他随即强调，全国统一的最低工资很难满足「恰到好处」的各项条件。[1]
+      实证争论从 1990 年代所谓「新最低工资研究」起变得尖锐。Card 与 Krueger 调查了新泽西最低工资从每小时 4.25 美元提到 5.05 美元前后的 410 家快餐店，并与宾夕法尼亚东部未调薪的店铺以及新泽西州内原本已高工资的店铺比较，摘要的判断是：没有迹象表明这次上调减少了就业。[2] Dube、Lester 与 Reich 把个案研究推广到 1990–2006 年全美跨州相邻县，同样报告没有不利的就业效应，并认为传统未控制地方经济条件的方法，会因与政策无关的空间异质性而产生虚假的负向结果。[4]
+      相反的阅读来自 Neumark 与 Wascher：他们承认估计值范围很宽、总体效应缺乏共识，但认为被调查的多数研究、尤其是他们视为最可信的研究，相对一致地指向负向就业效应，而且对技能最低的群体证据更强；他们几乎看不到有说服力的正向就业效应，尤其是在竞争性模型所针对的更宽群体上。[3]
+      CBO 的官方评估把这两面写在同一份报告里：提高联邦最低工资，对多数低工资工人意味着收入和家庭收入上升，并可使一些家庭脱贫；但另一些低工资工人会失去工作，其家庭收入下降，有时会降到贫困线以下。[5] 以把联邦最低工资本到 2025 年提到 15 美元并指数化这一方案为例，CBO 的中位估计是：2025 年平均一周将有 130 万本来会就业的工人失业，同时低于贫困线的人数将减少 130 万；就业变化有约三分之二的可能落在「接近零」到减少 370 万之间。[5]
+      因此，提高最低工资可以有清晰的规范目标（提高低端工资、减轻贫困，在买方力量存在时甚至可能改善配置），但其就业与分配效果在经验上仍有严重分歧。把「经济学家已经形成共识、因而涨工资没有经济理由」或反过来「已经证明没有失业代价」写成定论，都不符合已打开的一手文献。
+    definitions:
+    - term: 竞争性工资决定（competitive wage determination）
+      text: Stigler 用来描述雇主对给定技能与努力程度的劳动没有工资控制权的情形：每个工人得到其边际产品的价值。此时若最低工资生效，服务价值低于下限的工人会被解雇，或转入未受管制部门、失业或退出劳动力。[1]
+    - term: 雇主工资决定 / 买方垄断式市场（employer wage determination / monopsony-like market）
+      text: 若雇主对给定质量的劳动具有显著工资决定权，他可以把工资定在低于竞争性水平之处。Stigler 用假想数字说明：设定得当的最低工资可以提高就业和工资，并使工资更接近边际产品价值；但全国统一下限很难对准「正确」的水平，定得过高仍会减少就业。[1] Card 与 Krueger 也讨论了这类模型，并写明他们的总体发现难以用标准竞争模型或供给约束（如买方垄断或均衡搜寻）模型来解释。[2]
+    - term: 新最低工资研究（new minimum wage research）
+      text: Neumark 与 Wascher 用来指称 1990 年代初以来、更多利用州级差异和其他识别策略来估计最低工资就业效应的文献传统。他们指出，与较早综述相对狭窄的弹性共识相比，这一传统给出的估计区间更宽。[3]
+    milestones:
+    - year: '1946'
+      name: Stigler 给出竞争性市场的经典政策分析
+      explanation: 在《美国经济评论》发表《最低工资立法的经济学》，区分减贫目标与配置、就业、家庭收入效应，并讨论雇主控制工资时的例外情形。[1]
+    - year: '1992–1994'
+      name: 新泽西—宾夕法尼亚快餐自然实验
+      explanation: 新泽西于 1992 年 4 月 1 日把最低工资从 4.25 美元提到 5.05 美元。Card 与 Krueger 据此调查 410 家快餐店，1994 年在 AER 报告未发现就业下降。[2]
+    - year: '2007 / 2010'
+      name: 综述分歧与相邻县设计
+      explanation: Neumark 与 Wascher 发表对「新最低工资研究」的长篇评述，强调负向就业效应仍占多数可信证据；[3] Dube、Lester 与 Reich 用 1990–2006 年跨州相邻县比较，报告没有可检出的就业损失。[4]
+    - year: '2013 / 2019'
+      name: 专家调查与 CBO 官方评估
+      explanation: IGM/Clark Center 就联邦最低工资提到 9 美元的就业与福利含义询问学术经济学家，意见明显分歧；[6] CBO 发布关于提高联邦最低工资对就业与家庭收入影响的报告，同时给出中位就业损失与减贫估计，并标明很大的不确定性区间。[5]
+    views:
+    - position: 在竞争性劳动市场中，有效的最低工资会解雇边际产品低于下限的工人；作为减贫工具，它瞄准不准，因而提高下限并不是实现其流行目标的可靠办法
+      consensus_role: 长期占据教科书核心位置的理论预测，也是原问题当作「一般接受」的那一侧
+      evidence:
+        label: 经典理论分析，辅以后来仍坚持负向就业效应的文献综述
+        note: >-
+          Stigler 1946 年的文章是理论与政策评论，不是一项现代识别策略下的经验估计；文中关于总就业的数量推测（「可能有数十万工人被解雇」）被他自己写成「没有人知道确切数字」。[1]
+          Neumark 与 Wascher 的判断来自对既有研究的分类阅读，而不是一篇新的随机试验；他们明确承认估计值范围很宽、领域缺乏总体共识，其「最可信研究」的名单本身是作者的评估。[3]
+          竞争性预测是否适用于具体市场，取决于该市场是否接近完全竞争，以及上调幅度是否「有效」约束了工资。
+      holders:
+      - name: George J. Stigler
+        identity: '《The Economics of Minimum Wage Legislation》（American Economic Review, 1946）作者。文中脚注将其署为明尼苏达大学经济学教授。[1]'
+      - name: David Neumark、William Wascher
+        identity: '《Minimum Wages and Employment》（IZA Discussion Paper No. 2570, 2007）作者。通讯作者 Neumark 当时署于加州大学欧文分校（兼 PPIC、NBER 与 IZA）；Wascher 署于美国联邦储备理事会。文中声明观点属于作者，不一定反映美联储理事会立场。[3]'
+      argument: >-
+        Stigler 把问题从「要不要消除极端贫困」转到「最低工资能不能做到、有没有更好办法」。在竞争性工资决定下，生效的最低工资主要带来他所谓的配置效应：产出下降，略低于下限的人或许提高收入，显著低于下限的人收入减少。[1] 关于总就业，他的方向性判断是：最低工资越高，被解雇的受覆盖工人越多；直接失业「可观且确定」，并由此推定对总就业的净效应是不利的。[1]
+        即便承认雇主可能具有工资控制权，他也认为这对全国性最低工资「并不十分相关」：最优下限必须选得正确、随职业与工人质量、随企业、并随时间迅速变化，而当时并没有可容忍地准确的方法去导出所需的供需曲线。[1]
+        半个多世纪后，Neumark 与 Wascher 并不否认文献已经变得远更混杂，但他们拒绝「新研究已经推翻传统观点」的说法。在他们的计数里，综述表中的 102 个条目约三分之二相对一致地指向负向就业效应；他们标出的 33 项「最可信」证据中，28 项（85%）指向负向效应；若聚焦最可能受害的低技能群体，证据在他们看来尤其强。[3]
+        按这一侧的逻辑，提高最低工资的「经济目的」如果是减贫或提高最弱势者的福利，机制上并不可靠：受益的是保住工作、工资被抬高的人，代价往往落在技能最低、最可能失去工作的人身上。
+      quotes:
+      - text: >-
+          The popular objective of minimum wage legislation—the elimination
+          of extreme poverty—is not seriously debatable. The important questions are
+          rather (1) Does such legislation diminish poverty? (2) Are there efficient
+          alternatives?
+        text_zh: 最低工资立法的流行目标——消除极端贫困——并不是真正需要争论的。重要的问题反而是：（1）这类立法是否减少贫困？（2）是否存在有效的替代方案？
+        attribution: George J. Stigler，The Economics of Minimum Wage Legislation
+        locator: American Economic Review 36(3), 1946, 第 358 页
+        ref: 1
+      - text: >-
+          Each worker receives the value of his marginal product under competition.
+          If a minimum wage is effective, it must therefore have one of two effects:
+          first, workers whose services are worth less than the minimum wage are
+          discharged (and thus forced into unregulated fields of employment, or into
+          unemployment or retirement from the labor force); or, second, the productivity
+          of low-efficiency workers is increased.
+        text_zh: 在竞争条件下，每个工人得到其边际产品的价值。因此，若最低工资生效，它必定产生两种效果之一：第一，服务价值低于最低工资的工人被解雇（从而被迫进入未受管制的就业领域，或陷入失业，或退出劳动力）；第二，低效率工人的生产率提高。
+        attribution: George J. Stigler，The Economics of Minimum Wage Legislation
+        locator: American Economic Review 36(3), 1946, 第 358 页（Competitive Wage Determination 一节）
+        ref: 1
+      - text: >-
+          However, the oft-stated assertion that recent research fails to support the
+          traditional view that the minimum wage reduces the employment of low-wage
+          workers is clearly incorrect. A sizable majority of the studies surveyed in
+          this monograph give a relatively consistent (although not always statistically
+          significant) indication of negative employment effects of minimum wages.
+          In addition, among the papers we view as providing the most credible evidence,
+          almost all point to negative employment effects, both for the United States
+          as well as for many other countries.
+        text_zh: 然而，那种常被提出的断言——近期研究不再支持「最低工资会减少低工资工人就业」的传统观点——显然是不正确的。本专论所评述的研究中，相当大部分相对一致地（尽管并不总是统计显著）显示最低工资具有负向就业效应。此外，在我们视为提供最可信证据的论文中，几乎全部都指向负向就业效应，无论是对美国还是对许多其他国家。
+        attribution: David Neumark 与 William Wascher，Minimum Wages and Employment
+        locator: IZA Discussion Paper No. 2570, 2007, 摘要
+        ref: 3
+    - position: 在低工资劳动市场中，适度提高最低工资可以提高低收入者的工资，而不一定带来可检出的就业损失；若雇主具有买方力量，理论上甚至可能同时提高工资与就业
+      consensus_role: 1990 年代以来最有影响的「新最低工资研究」立场之一，直接挑战教科书的单向预测
+      evidence:
+        label: 自然实验与相邻县面板估计，外加教科书中已有的买方力量理论
+        note: >-
+          Card 与 Krueger 的对象是快餐业店铺，时间窗口覆盖一次州级上调；他们自己也提出，总体发现难以用标准竞争模型或买方垄断/搜寻模型来解释，因此机制并未被他们的数据单独裁定。[2]
+          Dube、Lester 与 Reich 考察的是 1990–2006 年美国已经出现过的最低工资上调幅度，结论不能自动外推到更大、更快的全国性上调；作者也提醒，估计更多涉及低工资岗位而非低工资工人，且未解决企业是否以更高技能工人替代低技能工人的问题。[4]
+          Stigler 对雇主工资决定的算术例子是假想数据，而且他本人认为这对全国统一下限「不是很相关」。[1]
+      holders:
+      - name: David Card、Alan B. Krueger
+        identity: '《Minimum Wages and Employment: A Case Study of the Fast-Food Industry in New Jersey and Pennsylvania》（American Economic Review, 1994）作者。文中单位署为普林斯顿大学经济系。[2]'
+      - name: Arindrajit Dube、T. William Lester、Michael Reich
+        identity: '《Minimum Wage Effects Across State Borders: Estimates Using Contiguous Counties》（Review of Economics and Statistics, 2010）作者。脚注当时将 Dube 署于马萨诸塞大学阿默斯特分校经济系，Lester 署于北卡罗来纳大学教堂山分校城市与区域规划系，Reich 署于加州大学经济系与劳资关系研究所（IRLE）。[4]'
+      argument: >-
+        如果问题是「有没有经济机制，使提高最低工资可以改善低工资工人的处境」，这一侧给出了两条路径。一条是理论的：当雇主有工资决定权时，过低的工资并不等于市场出清；Stigler 自己的表 II 显示，把工资从 20 美元提到 24 美元可以使就业从 50 人增加到 70 人——当然，再高过 28 美元又会减少就业。[1]
+        另一条是经验的。Card 与 Krueger 问的是：低工资雇主面对最低工资上调会怎样反应？他们写明，传统理论的预测是明确的：上升导致完全竞争雇主削减就业（并引用了 Stigler 1946）。[2] 他们对新泽西与宾夕法尼亚东部快餐店的前后比较，以及新泽西州内高工资与低工资店铺的比较，都没有给出就业下降的迹象；结论段更写明，无论用哪一种对照，他们都发现这次上调增加了就业，并且多种设定都未出现负向就业效应。[2]
+        Dube、Lester 与 Reich 把这种地方性对照推广到全部跨州相邻县，摘要中的判断是「没有不利的就业效应」；在结论中他们进一步写：就过去数十年美国出现过的那类上调而言，使用地方比较、从而控制就业增长异质性的方法更为可靠，这些估计表明没有可检出的就业损失。[4]
+        若这一阅读成立，提高最低工资的经济目的就可以说成：在不造成明显失业的前提下提高低工资岗位的报酬，并在存在买方力量时纠正过低的工资。不过，就连 Card 与 Krueger 也承认，他们的发现整体上既不好用标准竞争模型解释，也不好用供给约束模型解释，[2] 因此「目的能够实现」并不等于「机制已经清楚」。
+      quotes:
+      - text: >-
+          We find no indication that the rise in the minimum wage reduced
+          employment.
+        text_zh: 我们没有发现任何迹象表明，这次最低工资上调减少了就业。
+        attribution: David Card 与 Alan B. Krueger，Minimum Wages and Employment
+        locator: American Economic Review 84(4), 1994, 第 772 页，开篇摘要段
+        ref: 2
+      - text: >-
+          Contrary to the central prediction of the textbook model of the minimum wage,
+          but consistent with a number of recent studies based on cross-sectional
+          time-series comparisons of affected and unaffected markets or employers,
+          we find no evidence that the rise in New Jersey's minimum wage reduced
+          employment at fast-food restaurants in the state.
+        text_zh: 与最低工资教科书模型的中心预测相反，但与若干基于受影响与未受影响市场或雇主的截面—时间序列比较的近期研究相一致，我们没有发现证据表明新泽西最低工资的上调减少了该州快餐店的就业。
+        attribution: David Card 与 Alan B. Krueger，Minimum Wages and Employment
+        locator: American Economic Review 84(4), 1994, 第 792 页，IX. Conclusions
+        ref: 2
+      - text: >-
+          These estimates suggest no detectable employment losses from the kind of
+          minimum wage increases we have seen in the United States.
+        text_zh: 这些估计表明，就我们在美国所见的那类最低工资上调而言，没有可检出的就业损失。
+        attribution: Arindrajit Dube、T. William Lester 与 Michael Reich，Minimum Wage Effects Across State Borders
+        locator: Review of Economics and Statistics 92(4), 2010, 第 962 页，结论段
+        ref: 4
+    - position: 就政策评估而言，提高最低工资往往同时带来低工资劳动者的收入增益（包括部分减贫）和不确定、但中位估计不为零的就业损失；目的可以部分达到，代价的大小仍无共识
+      consensus_role: 官方综合评估与专家调查所反映的「两面都在、尚未结算」的中间立场
+      evidence:
+        label: CBO 对联邦方案的官方模拟，以及 IGM 专家调查的公开投票表
+        note: >-
+          CBO 2019 年报告不是新的微观计量论文，而是基于已有研究和对工资增长、就业反应参数的中位与区间假设所做的政策模拟；报告开篇就强调任何方案的就业效应都有很大不确定性，且反应参数的可能区间并不对称：若大于中位数，可能会大得多。[5]
+          本次打开的是该报告官方 PDF 的 Internet Archive 快照（因 cbo.gov 对自动抓取返回 403）；文本与报告编号 CBO-55410、页面 www.cbo.gov/publication/55410 一致。[5]
+          IGM/Clark Center 2013 年调查针对的是提到每小时 9 美元并指数化的具体方案，不能直接外推到 15 美元或不同国家制度；本文只报告从已打开的逐人投票表清点出的未加权票数，不转述页面上以图像展示、未能逐字读出的置信度加权百分比。[6]
+      holders:
+      - name: 美国国会预算办公室（Congressional Budget Office）
+        identity: 美国国会的非党派预算机构。2019 年 7 月报告《The Effects on Employment and Family Income of Increasing the Federal Minimum Wage》由其撰写并发布。[5]
+      - name: IGM/Clark Center 经济专家小组（2013 年最低工资调查的响应者）
+        identity: 芝加哥大学布斯商学院 IGM Forum（现 Kent A. Clark Center for Global Markets）组织的学术经济学家调查。2013 年 2 月 26 日公布的「Minimum Wage」问卷，公开列出包括 Acemoglu、Autor、Chetty、Deaton、Hoxby、Saez、Thaler 等人在内的逐人投票与简短评论。[6]
+      argument: >-
+        若把「经济目的」理解成可观察的政策结果，而不是某一学派的理论推论，CBO 的写法最为直接。它考察三种到 2025 年把联邦最低工资分别提到 15、12 与 10 美元的方案，并一开篇就并置两种主效应：对多数低工资工人，收入和家庭收入会增加，一些家庭将脱贫；但另一些低工资工人会失去工作，其家庭收入下降，有时降到贫困线以下。[5]
+        对 15 美元方案，中位估计是 2025 年平均一周减少 130 万就业（相当于就业人数下降 0.8%），同时使低于贫困线的人数减少 130 万；工资低于 15 美元的 1700 万工人会因此提高工资，另外约 1000 万略高于新下限的工人也可能间接受益。[5] 关键的是不确定性：CBO 估计就业变化有约三分之二的可能落在接近零到减少 370 万之间。[5] 较小的 12 美元与 10 美元方案，就业与减贫效应都相应缩小。[5]
+        专家层面的分歧与这份官方谨慎态度一致。在 2013 年关于「提到 9 美元是否会明显增加低技能者找工作难度」的问题上，已公布的逐人投票未加权结果为：同意 13 票，不同意 12 票，不确定 9 票，无意见 1 票，未作答 3 票。[6] 这不是「一边倒反对最低工资」，也不是「已经证明没有就业代价」。
+        回到原题：提高最低工资可以有明确的分配目的，并且按 CBO 的中位估计，这一目的在减贫上会部分实现；但同一估计也包含就业损失，而且区间宽到足以包含「接近于没有损失」。经济理由存在，却不是一张已经结算清楚的成本—收益表。
+      quotes:
+      - text: >-
+          Increasing the federal minimum wage would have two principal
+          effects on low-wage workers. For most low-wage workers,
+          earnings and family income would increase, which would
+          lift some families out of poverty. But other low-wage
+          workers would become jobless, and their family income
+          would fall—in some cases, below the poverty threshold.
+        text_zh: 提高联邦最低工资会对低工资工人产生两项主要影响。对大多数低工资工人而言，收入和家庭收入会增加，从而使一些家庭脱贫。但另一些低工资工人会失去工作，其家庭收入会下降——有些情况下会降到贫困线以下。
+        attribution: Congressional Budget Office，The Effects on Employment and Family Income of Increasing the Federal Minimum Wage
+        locator: 2019 年 7 月报告，Summary，第 1 页
+        ref: 5
+      - text: >-
+          According to CBO’s median estimate, under the $15
+          option, 1.3 million workers who would otherwise be
+          employed would be jobless in an average week in 2025.
+          (That would equal a 0.8 percent reduction in the number
+          of employed workers.) CBO estimates that there is about
+          a two-thirds chance that the change in employment
+          would lie between about zero and a reduction of 3.7 million
+          workers.
+        text_zh: 按照 CBO 的中位估计，在 15 美元方案下，2025 年平均一周将有 130 万本来会就业的工人失业（相当于就业人数减少 0.8%）。CBO 估计，就业变化有约三分之二的可能落在接近零到减少 370 万工人之间。
+        attribution: Congressional Budget Office，The Effects on Employment and Family Income of Increasing the Federal Minimum Wage
+        locator: 2019 年 7 月报告，Summary，第 1 页
+        ref: 5
+    open_parts: >-
+      目的与效果仍不应被写成已经统一结算。竞争性模型、买方垄断模型和不同识别策略下的估计，对同一项政策给出的就业弹性可以从明显为负到接近于零，Neumark 与 Wascher 自己也把「估计区间很宽、缺乏总体共识」写在摘要的开头。[3][4]
+      现有主要证据多来自美国州级或地方性、幅度相对有限的上调；能否外推到更大的全国性提高（例如迅速提到 15 美元），正是 CBO 用宽区间来表达的那种不确定性。[5]
+      即便就业的平均效应接近零，仍可能存在对青少年、残疾工人或最缺乏技能者的不利分配效应，以及工作时长、价格、技能替代和不被计入就业人数的其他调整；Dube 等人已提醒，他们的估计更接近「对低工资岗位」而非「对低工资工人」。[4]
+      与最低工资并行的政策（如劳动所得税抵免 EITC）是否在瞄准贫困上更有效，是 Stigler 提出、后来文献反复讨论的问题，但本文未打开那些专门比较研究，故不在此下判断。[1]
+      至于原问题所问的「经济目的」，规范目标（提高低端报酬、减轻贫困、在买方力量下纠正过低工资）是清楚的；这些目标在经验上能实现多少，仍然是开放的实证问题。
+    references:
+    - id: 0
+      citation: Mathematician (2014). What is the economic purpose of increasing the minimum wage? Economics Stack Exchange.
+      url: https://economics.stackexchange.com/questions/429/what-is-the-economic-purpose-of-increasing-the-minimum-wage
+    - id: 1
+      citation: 'Stigler, G. J. (1946). The economics of minimum wage legislation. American Economic Review, 36(3), 358–365.'
+      url: https://www.cooperative-individualism.org/stigler-george_the-economics-of-minimum-wage-legislation-1946-jun.pdf
+    - id: 2
+      citation: 'Card, D., & Krueger, A. B. (1994). Minimum wages and employment: A case study of the fast-food industry in New Jersey and Pennsylvania. American Economic Review, 84(4), 772–793.'
+      url: https://davidcard.berkeley.edu/papers/njmin-aer.pdf
+    - id: 3
+      citation: 'Neumark, D., & Wascher, W. (2007). Minimum wages and employment (IZA Discussion Paper No. 2570). Institute for the Study of Labor.'
+      url: https://docs.iza.org/dp2570.pdf
+    - id: 4
+      citation: 'Dube, A., Lester, T. W., & Reich, M. (2010). Minimum wage effects across state borders: Estimates using contiguous counties. Review of Economics and Statistics, 92(4), 945–964.'
+      url: https://irle.berkeley.edu/wp-content/uploads/2010/11/Minimum-Wage-Effects-Across-State-Borders.pdf
+    - id: 5
+      citation: 'Congressional Budget Office. (2019). The effects on employment and family income of increasing the federal minimum wage.'
+      url: https://web.archive.org/web/20210101030423/https://www.cbo.gov/system/files/2019-07/CBO-55410-MinimumWage2019.pdf
+    - id: 6
+      citation: 'IGM Forum / Kent A. Clark Center for Global Markets. (2013, February 26). Minimum wage (Economic Experts Panel survey).'
+      url: https://kentclarkcenter.org/surveys/minimum-wage/

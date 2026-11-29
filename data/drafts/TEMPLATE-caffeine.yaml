@@ -1,0 +1,90 @@
+- id: 2026-11-21-psych-caffeine
+  date: '2026-11-21'
+  category: psychology
+  title_zh: 对已经习惯咖啡因的人，咖啡因还能提高表现吗？
+  title_en: Does caffeine improve performance for habituated consumers?
+  commentary: 咖啡因是史上使用最广的精神活性物质之一，可是「提神」究竟是真的增益，还是只是把戒断后的不适补回去，会改变我们对日常那一杯的理解。
+  source_name: Psychology Stack Exchange
+  source_url: https://psychology.stackexchange.com/questions/111/does-caffeine-improve-performance-for-habituated-consumers
+  author: Jeromy Anglim
+  source_type: stackexchange
+  tags:
+  - 咖啡因
+  - 认知表现
+  - 戒断
+  - 心理药理学
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-21'
+    consensus:
+      label: 对习惯性使用者而言，「一杯咖啡带来的许多表现和心境好处」很可能主要是逆转短暂戒断，而不是相对于长期不用咖啡因的净增益——这是一篇有影响的系统评论的核心判断；争论并未完全结束
+      note: >-
+        James 与 Rogers 回顾了三类试图克服标准安慰剂试验混淆的研究设计，认为只有长期戒断研究才能明白揭示咖啡因的净效应；总体上看，在长期使用对长期戒断的条件下，几乎没有证据表明咖啡因对表现或心境有益，而表面的好处几乎完全可归因于逆转短暂戒断带来的不良效应。[1]
+        该文也记载，这一判断本身一直有辩论，且有采用不同方法的研究者持不同意见。本文只依据这篇已打开的 2005 年综述，不转述未核对的后续反驳实验之具体数字。
+    summary: >-
+      问题的关键不是「刚喝下咖啡的人是否比几小时没喝的人更清醒」——对习惯性使用者，答案常常是肯定的——而是：这种差别究竟是净提高，还是把短期戒断造成的下降补回基线。[1]
+      James 与 Rogers 指出，咖啡因是历史上使用最广泛的精神活性物质，其流行部分来自「它能提高表现和心境」这一信念；但这一信念的有效性一直受到质疑。[1] 他们认为，标准的安慰剂对照试验有一个结构性缺陷：所谓「正常」志愿者在对照条件下往往已经短暂戒断，于是咖啡因条件看起来像是在增益，实际上可能只是在撤销戒断。[1]
+      在比较了消费者与低/非消费者研究、预处理与自由摄入研究、以及长期戒断研究之后，他们的结论是：只有长期戒断研究能明白显示净效应；总体证据很少支持在长期使用相对于戒断时仍有表现或心境上的益处，耐受似乎会在习惯性使用中发展起来。[1]
+      因此，对已经习惯咖啡因的人，「还能不能提高表现」的审慎回答是：相对于刚戒掉的几小时，常常可以；相对于一个没有戒断、也没有习惯性使用的基线，证据要弱得多，而且按这两位作者的判断，表面好处几乎完全是戒断逆转。
+    definitions:
+    - term: 戒断逆转（withdrawal reversal）
+      text: James 与 Rogers 用来解释「咖啡因好像能提神」的机制：短暂停用后出现疲劳、警觉下降等戒断效应，再摄入咖啡因只是把这些不良效应逆转回去，于是看起来像净提高。[1]
+    - term: 净效应 / 净益处（net effects / net benefits）
+      text: 相对于长期不用咖啡因（而不仅仅相对于几个小时的短期戒断）而言，咖啡因是否还改善表现或心境。作者认为，只有长期戒断研究才能明白揭示这种净效应。[1]
+    views:
+    - position: 对习惯性使用者，咖啡因对表现和心境的表面好处，几乎完全是逆转短暂戒断，而不是净的精神兴奋剂效应
+      consensus_role: 该问题上最常被引用的批评性综述立场之一，直接针对「人人都知道咖啡因提神」的常识
+      evidence:
+        label: 对既有实验传统的聚焦综述，强调研究设计的内部效度
+        note: 文章发表于 Psychopharmacology 182(1) (2005)，是综述而非新的随机试验。作者比较三类设计后给出定性判断（「几乎没有证据」「几乎完全可归因于」），并承认领域内存在辩论。对单篇实验的权重取决于读者是否接受「长期戒断才是恰当对照」这一方法论主张。[1]
+      holders:
+      - name: Jack E. James、Peter J. Rogers
+        identity: '《Effects of caffeine on performance and mood: withdrawal reversal is the
+          most plausible explanation》（Psychopharmacology, 2005）作者。通讯作者为 J. E. James。[1]'
+      argument: >-
+        作者把争论的核心写成一个对立：咖啡因之后更好的表现和心境，究竟是净益处，还是只反映了戒断效应被逆转。[1] 他们批评标准双盲安慰剂试验：对象常是「正常」的习惯性消费者，在安慰剂或基线阶段往往已经短时停用，因而该设计天生模糊。[1]
+        在三种替代思路里，他们只承认长期戒断研究能明白显示净效应；其总体阅读是，在长期使用对长期戒断的条件下，很少有证据表明咖啡因仍能改善表现或心境，初始使用可能有适度急性效应，但在习惯性使用中会出现耐受。[1]
+        结论段把广泛被当作净的精神兴奋剂效应，几乎全部归因于逆转与短时戒断相连的不良效应。[1] 对原问题而言：如果「提高」是指比上午还没喝的自己更好，答案常常是肯定的；如果「提高」是指比不用咖啡因的自己更好，这两位作者认为证据并不支持。
+      quotes:
+      - text: >-
+          Overall, there is little evidence of caffeine having beneficial effects on performance
+          or mood under conditions of long-term caffeine use vs abstinence. Although modest
+          acute effects may occur following initial use, tolerance to these effects appears
+          to develop in the context of habitual use of the drug.
+        text_zh: 总体而言，在长期使用咖啡因对长期戒断的条件下，几乎没有证据表明咖啡因对表现或心境具有益处。尽管在初次使用后可能出现适度的急性效应，但对这些效应的耐受，似乎会在习惯性使用该药物的过程中发展起来。
+        attribution: Jack E. James 与 Peter J. Rogers，Effects of caffeine on performance and
+          mood
+        locator: 摘要 Results 一节，Psychopharmacology 182(1), 2005, 第 1 页
+        ref: 1
+      - text: >-
+          Appropriately controlled studies show that the effects of caffeine on performance
+          and mood, widely perceived to be net beneficial psychostimulant effects, are almost
+          wholly attributable to reversal of adverse withdrawal effects associated with short
+          periods of abstinence from the drug.
+        text_zh: 控制得当的研究表明：咖啡因对表现和心境的效应——人们普遍将其视为净的有益精神兴奋剂效应——几乎完全可归因于逆转与短时停用该药物相关的不良戒断效应。
+        attribution: Jack E. James 与 Peter J. Rogers，Effects of caffeine on performance and
+          mood
+        locator: 摘要 Conclusions 一节，Psychopharmacology 182(1), 2005, 第 1 页
+        ref: 1
+    - position: 领域内存在相反主张：有研究者认为，在并非处于戒断的条件下，仍能观察到咖啡因对认知和心境的效应
+      consensus_role: 与戒断逆转解释长期并存的反对意见；本文未能打开其原始报告，故只按其在 James 与 Rogers 综述中被提及的方式记录
+      evidence:
+        label: 存在争议这一事实可从综述本身核对；反对意见的具体数据未在本次打开
+        note: James 与 Rogers 在引言中明确写道，咖啡因能提高表现和心境这一信念的有效性一直受到质疑并引发辩论，并列举了包括 Smith（1995, 2002）、Warburton（1995）以及
+          Warburton 等人（2001）等在内的文献。[1] 本次未打开这些被引论文，因此不引用其数据或原句，也不把辩论写成已被 2005 年综述最终关闭。
+      holders:
+      - name: James 与 Rogers 文中所列举的辩论参与者（包括 A. P. Smith、D. M. Warburton 等）
+        identity: 其具体立场与实验，仅作为该综述引言中点名的文献存在；身份与结论需以他们本人的论文为准，本文不作转述。[1]
+      argument: 把戒断逆转写成「最合理的解释」，前提是接受「长期戒断才是恰当对照」以及对该类研究的总体阅读。[1] 综述本身把问题描述为一场已持续多年的辩论，而不是一个没有反对者的新发现。[1]
+        因此，对习惯性使用者是否存在净增益，更谨慎的表述是：2005 年这篇有影响的综述给出了否定性的总体判断，但反对的实验传统被作者自己列在参考文献里，若要裁决，需要直接打开那些报告以及
+        2005 年之后的更新证据。
+      quotes: []
+    open_parts: >-
+      「几乎完全是戒断逆转」是这篇 2005 年综述的判断，不是此后所有实验的终审。采用不同对照（例如声称无戒断的设计）的研究者长期对此提出异议，而本文未能打开并核对那些后续或同时期的反驳论文，因此不把争论写成已经关闭。[1]
+      表现指标本身差异很大（从简单警觉到复杂认知与运动疲劳），效应可能随剂量、睡眠限制和任务类型而变，不宜外推成对「一切表现」的单一答案。对非习惯性使用者或初次使用，作者也承认可能存在适度急性效应，这与「习惯性使用者的净效应」不是同一个命题。[1]
+    references:
+    - id: 1
+      citation: 'James, J. E., & Rogers, P. J. (2005). Effects of caffeine on performance
+        and mood: withdrawal reversal is the most plausible explanation. Psychopharmacology,
+        182(1), 1–8.'
+      url: https://doi.org/10.1007/s00213-005-0084-6

@@ -1,0 +1,118 @@
+- id: 2026-11-25-biz-neighborhoods
+  date: '2026-11-25'
+  category: business
+  title_zh: 我们为什么不再建造宜人的街区了？
+  title_en: Why don't we build nice neighborhoods any more?
+  commentary: >-
+    几乎每座城市都有几片让人愿意慢慢走的「老城区」，而战后新造的许多街区却难以唤起同样的感受。问题强迫我们把「乡愁」拆开：这是幸存下来的选择偏差，是汽车与区划改写了城市的生成规则，还是我们真的把建造宜居公共空间的能力弄丢了？
+  source_name: Patrick Collison — Questions
+  source_url: https://patrickcollison.com/questions
+  author: Patrick Collison
+  source_type: curated
+  tags:
+  - 城市
+  - 街区
+  - 城市规划
+  - 建成环境
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-25'
+    consensus:
+      label: >-
+        「许多被公认为宜人的街区确实更老」是广泛分享的观感，但对其原因并无单一、已被因果识别清楚的解释；有影响的城市论辩把重点放在街道生活与混合用途，经验研究则显示建成环境与步行等出行行为相关，而「幸存者偏差」和「我们是否整体变差」仍缺少与问题对等的系统测量
+      note: >-
+        Collison 把问题写成：世界各地宜人的街区往往是旧的，默认「老城」才是好的那一部分；他怀疑这不完全是拆掉差街区、留下好街区的选择效应，并问汽车导向的设计是否足以解释，以及其他地方的新造城市景观是否出于同一机制。[1]
+        Jacobs 在 1961 年把城市的公共安全与活力主要归给人行道上持续的使用与相互监视，而不是主要靠警察，并攻击当时的城市更新与规划惯例。[2]
+        Ewing 与 Cervero 2010 年的元分析，把 2009 年底以前关于建成环境与出行的文献做了效应量汇总，说明密度、多样性、设计等「D 变量」与步行、公交和车公里等行为相关；这是关联证据，不是对「宜人」的直接评分。[3]
+        本次未能打开 Collison 所提及的 Nathan Lewis 文本，也未打开 Jackson《Crabgrass Frontier》或 Bruegmann《Sprawl》等可能构成对立叙事的专著全文，故不把「汽车是唯一原因」或「蔓延并无问题」写成已核对的完整立场。
+    summary: >-
+      这道题的困难首先在于「宜人」不是一个已经统一操作化的指标。Collison 用可观察的反差来逼近它：人们愿意在北京胡同、京都东山、华沙古城、布宜诺斯艾利斯的巴勒莫、贝鲁特的 Gemmayze 或纽约的 Village 散步，而这些地方都显得很老；美国自 1950 年以来很难想到同样宜人的新建街区，尽管 17 世纪反而留下了剑桥（马萨诸塞）或普罗维登斯这样的例子。[1]
+      一种有长久影响的回答来自 Jacobs：城市街道是最重要的公共器官，其安全主要靠人行道上密集、持续、几乎不自觉的相互照看，而这种秩序看起来像「旧城的紊乱」，其实是复杂的使用秩序。[2]
+      若新的建设系统性消除了混合用途、连续人行道和「街上的眼睛」，那么即使房屋更新、道路更宽，也可能造不出旧城里那种可以被人占用的公共空间。
+      经验城市研究并不直接为「宜人」打分，但 Ewing 与 Cervero 的元分析表明，建成环境的测量指标与出行选择之间存在可汇总的关联，尤其是与步行、公交和车辆行驶里程有关的结果。[3]
+      仍待分开的是三种解释：旧街区被留下是因为它们本来就更好（选择偏差）；规则与技术（汽车、区划、融资、工程规范）改变了可建造的形态；以及「宜人」本身随口味和财富而变，不能直接做成退化叙事。后两种在本次核对的文本里被 Collison 提出，但没有被同样强度的一手专著所展开。[1]
+    definitions:
+    - term: 人行道上的眼睛（eyes on the street）
+      text: >-
+        Jacobs 用来描述城市公共安全之社会基础的说法：人行道需要相当连续的使用者，以增加有效的监视，并诱导沿街建筑里的人去看人行道。她强调，没有人乐于对着一条空街坐在门阶上或向窗外看。[2]
+    - term: 建成环境（built environment）
+      text: >-
+        在 Ewing 与 Cervero 的元分析里，指可通过规划与城市设计加以改变的空间属性，并常被组织为密度、多样性、设计等所谓 D 变量；该文关注它们与出行需求、尤其是非通勤出行距离等结果的关联。[3]
+    - term: 幸存者偏差（survivorship bias）
+      text: >-
+        Collison 用来表述一种即刻怀疑：我们拆掉了糟糕的旧街区、留下了好的，于是「留下来的旧街区显得更好」。他认为这种解释不像是全部事实，因为反差过于尖锐，但本次没有打开一项直接检验该偏差的研究。[1]
+    milestones:
+    - year: '1961'
+      name: Jacobs《美国大城市的死与生》
+      explanation: >-
+        Jane Jacobs 以并非职业规划师的身份发表该书，把当时的城市更新与规划正统当作攻击对象，并以人行道安全与街道生活为中心论证城市如何运转。本次打开并核对的是 *The City Reader* 转载的第 2 章 “The Uses of Sidewalks: Safety”。[2]
+    - year: '2010'
+      name: Ewing 与 Cervero 对建成环境与出行的元分析
+      explanation: >-
+        发表于 *Journal of the American Planning Association*。作者说明其目的是：对截至 2009 年底的建成环境—出行文献做可推广的总结，量化效应量，并更新更早的工作。[3]
+    views:
+    - position: 宜人的城市街区依赖于持续被使用的街道和人行道上几乎不自觉的社会秩序；规划若把这些条件拆掉，就很难再造出「旧城」里那种可走、可看、可互相照看的公共空间
+      consensus_role: 城市思想史上极有影响的规范性与观察性主张
+      evidence:
+        label: 经典专著章节中的观察与论证，不是受控试验或因果识别
+        note: >-
+          依据是本次打开的 Jacobs 第 2 章转载本。它提供的是对街道生活的结构化描述和规划批评，而不是一组可重复的计量结果。文中对 1960 年代美国城市犯罪与「野蛮」的判断带有当时的语境，不能直接外推到 2026 年的所有城市。[2]
+      holders:
+      - name: Jane Jacobs
+        identity: >-
+          *The Death and Life of Great American Cities*（1961）作者。本次打开的 *The City Reader* 转载本在编者导言中称：她起初是作为社区活动家和 *Architectural Forum* 的助理编辑来写城市，而不是受过专业训练的规划师（1916–2006）。[2]
+      argument: >-
+        Jacobs 把街道及其人行道称作城市最主要的公共场所、最重要的器官：街道看起来有趣，城市就看起来有趣；街道看起来乏味，城市就看起来乏味。她接着把安全当成第一问题——如果街道对野蛮和恐惧是安全的，城市大体上也就可容忍地安全。[2]
+        她的核心机制不是「更多警察」。她写：城市的公共和平主要不是由警察维持的，尽管警察必要；它主要是由人们之间一套精巧、几乎不自觉的自愿控制与标准来维持，并由人们自己来执行。在这种日常执行已经崩溃的地方，再多的警察也无法强制文明。[2]
+        「街上的眼睛」要求人行道上相当连续地有人，也要求沿街有商店和其他公共场所把人吸引出来。看起来像旧城紊乱的东西，在她看来其实是一种维持街道安全与城市自由的复杂秩序，其本质是人行道使用的错综，带来不断接续的目光。[2]
+        若把这一论点接到 Collison 的问题上：许多战后新街区即使更新、更宽、更分区明确，也可能系统性地减少了这种「被使用的人行道」。这并不能证明 1950 年之后就没有例外，但它给出了一种不依赖乡愁的机制性解释。
+      quotes:
+      - text: >-
+          The first thing to understand is that the public peace – the sidewalk and street peace – of cities is not kept primarily by the police, necessary as police are. It is kept primarily by an intricate, almost unconscious, network of voluntary controls and standards among the people themselves, and enforced by the people themselves.
+        text_zh: >-
+          首先要理解的是：城市的公共和平——人行道与街道的和平——主要不是由警察维持的，尽管警察是必要的。它主要是由人们之间一套精巧、几乎不自觉的自愿控制与标准来维持，并由人们自己来执行。
+        attribution: "Jane Jacobs，The Uses of Sidewalks: Safety"
+        locator: >-
+          *The Death and Life of Great American Cities*（1961）第 2 章；本次打开的是 *The City Reader* 转载本第 107 页对应段落。引文按双栏版面按栏重排后逐字核对。
+        ref: 2
+      - text: >-
+          Under the seeming disorder of the old city, wherever the old city is working successfully, is a marvelous order for maintaining the safety of the streets and the freedom of the city. It is a complex order. Its essence is intricacy of sidewalk use, bringing with it a constant succession of eyes.
+        text_zh: >-
+          在旧城表面上的紊乱之下，凡是旧城运转成功的地方，都有一种维持街道安全与城市自由的非凡秩序。这是一种复杂的秩序。其本质是人行道使用的错综，并因而带来不断接续的目光。
+        attribution: "Jane Jacobs，The Uses of Sidewalks: Safety"
+        locator: 同转载本第 108–109 页对应段落，按栏重排后核对
+        ref: 2
+    - position: 建成环境的可测量特征与人们如何移动（步行、公交、开车）相关；因此「我们造了什么样的街区」并不是与使用体验无关的审美问题
+      consensus_role: 规划与交通研究中被广泛引用的关联性证据
+      evidence:
+        label: 对既有文献的元分析，报告的是关联而非单一因果机制
+        note: >-
+          Ewing 与 Cervero 说明，地方与州正转向用地规划与城市设计，以减少汽车使用及相关的社会和环境成本，但此类策略对出行需求的效果在当时尚未从大量研究中被重新概括。他们的目的是量化效应量并得出对实践可推广的结论。[3]
+          元分析不能代替对「宜人」的直接测量，也不能单独证明「新街区必然不宜人」。
+      holders:
+      - name: Reid Ewing、Robert Cervero
+        identity: >-
+          该文作者。本次打开的作者稿页眉写明 Ewing 当时与 University of Utah、Urban Land Institute 有关，Cervero 与 University of California, Berkeley、University of California Transportation Center 及 Institute of Urban and Regional Development 有关。[3]
+      argument: >-
+        如果「宜人的街区」部分意味着人们愿意在其中行走、停留、使用沿街的公共空间，那么出行行为就是一个虽不完整、但可测量的代理。
+        Ewing 与 Cervero 把问题放在政策语境里：蔓延、拥堵、对石油的依赖和气候变化，促使地方求助于规划与城市设计来约束汽车使用；许多人认为道路无法修得足够快，以赶上道路建设自身及其催生的蔓延所诱导的出行需求。[3]
+        他们并不声称自己测量了「宜人」，但元分析的存在本身说明：密度、混合用途、街道网络设计一类属性，已经被当作可以系统研究的自变量。若新建设在这些维度上系统性偏离旧的可步行街区，Collison 所观察到的反差就至少有一部分可以落到可检验的形态变量上，而不是只能停在印象层面。[3]
+        这一观点的限度也很清楚：与步行相关，并不等于与「美」或「令人愉快地度过几天」相关；效应量是平均关联，并且依赖 2009 年以前的文献。[3]
+    open_parts: >-
+      Collison 自己列出、但本次未能用一手文献充分展开的问题仍然开口：选择偏差到底有多强；汽车是不是足以成为主因；美国战后街区与别处新造城市景观是否出于同一机制；财富、稳定性和经济复杂度是否解释了跨国差异。[1]
+      「宜人」缺少与问题匹配的、可比较的测量。安全、步行、停留时间、土地混合或房价，都只抓住其中一面。
+      Jacobs 的机制是观察性的，Ewing 与 Cervero 的结果是关联性的；要把它们连成「我们不再建造宜人街区是因为某条规则变了」的因果故事，还需要针对建设年代、规范与融资的历史识别，而本次没有打开这类研究的全文。
+    references:
+    - id: 1
+      citation: >-
+        Collison, P. Questions. 本次按 2026-11-25 打开的页面核对，其中条目 “Why don't we build nice neighborhoods any more?” 及其后说明构成本题的提问原文。https://patrickcollison.com/questions
+      url: https://patrickcollison.com/questions
+    - id: 2
+      citation: >-
+        Jacobs, J. (1961). The death and life of great American cities. 本次打开并核对的是 *The City Reader* 对第 2 章 “The Uses of Sidewalks: Safety” 的转载本：https://openlab.bmcc.cuny.edu/criminal-justice-and-the-urban-community-crj-204/wp-content/uploads/sites/92/2020/08/City-Reader-Jacobs.pdf
+      url: https://openlab.bmcc.cuny.edu/criminal-justice-and-the-urban-community-crj-204/wp-content/uploads/sites/92/2020/08/City-Reader-Jacobs.pdf
+    - id: 3
+      citation: >-
+        Ewing, R., & Cervero, R. (2010). Travel and the built environment: A meta-analysis. Journal of the American Planning Association, 76(3), 265–294. https://doi.org/10.1080/01944361003766766
+        本次打开并核对的是公开转载 PDF：https://www.cedeus.cl/wp-content/uploads/2013/09/EwingCervero.pdf
+      url: https://www.cedeus.cl/wp-content/uploads/2013/09/EwingCervero.pdf

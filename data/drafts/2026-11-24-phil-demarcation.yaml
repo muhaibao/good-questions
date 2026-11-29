@@ -1,0 +1,200 @@
+- id: 2026-11-24-phil-demarcation
+  date: '2026-11-24'
+  category: philosophy
+  title_zh: 一个未受专业训练但理性的人，怎样区分科学与宗教？
+  title_en: How can an uneducated but rational person differentiate between science and religion?
+  commentary: >-
+    当宇宙论或进化论被说成「不过是另一种创世神话」时，外行往往既无法立刻讲清证据链，又不想只靠权威压人。这个问题把「划界」从专家内部的技术争论，拉回到一个理性但缺乏训练的人还能不能公开检验的标准上来。
+  source_name: Philosophy Stack Exchange
+  source_url: https://philosophy.stackexchange.com/questions/29755/how-can-an-uneducated-but-rational-person-differentiate-between-science-and-reli
+  author: Alexander S King
+  source_type: stackexchange
+  tags:
+  - 科学与宗教
+  - 划界问题
+  - 可证伪性
+  - 不相重叠教导权
+  - 知识论
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-24'
+    consensus:
+      label: >-
+        哲学界没有一套可放进口袋的算法，能让未受专业训练的人一劳永逸地把「科学」与「宗教」切开；科学与伪科学的划界，也不等于科学与宗教的划界。仍有若干可公开使用的判准——如可否与观测冲突、是否在失败后修正、主张落在经验世界还是意义与价值——但它们既不机械，也不能覆盖所有历史与教义形态
+      note: >-
+        Stanford Encyclopedia of Philosophy（下称 SEP）条目「Science and Pseudo-Science」开篇即指出：在具体案例上的一致，远大于在一般标准上的一致；这本身说明科学与伪科学的关系仍有大量哲学工作要做。[1]
+        同一条目第 8 节把「科学与宗教」明确写成与「科学与伪科学」相关、但并不相同的另一组区分。[1]
+        Popper 把可证伪性（更精确地说，陈述系统须能与可能的观测相冲突）作为经验科学与伪科学或形而上学的划界标准，但这首先针对的是科学与伪科学／形而上学，而不是「科学对宗教」的完整定义。[1][2]
+        Gould 提出不相重叠的教导权（NOMA），把科学限于经验宇宙的事实与理论、宗教限于道德意义与价值；SEP「Religion and Science」把它归入有影响的「独立」模型，同时指出宗教似乎也会作出经验性主张，因而独立模型有明显困难。[3][4]
+        本次未找到可核对的哲学家抽样调查，因此不虚构「百分之多少的科学哲学家接受某一划界标准」。
+    summary: >-
+      原问题来自 Philosophy Stack Exchange：提问者 Alexander S King 设想一个只受过基本读写训练、却头脑清楚、心态开放的人——在他或她看来，科学论文像难懂的经文，教授与机构像有准入门槛的神职与教廷，宇宙学与进化论则像无法亲自核验的「形而上学」主张。若再加上不必轻信传闻、传统或权威的态度，似乎同样有理由怀疑科学结论与宗教教义。[本次经 Stack Exchange 官方 API 核对题名与提问者显示名；页面 HTML 对简单抓取返回 403，故身份不以未打开的实时 HTML 为准。]
+      首先需要分开两件常被混在一起的事。二十世纪科学哲学里的「划界问题」（Popper 所用德语为 Abgrenzungsproblem），主要是问：凭什么把某些主张算作经验科学，而把另一些算作伪科学或形而上学。[1][2]
+      科学与宗教如何相处，则是另一条文献传统：Barbour 的冲突、独立、对话、整合四分法，以及 Gould 的 NOMA，讨论的是两个领域是否重叠、应否彼此约束，而不是给「伪科学」下定义。[3][4]
+      对那个「未受专业训练但理性」的人，诚实的答复是：没有单一测试可以代替对具体主张的考察，也没有必要先修完相对论才能开始区分。较可用的公共问题包括：这条主张是否对经验世界作出可用观测加以冲突的判断？当观测不如预期时，主张是被修正，还是被额外假说保护起来？它主要在谈宇宙如何运作，还是在谈人应当如何生活、苦难与拯救意味着什么？提出它的共同体，是否以公开程序承认错误？这些标准来自已打开的哲学讨论，它们有用，但不构成算法，尤其当宗教也对历史或自然发出经验性命题、或科学被用于价值争论时，边界会收紧。[1][3][4]
+    definitions:
+    - term: 划界问题（demarcation problem）
+      text: >-
+        Popper 在 1933 年引入德语 Abgrenzungsproblem，要求一个标准，以区分「经验—科学的」断言与「形而上学的」断言；在《研究的逻辑》中，他又把它说成是区分经验科学与数学、逻辑以及「形而上学」体系的问题。Hansson 指出，这些较早文本并未提及「伪科学」；Popper 后来才把目的说成也包括划分经验科学与伪科学。[1]
+    - term: 可证伪性（falsifiability）
+      text: >-
+        Popper 拒绝把可证实性当作科学的标准，转而要求理论必须可证伪。Hansson 转述其更精确的表述是：陈述或陈述系统若要被列为科学的，必须能够与可能的或可设想的观测相冲突。按 Popper 后来的强调，这首先关乎句子的逻辑结构，即使实践上暂时无法完成证伪，一个陈述仍可在逻辑上是可证伪的。[1][2]
+    - term: 不相重叠的教导权（NOMA, nonoverlapping magisteria）
+      text: >-
+        Gould 借用天主教「教导权」（magisterium，即教学权威的领域）一词，主张科学与宗教各有合法的教导范围且不应重叠：科学之网覆盖经验宇宙（由什么构成、何以如此运作），宗教之网覆盖道德意义与价值问题。他把这一原则称为 NOMA。[4]
+    - term: 独立模型（independence model）
+      text: >-
+        SEP「Religion and Science」在介绍科学—宗教关系的类型学时，将独立模型概括为：科学与宗教探索分离的领域、提出不同的问题。Gould 的 NOMA 被列为其中有影响的一种；该条目同时记录了对这一模型的批评，即宗教往往也会作出经验性主张。[3]
+    milestones:
+    - year: 1933–1935
+      name: Popper 提出划界问题并在《研究的逻辑》中展开
+      explanation: >-
+        据 Hansson 的梳理，Popper 1933 年的短文引入 Abgrenzungsproblem；1935 年的 Logik der Forschung 把它表述为区分经验科学与数学、逻辑及形而上学体系的任务。本次未打开这些德文或 1959 年英译原书，上述要点仅以已打开的 SEP 条目为准。[1]
+    - year: 1962
+      name: Kuhn《科学革命的结构》出版，随后以「解谜」对抗单纯的证伪图景
+      explanation: >-
+        Hansson 转述 Kuhn 对 Popper 的批评：后者用只适用于偶尔出现的革命时期的语汇来刻画整个科学事业；Kuhn 主张，最能把科学与其他活动区分开来的，是革命之间的「常规科学」及其解谜能力。本次未打开 Kuhn 原书，仅依据 SEP 对 Kuhn 1974 年表述的转述。[1]
+    - year: 1997
+      name: Gould 发表「不相重叠的教导权」
+      explanation: >-
+        Gould 在 Natural History 1997 年 3 月号发表 Nonoverlapping Magisteria，以 NOMA 作为他认为可原则性消解科学与宗教「冲突」或「战争」的方案，并以 Pius XII 与 John Paul II 关于进化的文献为讨论线索。[4]
+    views:
+    - position: 可公开使用的划界线索是可检验性：一个经验科学的主张必须能够与可能的观测相冲突，而不能只被不断地「证实」或用辅助假说免疫
+      consensus_role: >-
+        这是二十世纪科学哲学中最广为人知的划界方案之一，但即便在科学与伪科学问题上也远非无争议；把它直接当成「科学对宗教」的定义，则超出了 Popper 问题的原初范围
+      evidence:
+        label: 权威综述对 Popper 文本史与标准本身的转述，而非本次打开的 Popper 原书
+        note: >-
+          可证伪性的准确措辞与限定，依据 Hansson 与 Thornton 两篇已打开的 SEP 条目。本次未能合法打开《研究的逻辑》或 Conjectures and Refutations 全文，因此不引用这两本书的页码或未在 SEP 中出现的原句，也不把 Popper 后来对达尔文理论等的复杂评价写进正文。[1][2]
+      holders:
+      - name: Karl Popper
+        identity: >-
+          二十世纪科学哲学家；其划界与可证伪性主张，此处仅按已打开的 SEP 条目「Science and Pseudo-Science」「Karl Popper」所转述来介绍。[1][2]
+      - name: Sven Ove Hansson
+        identity: Stanford Encyclopedia of Philosophy 条目「Science and Pseudo-Science」作者。该条目首次发布于 2008 年 9 月 3 日，本次打开的文本标明实质性修订日期为 2025 年 7 月 28 日。[1]
+      argument: >-
+        对那个无法亲自推导场方程或阅读专业期刊的人，Popper 传统提供的不是「先把物理学学会再来谈」，而是一个可以对着具体句子提问的标准：它有没有指出何种观测会与之冲突？[1][2]
+        Thornton 在 Popper 生平部分记载：Einstein 理论具有若为假便可证伪该理论的可检验推论，而 Popper 认为精神分析先驱的理论被表述得只适合于被证实；这种对比，正是提问者所需要的那种不必先成为专家也能抓住的差别。[2]
+        Hansson 也提醒，Popper 较早文本里的划界对象是经验科学与形而上学，伪科学是后来才明确进入其问题表述的；因此，即使用可证伪性来检查某些宗教的经验命题（例如对自然史的字面主张），也不能由此推出「凡宗教皆伪科学」，或「凡不可证伪的都没有意义」。[1]
+        作为实践规则，它仍然有用：若一种宇宙论或进化叙事不断指出可失败的观测，并在失败时修正自身，它就与「只许证实、不许反驳」的教义话语不同；但「有用」不等于「充分」，下文两种立场会说明单纯一条逻辑标准为什么不够。
+      quotes:
+      - text: >-
+          Instead he proposed as a criterion that the theory be
+          falsifiable, or more precisely that “statements or systems of
+          statements, in order to be ranked as scientific, must be capable of
+          conflicting with possible, or conceivable observations” (Popper
+          1962, 39).
+        text_zh: 相反，他提出的标准是理论必须可证伪，或更精确地说，「陈述或陈述系统若要被列为科学的，必须能够与可能的或可设想的观测相冲突」（Hansson 转引 Popper 1962, 39）。
+        attribution: Sven Ove Hansson，SEP 条目 Science and Pseudo-Science 转述 Popper
+        locator: 第 4.3 节 “Popper’s falsificationism”。括号内 “Popper 1962, 39” 是该条目的文献定位；本次未打开 Popper 1962 原书，故不把 39 页当作已核对的原书页码
+        ref: 1
+    - position: 历史与社会学取向表明，科学日常实践并不等于不断证伪基本理论；哲学家在一般标准上几乎无法达成一致，因此不存在一条可代替判断力的分界线
+      consensus_role: >-
+        对「单一逻辑标准即可划界」的主流批评路径之一；Hansson 把它写成当代讨论中的一个突出悖论：个案上高度一致，原则上高度分歧
+      evidence:
+        label: SEP 对 Kuhn 批评的转述，以及 Hansson 对划界共识结构的判断
+        note: >-
+          Kuhn 的「解谜」标准与对证伪主义的批评，本次仅依据 Hansson 第 4.4 节对 Kuhn 1974 年文本的转述，未打开《科学革命的结构》。第 8 节关于「具体问题上近乎全体一致、一般标准上几乎完全不同意」的判断，是综述作者的定性估计，不是抽样调查。[1]
+      holders:
+      - name: Thomas Kuhn
+        identity: >-
+          其以常规科学的解谜活动来区分科学与其他事业的主张，此处仅按 Hansson 对 Kuhn 1974 年表述的转述介绍；本次未打开 Kuhn 原书或该 1974 年文本。[1]
+      - name: Sven Ove Hansson
+        identity: 同上，SEP 条目「Science and Pseudo-Science」作者。[1]
+      argument: >-
+        若把 Popper 的标准理解成「科学家整天都在试图推翻自己的基本理论」，Kuhn 的反驳是：那种图景只适用于科学偶尔进入革命的时刻；更常见的「常规科学」是在接受当前理论的前提下解谜，失败了往往去调整测量或参数，而不是立即抛弃理论。[1]
+        他也用天文学与占星术作对比：自古以来天文学是解谜活动，因而算科学；预测失败对占星术并不构成可在理论内部着手解决的谜题。Hansson 随即指出一个令人深思的现象：Kuhn 与 Popper 的标准在理论上大不相同，却对何者算科学、何者算伪科学得出大体相同的结论。[1]
+        第 8 节把这种「理论分歧、个案收敛」推广为相当一般的现象，并列举创世论、占星术、顺势疗法、气候变迁否认等在知识共同体中被广泛视为伪科学的例子；与此同时，一般标准几乎完全无法统一。对原问题而言，这意味着：一个理性的外行可以合理依赖「这些具体主张是否会被该领域严肃对待为科学」这类公共事实，但若指望哲学家交给他一条定义，让他在遇到全新话语时自动判定，现有文献并不支持这种期待。[1]
+        同一节还把「科学与宗教」列为与伪科学识别相关、却又另外成篇的问题。换言之，即使用于科学／伪科学的判准在个案上相当齐整，也不能直接把它当成科学／宗教的同一把尺子。[1]
+      quotes:
+      - text: >-
+          It is in a sense paradoxical that so much agreement has been reached
+          in particular issues in spite of almost complete disagreement on the
+          general criteria that these judgments should presumably be based upon.
+        text_zh: 在某种意义上显得悖谬的是：尽管在这些判断本应依据的一般标准上几乎完全无法同意，人们却在具体问题上达成了如此之多的一致。
+        attribution: Sven Ove Hansson，SEP 条目 Science and Pseudo-Science
+        locator: 第 8 节 “Unity in diversity”
+        ref: 1
+    - position: 可以把科学与宗教看成两个不相重叠的教导领域，从而给外行一条简捷规则：科学管经验事实与理论，宗教管道德意义与价值
+      consensus_role: >-
+        在科学与宗教的公众讨论中影响很大的「独立」方案；在专门的科学—宗教研究领域里，它是重要类型之一，但并非没有有力批评
+      evidence:
+        label: 已打开的 1997 年原文，以及 SEP 对其在类型学中的定位与批评
+        note: >-
+          Gould 的定义与「两网」比喻来自本次打开的 Natural History 1997 年 3 月号文章的可靠转载本（原刊页码未能在该转载本上核对）。SEP 对其「既是描述性也是规范性」的概括，以及「宗教也会作经验主张」的批评，来自已打开的「Religion and Science」条目；该条目所引 Gould 2001: 739 的另一处表述，因本次未打开 2001 年文本，不予引用。[3][4]
+      holders:
+      - name: Stephen Jay Gould
+        identity: >-
+          所打开的文章文末介绍：在哈佛大学教授生物学、地质学与科学史，并为美国自然史博物馆无脊椎动物部的 Frederick P. Rose Honorary Curator。文章刊于 Natural History，1997 年 3 月。[4]
+      - name: Helen De Cruz
+        identity: Stanford Encyclopedia of Philosophy 条目「Religion and Science」作者。该条目首次发布于 2017 年 1 月 17 日，本次打开的文本标明实质性修订日期为 2022 年 9 月 3 日。[3]
+      argument: >-
+        Gould 并不否认科学与宗教的边界会「互相嵌合」，也举出既需要进化事实、又需要道德论证的问题（例如对其他物种的责任）。但他的原则性主张是：不应存在科学与宗教的「冲突」或「战争」，因为各自的合法教导范围并不重叠。[4]
+        对提问者设想的那个人，NOMA 给出一种不必先学会宇宙学就能使用的分工：若争论的是宇宙年龄、物种起源或黑洞是否存在，应问经验证据；若争论的是生命的意义、苦难如何承受或人该如何生活，那是另一套教导权。Gould 本人在文中写到，灵魂一类题目是科学触碰不到的，因而也不会被某种神学立场所威胁。[4]
+        这一方案的吸引力在于清晰。可是「独立」若被推到「宗教不得作出任何事实陈述」，SEP 指出将很难为其价值与伦理主张提供理由；更直接的反例是：宗教传统看起来确实会作出经验性主张，例如耶稣死后显现，或早期希伯来人走过分开的红海。[3]
+        因此，NOMA 作为防止范畴错误的启发式规则是有用的，但不能预先保证所有自我理解的「宗教」都不会进入科学的经验网。对于「大爆炸是否只是另一种创世神话」这种原问题里的挑衅，NOMA 与可检验性可以合用：神话若提出对宇宙历史的经验断言，它就已经离开了纯价值领域，必须接受与观测冲突的检验；若它只谈论意义，则不必也不应被当成物理理论来竞争。
+      quotes:
+      - text: >-
+          No such conflict should exist because each subject has a legitimate
+          magisterium, or domain of teaching authority— and these magisteria
+          do not overlap (the principle that I would like to designate as NOMA,
+          or “nonoverlapping magisteria”). The net of science covers the
+          empirical universe: what is it made of (fact) and why does it work
+          this way (theory). The net of religion extends over questions of
+          moral meaning and value.
+        text_zh: 不应存在这种冲突，因为每个主题都有其合法的教导权，亦即教学权威的领域——而这些教导权并不重叠（我愿将这一原则称为 NOMA，即「不相重叠的教导权」）。科学之网覆盖经验宇宙：它由什么构成（事实），以及它何以如此运作（理论）。宗教之网则延伸到道德意义与价值的问题。
+        attribution: Stephen Jay Gould，Nonoverlapping Magisteria
+        locator: >-
+          Natural History，1997 年 3 月号。本次打开并核对的是转载 PDF（文内页码为转载本第 4 页）；该转载本未印出原刊页码，故不以未核对的原刊页码定位
+        ref: 4
+    - position: 科学与宗教并非总是分治两个互不来往的领域；冲突是少数立场，但「有时重叠」是必须承认的事实，对话或整合则是另外的回应方式
+      consensus_role: >-
+        SEP 将「冲突模型」写成该研究领域中目前的少数立场，同时把独立模型的经验反例、以及对话／整合类型，作为同一类型学里的其他选项
+      evidence:
+        label: 一篇已打开的 SEP 领域综述，对类型学与文献分布作定性判断
+        note: >-
+          「该领域绝大多数作者对冲突模型持批评态度」「冲突模型目前是少数立场」是 De Cruz 条目中的定性概括，不是调查百分比。Plantinga「冲突不在科学与宗教、而在科学与自然主义」以及 McGrath 的 POMA 等，本次均未打开其原书，只按该条目的简述记录，不转述其论证细节或页码。[3]
+      holders:
+      - name: Helen De Cruz
+        identity: 同上，SEP 条目「Religion and Science」作者。[3]
+      argument: >-
+        若提问者面对的，不只是「科学像不像宗教机构」，而是某些宗教确实对宇宙年龄、物种历史或神迹作出与科学研究相竞争的经验主张，那么坚持「两个领域永不相遇」就会低估实际重叠。[3]
+        De Cruz 介绍 Barbour 仍最具影响的四分法：冲突、独立、对话、整合。冲突模型严重依赖伽利略审判与达尔文主义接受史这类叙事；该条目判断，科学与宗教研究领域的绝大多数作者认为这一模型基于对历史记录的浅薄、党派性阅读，尽管仍有少数作者以哲学论证或重新检视历史来支持它。[3]
+        条目也写明：当代公共领域中，进化论与创世论／智能设计的对峙（并提到 2005 年 Kitzmiller v. Dover 等诉讼）容易让人以为科学与宗教必然冲突；即便只看进化论的接受史，关系也更复杂，例如英国与美国的差异。[3]
+        对话模型假定双方在预设、方法或概念上有共同地基；整合则走得更远，包括自然神学、自然的神学等路径。这些方案是否成功，本身仍有争议，但它们共同反对一种对原问题有害的简化：要么科学与宗教是同一类「信仰体系」，要么它们在逻辑上永远不可能对同一命题发言。[3]
+        对那个理性的外行，更审慎的态度或许是：先问眼前这个具体主张属于哪一类——可检验的经验命题、意义与价值的教导，还是二者的混合物——再选用可证伪性、NOMA 的分工，或承认重叠后去看证据，而不是先选择一种总理论。
+      quotes:
+      - text: >-
+          One obvious problem with the independence model is that if religion were
+          barred from making any statement of fact, it would be difficult to
+          justify its claims of value and ethics. For example, one could not
+          argue that one should love one’s neighbor because it pleases the
+          creator (Worrall 2004). Moreover, religions do seem to make empirical
+          claims, for example, that Jesus appeared after his death or that the
+          early Hebrews passed through the parted waters of the Red Sea.
+        text_zh: 独立模型的一个明显问题是：如果禁止宗教作出任何事实陈述，就很难为其价值与伦理主张辩护。例如，人们将不能主张「应当爱邻人，因为这使造物主喜悦」（Worrall 2004）。此外，宗教看起来确实会作出经验性主张，例如耶稣在死后显现，或早期希伯来人走过分开的红海之水。
+        attribution: Helen De Cruz，SEP 条目 Religion and Science
+        locator: 第 1.3 节 “Taxonomies of the interaction between science and religion” 中讨论独立模型的段落
+        ref: 3
+    open_parts: >-
+      划界标准在哲学上仍未统一：Hansson 把「个案一致、原则分歧」本身视为尚待解释的问题，而不是已经关闭的争论。[1]
+      科学与宗教的关系依赖「宗教」「科学」在具体传统中如何被理解——不同宗教对经典、自然与神迹的态度差别很大，本次主要依据以基督教讨论为重要线索的已打开文献，不能外推成对一切宗教的答案。[3]
+      Gould 的 NOMA 是否成功，取决于宗教是否以及在何种程度上作出经验主张；这一点在公共争论中仍尖锐，而对话、整合与冲突模型各自如何处理重叠，也没有单一裁决。[3][4]
+      Popper 原书、Kuhn 原书以及 Plantinga、McGrath 等在 SEP 中被点名的著作，本次均未打开，他们的限定、修订与反批评不能在这里被当成已核对的原文。
+    references:
+    - id: 1
+      citation: >-
+        Hansson, S. O. Science and Pseudo-Science. The Stanford Encyclopedia of Philosophy. First published 3 September 2008; substantive revision 28 July 2025. 本次打开并核对的是 https://plato.stanford.edu/entries/pseudo-science/ 。
+      url: https://plato.stanford.edu/entries/pseudo-science/
+    - id: 2
+      citation: >-
+        Thornton, S. Karl Popper. The Stanford Encyclopedia of Philosophy. First published 13 November 1997; substantive revision 31 July 2026. 本次打开并核对的是 https://plato.stanford.edu/entries/popper/ 。
+      url: https://plato.stanford.edu/entries/popper/
+    - id: 3
+      citation: >-
+        De Cruz, H. Religion and Science. The Stanford Encyclopedia of Philosophy. First published 17 January 2017; substantive revision 3 September 2022. 本次打开并核对的是 https://plato.stanford.edu/entries/religion-science/ 。
+      url: https://plato.stanford.edu/entries/religion-science/
+    - id: 4
+      citation: >-
+        Gould, S. J. (1997). Nonoverlapping magisteria. Natural History (March 1997). 本次打开并核对的转载本为 https://jbburnett.com/resources/gould_nonoverlapping.pdf ；并以 Internet Archive 快照 https://web.archive.org/web/20170104061453/http://www.stephenjaygould.org/library/gould_noma.html 交叉核对应文。转载本未印原刊页码，引用不以未核对的原刊页码为准。
+      url: https://jbburnett.com/resources/gould_nonoverlapping.pdf

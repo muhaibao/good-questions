@@ -1,0 +1,117 @@
+- id: 2026-11-25-psych-fidget
+  date: '2026-11-25'
+  category: psychology
+  title_zh: 抖腿是一种帮助专注的手段吗？
+  title_en: Is leg jiggling a focus aid?
+  commentary: >-
+    抖腿常被看成失礼或坐不住，却也可能是一种给注意力加压的身体策略。现有较好的证据主要来自 ADHD 儿童在实验室任务中的活动量，而不是对普通成年人「抖腿」的直接试验——把外推限度写清楚，这个问题才不会被逸事带着走。
+  source_name: Psychology Stack Exchange
+  source_url: https://psychology.stackexchange.com/questions/241/is-leg-jiggling-a-focus-aid
+  author: Schroedingers Cat
+  source_type: stackexchange
+  tags:
+  - 注意
+  - 多动
+  - ADHD
+  - 身体活动
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-25'
+    consensus:
+      label: >-
+        在被诊断为 ADHD 的儿童与青少年中，有一个得到实验室证据支持的假说：较高或较强烈的自发运动，可能与某些认知控制或工作记忆任务上的更好表现有关，因而未必只是纯粹的损害。把这一假说直接推广到普通成年人的「抖腿有助于专注」，证据仍然较弱，也缺少针对抖腿这一具体动作的随机试验
+      note: >-
+        Sarver、Rapport、Kofler、Raiker 与 Friedman（2015）在 8–12 岁男孩中比较 ADHD 与典型发展儿童，发现结果更符合把多动理解为具有功能作用、而非单纯妨碍学习的模型；在个体水平上，ADHD 组在活动量最高相对于最低时，工作记忆表现更常被归为可靠改善。[1]
+        Hartanto、Krafft、Iosif 与 Schweitzer（2016）对 10–17 岁、无显著共病的 ADHD 与典型发展青少年，在 flanker 任务中用踝部活动记录仪做试次水平分析：更强烈的运动与更好表现相关，这一交互出现在 ADHD 组而非典型发展组。[2]
+        两篇都不是「抖腿」专项研究，样本也不是普通成人。原问题作为一般性的专注策略，目前只能得到间接、有限的回答。
+    summary: >-
+      抖腿是一种很普通的自发运动，但几乎没有以「抖腿」为独立自变量、以普通人群专注表现为因变量的高质量试验。比较接近的科学文献，讨论的是 ADHD 中被称作多动或过量运动的现象：它究竟只是妨碍学习的核心症状，还是也可能具有补偿功能。
+      传统诊断图景把过量粗大运动视为损害。Sarver 等人指出，这一看法已受到新近模型的挑战：过量运动被概念化为一种可能便利神经认知功能的补偿机制。他们的实验要在工作记忆与注意这两类测量上，直接比较相互竞争的预测。[1]
+      Hartanto 等人则把问题放到认知控制上，并用试次水平的活动强度来看：什么时候动得更厉害，任务是否也做得更好。他们发现，更强烈的运动与更好表现相关，这一模式出现在 ADHD 组，而不是典型发展组；ADHD 组在正确试次（而非错误试次）中的活动也更强。[2]
+      把两篇合在一起，可以得到一个有限度的肯定：至少对一部分有 ADHD 的儿童和青少年，在特定实验室任务中，较多或较强的自发运动并不表现为单纯的干扰，而可能与更好的表现同行，并被作者解释为对注意或警觉的补偿。[1][2]
+      这距离「普通人抖腿就能更专注」仍有几步。典型发展组在 Hartanto 等人的数据里并没有同样的关联；两篇研究都没有单独分析「抖腿」；成人、课堂或办公室情境也未被同等检验。[2]
+    definitions:
+    - term: 多动 / 过量粗大运动（hyperactivity / excess gross motor activity）
+      text: >-
+        Sarver 等人把它称为儿童 ADHD 的核心诊断特征之一，传统上被视为妨碍学习；他们要检验的对立模型则把它看作可能具有补偿功能的行为。[1]
+    - term: 补偿性运动假说
+      text: >-
+        即过量运动不只是需要被抑制的症状，而可能是当事者为调节注意、警觉或工作记忆而增加的身体活动。Hartanto 等人在摘要的结论句中，把与临床显著 ADHD 症状相关的过量运动，解释为调节注意与警觉的补偿努力。[2]
+    - term: 认知控制（cognitive control）
+      text: >-
+        Hartanto 等人视为在 ADHD 中已充分确立存在困难的一类功能；他们用 flanker 范式来测量，并以试次正确与否作为表现指标。[2]
+    milestones:
+    - year: '2015'
+      name: Sarver 等检验「多动是损害还是补偿」
+      explanation: >-
+        发表于 *Journal of Abnormal Child Psychology*。样本为 8–12 岁男孩，ADHD 组合型 29 人，典型发展 23 人，客观测量语音工作记忆、注意行为与活动水平。[1]
+    - year: '2016'
+      name: Hartanto 等的试次水平活动与认知控制研究
+      explanation: >-
+        发表于 *Child Neuropsychology*。44 名 10–17 岁 ADHD 或典型发展青少年，均无精神病学共病或显著学习障碍；踝部活动记录仪加 flanker 任务。[2]
+        通讯作者为加州大学戴维斯分校医学院精神病学与行为科学系、MIND Institute 的 Julie B. Schweitzer。[2]
+    views:
+    - position: 在 ADHD 儿童与青少年中，较高或较强烈的自发运动可能与某些工作记忆或认知控制任务上的更好表现有关，因而可被理解为补偿，而不仅仅是纯粹的损害
+      consensus_role: 有实验室证据支持的功能性假说，主要限于 ADHD 样本和特定任务
+      evidence:
+        label: 两篇同行评议的实验室研究，样本较小，且为相关/试次内比较而非长期干预试验
+        note: >-
+          Sarver 等人比较了相互竞争的模型预测，并报告结果看起来最符合赋予多动以功能角色的模型；他们也指出，运动并没有预测任一组别注意的变化。[1]
+          Hartanto 等人报告了组别与表现的显著交互：更强烈的运动与更好表现相关发生在 ADHD 组，而非典型发展组。[2]
+          两文都不能直接回答「抖腿」或成人日常专注。因果方向也仍需谨慎：是动了所以做得更好，还是某些内部状态同时带来运动和正确反应，并未被一劳永逸地分清。
+      holders:
+      - name: Dustin E. Sarver、Mark D. Rapport、Michael J. Kofler、Joseph S. Raiker、Lauren M. Friedman
+        identity: >-
+          2015 年论文 *Hyperactivity in Attention-Deficit/Hyperactivity Disorder (ADHD): Impairing Deficit or Compensatory Behavior?* 的作者。本次打开的作者稿未在此处改写其各自当时的职务，故只按论文署名引用。[1]
+      - name: T. A. Hartanto、C. E. Krafft、A. M. Iosif、J. B. Schweitzer
+        identity: >-
+          2016 年论文作者。文首单位为加州大学戴维斯分校医学院精神病学与行为科学系及 MIND Institute；通讯作者为 Julie B. Schweitzer, Ph.D.。[2]
+      argument: >-
+        若从诊断手册的表面意思出发，抖腿或多动首先是问题行为。Sarver 等人把这一「妨碍学习」的观点，与「过量运动可能补偿神经认知功能」的模型对放在同一设计里。他们的组水平和个体水平结果，总体更支持后者：至少在语音工作记忆任务上，活动量的高低与 ADHD 儿童的表现变化方向，更像是在帮忙而不是在拆台。他们同时报告，运动并没有预测注意的变化，这说明「补偿」即使成立，也不是对所有认知指标一视同仁。[1]
+        Hartanto 等人提供了更细的时间分辨率。不是「这一天好动的孩子成绩更好」，而是「在这个试次里动得更猛，是否更常做对」。交互作用表明，这种关系出现在 ADHD 组；该组在正确试次中的活动强度也高于错误试次，典型发展组则没有相应的组内差异。作者据此建议：与临床显著 ADHD 症状相关的过量运动，可能反映为调节注意和警觉所作的补偿努力。[2]
+        对原问题而言，这是目前最强的肯定性证据，但它有明确的主语：主要是 ADHD 儿童与青少年，在实验室认知任务中的自发运动，而不是任何人的抖腿。
+      quotes:
+      - text: >-
+          Excess gross motor activity (hyperactivity) is considered a core diagnostic feature of childhood ADHD that impedes learning. This view has been challenged, however, by recent models that conceptualize excess motor activity as a compensatory mechanism that facilitates neurocognitive functioning in children with ADHD. [...] These findings appear most consistent with models ascribing a functional role to hyperactivity in ADHD, with implications for selecting behavioral treatment targets to avoid overcorrecting gross motor activity during academic tasks that rely on phonological WM.
+        text_zh: >-
+          过量的粗大运动（多动）被视为儿童 ADHD 的一项核心诊断特征，并被认为会妨碍学习。然而，这一看法已受到新近模型的挑战：这些模型把过量运动概念化为一种在 ADHD 儿童中便利神经认知功能的补偿机制。[…] 这些发现看起来最符合赋予 ADHD 之多动以功能角色的模型，并对选择行为治疗目标具有含义：在依赖语音工作记忆的学业任务中，避免对粗大运动纠正过度。
+        attribution: "Dustin E. Sarver 等，Hyperactivity in ADHD: Impairing Deficit or Compensatory Behavior?"
+        locator: Journal of Abnormal Child Psychology, 43 (2015), 摘要
+        ref: 1
+      - text: >-
+          A significant interaction effect between group and performance revealed that more intense movement was associated with better performance in the ADHD, but not TD group. [...] These findings suggest that excessive motoric activity associated with clinically significant ADHD symptoms may reflect compensatory efforts to modulate attention and alertness.
+        text_zh: >-
+          组别与表现之间的显著交互效应表明，更强烈的运动与更好的表现相关，这一关系出现在 ADHD 组，而非典型发展组。[…] 这些发现提示：与临床显著 ADHD 症状相关的过量运动，可能反映为调节注意与警觉所作的补偿努力。
+        attribution: T. A. Hartanto、C. E. Krafft、A. M. Iosif 与 J. B. Schweitzer
+        locator: Child Neuropsychology, 22(5), 2016, 摘要
+        ref: 2
+    - position: 即使上述补偿假说在 ADHD 中成立，也不能由此推出普通人抖腿就是一种普遍有效的专注辅助；现有数据甚至提示典型发展组没有同样的关联
+      consensus_role: 对过度推广的审慎限制，与前一观点兼容
+      evidence:
+        label: 来自同一批研究的阴性或组别限定结果；直接针对抖腿与普通成人的证据缺失
+        note: >-
+          Hartanto 等人写明：更强烈运动与更好表现的关联出现在 ADHD 组，「而不是」典型发展组；典型发展组也没有正确/错误试次之间的组内活动差异。[2]
+          本次没有打开以「leg jiggling」或「fidgeting in typical adults」为主要自变量且结果可核对的随机试验，故必须把普通成年人部分标为证据不足。
+      holders:
+      - name: T. A. Hartanto、C. E. Krafft、A. M. Iosif、J. B. Schweitzer
+        identity: >-
+          同上，2016 年试次水平研究的作者。此处依据的是他们对典型发展组的明确限定，而不是另外一篇反对补偿假说的专文。[2]
+      argument: >-
+        原问题问的是「抖腿是不是一种专注辅助」，主语默认可以是任何人。Hartanto 等人的交互作用正好阻断这种默认：同样的「动得更厉害」，在典型发展组并不与更好的认知控制表现相伴。[2]
+        此外，实验室里的踝部活动或总体运动量，并不等于办公室里的抖腿；工作记忆、flanker 与「能不能把一篇报告看完」也不是同一件事。Sarver 等人甚至在 ADHD 样本内部也发现，运动并未预测注意测量的变化。[1][2]
+        因此，较为诚实的公共建议不是「所有人都应该靠抖腿来集中注意」，而是：在一部分 ADHD 儿童与青少年中，抑制一切多余动作可能并不总是有利于某些认知任务；对没有相应诊断、也没有相应实验室证据的人群，抖腿是否有助于专注，目前还没有足够的直接证据。
+    open_parts: >-
+      还没有一项被本次打开的、专门针对「抖腿」这一动作、并以普通成人或一般学生课堂表现为终点的决定性试验。
+      补偿假说的因果方向、适用的认知领域（工作记忆可以、注意测量未必）、以及治疗上「不过度纠正运动」应如何操作，仍是开放的。[1][2]
+      成人 ADHD、药物状态、任务难度和情境（考试、会议、阅读）都可能改变关系，不能从这两篇儿童青少年实验室研究中直接读取。
+    references:
+    - id: 1
+      citation: >-
+        Sarver, D. E., Rapport, M. D., Kofler, M. J., Raiker, J. S., & Friedman, L. M. (2015). Hyperactivity in attention-deficit/hyperactivity disorder (ADHD): Impairing deficit or compensatory behavior? Journal of Abnormal Child Psychology, 43, 1219–1232. https://doi.org/10.1007/s10802-015-0011-1
+        本次打开并核对的是公开作者稿：https://sciences.ucf.edu/psychology/childrenslearningclinic/wp-content/uploads/sites/24/2013/05/Dustin-Rapport-et-al.-2015-1.pdf
+      url: https://sciences.ucf.edu/psychology/childrenslearningclinic/wp-content/uploads/sites/24/2013/05/Dustin-Rapport-et-al.-2015-1.pdf
+    - id: 2
+      citation: >-
+        Hartanto, T. A., Krafft, C. E., Iosif, A. M., & Schweitzer, J. B. (2016). A trial-by-trial analysis reveals more intense physical activity is associated with better cognitive control performance in attention-deficit/hyperactivity disorder. Child Neuropsychology, 22(5), 618–626. https://doi.org/10.1080/09297049.2015.1044511
+        本次打开并核对的是 eScholarship / PMC 作者稿：https://escholarship.org/content/qt85w054gt/qt85w054gt.pdf
+      url: https://escholarship.org/content/qt85w054gt/qt85w054gt.pdf

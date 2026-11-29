@@ -1,0 +1,116 @@
+- id: 2026-11-30-biz-bank-deposits
+  date: '2026-11-30'
+  category: business
+  title_zh: 如果银行放贷并不需要先有存款，那银行为什么还要吸收存款？
+  title_en: Why do banks take deposits if they do not need them to make loans?
+  commentary: 教科书里的货币乘数，常把存款写成可供贷出的前提库存；英格兰银行等官方文献则说，发放贷款会同时创造出存款。若后一种机制成立，银行为什么还要争相吸收存款，就变成一个需要单独回答的问题，而不能想当然地取消存款的角色。
+  source_name: Economics Stack Exchange
+  source_url: https://economics.stackexchange.com/questions/39242/why-do-banks-take-deposits-if-they-do-not-need-them-to-make-loans
+  author: Flux
+  source_type: stackexchange
+  tags:
+  - 货币创造
+  - 银行
+  - 存款
+  - 内生货币
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-30'
+    consensus:
+      label: 就「现代经济中贷款会创造存款、货币乘数不是对银行实务的准确描述」而言，英格兰银行 2014 年的官方解释是清晰且有影响的出发点；但这并不等于「银行从不需要存款」，该文本身也说明个别银行仍须吸收存款或其他负债，以管理准备金、流动性与盈利
+      note: >-
+        本题由 Flux 在 Economics Stack Exchange 提出，提问者引用了英格兰银行季报的表述后追问：若银行不需要存款才能放贷，为何还要吸收存款。[2] 解答的一手依据是本次打开的
+        McLeay、Radia 与 Thomas，《Money creation in the modern economy》，Bank of England Quarterly Bulletin 2014 Q1，第 14–27 页。[1]
+        教科书乘数观点在本文中按该文对「一些经济学教科书」的转述来陈述，本次没有另开一本教科书的章节 PDF。同行评议文献中是否仍有人把乘数当作对当代实务的字面描述，本次未打开其辩护论文，故不把「学界已完全放弃乘数」写成已核对的共识调查。
+    summary: >-
+        英格兰银行 2014 年的解释文章把现代货币创造的主要方式，写成商业银行发放贷款。银行发放贷款时，通常不是付出一叠钞票，而是在借款人账户上贷记一笔同等规模的存款，从而同时创造新的货币。[1]
+        因此，该文明确反对两种常见误解：银行只是把储蓄者存入的既有存款转贷出去；以及中央银行先固定准备金数量，再由银行按货币乘数「放大」成贷款与存款。[1]
+        文章同时划出界限：商业银行并不能不受限制地创造货币。个别银行必须在竞争市场中保持贷款盈利，并管理与放贷相关的风险；审慎监管约束银行活动；得到新贷款所创造货币的家庭与企业，也可能用它来偿还既有债务，从而「销毁」货币。货币政策——在正常时期主要通过设定准备金利率——构成货币创造的最终限制。[1]
+        正是在这些限制里，吸收存款仍然有明确的理由。就银行体系整体而言，贷款可以创造存款；就某一家银行而言，新发放的贷款所创造的存款，很可能在支付后转到别家银行，从而使该行失去准备金。因此银行会试图吸收或留住额外负债来为新贷款配套：吸收新存款可以在不消耗准备金的情况下扩大贷款，也可以借入同业或其他负债；无论通过存款还是其他负债，「银行为了继续扩大贷款，必须确保自己正在吸收并留住某种资金」。[1]
+        银行还借相对稳定、不易大规模提取的存款来降低流动性风险。把「贷款创造存款」读成「银行从不需要存款」，并不符合这篇官方文献自己的表述。
+    definitions:
+    - term: 贷款创造存款（lending creates deposits）
+      text: >-
+        英格兰银行的表述是：商业银行发放贷款时，同时在借款人账户上创造出一笔匹配的存款，从而创造新货币；就银行体系整体而言，不是先有一笔既有存款库存再被「贷出去」。[1]
+    - term: 货币乘数（money multiplier）
+      text: >-
+        该文所转述的教科书理论要求：准备金数量构成放贷的约束，并且中央银行直接决定准备金的数量。文章认为，这一理论可以是教科书中引入货币与银行的有用方式，但并不是对现实中货币如何被创造的准确描述；当代央行通常设定的是准备金的价格（利率），而不是其数量。[1]
+    - term: 流动性风险（liquidity risk）
+      text: >-
+        在该文的用法中：若银行持有的存款多为可即时提取的活期账户，而贷款期限以月、年计，则可能无法应对短期内的大量提取。银行为降低这种风险，会设法吸收在一定期限内固定的存款，但这类负债通常更昂贵，从而限制其放贷意愿。[1]
+    milestones:
+    - year: '2014'
+      name: 英格兰银行发表《现代经济中的货币创造》
+      explanation: >-
+        Bank of England Quarterly Bulletin 2014 年第 1 期，第 14–27 页。作者 Michael McLeay、Amar Radia 与 Ryland Thomas，文中署名为该行 Monetary Analysis Directorate。[1] 同期另有一篇导论性的姊妹文章《Money in the modern economy: an introduction》，本次已打开 PDF，但其主要作用是概述货币类型；关于贷款如何创造存款、以及银行为何仍须吸收负债的论证，以这篇专题文章为准。
+    views:
+    - position: 在现代经济中，货币主要是银行存款；其主要创造方式是商业银行发放贷款，而不是把储蓄者已经存入的存款再贷出去，也不是把央行准备金按乘数放大
+      consensus_role: 英格兰银行这篇官方解释文章的核心主张，并被广泛用来纠正教科书式的中介与乘数图景；它描述的是机制，不是「银行可以任意创造无限货币」
+      evidence:
+        label: 一篇中央银行季报中的解释文章，辅以资产负债表示意图，而不是一篇新的计量估计
+        note: >-
+          作者明确把货币乘数称为「一些经济学教科书」中的描述，并说明该理论要成立，准备金必须是放贷的约束、且央行直接决定准备金数量；他们判断这两点在现实中都不成立。[1]
+          本次没有打开被他们作为对照的某一本具体教科书，因此不把任何一本教材的原句写成已核对引文。文章也指出，银行并不能不受限制地放贷，盈利、监管与货币持有者的行为都会限制货币存量。[1]
+      holders:
+      - name: Michael McLeay, Amar Radia, and Ryland Thomas
+        identity: 该文作者，署名为英格兰银行 Monetary Analysis Directorate。[1]
+      argument: >-
+        提问者的困惑，正是把「贷款创造存款」误读成「银行放贷完全不需要存款」。英格兰银行首先要纠正的是创造机制：就银行体系整体而言，发放抵押贷款时，银行通常是在借款人账户上贷记存款，而不是支付现钞；「在那一刻，新的货币就被创造出来」。[1]
+        家庭把更多货币存入银行，本身并不会在总量上创造出可供贷出的新存款来源，因为那些存款往往只是本来会付给企业的存款换了持有人。中央银行在正常时期也不通过固定准备金数量来决定贷款规模；相反，银行先根据有利可图的放贷机会（关键取决于政策利率）决定贷多少，这些放贷决定再决定银行体系创造出多少存款，然后才影响银行希望持有多少准备金，并在正常时期由英格兰银行按需供给。[1]
+        这一图景推翻的是「存款是必须先存在、再被贷出的库存」以及「准备金乘数决定贷款」这两条教科书捷径，而不是推翻银行仍须管理负债与结算。
+      quotes:
+      - text: >-
+          Whenever a bank makes a loan, it simultaneously creates a matching deposit
+          in the borrower’s bank account, thereby creating new money.
+        text_zh: 每当银行发放一笔贷款，它就同时在借款人的银行账户中创造出一笔匹配的存款，从而创造新的货币。
+        attribution: Michael McLeay, Amar Radia and Ryland Thomas, Money creation in the modern economy
+        locator: Bank of England Quarterly Bulletin 2014 Q1, 第 14 页，Overview 第二句
+        ref: 1
+      - text: >-
+          While the money multiplier theory can be a useful way of introducing money
+          and banking in economic textbooks, it is not an accurate description of how
+          money is created in reality.
+        text_zh: 尽管货币乘数理论可以是经济学教科书中引入货币与银行的一种有用方式，但它并不是对现实中货币如何被创造的准确描述。
+        attribution: Michael McLeay, Amar Radia and Ryland Thomas, Money creation in the modern economy
+        locator: Bank of England Quarterly Bulletin 2014 Q1, 第 15 页，讨论货币乘数的段落
+        ref: 1
+    - position: 即使贷款在体系层面创造存款，个别银行仍然要吸收存款或其他负债，以便结算准备金、控制流动性风险，并在竞争中保持放贷盈利；因此「不需要先有一笔存款库存才能放贷」不等于「银行不必吸收存款」
+      consensus_role: 同一官方文献中对「银行为何仍要拉存款」的直接回答，用来约束对前一主张的过度引申
+      evidence:
+        label: 同一篇文章中对个别银行资产负债表与准备金结算的机制说明
+        note: >-
+          这一部分是对单一银行在支付发生后如何补足准备金、以及如何管理期限错配的解释，不是对吸收存款成本的计量估计。[1]
+          文章也写明，银行可以暂时从其他银行借款或吸收其他形式的负债，因此存款不是唯一的资金来源，但「无论通过存款还是其他负债」，继续扩大贷款都需要吸收并留住某种资金。[1] 不要把这一点夸张成「没有存款就绝对无法发放任何一笔贷款」。
+      holders:
+      - name: Michael McLeay, Amar Radia, and Ryland Thomas
+        identity: 同上。[1]
+      argument: >-
+        就银行体系整体画的图（贷款与存款同时增加）并不意味着任何一家银行都可以无限制地放贷并创造货币。一家银行一旦发放贷款，借款人很可能把新存款支付给在另一家银行开户的卖方，贷款行就必须以准备金与对方银行结算；若所有新贷款都这样结算，该行很快会耗尽准备金。[1]
+        因此银行会设法吸收或留住额外负债，为新贷款配套。吸收新存款是一种方式：文章写明，通过吸收新存款，银行可以在不消耗准备金的情况下增加贷款；也可以至少暂时向其他银行借款或吸收其他负债。但无论哪一种，银行「必须确保自己正在吸收并留住某种资金，才能继续扩大贷款」，并且要把这笔资金成本与贷款预期收益加以比较——后者又取决于英格兰银行设定的 Bank Rate。[1]
+        此外，银行还须管理放贷带来的流动性风险：若存款全是可即时支取的活期账户，而贷款期限很长，就可能无法应对短期内的大量提取。银行为此会设法吸收在一定期限内固定的存款；这类负债通常更昂贵，从而构成对放贷规模的又一项限制。[1]
+        所以，存款在这篇官方叙述里仍然重要：不是作为必须事先堆好、再被「贷出去」的库存，而是作为便宜、相对稳定、并能带来准备金流入的负债。把英格兰银行的文章读成「银行不需要存款」，是提问里出现过、但并不被该文支持的推论。
+      quotes:
+      - text: >-
+          By attracting new deposits, the bank can increase its lending without running
+          down its reserves, as shown in the third row of Figure 2. Alternatively, a
+          bank can borrow from other banks or attract other forms of liabilities, at
+          least temporarily. But whether through deposits or other liabilities, the
+          bank would need to make sure it was attracting and retaining some kind of
+          funds in order to keep expanding lending.
+        text_zh: 通过吸收新存款，银行可以在不消耗其准备金的情况下增加贷款，如图 2 第三行所示。或者，银行至少可以暂时向其他银行借款，或吸收其他形式的负债。但无论是通过存款还是其他负债，银行为了继续扩大贷款，都必须确保自己正在吸收并留住某种资金。
+        attribution: Michael McLeay, Amar Radia and Ryland Thomas, Money creation in the modern economy
+        locator: Bank of England Quarterly Bulletin 2014 Q1, 第 18 页，讨论个别银行如何为新贷款配套负债的段落（原文对“attracting and retaining some kind of funds”等处有强调）
+        ref: 1
+    open_parts: >-
+      这篇英格兰银行文献回答的是机制与约束，而不是某一时期某国银行体系中存款、批发融资与资本的精确成本比较。不同监管下的准备金要求、流动性覆盖率、存款保险与「大到不能倒」的资金优势，都会改变银行为何偏爱零售存款，但这些后续规则本次没有作为独立文献打开。
+      货币乘数作为教学法工具是否仍有价值，文章给予有限肯定，同时否定它作为对现实的描述；若要评价后来教科书是否已改写，需要打开那些教材本身。同业中是否仍有研究者把乘数或可贷资金存量当作对当代银行的字面理论，本次未打开其代表论文，故不代其发言。
+      提问来自论坛，答案的学术依据是官方解释文章，而不是一篇已结算争论的综述。
+    references:
+    - id: 1
+      citation: >-
+        McLeay, M., Radia, A., & Thomas, R. (2014). Money creation in the modern economy. Bank of England Quarterly Bulletin, 2014 Q1, 14–27. https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy  本次打开并核对的 PDF：https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-creation-in-the-modern-economy.pdf
+      url: https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-creation-in-the-modern-economy.pdf
+    - id: 2
+      citation: >-
+        Flux. (2020, question). Why do banks take deposits if they do not need them to make loans? Economics Stack Exchange. https://economics.stackexchange.com/questions/39242/why-do-banks-take-deposits-if-they-do-not-need-them-to-make-loans
+      url: https://economics.stackexchange.com/questions/39242/why-do-banks-take-deposits-if-they-do-not-need-them-to-make-loans

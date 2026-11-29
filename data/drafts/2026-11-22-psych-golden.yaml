@@ -1,0 +1,184 @@
+- id: 2026-11-22-psych-golden
+  date: '2026-11-22'
+  category: psychology
+  title_zh: 黄金比例与感知美的关联是不是一种迷思？
+  title_en: Is Golden Ratio's association with perceived beauty a myth?
+  commentary: 「最美的比例是 1:1.618」被说成设计定律，可一旦问到测量从哪量到哪、实验怎么做、面孔上的最优比例究竟是多少，这条定律就变得很脆。
+  source_name: Psychology Stack Exchange
+  source_url: https://psychology.stackexchange.com/questions/1627/is-golden-ratios-association-with-perceived-beauty-a-myth
+  author: user13107
+  source_type: stackexchange
+  tags:
+  - 黄金比例
+  - 审美
+  - 心理物理学
+  - 面孔吸引力
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-22'
+    consensus:
+      label: 把黄金比例当成普遍而稳固的审美定律，经验支持很弱；某些简单图形、某些测量下可能出现接近该比例的脆弱偏好，但不能推出「美等于黄金比」
+      note: >-
+        Markowsky 从测量标准出发，清理了金字塔、帕特农神庙和达·芬奇作品中许多「发现了 φ」的说法，并认为关于黄金矩形最具审美重要性的种种断言看来没有根据。[1]
+        Green 回顾了自 Fechner 以来约一百三十年的实验，判断传统上所谓的黄金分割审美效应「也许是真实的，但即便真实，也是脆弱的」，并且对马虎的方法高度敏感；他并不把问题写成已经证成或已经证伪。[2]
+        Pallett、Link 与 Lee 在面孔实验中明确写到，对经典黄金比的支持很少；他们得到的最优比例接近平均脸，并与一种按黄金比操作定义出的比例显著不同。[3]
+        Di Dio 等人的 fMRI 研究比较的是被作者定为符合 1:1.618 的原作雕塑与被大幅改动比例的版本，可以说明粗粒的比例变化会影响评价与脑活动，但不能单独证明「美就是 φ」。[4]
+    summary: >-
+      黄金分割（约 0.618，或其倒数约 1.618）常被说成最悦目的线条或矩形分割，并被追溯到古希腊神庙、金字塔或达·芬奇。这类故事首先是测量问题。Markowsky
+      要求：若测量未给出误差范围，先假定约 ±1% 的精度，并把大约 1.58 到 1.66 当作「还值得继续讨论」的接受区间；落在区间外，他就认为不宜再声称那是 φ，即便落在区间内也还需要独立理由说明为什么是 φ、而不是邻近的别的比。[1]
+      按这一标准，他考察了若干流行例子，认为帕特农神庙和达·芬奇许多被叠加黄金矩形的画作，经不起认真测量；关于黄金矩形「最悦目」的流行说法，也缺乏有力根据。[1]
+      实验心理学这边，传统起点是 Fechner 在十九世纪用选择法比较矩形。据 Green 对 Fechner 1876 年报告的核对：在 347 次反应中，35.0% 选择了黄金矩形，另外 20.6% 选择
+      1.5:1，20.0% 选择 1.77:1；最不喜欢的是 2.5:1 与正方形。Green 同时指出，后来的复制与反驳结果互相冲突，方法（刺激范围、排序还是选择、平均数还是众数）会显著改变结论。[2]
+      因此，较审慎的判断不是「从未出现接近该比例的偏好」，而是：把它写成普遍审美定律，证据不足；即便存在效应，也过于脆弱，无法支撑设计中「应当采用黄金比」的强主张。[2]
+      在面孔上，Pallett 等人比较的是同一张脸在不同眼–口距离与瞳距下的吸引力，最优值约为脸长的 36% 与脸宽的 46%，与平均脸一致，而与他们操作定义的「经典黄金比」0.38 显著不同。[3]
+    definitions:
+    - term: 黄金分割 / 黄金比（golden section, golden ratio, φ）
+      text: Green 的界定是：把一条线段分成较短与较长两段，使短段比长段等于长段比全长；该分割对应一个约等于 0.618 的无理数，其相关常数约 1.618 常被记为 φ。[2] Markowsky 文中的 φ 指后者。[1]
+    - term: 黄金矩形
+      text: 边长比等于黄金比的矩形。它是 Fechner 以来实验美学最常使用的刺激，也被流行读物说成「最悦目的矩形」；这一说法正是后来争议的中心。[1][2]
+    - term: 平均脸比例
+      text: Pallett 等人发现，在固定五官特征、只改间距的条件下，使一张脸达到其自身最优吸引力的眼–口距离与瞳距，分别接近平均脸的长比与宽比（约 36% 与 46%），而不是他们所定义的经典黄金操作值。[3]
+    milestones:
+    - year: '1876'
+      name: Fechner 报告矩形偏好实验
+      explanation: 这是科学心理学早期的实验美学工作之一。据 Green 核对，Fechner 用十个矩形做选择，黄金矩形获得最高比例的「最悦目」反应，但远非唯一或压倒性的选择；后来文献常误报其程序与结果。[2]
+    - year: '1992'
+      name: Markowsky 清理黄金比迷思
+      explanation: 在 The College Mathematics Journal 发表《Misconceptions about the Golden Ratio》，要求先有测量标准，再检查建筑与艺术中的流行断言。[1]
+    - year: '1995'
+      name: Green 发表系统综述
+      explanation: 在 Perception 回顾自十九世纪中叶至当时的主要实验，给出「可能有真实但脆弱、对方法敏感的效应」这一判断。[2]
+    views:
+    - position: 许多关于神庙、金字塔和达·芬奇「使用了黄金比」的说法，经不起有明确误差标准的测量；不能把这些传说当成审美定律的证据
+      consensus_role: 数学史与测量批评中有影响的清理工作，针对的是流行断言，而不是某一项新的心理实验
+      evidence:
+        label: 对已发表测量与图像叠框做法的方法论批评
+        note: >-
+          Markowsky 的文章刊于 The College Mathematics Journal 23(1) (1992), pp. 2–19。他自设的接受区间 [1.58, 1.66]
+          是一种明确但带有作者判断的约定，不是自然界给出的界限。关于达·芬奇，他依据的是传记中未见其在为 Pacioli 插图之外广泛使用该比、以及 St. Jerome
+          上所叠矩形位置任意等理由；本次未打开 Pacioli 原书或达·芬奇手稿，故只转述其论证，不另引那些未核文本。[1]
+      holders:
+      - name: George Markowsky
+        identity: 文中简介称其曾在 IBM Thomas J. Watson Research Center 工作，此后为 University of Maine 计算机科学系成员。《Misconceptions about the Golden Ratio》作者。[1]
+      argument: >-
+        Markowsky 首先指出，对实物尺寸作未经误差处理的运算，很容易把「差不多」说成 φ：两边各改约 1%，比率就可以变动约 2%。因此他先给出一条检验规则——未报误差则假定 ±1%，并把 1.58–1.66
+        当作接受区间；落在区间外，他就认为不宜声称那是 φ，即便落入区间，也还要说明为什么偏爱 φ 而不是附近别的数。[1]
+        关于帕特农神庙，他注意到不同作者常画一个刚好框住立面的黄金矩形，却不在意建筑的某些部分落在框外，且尺寸因测量起讫点而异。他引用的一组尺寸给出宽/高与长/宽均约为 2.25（9/4），另一组按屋脊高度计算则约为
+        1.71，都落在他的接受区间之外。[1]
+        关于达·芬奇，流行读物常在素描或《圣哲罗姆》上叠加粗线矩形，并声称「几乎刚好」。Markowsky 的反对是：这些矩形位置相当任意（例如顶边不触及头部、勾勒用了很粗的线、右臂伸出框外），且达·芬奇与 Luca
+        Pacioli 相识、接触「神圣比例」，已被置于他画这幅《圣哲罗姆》约十三年之后。[1] 因此，不能用这些未核清的艺术史传说，去支撑「黄金比决定美」。
+      quotes:
+      - text: >-
+          If a ratio falls outside the acceptance range I will not consider it reasonable
+          to claim that it is Φ.
+        text_zh: 若一个比率落在接受区间之外，我就不会认为有理由声称它是 φ。
+        attribution: George Markowsky，Misconceptions about the Golden Ratio
+        locator: 提出接受区间 [1.58, 1.66] 之后的句子，The College Mathematics Journal 23(1), 1992, 第 6 页
+        ref: 1
+      - text: The various claims made about the esthetic importance of the golden ratio seem
+          to be without foundation.
+        text_zh: 关于黄金比之审美重要性的种种断言，看来是没有根据的。
+        attribution: George Markowsky，Misconceptions about the Golden Ratio
+        locator: 「黄金矩形是最悦目矩形」这一节的结尾，The College Mathematics Journal 23(1), 1992, 第 14 页
+        ref: 1
+    - position: 简单图形的实验传统表明，接近黄金比的偏好即使存在，也相当脆弱、对方法敏感，不能被写成普遍定律
+      consensus_role: 实验美学中常被引用的综述判断；作者同时拒绝「毫无效应」和「效应已经坚固」两种过强说法
+      evidence:
+        label: 对既有实验的历史与方法学综述，不是一项新的大规模元分析
+        note: >-
+          Green 的综述发表于 Perception 24 (1995), pp. 937–968。文中 Fechner 的 35.0%、20.6%、20.0% 等数字，是 Green
+          对 Fechner 1876 年报告的核对叙述；本次未打开 Fechner 原书，故这些数字按 Green 的转述引用，并标明出处。[2] 摘要中的判断与第 966
+          页的收束略有温度差：摘要说「似乎有真实的心理效应，但对马虎的方法相对敏感」，正文则强调即便真实也脆弱，现有工具或许永远无法让怀疑者或倡导者完全满意。
+      holders:
+      - name: Christopher D. Green
+        identity: '文中单位为约克大学心理学系（Department of Psychology, York University, North York, Ontario）。《All that glitters: a review of psychological research on the aesthetics of the golden section》作者。[2]'
+      argument: >-
+        Green 把问题写成：黄金分割究竟对应着一组真实的审美现象，还是一种只要冷静做实验就会被证伪的古老迷信。[2] 他详细核对 Fechner 的程序，纠正后来文献的误报：受试者主要是选出最悦目（以及许多人还选出最不悦目）的矩形，而不是给全部矩形排序；在
+        347 次反应里，黄金矩形占 35.0% 的「最悦目」选择，两侧相邻比例也获得约两成，最不受欢迎的是最扁的 2.5:1 与正方形。[2]
+        此后一百多年的结果并不收敛。有的研究在控制刺激范围或改用众数后恢复了接近黄金矩形的趋势，有的则显示 1.5:1 等邻近比例同样或更受欢迎，还有研究在分割线段或方形时更偏好均等分割。[2]
+        Green 的收束判断是：传统所谓的黄金分割审美效应也许是真实的，但若真实，也是脆弱的；反复有人想证明它是错觉，又往往被考虑了最新批评的后续实验重新找回。至于它若存在，是习得的还是先天的，现有证据也难以分辨。[2]
+        对原问题而言，这意味着：不能因为 Fechner 曾经观察到高峰，就宣布「美等于黄金比」；也不能因为某些失败实验，就宣布该话题毫无心理内容。作为一条普遍、可指导设计的定律，证据不够。
+      quotes:
+      - text: >-
+          It is concluded that there seems to be, in fact, real psychological effects associated
+          with the golden section, but that they are relatively sensitive to careless methodological
+          practices.
+        text_zh: 结论是：事实上，似乎存在与黄金分割相关的真实心理效应，但它们对马虎的方法实践相对敏感。
+        attribution: Christopher D. Green，All that glitters
+        locator: 摘要末句，Perception 24, 1995, 第 937 页
+        ref: 2
+      - text: >-
+          I am led to the judgment that the traditional aesthetic effects of the golden section
+          may well be real, but that if they are, they are fragile as well.
+        text_zh: 这使我得出如下判断：黄金分割的传统审美效应完全可能是真实的，但倘若它们是真实的，它们也是脆弱的。
+        attribution: Christopher D. Green，All that glitters
+        locator: 第 4 节评估的收束段，Perception 24, 1995, 第 966 页
+        ref: 2
+    - position: 在面孔吸引力实验中，使一张脸达到其自身最优的间距比例接近平均脸，而不是经典黄金比；雕塑脑成像只能说明「比例被明显破坏」与原作不同，不能单独证明美就是 φ
+      consensus_role: 面孔研究给出了对「经典黄金比」的直接反证式比较；雕塑 fMRI 常被用来支持黄金比，但其设计并不能完成这一证明
+      evidence:
+        label: 配对比较心理物理实验，以及一项小样本 fMRI 研究
+        note: >-
+          Pallett 等人的论文正式发表于 Vision Research 50(2) (2010)；本次打开并引用的是 PMC 提供的作者稿。他们把「经典黄金比」操作定义为约
+          0.38，并报告与实验所得最优长比、宽比显著不同；这一操作定义是作者自己的，不等于历史上所有「脸上的黄金比」画法。[3] Di Dio 等人的研究发表于
+          PLoS ONE 2(11) (2007)，14 名被试；原作被预先选为符合 1:1.618，改动后的比例为 1:0.74 或 1:0.36，与 φ
+          相距很远，因此不能分辨「是 φ 本身」还是「只是没被严重拉扯的身体比例」。[4] 作者把原作称为服从黄金比，这一点本身也依赖于他们的选取标准，本次未独立复核那些雕塑的尺寸。
+      holders:
+      - name: Pamela M. Pallett、Stephen Link、Kang Lee
+        identity: 作者稿署名为加州大学圣迭戈分校与多伦多大学。《New “golden” ratios for facial beauty》作者。[3]
+      - name: Cinzia Di Dio、Emiliano Macaluso、Giacomo Rizzolatti
+        identity: '文中单位为帕尔马大学神经科学系与罗马 Fondazione Santa Lucia 神经成像实验室。《The Golden Beauty: Brain Response to Classical and Renaissance Sculptures》作者。[4]'
+      argument: >-
+        若黄金比是普遍的「美的本质」，它至少应在面孔这种高度重要的审美对象上表现出来。Pallett 等人并不比较五官完全不同的脸，而是在同一张脸上系统改变眼–口距离与两眼间距。四个实验的结果是：尽管不同的脸绝对吸引力不同，使一张脸达到其自身最优状态的长比与宽比是稳定的，分别约为脸长的
+        36% 与脸宽的 46%，并与平均脸的相应比例一致。[3] 他们随后按一种经典「黄金分割」算法造出比值为 0.38 的脸，并报告实验所得的最优长比、宽比都与 0.38 显著不同，因而把结果称为「新的」黄金比——实际上是平均比例。[3]
+        引言里他们已写明：对黄金比的支持很少。[3]
+        Di Dio 等人让未受艺术批评训练的被试观看古典与文艺复兴雕塑的原作照片，以及被改动躯干–腿比例的版本。行为上，原作图像大多得到肯定评价（76%），改动版多为否定评价（63%）；原作相对改动版激活了右侧岛叶等区域，而被试判断为美的图像在显式审美判断中选择性地激活了右侧杏仁核。[4]
+        这些结果支持「比例会被看见，而且严重失调会损害评价」，也支持作者关于「对象性」与「主观性」两条路径的划分。但刺激对照是「被定为 1:1.618 的原作」对「1:0.74 或 1:0.36 的明显失调」，并不是 φ 对
+        1.5 或 1.6 的精细比较，因此不能把脑活动差异读成「黄金比是美的神经定律」。[4]
+      quotes:
+      - text: Although there is little support for the golden ratio (Green, 1995), studies have
+          shown that averaging a group of faces results in a synthetic face more attractive
+          than any of the originals (Langlois & Roggman, 1990; Rhodes, 2006).
+        text_zh: 尽管黄金比几乎得不到什么支持（Green, 1995），但已有研究表明：把一组面孔加以平均，会得到一张比任何一张原脸都更有吸引力的合成脸。
+        attribution: Pamela M. Pallett、Stephen Link 与 Kang Lee，New “golden” ratios for facial beauty
+        locator: 引言第二段，Vision Research 50(2), 2010 作者稿
+        ref: 3
+      - text: >-
+          A one-sample t-test confirmed that our preferred length ratios from Experiments
+          1, 2, and 4 were significantly different from the classic golden ratio of .38,
+          t(2) = −8.63, p < .05, and our preferred width ratio of .46 was also significantly
+          different from the classic golden ratio of .38.
+        text_zh: 单样本 t 检验确认：实验 1、2、4 中我们得到的偏好长比，与经典黄金比 0.38 显著不同，t(2) = −8.63，p < .05；我们所偏好的宽比 0.46 也与经典黄金比 0.38 显著不同。
+        attribution: Pamela M. Pallett、Stephen Link 与 Kang Lee，New “golden” ratios for facial beauty
+        locator: General Discussion 中与经典黄金比相比较的段落，Vision Research 50(2), 2010 作者稿
+        ref: 3
+      - text: In conclusion, both objective and subjective factors intervene in determining
+          our appreciation of an artwork.
+        text_zh: 总之，客观因素与主观因素都介入了对一件艺术品的鉴赏。
+        attribution: Cinzia Di Dio、Emiliano Macaluso 与 Giacomo Rizzolatti，The Golden Beauty
+        locator: Discussion 末段，PLoS ONE 2(11), 2007, 文章第 7 页
+        ref: 4
+    open_parts: >-
+      「接近黄金比的脆弱偏好」与「不存在普遍定律」可以同时成立：关键在于效应有多稳、有多特异于 φ 而不是 1.5 或 √2 等邻近比。Green 自己也说，现有心理测量工具或许过于粗糙，无法让怀疑者或倡导者都满意。[2]
+      面孔研究目前的最优比例来自特定样本与测量定义（Pallett 等人只用了女性面孔，并提醒种族、年龄与适应可能改变理想比值），不宜直接外推到所有面孔或所有文化。[3] Di
+      Dio 的原作是否「真的」精确符合 1:1.618，需要独立测量，不能由实验设计自动保证。[4] 设计实践中使用黄金比，即使有时看起来「还不错」，也不等于已经证明它是审美的唯一或最佳常数。
+    references:
+    - id: 1
+      citation: Markowsky, G. (1992). Misconceptions about the golden ratio. The College Mathematics
+        Journal, 23(1), 2–19.
+      url: https://davidsenouf.com/wp-content/uploads/2012/01/Misconceptions-about-the-Golden-Ratio-George-Markowsky.pdf
+    - id: 2
+      citation: >-
+        Green, C. D. (1995). All that glitters: A review of psychological research
+        on the aesthetics of the golden section. Perception, 24(8), 937–968.
+      url: https://www.yorku.ca/christo/papers/Green.golden.Perception-1995.pdf
+    - id: 3
+      citation: >-
+        Pallett, P. M., Link, S., & Lee, K. (2010). New “golden” ratios for facial beauty. Vision
+        Research, 50(2), 149–154. 本次打开并核对的是 PMC 提供的作者稿。
+      url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2814183/
+    - id: 4
+      citation: >-
+        Di Dio, C., Macaluso, E., & Rizzolatti, G. (2007). The golden beauty: Brain
+        response to classical and renaissance sculptures. PLoS ONE, 2(11), e1201.
+      url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0001201

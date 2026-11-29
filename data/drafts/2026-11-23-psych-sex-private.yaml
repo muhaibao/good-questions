@@ -1,0 +1,156 @@
+- id: 2026-11-23-psych-sex-private
+  date: '2026-11-23'
+  category: psychology
+  title_zh: 人类为什么通常在私密处发生性行为？
+  title_en: Why do humans have sex in private?
+  commentary: >-
+    许多社会把「性交应当避开他人耳目」当作不言而喻的规范；可一旦拿来和常在同伴眼前交配的社会性灵长类近亲比较，它就不再只是礼仪细节，而变成一个需要跨文化证据、也不能靠演化故事直接拍板的问题。
+  source_name: Psychology Stack Exchange
+  source_url: https://psychology.stackexchange.com/questions/1567/why-do-humans-have-sex-in-private
+  author: Piotr Migdal
+  source_type: stackexchange
+  tags:
+  - 性行为
+  - 隐私
+  - 文化比较
+  - 演化人类学
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-23'
+    consensus:
+      label: 就「合法的、为社会规范所允许的性交，人们通常会设法避开其他成人的视听」而言，已有系统的民族志综述表明这一偏好在有记录的文化中极为广泛，但并非毫无例外，也不等于总能做到完全私密；至于「为什么会这样」，目前没有被广泛接受的、已经过严格检验的单一演化解释
+      note: >-
+        Ben Mocha 检索了电子人类关系区域档案（eHRAF）中 249 个文化、四千余份民族志，在能够编码「合法交配是否被感官隐蔽」的样本里，调查数据集为 130/131 个文化、标准跨文化样本/民族志图集（SCCS/EA）数据集为 81/82 个文化，被报告会至少部分地采取措施，使合法交配避开成年同类的视听。[1]
+        作者同时写明：许多文化的居住条件使完全隐私难以实现；约 20 个文化在仪式或性教育等特殊情境下有公开性行为的习俗；民族志对性规范的结论必须谨慎，因为报告人未必会在来自性规范更严社会的人类学家面前展示更开放的行为。[1]
+        关于功能，作者认为既有人类学假说大多简短，且不足以解释「人类中习以为常、其他社会性类人猿优势个体却很少习惯性隐蔽」这一分类学分布；他提出的「合作维持假说」（cooperation maintenance hypothesis, CMH）被他本人明确称为事后提出的假说，其力量在于可检验的预测，而不是已经完成的证实。[1]
+        野生灵长类中已有关于婚外交配战术性隐蔽的观察，但这解释的是避免被发现与惩罚的非法/婚外交配，不能直接等同于对「合法交配为何也要隐蔽」的答案。[2]
+    summary: >-
+      原问题把「人类伴侣通常在私密处性交，不仅躲开捕食者，也躲开其他人类」与倭黑猩猩、黑猩猩、大猩猩等近亲的对比当作起点。要严肃回答，首先必须分清两种很不一样的现象：一种是为社会规范所禁止的性交（例如婚外性）因害怕惩罚或干扰而躲避；另一种是连被规范允许的「合法交配」，当事人也常设法把视、听乃至气味刺激对同类掩藏起来。[1]
+      Ben Mocha 的综述把讨论对象明确限制在后一种，即合法交配的感官隐蔽——例如等到同住者入睡再进行——而不是隐瞒「已婚者会发生性关系」这一事实，因为人类通常都知道配偶之间存在合法的性关系。[1]
+      在这一较严格的定义下，跨文化模式比个别逸事更清楚，也比「几乎所有物种都公开交配」的印象更复杂。作者报告：在有足够资料的文化中，几乎都有至少部分的隐蔽措施；同时，完全隐私常常做不到，特殊场合的公开性行为也有记录，传统时期的瓜希罗人（Goajiro）还被记为几乎不采取预防，不过接触传教士之前的资料薄弱。[1]
+      「为什么」则仍是开放的。较早文献里常见的说法，是公开交配会激起嫉妒与公开的生殖竞争，从而损害配偶关系或群体和谐；这些说法在这篇综述里被当作简短的既有解释来讨论，但作者认为，若仅凭避免竞争，难以说明何以许多社会性动物、尤其是社会性非人类人猿的优势个体并不习惯性隐蔽交配。[1]
+      作者提出的合作维持假说是：交配的感官刺激会在目击者中唤起性兴奋并可能引发求偶；若一方既试图控制对伴侣的交配机会，又必须与那些被排除在外的群体成员合作，公开交配就会把「控制」与「合作」同时置于冲突之中；隐蔽则是一种相对低成本的策略，用来避免不必要的性唤起。[1]
+      必须强调：这是一条带有前提和预测的假说，证据主要来自民族志编码与跨物种比较，而不是在人类中完成的实验裁决。婚外或从属性交配为躲避干扰而隐蔽，在其他灵长类中有独立的观察支持，但那是另一类问题。[1][2]
+    definitions:
+    - term: 合法交配的感官隐蔽（sensory concealment of legitimate mating）
+      text: >-
+        Ben Mocha 所用的分析概念。合法交配指符合一对伴侣所处文化之社会规范的性交（例如规范所允许的夫妻性交），其隐蔽不能用「逃避对违规行为的惩罚」来解释；感官隐蔽指设法使交配的视觉、听觉或气味刺激不被同类感知，而不是否认合法性关系的存在。[1]
+    - term: 合作维持假说（cooperation maintenance hypothesis, CMH）
+      text: >-
+        Ben Mocha 提出的功能假说：隐蔽交配的近端作用，是防止目击者被性唤起；远端作用，是使个体能够同时维持对伴侣交配机会的控制，以及与那些被阻止接近该伴侣的群体成员之间的合作。作者称其为事后提出的假说，并给出跨物种与跨文化的可检验预测。[1]
+    - term: 战术性隐蔽（tactical concealment）
+      text: >-
+        le Roux 等人在野生狮尾狒（gelada）研究中使用的概念，用来描述婚外交配时降低被戴绿帽的雄性察觉的行为（例如较少发声、选择距离更远时交配）。它针对的是可能受惩罚的婚外性交，与「合法交配为何也要避开同伴」不是同一个命题。[2]
+    milestones:
+    - year: 2013
+      name: le Roux、Snyder-Mackler、Roberts、Beehner 与 Bergman 报告野生狮尾狒的战术性隐蔽
+      explanation: >-
+        他们在野生狮尾狒中量化了婚外交配（约占观察到的交配的 9%）时的行为：当事者更少发声，并更常在被戴绿帽的雄性距离较远（大于 20 米）时交配；约 20% 的婚外交配随后引发该雄性的攻击，作者将其理解为可能的惩罚。这项工作为「躲避干扰/惩罚而隐蔽」提供了野外证据，但对象是婚外交配，不是对人类合法交配私密性的直接证明。[2]
+    - year: 2020
+      name: Ben Mocha 发表跨文化综述并系统陈述合作维持假说
+      explanation: >-
+        这篇发表于《Proceedings of the Royal Society B》的论文，据作者说是对「合法交配之感官隐蔽是否广泛存在、以及何种选择压力可能塑造这一偏好」所作的系统处理：它提供了基于 eHRAF 的编码结果，检讨既有人类学解释的不足，并把最初为阿拉伯噪鹛（Arabian babbler）提出的思路扩展为人类与部分非人物种的比较假说及预测。[1]
+    views:
+    - position: 在有民族志记录的样本中，对合法交配做至少部分的感官隐蔽，是跨文化极为广泛的偏好；但这不是毫无例外的定律，也不等于日常生活里总能获得完全隐私
+      consensus_role: 目前所见最系统的跨文化描述性结论；其普遍程度取决于可编码资料的覆盖与民族志的可信度，作者本人已写下限制
+      evidence:
+        label: 对大型民族志数据库的文献编码，属于观察性、比较性证据，不是实验
+        note: >-
+          调查数据集涵盖 249 个文化中的全部相关 eHRAF 民族志，SCCS/EA 数据集则限制在标准跨文化样本与民族志图集中较可靠、并对应特定历史时期与社区的材料，以控制文化不独立与文化内变异。关于合法交配隐私的足够资料分别出现在 131 与 82 个文化中；编码结果为 130/131 与 81/82。[1]
+          作者指出性生活常被报告人回避，相关记载往往贫乏。例外方面，传统瓜希罗人被记为公开进行夫妻性关系，但接触传教士前的资料差，接触后则出现严厉的性体面规范；另有 20 个文化在特殊情形下有公开性习俗。因此，「极为广泛」可核对，「全人类普遍且自古如此」则超出了这些数据所能支持的范围。[1]
+      holders:
+      - name: Yitzchak Ben Mocha
+        identity: >-
+          2020 年这篇综述的唯一作者。文中单位为苏黎世大学人类学系（Department of Anthropology, Zürich University），并同时列出马克斯·普朗克进化人类学研究所灵长类学部、马克斯·普朗克鸟类学研究所与马克斯·普朗克动物行为研究所集体行为学部。[1]
+      argument: >-
+        把「人类为什么通常在私密处性交」首先当成一个经验问题，比直接跳到演化故事更稳妥。Ben Mocha 的编码表明：在能够判断的文化里，伴侣几乎都被报告会采取措施，使合法交配至少部分避开其他成人的感官知觉——例如在夜间营地中进行、用席隔开、或到丛林中避开棚屋的拥挤。[1]
+        与此同时，文章并不把这一偏好写成铁板一块的禁忌。居住条件常常使彻底隐私不可能；一些文化并不把隐私维持到最严格的程度；宗教仪式或性教育等场合下，公开性行为被单独记录。[1]
+        对原问题而言，这一层回答是：私密性交在跨文化记录里确实是常态或至少是强烈倾向，因而很难把它只写成近代西方的偶然礼俗；但「大多数物种都公开、唯独人类隐蔽」需要更谨慎的比较，而且民族志沉默、观察者效应和例外习俗，都警告我们不要把「通常」说成「一律」。[1]
+      quotes:
+      - text: >-
+          These results show that the preference to conceal legitimate mating from
+          the sensory perception of conspecifics is, at the very least, widespread
+          across human cultures. Nonetheless, conclusions from ethnographic analyses
+          of sexual norms should be viewed cautiously.
+        text_zh: 这些结果表明，将合法交配对同类的感官知觉加以隐蔽的偏好，至少在人类文化中是广泛存在的。尽管如此，对性规范所作的民族志分析，其结论仍应谨慎看待。
+        attribution: Yitzchak Ben Mocha，Why do human and non-human species conceal mating?
+        locator: 第2节末段，Proc. R. Soc. B 287(1932):20201330, 2020（本次依据 PMC 全文，按章节定位）
+        ref: 1
+    - position: 较早的功能解释多把隐蔽归因于避免公开交配所激起的嫉妒与生殖竞争，有的还强调这对「社会和谐」或雄性合作的好处；但仅凭这些因素，尚不足以说明何以习惯性隐蔽在人类中成为常态，而在其他社会性类人猿的优势个体中却很少见到
+      consensus_role: 综述中被当作二十世纪以来的主要既有思路；本次未能打开被引的 Symons、Friedl、van Schaik 等原文，只按 Ben Mocha 的转述与批评来记录
+      evidence:
+        label: 间接证据——依赖一篇已打开综述对更早文献的概括与反驳，而非对原书原论文的独立核对
+        note: >-
+          Ben Mocha 写到，关于隐蔽交配之功能，迄今只有简短说明（往往只有几句话或一个脚注）。他概括这些解释的共同点是：避免公开的生殖竞争是人类隐蔽交配的主要功能；它们的差别在于对合作的强调程度不同。[1]
+          他的反驳是比较性的：若这些压力已足够，则应在许多其他社会物种、尤其是社会性非人类人猿中看到习惯性隐蔽；据他引用的补充材料，这些物种中群体内生殖竞争常见，群体凝聚对群间竞争重要，黑猩猩中雄性合作也关键，但优势个体很少对同类主动隐蔽交配。[1]
+          本次未打开其所引的 Symons（1979）、Friedl（1994）、van Schaik（2016）等原著，因此不把那些书中的原句或页码当作已核对引文，也不把「嫉妒假说已被证伪」写成定论——作者本人也承认，这些选择压力仍可能起过作用。[1]
+      holders:
+      - name: Yitzchak Ben Mocha（综述既有假说）
+        identity: >-
+          其文第3节检讨了他所称的既有人类学解释。被点名的文献包括 Symons《The evolution of human sexuality》（1979）、Friedl「Sex the invisible」（1994）以及 van Schaik《The primate origins of human nature》（2016）等；这些原著本次未能打开，身份与精确表述须以原书为准。[1]
+      argument: >-
+        把私密性交解释成「免得别人眼红、免得打起来」，直观上很好懂，也与日常对嫉妒的观察相容。Ben Mocha 并不否认嫉妒、竞争与和谐可能相关，但他要求任何功能假说先通过一项比较测试：它必须说明，为什么习惯性隐蔽会在人类中演化出来，却只很少出现在社会性的非人类人猿中。[1]
+        按他的阅读，若解释只停在「避免公开竞争」，这一测试就没有通过。因此，在更完整的证据出现之前，审慎的表述是：竞争与嫉妒假说仍是历史上重要的思路，也可能抓住了部分选择压力，但还不能单独充当对人类这一物种模式的充分说明。[1]
+      quotes:
+      - text: >-
+          In conclusion, although the selective pressures proposed by current
+          explanations may have played a role in the evolution of concealed mating,
+          in my opinion, these explanations do not sufficiently explain why habitual
+          concealment evolved in humans but is rarely exhibited in other social
+          great apes.
+        text_zh: 总之，尽管现有解释所提出的选择压力可能在隐蔽交配的演化中起过作用，但在我看来，这些解释并不足以说明：为什么习惯性隐蔽在人类中演化出来，却很少表现在其他社会性类人猿中。
+        attribution: Yitzchak Ben Mocha，Why do human and non-human species conceal mating?
+        locator: 第3节末段，Proc. R. Soc. B 287(1932):20201330, 2020（本次依据 PMC 全文，按章节定位）
+        ref: 1
+    - position: 合作维持假说提供了一种更具体的候选机制——隐蔽是为了避免在目击者中诱发性唤起，从而同时保住对伴侣的交配控制与对合作者的依赖；它目前是可检验的假说，而不是已证实的人类演化事实
+      consensus_role: 2020 年由同一作者系统陈述的新假说，有比较框架和预测，但尚未在文中完成决定性的跨物种或跨文化检验
+      evidence:
+        label: 概念论证加比较性、观察性材料；作者明确将其称为事后假说
+        note: >-
+          假说建立在三条前提上：交配的感官刺激会在目击者中唤起性兴奋并触发交配行为；某个体试图控制对伴侣的交配机会；该个体又依赖那些被其阻止接近该伴侣的群体成员的合作。若三条同时成立，公开交配会被预期同时破坏控制与合作。[1]
+          支持人类一侧前提的材料，是作者对既有文献与其民族志数据集的阅读（例如各文化中配偶被赋予某种程度的性控制规范、人类依赖合作与异亲抚育等）；其中关于视觉/听觉刺激如何在人脑中起作用的具体神经机制，本次未打开其所引实验原文，故不转述为已核对的发现。[1]
+          在非人物种方面，作者称：就「交配并不受同类肢体打断的个体仍习惯性隐蔽」而言，当时文献中只系统记录了人类与阿拉伯噪鹛。狮尾狒等物种中的情境性隐蔽，被他用来讨论「中等程度的控制与合作」预测，但 le Roux 等人的直接数据针对的是婚外交配。[1][2]
+      holders:
+      - name: Yitzchak Ben Mocha
+        identity: 同上；合作维持假说在此文中被完整陈述，并追溯到他与同事关于野生阿拉伯噪鹛优势个体隐蔽交配的较早工作。[1]
+      argument: >-
+        这一假说的要点，不是「人类比别的动物更害羞」，而是指出一种特殊的利益冲突：既不许（或不全许）群体里的其他人与自己的伴侣交配，又还需要这些人继续帮忙——觅食、育幼、防御等等。[1]
+        若目击交配会提高这些人随即尝试求偶的可能性，那么公开进行合法交配，就可能把控制变成公开冲突，并伤害日后的合作。感官上的隐蔽并不要求他人不知道配偶关系的存在，它只是去掉当场的强刺激。[1]
+        作者还给出了清晰的预测，例如：只有同时满足「交配控制」与「合作依赖」的物种，优势个体才会习惯性隐蔽；在人类中，婚外性限制更严的文化应更严格地维持隐私，而双方都被允许有限度婚外性的文化则隐私要求较松——他列举了若干与此方向相符的民族志例子，但写明系统的跨文化检验超出该文范围。[1]
+        对原问题而言，这是目前表述最完整的演化候选答案之一，可是它仍然是候选。作者自己把它叫做事后假说，并呼吁收集更多物种与民族志数据来检验；若被证伪，应据此产生新的、由数据驱动的替代假说。[1]
+        另外，把狮尾狒婚外交配时的悄声与远离，直接说成「所以人类夫妻也要关上门」，是类别错误：那是躲避可能的惩罚与干扰；Ben Mocha 恰恰强调，人类合法交配的隐蔽不能用惩罚规避来解释，而且在不少文化中，他人还会帮助一对伴侣获得隐私，而不是去打断他们。[1][2]
+      quotes:
+      - text: >-
+          As a post hoc hypothesis, the CMH was developed to explain the currently
+          known taxonomic distribution of concealed mating in humans and non-human
+          species (presence and absence). Its scientific strength thus lies in its
+          ability to generate testable predictions for species with unknown mating
+          behaviours.
+        text_zh: 作为一个事后提出的假说，合作维持假说是为了解释目前已知的、人类与非人物种中隐蔽交配的分类学分布（存在与缺失）而发展出来的。因此，它的科学力量在于：能够为交配行为尚属未知的物种产生可检验的预测。
+        attribution: Yitzchak Ben Mocha，Why do human and non-human species conceal mating?
+        locator: 第4节(d)段首，Proc. R. Soc. B 287(1932):20201330, 2020（本次依据 PMC 全文，按章节定位）
+        ref: 1
+      - text: >-
+          The cooperation maintenance hypothesis postulates that concealed mating in
+          distantly related species, such as humans and Arabian babblers, is a
+          behavioural strategy to prevent sexual arousal in group members (proximate
+          explanation), and that it has evolved by convergent evolution driven by
+          the need to manoeuvre between two conflicting pressures: maintaining mating
+          control over partner(s) while relying on cooperation with group members who
+          are prevented from mating with these partner(s) (ultimate explanations).
+        text_zh: 合作维持假说主张：在人类与阿拉伯噪鹛这样亲缘较远的物种中，隐蔽交配是一种防止群体成员被性唤起的行为策略（近端解释）；它通过趋同演化产生，其驱动力是必须在两种相互冲突的压力之间周旋：既要维持对伴侣交配机会的控制，又要依赖那些被阻止与这些伴侣交配的群体成员的合作（远端解释）。
+        attribution: Yitzchak Ben Mocha，Why do human and non-human species conceal mating?
+        locator: 第6节结论第(3)点，Proc. R. Soc. B 287(1932):20201330, 2020（本次依据 PMC 全文，按章节定位）
+        ref: 1
+    open_parts: >-
+      跨文化的「广泛存在」仍然受制于民族志的沉默、观察者效应，以及可编码样本只占人类文化的一部分；特殊仪式中的公开性行为、以及少数被记为不严格追求隐私的社会，都还需要更细的历史与田野材料，才能判断它们是规范的暂时放松、记录偏差，还是真的构成反例。[1]
+      合作维持假说的三条前提，尤其是「目击者会被感官刺激唤起并付诸行动」在不同社会与不同物种中是否普遍成立，以及「合法交配」与「优势个体交配」是否真能跨物种类比，都还有待直接检验。作者列出的许多合作繁殖物种，被他称为检验该预测的有力候选，但文中并没有提供这些物种优势配对交配行为的新的系统观测。[1]
+      人类一侧也缺少能够区分「文化规范习得」与「演化适应」的决定性设计；即使隐蔽偏好广泛存在，它仍可能由羞耻、礼貌、宗教、法律与儿童在场等多种近端机制共同维持，而不必只有一种远端功能。[1]
+      最后，把非人物种中从属性或婚外交配的躲避行为，外推为人类合法私密性交的起源，是尤其需要避免的跳跃：两类行为在有无惩罚风险这一点上并不相同。[1][2]
+    references:
+    - id: 1
+      citation: 'Ben Mocha, Y. (2020). Why do human and non-human species conceal mating? The cooperation maintenance hypothesis. Proceedings of the Royal Society B: Biological Sciences, 287(1932), 20201330. https://doi.org/10.1098/rspb.2020.1330'
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7575526/
+    - id: 2
+      citation: 'le Roux, A., Snyder-Mackler, N., Roberts, E. K., Beehner, J. C., & Bergman, T. J. (2013). Evidence for tactical concealment in a wild primate. Nature Communications, 4, 1462. https://doi.org/10.1038/ncomms2468'
+      url: https://www.nature.com/articles/ncomms2468

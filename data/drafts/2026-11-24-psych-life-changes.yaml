@@ -1,0 +1,232 @@
+- id: 2026-11-24-psych-life-changes
+  date: '2026-11-24'
+  category: psychology
+  title_zh: 人们是如何决定做出重大人生改变的？
+  title_en: How do people decide to make major life changes?
+  commentary: >-
+    多数日子里人们并不决定改换人生轨道，只有少数日子会。把「那几天究竟特殊在外界刺激，还是特殊在内心状态」问清楚，比把改变写成意志力或命运更接近经验研究真正能够检验的东西。
+  source_name: Patrick Collison — Questions
+  source_url: https://patrickcollison.com/questions
+  author: Patrick Collison
+  source_type: curated
+  tags:
+  - 人生转变
+  - 习惯中断
+  - 生命历程
+  - 阶段变化
+  - 决策
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-24'
+    consensus:
+      label: >-
+        心理学与生命历程研究并没有一套已结算的理论，专门解释「某个人辞职、离开一座城市或改换生涯的那一天」。相关证据分散在习惯中断、生命历程转折、以及（主要针对成瘾与健康行为的）变化阶段等文献中；它们对 Collison 的精确提问——那几天特殊在刺激还是内在状态——只有间接检验，而且彼此并不构成单一模型
+      note: >-
+        Collison 把问题写成：多数日子里人们并不决定以重大方式改变生活，只有少数日子会；那些日子有什么特殊？其中有多少关乎刺激，又有多少关乎他们自己的内在状态？[1]
+        Verplanken 与 Roy 的现场实验检验的是习惯中断假说：行为改变干预在生命历程变化的情境中更有效；在控制既往行为、习惯强度与意图等因素后，干预对近期搬家者更有效，结果提示「机会窗口」约为搬家后三个月。这直接触及「情境／刺激」一侧，但因变量是二十五项与环境相关的行为频率，不是辞职或改换生涯的决定，且作者自己把效应量称为小，并建议视为概念验证。[2]
+        Prochaska、DiClemente 与 Norcross 的跨理论模型把有意改变描述为经历前意向、意向、准备、行动与维持等阶段，并强调他们研究的是有意改变，而不是社会的、发展的或被强加的改变；其核心经验基础是成瘾行为。[3]
+        West 在 2005 年的社论中要求放弃该模型，批评「阶段」分界是任意的，并明确提出：替代理论需要有办法描述人们何以显得突然地改变，哪怕只是对微小触发作出反应——这与 Collison 的提问几乎同向，但西氏文本本身并不是对「重大人生决定」的新理论。[4]
+        Elder 的生命历程理论把生活转变放回教育、工作与家庭的社会轨迹中，并列出历史时空、转变时机、相互依存的生命与人的能动性等原则；「转折点」在该文中出现，却是作为某些重大转变（如军旅）之影响的描述，而不是对「决定日」的心理机制测量。[5]
+        本次未打开 Baumeister 关于「不满的结晶化」（crystallization of discontent）的章节，因此不转述其具体论点。
+    summary: >-
+      Patrick Collison 在个人网站的问题清单里问：人们如何决定做出重大人生改变？他接着写：多数日子里，人们并不决定以重大方式改变生活；只有少数日子，他们会。那些日子有什么特殊？其中有多少关乎刺激，又有多少关乎他们自己的内在状态？[1]
+      这不是一篇论文能够单独回答的题目。已打开的文献至少从三个方向提供部分机制，但对象、时间尺度与「决定」的含义都不相同。
+      习惯中断研究把重点放在情境一侧：搬家、换工作或基础设施改变等，会暂时打断旧习惯，使人更敏感于新信息，从而让干预更容易起作用。Verplanken 与 Roy 用现场实验表明，不连续性本身——而不只是「干预碰巧发生在变化之后」——可以改变效果；但他们研究的是环境行为，窗口以月计，而且效应小。[2]
+      变化阶段模型把重点放在内在准备：同样的外部劝说，落在前意向或准备阶段，含义完全不同；改变常循环往复，而不是一次线性穿越。[3] 这一模型被广泛使用，也受到包括 West 在内的严厉批评；West 认为阶段界限任意，并要求理论能够说明突然的、由微小触发引起的改变。[4]
+      生命历程研究则提醒：一次「决定」总是嵌在更长的轨迹、历史条件与关系网络里，能动性存在，但选择并非在社会真空中作出。[5]
+      因此，对 Collison 问题的审慎回答是：现有证据支持「情境断裂可以打开一个有期限的窗口」以及「内在准备状态会影响是否行动」，但几乎没有直接、可比的研究，去测量「辞职或迁居的那一天」在刺激与内心状态上究竟如何加权；把故事讲得比文献更整齐，是不诚实的。
+    definitions:
+    - term: 习惯中断假说（habit discontinuity hypothesis）
+      text: >-
+        Verplanken 与 Roy 的表述是：行为改变干预在生命历程变化的情境中更有效。其假定是：当习惯被（暂时）扰乱时，人们对新信息更敏感，并采取一种有利于行为改变的心态。[2]
+    - term: 机会窗口（window of opportunity）
+      text: >-
+        在该现场实验中，作者进一步追问中断之后干预最有效的实际时限。摘要称结果提示，这一窗口的持续时间为搬家后三个月；分组分析亦显示，干预效应集中在搬家后的头三个月，此后未能检出效应。[2]
+    - term: 变化阶段（stages of change）
+      text: >-
+        Prochaska、DiClemente 与 Norcross 将有意改变成瘾行为概括为历经五个阶段——前意向（precontemplation）、意向（contemplation）、准备（preparation）、行动（action）与维持（maintenance）——并且个体在戒除成瘾之前通常会多次循环经过这些阶段。[3]
+    - term: 生命历程（life course）
+      text: >-
+        Elder 把生命历程的基本要素写成：个体的多条轨迹及其发展意涵。生活转变（如入学、孩子出生）总是某一社会轨迹的一部分，并由这条轨迹赋予其独特的意义与形式。人的能动性是指个体能选择所走的道路，但这些选择并不在社会真空中作出，而取决于社会结构与文化的机会和约束。[5]
+    milestones:
+    - year: 1974–1998
+      name: Elder 从《大萧条的孩子们》走向生命历程作为发展理论
+      explanation: >-
+        Elder 在 1998 年的综述中，把生命历程理论的演化追溯到 1960 年代以来为处理历史变迁、生命模式与全生命跨度发展等议题所做的纲领性努力，并以他自己 1974 年的 Children of the Great Depression 为经验起点之一。[5]
+    - year: 1992
+      name: Prochaska、DiClemente 与 Norcross 系统总结跨理论模型
+      explanation: >-
+        三人在 American Psychologist 发表综述，把阶段与来自不同心理治疗理论的改变过程加以整合，用以同时理解自我启动的改变与专业协助下的改变；经验重点是成瘾行为。[3]
+    - year: 2005–2016
+      name: 对阶段模型的集中批评，以及习惯中断假说的现场实验检验
+      explanation: >-
+        West 在 Addiction 发表社论，主张将跨理论（变化阶段）模型搁置。Verplanken 与 Roy 则在 2016 年用包含近期搬家与未搬家、干预与无干预的现场实验，更严格地检验习惯中断假说。[4][2]
+    views:
+    - position: 重大的情境断裂（如搬家）会暂时打断旧习惯，打开一个有限期的窗口，使人们更可能吸收新信息并改变行为；因此「那些日子」的特殊性，至少有一部分在外界结构，而不只在内心忽然想通
+      consensus_role: >-
+        环境心理学与习惯研究中一条得到现场实验支持的假说，但直接证据主要针对亲环境行为，且效应量被作者称为小；不能自动外推到辞职或改换生涯
+      evidence:
+        label: 一项已打开的开放获取现场实验，设计上同时交叉了「是否近期搬家」与「是否接受干预」
+        note: >-
+          样本为英国 Peterborough 的 800 名参与者，结局是基线与八周后自我报告的二十五项环境相关行为频率。作者控制了既往行为、习惯强度、意图、知觉控制、生物圈价值观、个人规范与个人卷入。他们称搬家放大干预效应的效应量很小，并说结果首先应被视为概念验证；两个使检验偏保守的条件之一，是并非所有行为都在个别访谈中被讨论。因变量不是「作出重大人生决定」本身。[2]
+      holders:
+      - name: Bas Verplanken、Deborah Roy
+        identity: >-
+          “Empowering interventions to promote sustainable lifestyles: Testing the habit discontinuity hypothesis in a field experiment”（Journal of Environmental Psychology, 2016）作者。所打开论文的作者单位为 Department of Psychology, University of Bath。[2]
+      argument: >-
+        对 Collison 的「刺激对内在状态」，这一条文献明确押在刺激／情境一侧——但不是任何刺激，而是足以扰乱既有线索—反应联结的生命历程变化。[2]
+        作者把习惯写成：高频、常在同一地点与时间发生、较少受有意识意图引导的行为；其「隧道视野」使旧习惯难以被干预打破。可是当环境暂时阻止习惯执行时，人不得不考虑替代行动。搬家正是这样一种断裂。[2]
+        实验的关键，不只是证明「对刚搬家的人做工作会有效」，而是证明不连续性本身起了作用：在干预组与对照组里都各有一半近期搬家、一半未搬家；在控制基线因素后，干预对近期搬家者更有效。作者并按搬家后的时间分组，结果提示干预在搬家后头三个月有效，其后未能检出效应。[2]
+        讨论中，他们甚至把习惯中断与「从动机阶段走到意志阶段」联系起来，认为中断可能有助于从意向走向行动。这一点与 Collison 的「那一天」在直觉上接近，但必须立刻加上限制：这是关于可持续生活方式的自我报告行为，不是关于辞职、离婚或改行的民族志或决策记录；窗口以月计，而不是以「某一天」计；效应小。[2]
+        因此，它支持一个温和结论：当生活结构被打乱时，人更容易改变与该结构缠在一起的行为；它并不证明重大人生决定通常发生在搬家后三个月内，也不证明内在状态不重要。
+      quotes:
+      - text: >-
+          This study tested the habit discontinuity hypothesis, which states that
+          behaviour change interventions are more effective when delivered in the
+          context of life course changes. The assumption was that when habits
+          are (temporarily) disturbed, people are more sensitive to new
+          information and adopt a mind-set that is conducive to behaviour change.
+        text_zh: 本研究检验习惯中断假说，即行为改变干预在生命历程变化的情境中被施加时更为有效。其假定是：当习惯被（暂时）扰乱时，人们对新信息更敏感，并采取一种有利于行为改变的心态。
+        attribution: Bas Verplanken 与 Deborah Roy，Empowering interventions to promote sustainable lifestyles
+        locator: Journal of Environmental Psychology 45 (2016) 摘要，第 127 页
+        ref: 2
+      - text: >-
+          The results suggested that the duration of the ‘window of opportunity’
+          was three months after relocation.
+        text_zh: 结果提示，「机会窗口」的持续时间为搬家之后三个月。
+        attribution: Bas Verplanken 与 Deborah Roy，Empowering interventions to promote sustainable lifestyles
+        locator: 同文摘要末句，第 127 页。正文第 132 页的分组分析亦写明：这一分解提示干预在搬家后头三个月有效，此后未能检出效应
+        ref: 2
+    - position: 有意的改变可以被描述为经历若干准备「阶段」，因此「那些日子」的特殊性首先在于当事人是否已从「没想过要改」走到「准备行动」；同一外部事件，落在不同阶段上并不同等
+      consensus_role: >-
+        健康心理学与成瘾研究中极为流行的框架；其提出者把它写成对有意改变之结构的研究纲领，但主要证据来自成瘾与相关问题行为，而不是一般的重大人生决定
+      evidence:
+        label: 一篇 1992 年的整合性综述，总结此前约十二年的阶段与过程研究
+        note: >-
+          文章开宗明义：他们专注于有意改变，以对治社会的、发展的或被强加的改变；并问成功改变复杂成瘾何以既能在心理治疗中、也能在自我改变中被证明。阶段定义（如何前意向是可预见的未来中没有改变意图）来自该文第 1103–1104 页。它不是针对「改换城市或生涯」的调查，外推需要另找证据。[3]
+      holders:
+      - name: James O. Prochaska、Carlo C. DiClemente、John C. Norcross
+        identity: >-
+          “In Search of How People Change: Applications to Addictive Behaviors”（American Psychologist, 1992）作者。所打开文本标明的单位分别为：University of Rhode Island 的 Cancer Prevention Research Consortium；University of Houston；University of Scranton。[3]
+      argument: >-
+        若只从习惯中断看 Collison 的问题，会把「那一天」写成几乎全是外面的窗打开了。跨理论模型则坚持：人是否改变，还取决于他处在哪一种准备状态。[3]
+        前意向阶段的标志是：可预见的未来中没有改变行为的意图，许多人并未意识到或低估了问题。意向阶段的人已经意识到问题存在、并认真考虑要克服它，却尚未承诺采取行动；作者报告，在一项对自我改变者的研究中，他们追踪了 200 名处于意向阶段的吸烟者两年，该组的众数反应是在整个两年里一直留在意向阶段。[3]
+        准备阶段结合了意图与行为标准：打算在下个月采取行动，并且在过去一年中有过未成功的行动。行动阶段则是真正修改行为、体验或环境以克服问题；就成瘾而言，被归入行动的人通常已成功改变目标行为一天至六个月。维持是防止复发并巩固收获，被写成改变的延续而不是改变的缺席。[3]
+        作者强调，大多数人并非一次线性走完这些阶段，复发是常规而非例外，许多人会螺旋式地回到更早阶段再前进。[3]
+        把这套词汇用到「重大人生改变」上，至多是一个类比：也许「那一天」往往是准备已久的人碰到了一个行动的由头，而不是一个毫无准备的人被偶然刺激击中。可是，阶段边界在成瘾研究内部已经受到下一项立场所记录的严厉批评；而且 1992 年这篇综述并没有测量辞职或迁居决定。它能支持的，是「内在准备很重要」这一弱命题，而不是一套已被证实的人生决定阶段学。
+      quotes:
+      - text: >-
+          Modification of addictive behaviors involves progression through five
+          stages—precontemplation, contemplation, preparation, action, and
+          maintenance—and individuals typically recycle through these stages
+          several times before termination of the addiction.
+        text_zh: 成瘾行为的改变，包含经历五个阶段——前意向、意向、准备、行动与维持——并且个体在戒除该成瘾之前，通常会多次循环经过这些阶段。
+        attribution: James O. Prochaska、Carlo C. DiClemente 与 John C. Norcross，In Search of How People Change
+        locator: American Psychologist, 47(9), 1992, 第 1102 页开篇摘要性段落
+        ref: 3
+      - text: >-
+          Precontemplation is the stage at which there is no intention to change
+          behavior in the foreseeable future.
+        text_zh: 前意向是这样的阶段：在可预见的未来中，没有改变行为的意图。
+        attribution: James O. Prochaska、Carlo C. DiClemente 与 John C. Norcross，In Search of How People Change
+        locator: 第 1103 页，“Following are brief descriptions of each of the five stages” 之后对前意向的定义句
+        ref: 3
+    - position: 变化阶段模型在其最基本的「阶段」概念上是有缺陷的，不应当被当作解释「那一天」的现成理论；真正需要说明的，反而是人何以显得突然地、即使只对微小触发也作出改变
+      consensus_role: >-
+        对跨理论模型最直截了当的公开批评之一；它针对的是健康促进与成瘾领域中该模型的主导地位，而不是提出一套关于重大人生决定的替代理论
+      evidence:
+        label: 已打开的 Addiction 社论，明确呼吁放弃该模型，并引用此前多项经验与概念批评
+        note: >-
+          这是 2005 年的社论而非新的随机试验。West 声明不打算在此重述已经提出的大量证据与概念分析，而是主张问题已严重到应放弃该模型。文中提到的 Etter、Sutton、Littell 与 Girvin 等批评，本次未一一打开，故不转述其具体数据。West 的经验举例主要来自吸烟。[4]
+      holders:
+      - name: Robert West
+        identity: >-
+          “Time for a change: putting the Transtheoretical (Stages of Change) Model to rest”（Addiction, 2005）作者。所打开文本标明单位为 University College London，Department of Epidemiology 的 Health Behaviour Unit。[4]
+      argument: >-
+        若有人想用「阶段」来填补 Collison 所问的内在状态，West 的批评必须被放在同一张桌子上。[4]
+        他认为，该模型在其最基本的主张——「阶段」概念上就是有缺陷的：它必须划出任意分界才能区分各阶段，而这恰恰说明它们不是真正的阶段。他举的例子是：一个打算戒烟的人，若计划在未来 30 天内停止（且过去 12 个月有过持续 24 小时的戒烟尝试），就属于准备阶段；若计划在 31 天以后，就只属于意向阶段。[4]
+        他把该模型说成给研究者与临床工作者的「安全毯」，并主张问题已经严重到阻碍了健康促进领域的进展，尽管它对许多实务工作者仍有直觉吸引力，也应该被放弃。即便还没有新理论，回到该模型出现之前那种常识做法——直接询问改变的愿望与能力，并承认二者受个人与情境因素（包括成瘾）影响——也比继续使用该模型更好。[4]
+        对原问题特别重要的是他对「替代理论必须能做什么」的要求：它需要提供一条途径，去描述人们何以显得突然地改变，哪怕只是对微小触发作出反应；并且要超越简单的决策模型。[4]
+        这几乎是把 Collison 的问题改写成对阶段模型的理论判决。可是 West 并没有在这篇社论里提交这样一种替代理论，更没有测量「改换人生轨道的那一天」。它的作用是消极的、却不可少：不要把「阶段」误认为已经解答了突然性与触发的问题。
+      quotes:
+      - text: >-
+          First of all the model is flawed even in its most basic tenet,
+          the concept of the ‘stage’. It has to draw arbitrary dividing
+          lines in order to differentiate between the stages. This has
+          to mean that these are not genuine stages.
+        text_zh: 首先，该模型即使在其最基本的主张——「阶段」概念上——也是有缺陷的。它必须划出任意的分界线，才能把各个阶段区分开来。这也就意味着，它们并不是真正的阶段。
+        attribution: "Robert West，Time for a change: putting the Transtheoretical (Stages of Change) Model to rest"
+        locator: Addiction, 100 (2005), 第 1036–1037 页，小节 “WHAT IS WRONG WITH THE TRANSTHEORETICAL MODEL” 的第一条批评
+        ref: 4
+      - text: >-
+          A replacement is needed that more accurately reflects observations
+          about behaviour change, is internally consistent, and generates useful
+          ideas and predictions. It needs to provide a way of describing how
+          people can change with apparent suddenness, even in response to small
+          triggers.
+        text_zh: 需要一种替代理论：它应更准确地反映关于行为改变的观察，内部一致，并能产生有用的想法与预测。它需要提供一种途径，去描述人们何以显得突然地改变，哪怕只是对微小触发作出反应。
+        attribution: Robert West，Time for a change
+        locator: 同文第 1036 页导论，在主张应放弃该模型之后对「替代者须满足什么」的陈述
+        ref: 4
+    - position: 所谓重大改变，应被放回更长的社会轨迹、历史条件与关系网络中来看；人确实作出选择，但「那一天」的意义取决于它落在哪一条轨迹、何时发生、以及与谁的生命牵在一起
+      consensus_role: >-
+        生命历程研究的核心取向，对「把改变写成孤立的心理决定时刻」构成有力的校正；它提供的是发展与社会理论框架，而不是对决定日的实验测量
+      evidence:
+        label: 一篇已打开的 1998 年理论综述，以大萧条队列等纵贯研究为经验来源
+        note: >-
+          Elder 声明他使用「理论」一词，是指一套框架与取向（并引 Merton 1968）。文中的「转折点」出现在讨论军旅等具有「全控机构」性质的转变时，并引 Clausen、Rutter 等人；本次未打开这些被引文献，故不把转折点机制写成已在本文中被实验证实。该文并不直接回答「刺激与内在状态各占多少」。[5]
+      holders:
+      - name: Glen H. Elder, Jr.
+        identity: >-
+          “The Life Course as Developmental Theory”（Child Development, 1998）作者。文末通讯信息为 Carolina Population Center, University of North Carolina at Chapel Hill。[5]
+      argument: >-
+        Collison 的提问很容易把「重大人生改变」想像成一个孤立的日子、一次个人决策。Elder 用来贯穿其综述的前提却是：变化着的生活会改变发展轨迹。[5]
+        他把生命历程理解为教育、工作与家庭等社会轨迹；生活转变（入学、孩子出生等）总是这些轨迹的一部分，并由轨迹赋予其意义与形式。历史力量塑造这些轨迹，轨迹再影响行为与特定的发展路线。有些人能够选择道路，此即人的能动性，但「所有生命选择都取决于社会结构与文化的机会和约束」。[5]
+        他列出的关键原则包括：个体的生命历程嵌入并塑造于其所经历的历史时间与地点；一连串生命转变或事件的发展影响，取决于它们在个人生命中何时发生；生命是相互依存地度过的，社会与历史影响通过共享的关系网络表达出来；个体在历史与社会环境的机会和约束之内，通过选择与行动建构自己的生命历程。[5]
+        在讨论某些具有强力重塑作用的转变（如军旅）时，他提到有人把随之而来的改变描述为「转折点」。这对 Collison 的问题是一份提醒：看起来像「某一天作了决定」的事，可能是一条轨迹上被重新定向的转变，其效果取决于时机、历史位置与关系，而不是一个可以单独称量的刺激或心情。[5]
+        这一视角并不能告诉你，窗口与内在准备究竟哪一个权重大；它告诉你的是，若研究设计把「那一天」从轨迹里挖出来，可能已经问错了单位。
+      quotes:
+      - text: >-
+          A central premise ties together the studies presented
+          in this article: the notion that changing lives alter devel-
+          opmental trajectories.
+        text_zh: 一个核心前提把本文所呈现的各研究联结起来：变化着的生活会改变发展轨迹。
+        attribution: Glen H. Elder, Jr.，The Life Course as Developmental Theory
+        locator: Child Development, 69(1), 1998, 第 1 页 “INTRODUCTION” 首句。所打开的是 JSTOR 扫描转载本
+        ref: 5
+      - text: >-
+          Some individuals are able to select the paths they fol-
+          low, a phenomenon known as human agency, but
+          these choices are not made in a social vacuum. All
+          life choices are contingent on the opportunities and
+          constraints of social structure and culture.
+        text_zh: 有些个体能够选择自己所走的道路，这一现象被称为人的能动性，但这些选择并非在社会真空中作出。所有的生命选择，都取决于社会结构与文化的机会和约束。
+        attribution: Glen H. Elder, Jr.，The Life Course as Developmental Theory
+        locator: 同文第 2 页，在说明历史力量塑造家庭、教育与工作的社会轨迹之后
+        ref: 5
+    open_parts: >-
+      Collison 所问的「那少数几天」几乎没有被上述文献当作直接的分析单位：习惯中断研究的窗口以月计，阶段模型的时间框常常是 30 天或 6 个月，生命历程研究的单位则是轨迹与转变。把三者加起来，仍缺少对「辞职／离城／改行那一天」的系统测量，更缺少把刺激与内在状态放进同一设计里加以加权的研究。
+      习惯中断的直接实验证据目前主要在亲环境行为，外推到其他重大决定需要新的检验；作者也承认效应小，并视为概念验证。[2]
+      跨理论模型是否应被放弃，本身仍是有争议的（本次打开了 West 的批评，但未打开该模型支持者在 2005 年及以后的回应文）。即便不用「阶段」，如何描述突然性与微小触发，仍是 West 自己标明的未完成工作。[4]
+      Baumeister 的「不满的结晶化」、Gollwitzer 的执行意图，以及关于顿悟、传记断裂或重大健康行为改变的其他传统，可能与「那一天」相关，但本次未能打开这些文本，故不把它们写进已核对的观点。
+    references:
+    - id: 1
+      citation: >-
+        Collison, P. Questions. 本次按 2026-11-24 打开的页面核对，其中条目 “How do people decide to make major life changes?” 及其后的三句说明构成本题的提问原文。https://patrickcollison.com/questions
+      url: https://patrickcollison.com/questions
+    - id: 2
+      citation: >-
+        Verplanken, B., & Roy, D. (2016). Empowering interventions to promote sustainable lifestyles: Testing the habit discontinuity hypothesis in a field experiment. Journal of Environmental Psychology, 45, 127–134. https://doi.org/10.1016/j.jenvp.2015.11.008 本次打开并核对的是 Ulster University 研究库提供的出版商 PDF（CC BY）：https://pure.ulster.ac.uk/ws/portalfiles/portal/112035328/1_s2.0_S0272494415300487_main.pdf
+      url: https://pure.ulster.ac.uk/ws/portalfiles/portal/112035328/1_s2.0_S0272494415300487_main.pdf
+    - id: 3
+      citation: >-
+        Prochaska, J. O., DiClemente, C. C., & Norcross, J. C. (1992). In search of how people change: Applications to addictive behaviors. American Psychologist, 47(9), 1102–1114. 本次打开并核对的转载本为 https://www.avannistelrooij.nl/wp-content/uploads/2024/05/Prochaska-ea-1992-how-people-change-AP-1.pdf ；文内页眉页脚与 1102–1114 的原刊分页一致。
+      url: https://www.avannistelrooij.nl/wp-content/uploads/2024/05/Prochaska-ea-1992-how-people-change-AP-1.pdf
+    - id: 4
+      citation: >-
+        West, R. (2005). Time for a change: putting the Transtheoretical (Stages of Change) Model to rest. Addiction, 100, 1036–1039. https://doi.org/10.1111/j.1360-0443.2005.01139.x 活页 Wiley 页面对本次简单抓取返回 403，故打开并核对的是 Internet Archive 快照 https://web.archive.org/web/20240316090812/https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1360-0443.2005.01139.x
+      url: https://web.archive.org/web/20240316090812/https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1360-0443.2005.01139.x
+    - id: 5
+      citation: >-
+        Elder, G. H., Jr. (1998). The life course as developmental theory. Child Development, 69(1), 1–12. 原刊 PDF 对本次简单抓取返回 403 或 500，故打开并核对的是 Internet Archive 上的 JSTOR 扫描件 https://web.archive.org/web/2018/http://www.rinaldipsych.synthasite.com/resources/Elder.pdf
+      url: https://web.archive.org/web/2018/http://www.rinaldipsych.synthasite.com/resources/Elder.pdf

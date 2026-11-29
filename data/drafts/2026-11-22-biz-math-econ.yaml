@@ -1,0 +1,200 @@
+- id: 2026-11-22-biz-math-econ
+  date: '2026-11-22'
+  category: business
+  title_zh: 经济学中的数学化受到了哪些批评？
+  title_en: Criticism of Math in Economics
+  commentary: 对「经济学里的数学」的不满，往往被说成「经济学不该用数学」。真正有分量的批评几乎从不这么说，而是在追问：形式体系有没有被可观察的事实托住，以及数学外衣会不会把说服力伪装成已经证实。
+  source_name: Economics Stack Exchange
+  source_url: https://economics.stackexchange.com/questions/22599/criticism-of-math-in-economics
+  author: EconJohn
+  source_type: stackexchange
+  tags:
+  - 数理经济学
+  - 形式化
+  - 可检验性
+  - 科学方法
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-22'
+    consensus:
+      label: 主流意见并不反对「用数学」本身；有持久影响力的批评针对的是过度形式化、假设未经观察检验，以及用数学外观冒充科学共识——这些批评与辩护数学化的论述长期并存，并未形成单一裁决
+      note: >-
+        原问题问的是：为何有人（包括异端与马克思主义传统中的学者）反对经济学中的「高强度数学与数学证明」。Leontief 明确把可观察的数量维度上使用数学称作「无可争议的重大进步」，同时指责经验基础薄弱、无法支撑迅速膨胀的纯理论，并警告对数学表述的「不加批判的热情」常把薄弱的实质内容掩在代数符号后面。[1]
+        Debreu 作为数学化路线的代表人物，既强调形式化带来的严谨与可累积性，也记录下学会中许多人认为数学化的成本有时超过收益，并指出其「难懂」本身会把评价权交给掌握这套编码的人。[2]
+        Blaug 把战后转向称为「形式主义革命」：偏好的是论证的形式而非内容，而且「这并不等同于把数学技巧用于经济学」。[3]
+        Romer 则把批评收窄为 mathiness（数学腔）：不是反对数学理论，而是反对语词与符号、理论与经验之间留下滑动空间，使学术政治冒充科学。[4]
+        本次打开的都是会长演说、思想史论文或短评，不是对「数学用多用少」的系统计量调查；共识判断依据的是这些文本自己的限定，而不是投票。
+    summary: >-
+      把这场争论写成「经济学应不应当使用数学」，会变成一个稻草人。Leontief、Debreu、Blaug 与 Romer 的分歧，不在要不要代数，而在数学被用来做什么、以及如何判断一个形式论证已经构成对经济世界的说明。[1][2][3][4]
+      Leontief 在 1970 年美国经济学会会长演说中承认：经济现象若具有可观察的数量维度，使用数学是重大进步。他真正控告的是「根本性失衡」——过于缓慢生长的经验基础，支撑不住不断增殖的纯理论或「思辨的」理论；模型发表时人们把注意力放在形式推导上，等到要解释实质结论，当初的假设却已被忘掉，而整个练习是否有用，恰恰取决于这些假设的经验有效性。[1]
+      Debreu 在二十年后的会长演说里，把二战后的数学化写成一次深刻改造了专业的阶段：它使理论更易于检查逻辑错误，使研究者能够建立在前人工作之上并加速累积；但「其他条件并不相等」，协会中许多人估计这种数学化的成本有时超过收益。他也指出，数学化理论的「秘传」性质把评价权交给了掌握密码的人，而接受其技术专长往往意味着接受其价值标准。[2]
+      Blaug 从思想史角度把 1950 年代的转变称为形式主义革命：标志不是「用了数学」，而是对论证形式的绝对偏好，其极致目标是经济理论的完全公理化；他批评把数学模型的均衡解当成当初那个问题的最终答案。[3]
+      Romer 则区分两类工作：像 Solow 那样把「资本」既对应方程中的变量、又对应可观察数据的数学理论，以及留下语词与符号、理论与经验之间滑动空间的「数学腔」。后者让学术政治冒充科学，并且随着数量增加，读者将越来越难把数学腔与数学理论区分开来。[4]
+      因此，审慎的回答是：有理由反对的，是用数学来逃避对假设的检验、把形式完美当作经验真理，或用数学外观争夺专业地位；这些批评并不导出「不该用数学」。
+    definitions:
+    - term: 形式主义革命（Formalist Revolution）
+      text: Blaug 用来称呼 1940 年代末至 1950 年代经济学分析风格的转变。他说，这不仅是一种偏好，而是对经济论证之「形式」胜过「内容」的绝对偏好；它常常、但不必定意味着依赖数学建模，其最终目标是仿效世纪之交的希尔伯特纲领，实现经济理论的完全公理化。[3]
+    - term: 数学腔（mathiness）
+      text: Romer 的用语：像数学理论一样混合自然语言与符号，却不在语词与符号之间、理论陈述与经验内容之间建立紧密联系，从而留下充足的滑动空间，使学术政治能够伪装成科学。[4] 它批评的是这种用法，不是数学理论本身。
+    - term: 经验有效性（empirical validity of assumptions）
+      text: Leontief 用来衡量模型是否有用的关键标准：在完成形式推导之后，模型所依据的那些假设，是否能在观察事实中得到评估与核验。他认为这恰恰是数学帮不上忙、模型建构者的热情也往往开始消退的地方。[1]
+    milestones:
+    - year: '1971'
+      name: Leontief 的会长演说
+      explanation: Wassily Leontief 将 1970 年 12 月 29 日在美国经济学会的会长演说写成《Theoretical Assumptions and Nonobserved Facts》，刊于 1971 年 3 月号《美国经济评论》。演说把批评对准薄弱的经验基础与对数学表述的不加批判的热情，而不是对准数学本身。[1]
+    - year: '1991'
+      name: Debreu 评估经济学的数学化
+      explanation: Gérard Debreu 以其 1990 年会长演说为基础，在《美国经济评论》发表《The Mathematization of Economic Theory》，既列举数学化带来的严谨与累积优势，也承认其成本、张力与「外行无法解码」的评价结构。[2]
+    - year: '2015'
+      name: Romer 提出「数学腔」
+      explanation: Paul Romer 在美国经济学会论文与会刊中发表《Mathiness in the Theory of Economic Growth》，把增长理论中的停滞部分解释为数学腔冒充科学，并明确把它与 Solow 式的数学理论对照。[4]
+    views:
+    - position: 经济学在可观察的数量维度上使用数学是进步；真正的问题是经验基础薄弱、无法支撑迅速增殖的纯理论，对数学表述的热情会把未经核验的假设掩盖起来
+      consensus_role: 来自学会内部、由经验工作传统提出的经典批评，常被后来讨论数学化的文献当作起点之一
+      evidence:
+        label: 学会会长演说，属于规范性与学科诊断，不是新的计量检验
+        note: 文本是 Leontief 1970 年 12 月 29 日在底特律发表、1971 年刊出的会长演说，共 7 页。作者给出的是对当时学科状态的判断（「根本性失衡」「几乎强制性使用数学」），并引用一位计量经济学会前会长的话来加强语气，但演说本身并不包含新的数据附录。[1] Debreu 后来也称 Leontief 的观察是「事实性的」，且并未改变他所评估的那种发展方向。[2]
+      holders:
+      - name: Wassily Leontief
+        identity: 1970 年美国经济学会会长；本演说以会长演说形式发表于《美国经济评论》1971 年 3 月号。[1]
+      argument: >-
+        Leontief 并不把「用数学」写成错误。他写得很清楚：就经济现象具有可观察数量维度而言，广泛使用数学是一次重大进步。[1] 他担心的是目标与手段之间的持续落差，并把这种「在实际应用中一贯平庸的表现」看作学科内部失衡的症状：经验基础又弱又增长过慢，支撑不住不断增殖的纯理论或思辨理论。[1]
+        对数学的指责是有限定的。任何人只要学会初等或最好是高等的微积分与代数，并掌握经济学的专门术语，就可以自立为理论家；对数学表述的不加批判的热情，往往把论证中短暂的实质内容掩在代数符号的堂皇外表之后。[1] 新模型的展示通常把注意力放在形式性质的逐步推导上；等到要解释实质结论，假设已被忘掉，而整个练习是否有用，却恰恰取决于这些假设的经验有效性。[1]
+        他甚至观察到一种反向激励：真正需要的，往往是对假设就其观察事实所作的困难而不整齐的评估，而「这里数学帮不上忙」，模型建构者的兴趣也突然低落，转而说「你若不喜欢我这组假设，再给我另一组，我乐意再做一个模型，随你挑」。[1] 对原问题而言：这是反对「滥用数学」或「以数学冒充已经证实」，不是反对作为工具的数学。
+      quotes:
+      - text: >-
+          The weak and all too slowly growing empirical foundation clearly cannot
+          support the proliferating superstructure of pure, or should I say, speculative
+          economic theory.
+        text_zh: 那薄弱且生长过于缓慢的经验基础，显然无法支撑迅速增殖的纯理论——或者我是否该说，思辨的经济理论——这一上层建筑。
+        attribution: Wassily Leontief，Theoretical Assumptions and Nonobserved Facts
+        locator: 第 1 页，讨论「目标与手段不相称」之后的核心判断
+        ref: 1
+      - text: >-
+          Uncritical enthusiasm for mathematical formulation tends often to conceal
+          the ephemeral substantive content of the argument behind the formidable
+          front of algebraic signs.
+        text_zh: 对数学表述的不加批判的热情，往往把论证中短暂的实质内容，掩藏在代数符号那令人生畏的外表之后。
+        attribution: Wassily Leontief，Theoretical Assumptions and Nonobserved Facts
+        locator: 第 1–2 页（该句自第 1 页跨到第 2 页）
+        ref: 1
+    - position: 数学化提高了逻辑严谨与研究的可累积性，但「其他条件并不相等」；不少经济学家认为其成本有时超过收益，而且理论的「难懂」会把评价权交给内部人
+      consensus_role: 来自数学化传统内部的评估，承认贡献，也记录张力；不应被读成「反数学」
+      evidence:
+        label: 学会会长演说，对学科史与专业组织的定性评估
+        note: Debreu 给出了若干可核对的描述性数字（如 1940 年《美国经济评论》受审页中含初等数学表达式的不足 3%，五十年后近 40% 的受审页展示更复杂的数学；以及 13 个被评估为「杰出」或「强」的美国经济学系中，计量经济学会会士比例的变化）。这些是他用来说明数学化程度的指数，不是对「成本是否超过收益」的统计检验。关于「许多人估计成本有时超过收益」的判断，是他对协会成员看法的概括。[2]
+      holders:
+      - name: Gérard Debreu
+        identity: 加州大学伯克利分校经济学教授；1990 年美国经济学会会长。本篇是 1990 年 12 月 29 日在华盛顿发表的会长演说，刊于《美国经济评论》1991 年 3 月号。[2]
+      argument: >-
+        Debreu 把二战结束前后开始的密集数学化，写成一次深刻改造了经济学专业、在若干主要特征上「前无古人、后无来者」的阶段；评估它需要同时承认对经济学的贡献，以及因此被加剧的经济学家之间的张力。[2]
+        贡献一侧，他强调：取得数学形式之后，经济理论更易于有效检查逻辑错误；由此达到的严谨程度，与 1930 年代末可接受的推理标准形成鲜明对比；更强的逻辑坚实性使研究者能建立在前人工作之上，并加速累积过程。[2]
+        成本一侧，他不愿把「更严谨、更一般、更简单」写成无条件的好。在其他条件相等时，人们不会偏好更少的严谨，但「其他条件并不相等」，按他的估计，协会中许多人认为这种数学化的成本有时超过收益。他点名 Leontief 与 Robert A. Gordon 的会长演说已提出相关观察，并说尽管两人有权威、有讲坛，他们也没有改变自己所评估的那种发展方向。[2]
+        他进一步指出一种专业社会学后果：数学化理论的传播甚至得益于其秘传性质——其信息无法被没有「恰当钥匙」的经济学家破译，评价便托付给掌握编码的人；而接受他们的技术专长，也意味着接受他们的价值标准。这种多样性因此被「对绝大多数会员来说日益不可穿透」的工作所拉紧。[2] 这仍是对数学化方式与专业结构的批评，不是主张退回不用数学。
+      quotes:
+      - text: >-
+          In its mathematical form, economic theory is open to an efficient scrutiny
+          for logical errors. The rigor that has been reached as a consequence is
+          in sharp contrast to the standards of reasoning that were accepted in the
+          late 1930's.
+        text_zh: 取得数学形式之后，经济理论便可以受到对逻辑错误的有效审查。由此达到的严谨程度，与 1930 年代末所接受的推理标准形成鲜明对比。
+        attribution: Gérard Debreu，The Mathematization of Economic Theory
+        locator: 第 3 页，讨论数学形式如何改变理论的可检验性（逻辑意义上）与可累积性
+        ref: 2
+      - text: >-
+          Ceteris paribus, one cannot prefer less to more rigor, lesser to greater
+          generality, or complexity to simplicity; but other things are not equal,
+          and in the estimate of many members of our Association the cost of that
+          mathematization sometimes outweighs its benefit.
+        text_zh: 在其他条件相等时，人们不会偏好更少的严谨、更小的一般性，或复杂性胜过简单性；但其他条件并不相等，而且在我们协会许多成员的估计中，那种数学化的成本有时超过了它的收益。
+        attribution: Gérard Debreu，The Mathematization of Economic Theory
+        locator: 第 5 页，在列举数学化所助推的进展之后转入代价
+        ref: 2
+    - position: 战后经济学经历了一场「形式主义革命」：被放到优先位置的是论证的形式而非内容；问题不在「应用了数学技巧」，而在把数学建模本身当成目的
+      consensus_role: 经济思想史中的代表性诊断，针对的是公理化一般均衡传统及其影响下的主流风格
+      evidence:
+        label: 思想史论文，对经典文本的解读与批评
+        note: 文章刊于 Journal of the History of Economic Thought 25(2) (2003)，作者署名为阿姆斯特丹大学与鹿特丹伊拉斯谟大学。Blaug 把 Arrow–Debreu 存在性证明当作形式主义「最糟特征」的中心例证，这是他对文本与研究纲领的解释，不是对后来可计算一般均衡或经验宏观的全面评估。文中对 Debreu《价值理论》「作为自足数学结构、不必与实在接触」的概括，是 Blaug 的解读，阅读时应与 Debreu 本人的论述对照。[3][2]
+      holders:
+      - name: Mark Blaug
+        identity: 阿姆斯特丹大学与鹿特丹伊拉斯谟大学；《The Formalist Revolution of the 1950s》（Journal of the History of Economic Thought, 2003）作者。[3]
+      argument: >-
+        Blaug 认为，今天被称作新古典主流的那种全球一致的分析风格，其实只是从 1950 年代才开始固定下来的；此前两战之间更准确的描述是「多元」。他把 1940 年代末到 1950 年代的蜕变称为形式主义革命，因为标志不仅是一种偏好，而是对经济论证之形式胜过内容的绝对偏好。[3]
+        他特意加上限定：这常常、但不必定意味着依赖数学建模；其最终目标是仿效希尔伯特纲领，实现经济理论的完全公理化。[3] 在列举 Arrow 与 Debreu 等人的 1950 年代作品之后，他把 Arrow–Debreu 的竞争均衡存在性证明当作中心例证，并说它恰好展示了形式主义最糟的特征——「那不只是把数学技巧应用于经济学，而是以数学建模本身为乐，并把数学表述的经济模型的均衡解，当作最初那个问题的最终答案」。[3]
+        这个区分对原问题很关键：Blaug 可以激烈批评形式主义，同时拒绝把批评对象说成「用了数学」本身。
+      quotes:
+      - text: >-
+          The metamorphosis of economics in the late 1940s and 1950s is aptly called
+          a “formalist revolution” because it was marked, not just by a preference,
+          but by an absolute preference for the form of an economic argument over
+          its content.
+        text_zh: 经济学在 1940 年代末和 1950 年代的蜕变，被恰当地称为一场「形式主义革命」，因为它的标志不仅是一种偏好，而是对经济论证之形式胜过其内容的绝对偏好。
+        attribution: Mark Blaug，The Formalist Revolution of the 1950s
+        locator: 第 145 页，引言第三节
+        ref: 3
+      - text: >-
+          It neatly exhibits the worst features of formalism, which is not just the
+          application of mathematical techniques to economics, but rather reveling
+          in mathematical modeling as an end in itself and treating the equilibrium
+          solution of the mathematically formulated economic model as the final
+          answer to the question that prompted the investigation in the first place.
+        text_zh: 它恰好展示了形式主义最糟的那些特征：那不只是把数学技巧应用于经济学，而是以数学建模本身为乐，并把数学表述的经济模型的均衡解，当作最初引发这项研究的那个问题的最终答案。
+        attribution: Mark Blaug，The Formalist Revolution of the 1950s
+        locator: 第 146 页，评 Arrow–Debreu 存在性证明的一段
+        ref: 3
+    - position: 应当反对的不是数学理论，而是「数学腔」：语词与符号、理论与经验之间留下滑动，使学术政治伪装成科学
+      consensus_role: 晚近对增长理论争论的有影响力批评，明确把自己与反数学立场区分开
+      evidence:
+        label: 短篇会议论文（Papers & Proceedings），以案例诊断为主
+        note: 本次打开并核对的是作者个人网站上的公开 PDF（5 页），文中作者单位署为纽约大学斯特恩商学院。文章用 McGrattan 与 Prescott（2010）等作为数学腔的例证，并讨论增长理论中 Marshall 式外部规模经济与垄断竞争之间的僵局；这些具体指控是否成立，需要打开被批评的论文才能独立裁决，本文不作转述其模型细节。Romer 关于「柠檬市场」的警告是一种机制推论，不是对期刊文献中数学腔比例的估计。[4]
+      holders:
+      - name: Paul M. Romer
+        identity: 纽约大学斯特恩商学院；《Mathiness in the Theory of Economic Growth》作者。[4]
+      argument: >-
+        Romer 先把科学写成一个能够围绕真的理论与经验陈述形成广泛共识的过程，而数学与自然语言的紧密结合，有助于使用分析性的、精确的语词。[4] Solow 的增长数学理论被他当作正面例子：「资本」这个词被映射到方程中的变量，并同时映射到国民账户数据与可观察的机器或建筑。[4]
+        数学腔则相反：它也混合语词与符号，却不建立紧密联系，从而在语词语言与符号语言之间、在理论内容与经验内容之间留下充足的滑动，让学术政治冒充科学。[4] 他担心，如果数学腔只是偶尔用来延缓新共识，损害可能是局部和暂时的；可一旦其数量增加，柠檬市场机制就会造成持久而普遍的伤害，因为读者很难把数学腔与数学理论区分开。[4]
+        结尾的反问很能说明他的立场：如果 Solow 的数学曾被 Robinson 的数学腔淹没，我们现在会在哪里？[4] 换言之，批评数学腔，恰恰是为了保护真正的数学理论。
+      quotes:
+      - text: >-
+          The style that I am calling mathiness lets academic politics masquerade
+          as science. Like mathematical theory, mathiness uses a mixture of words
+          and symbols, but instead of making tight links, it leaves ample room for
+          slippage between statements in the languages of words as opposed to symbols,
+          and between statements with theoretical as opposed to empirical content.
+        text_zh: 我称之为「数学腔」的那种风格，让学术政治伪装成科学。与数学理论一样，数学腔也使用语词与符号的混合物，但它并不建立紧密的联系，而是在语词语言与符号语言的陈述之间，以及在具有理论内容与具有经验内容的陈述之间，留下充足的滑动余地。
+        attribution: Paul M. Romer，Mathiness in the Theory of Economic Growth
+        locator: 作者公开 PDF 第 1 页，对 mathiness 的定义
+        ref: 4
+      - text: >-
+          Unfortunately, the market for lemons tells us that as the quantity of mathiness
+          increases, it could do permanent, pervasive damage in economics. It is hard
+          for readers to distinguish mathiness from mathematical theory.
+        text_zh: 不幸的是，柠檬市场告诉我们：随着数学腔数量的增加，它可能对经济学造成持久而普遍的损害。读者很难把数学腔与数学理论区分开来。
+        attribution: Paul M. Romer，Mathiness in the Theory of Economic Growth
+        locator: 作者公开 PDF 第 2 页，讨论数学腔数量增加的后果
+        ref: 4
+    open_parts: >-
+      「成本有时超过收益」是 Debreu 对学会中许多人看法的概括，不是一次可重复的测量；不同子领域（理论、计量、应用、经济史）对数学化的评价一直不同。[2]
+      异端与马克思主义传统中「数学被用来赋予经济学以科学外观」这一政治社会学论题，原问题有所提及，但本次打开的一手文献并未系统检验这一主张，故不把它写成已经证实的发现。McCloskey 1983 年关于经济学修辞的长文已经打开，其核心是官方科学方法论并不能描述经济学家实际上如何产生说服；它与「反对使用数学」不是同一命题，本文因而只把它作为相邻讨论，不另建为一条独立裁决。[5]
+      2008 年金融危机之后把「模型过于复杂却未能预见危机」写成反数学证据的说法，需要针对具体模型与具体预测主张来检查，不能由本次打开的演说与思想史论文直接推出。数学化的程度、经验约束的强度，以及何为可接受的严谨，至今仍是方法论争论，而不是已经关闭的事实问题。
+    references:
+    - id: 1
+      citation: 'Leontief, W. (1971). Theoretical assumptions and nonobserved facts.
+        American Economic Review, 61(1), 1–7. 本次按 Internet Archive 保存的大学课程 PDF 核对全文。'
+      url: https://web.archive.org/web/20251207051540/http://mx.nthu.edu.tw/~cshwang/all-my-teaching/Reading-Writing/RW13-Math/Leontief-W=Theoretical%20Assunptions%20and%20Nonobservd%20Facts.pdf
+    - id: 2
+      citation: 'Debreu, G. (1991). The mathematization of economic theory. American
+        Economic Review, 81(1), 1–7. 本次按 Internet Archive 保存的大学课程 PDF 核对全文。'
+      url: https://web.archive.org/web/20250405073542/https://mx.nthu.edu.tw/~cshwang/all-my-teaching/Reading-Writing/RW13-Math/Debreu-G=The%20Mathematization%20of%20Economic%20Theory.pdf
+    - id: 3
+      citation: 'Blaug, M. (2003). The formalist revolution of the 1950s. Journal of
+        the History of Economic Thought, 25(2), 145–156.'
+      url: https://coin.wne.uw.edu.pl/mbrzezinski/teaching/HE4/BlaugFormalistRevolution.pdf
+    - id: 4
+      citation: 'Romer, P. M. (2015). Mathiness in the theory of economic growth.
+        American Economic Review, Papers and Proceedings (2015). 作者个人网站（2015-05-15）确认该文刊于 AER 的 Papers and Proceedings 卷。本次打开并核对的是该网站上的公开 PDF（文中自编页码 1–5），故引文 locator 按该 PDF 页码；本次未能打开期刊官方 PDF，因而不写未经核对的卷期与起止页码。'
+      url: https://paulromer.net/mathiness/Mathiness.pdf
+    - id: 5
+      citation: 'McCloskey, D. N. (1983). The rhetoric of economics. Journal of Economic
+        Literature, 21(2), 481–517. 本次打开了作者网站提供的扫描 PDF，并用于理解「官方方法论与实际修辞」这一相邻论题，但因扫描件需OCR、不宜冒险逐字引用，正文不以独立观点展开。'
+      url: https://www.deirdremccloskey.org/docs/pdf/Article_110.pdf

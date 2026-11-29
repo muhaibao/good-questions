@@ -1,0 +1,125 @@
+- id: 2026-11-25-biz-ubi
+  date: '2026-11-25'
+  category: business
+  title_zh: 在美国，普遍基本收入（UBI）可行吗？
+  title_en: Is a universal basic income possible in the United States?
+  commentary: >-
+    「每人一份无条件的钱」听起来简单，可一旦把金额对准贫困线、并把现有的社会保障计算进去，问题立刻变成财政规模、替代哪些转移支付、以及劳动供给会不会收缩。可行性在这里不是一句口号，而是一套可以对账的约束。
+  source_name: Economics Stack Exchange
+  source_url: https://economics.stackexchange.com/questions/1893/is-a-universal-basic-income-possible-in-the-united-states
+  author: jmbejara
+  source_type: stackexchange
+  tags:
+  - 普遍基本收入
+  - 社会保障
+  - 财政
+  - 劳动供给
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-25'
+    consensus:
+      label: >-
+        在美国做一份接近贫困线、真正普遍发放的 UBI，财政规模会非常大；这一点在认真的公共财政综述里较少争议。至于它是否「可能」，则取决于金额、是否替代现有转移支付、如何增税，以及人们把「可能」理解成会计上的可支付、政治上的可立法，还是劳动供给上的可承受——这些并没有单一答案
+      note: >-
+        Hoynes 与 Rothstein 在 2019 年的综述中写：真正普遍的 UBI 会极其昂贵；他们所讨论的那类方案，花费接近「三大」项目（社会保障、Medicare、Medicaid）当前总支出的两倍。[1]
+        他们同时指出，任何大规模 UBI 很可能部分靠取消大多数家计调查型转移支付来筹资，因此「在现有福利之上再叠加一份 UBI」并不是评估真实方案时最相关的参数。[1]
+        芬兰 2017–2018 年实验的官方初步报告给出的是另一类、规模小得多的证据：对象是领取失业给付的人，金额为每月 560 欧元的部分基本收入；第一年就业效应在统计上不显著，但生活满意度等福祉指标有改善。[2]
+        芬兰实验不是美国全国性 UBI 的可行性证明或否证，只是一项有限的政策试验。
+    summary: >-
+      「可行吗」首先要问：什么样的 UBI。Hoynes 与 Rothstein 讨论的是发达国家、尤其是美国语境中的普遍基本收入：在已经存在虽不完整、但相当发达的安全网之后，再引入一份普遍、少附加条件的现金。[1]
+      若把金额设到使单身非老年成年人接近贫困线的水平，并把支付真正做成普遍发放，账单会大到必须正视。他们给出的对照是：所讨论的那类 UBI，花费将近美国「三大」项目当前总支出的两倍。[1]
+      财政可行性因此很少是「国家有没有这笔钱」的形而上学问题，而是「增哪些税、砍哪些既有项目、赤字扩大多少」的选择。综述强调，大规模方案很可能要取消大多数家计调查型转移支付，所以不能把「在现有福利之外再发一份钱」的小规模试验，直接当成全国方案的效应估计。[1]
+      劳动供给是第二条约束。支持者希望减少福利悬崖、增加对工作的激励；批评者担心无条件的收入会降低就业。现有最接近的大规模随机证据并不是美国全国 UBI，而是有限的实验。芬兰实验在第一年没有发现统计上显著的就业效应，同时报告了福祉方面的显著改善；其样本是失业给付领取者，金额也只对应当时的基本失业给付净额，不能外推为美国贫困线水平的全民方案。[2]
+      因此，一个审慎的回答是：小额、替代部分给付、面向特定群体的方案，在会计上和实践上已经被尝试过；接近贫困线的全民 UBI 在美国「可能」，只是以大幅度的税收或支出重组为前提，而不是在现有预算里轻轻加一项。[1]
+    definitions:
+    - term: 普遍基本收入（universal basic income, UBI）
+      text: >-
+        在 Hoynes 与 Rothstein 的综述里，UBI 被放在发达国家已有安全网的背景下讨论，指相对普遍、较少附加条件的收入转移。具体方案在金额、是否替代现有项目、筹资方式上差别很大，不能把所有「基本收入」实验当成同一种政策。[1]
+    - term: 家计调查型转移支付（means-tested transfers）
+      text: >-
+        给付资格或金额随收入或资产变化的福利。综述指出，大规模 UBI 很可能部分通过取消此类项目来筹资；若实验把 UBI 做成现有福利之上的增量，其估计就不一定对应真实的大规模方案。[1]
+    - term: 部分基本收入（partial basic income）
+      text: >-
+        芬兰实验采用的是每月 560 欧元、相当于当时 Kela 基本失业津贴与劳动力市场补贴月净额的部分基本收入，而不是足以单独替代全部生活费用的全额 UBI。[2]
+    milestones:
+    - year: 2017–2018
+      name: 芬兰基本收入实验
+      explanation: >-
+        从领取 Kela 失业给付的 25–58 岁人口中随机抽取 2,000 人，发放每月 560 欧元的部分基本收入。2019 年 2 月，社会事务与卫生部发布由 Kangas、Jauhiainen、Simanainen 与 Ylikännö 编辑的第一年初步结果报告。[2]
+    - year: '2019'
+      name: Hoynes 与 Rothstein 对发达国家 UBI 的综述
+      explanation: >-
+        发表于 *Annual Review of Economics* 的专题综述，系统讨论美国及发达国家语境中的 UBI、安全网、成本与劳动供给，并明确警告财政规模。[1]
+    views:
+    - position: 在美国实施接近贫困线、真正普遍的 UBI，财政成本会大到必须重组税收或大规模替代现有转移支付；「在现有福利之上再加一份」并不是可信的全国方案
+      consensus_role: 公共财政综述中对大规模方案的主流数量判断
+      evidence:
+        label: 权威综述中的成本核算与制度讨论，不是一次全国实施的事后评估
+        note: >-
+          Hoynes 与 Rothstein 给出了「极其昂贵」以及与「三大」项目总支出相对照的判断，并讨论筹资可能包括取消大多数家计调查型转移支付。[1]
+          本次打开的是《Annual Review of Economics》作者稿 PDF。具体美元总额会随基年与方案细节变化，本文以他们写出的相对规模为准，不另推算未核到的新预算。
+      holders:
+      - name: Hilary Hoynes、Jesse Rothstein
+        identity: >-
+          该综述作者，署名单位为加州大学伯克利分校Goldman School of Public Policy。[1]
+      argument: >-
+        问题如果指的是「美国政府有没有能力在会计上支付一笔全民现金」，答案几乎必然是：只要愿意大幅增税或大幅削减其他支出，就「可能」。这并没有把问题回答到有用的程度。
+        Hoynes 与 Rothstein 把有用的约束写出来了。真正普遍的 UBI 会极其昂贵；他们讨论的那些方案，花费接近社会保障、Medicare 与 Medicaid 当前总支出的两倍。[1]
+        他们还写明一个制度事实：任何大规模 UBI 很可能部分靠取消大多数家计调查型转移支付来筹资。因此，那些把 UBI 做成「在现有项目之上再叠加」的试点，所识别的参数并不一定是全国方案真正会采取的政策。[1]
+        就「可行吗」而言，这一观点给出的不是「绝对不可能」，而是：可行性随金额和替代范围急剧变化；把贫困线水平的全民 UBI 说成对现有预算的小幅修改，与这篇综述的数量判断不符。
+      quotes:
+      - text: >-
+          A truly universal UBI would be enormously expensive. The kinds of UBIs often discussed would cost nearly double the current total spending on the “big three” programs (Social Security, Medicare, and Medicaid).
+        text_zh: >-
+          一份真正普遍的 UBI 会极其昂贵。人们经常讨论的那类 UBI，其花费接近目前「三大」项目（社会保障、Medicare 和 Medicaid）总支出的两倍。
+        attribution: Hilary Hoynes 与 Jesse Rothstein，Universal Basic Income in the United States and Advanced Countries
+        locator: Annual Review of Economics, 11 (2019), 正文中关于美国语境下 UBI 成本的段落
+        ref: 1
+    - position: 有限的基本收入实验表明，至少在特定失业样本和中等金额上，第一年就业未必显著下降，福祉指标却可能改善；但这不能外推为美国全民、贫困线水平 UBI 的可行性证明
+      consensus_role: 来自一项国家级随机实验的有限证据
+      evidence:
+        label: 官方初步报告（第一年），不是终局评估，更不是美国方案
+        note: >-
+          芬兰报告写明：当时只能报告实验第一年的经验；以登记数据衡量的就业在处理组与对照组之间没有统计显著的就业效应，处理组全年就业天数平均只高大约半天。[2]
+          生活满意度方面，处理组平均为 7.32、对照组为 6.76，差异统计上高度显著（p=< .0001）。[2]
+          实验对象是 2016 年 11 月领取 Kela 失业给付的人，金额为每月 560 欧元的部分基本收入，样本量为 2,000 人。[2]
+          电话调查的回应率在处理组与对照组之间不同，福祉结果需按此限制解读。本次打开的是 2019 年初步报告，未打开后续最终评估的全文，故不引用未核到的第二年或终报数字。
+      holders:
+      - name: Olli Kangas、Signe Jauhiainen、Miska Simanainen、Minna Ylikännö
+        identity: >-
+          芬兰社会事务与卫生部 2019:9 号报告《The basic income experiment 2017–2018 in Finland. Preliminary results》的编者。该报告由该部于 2019 年在赫尔辛基发布。[2]
+      argument: >-
+        若把「可行」理解成「发了这笔钱之后劳动供给会不会崩溃」，芬兰第一年的登记数据并不支持崩溃叙事：实验对第一年就业状态没有可检出的效应，就业天数平均只高出约半天，而 p 值远离显著水平。[2]
+        同一份报告在福祉方面则报告了更清楚的差异，例如生活满意度。这与「基本收入只影响支票、不影响感受」的简单图景不合，但也必须记住：调查回应率不同，且这是初步结果。[2]
+        把这项实验接回美国问题，限度比结果本身更重要。它不是全民方案，不是贫困线全额，对象也不是全体成年人。它不能用来否定 Hoynes 与 Rothstein 指出的财政规模，也不能用来保证美国若取消大量现有福利再代以 UBI，劳动供给仍会像这份报告一样「几乎不动」。[1][2]
+        它能说明的是：在一种有限的、可执行的设计里，基本收入已经被一个发达国家以随机方式试过，并且第一年没有出现就业上的大幅恶化。
+      quotes:
+      - text: >-
+          Table 2 shows that the experiment did not have any effect on employment status during the first year of the experiment. The number of annual days in employment for the group that received a basic income is on average about half a day higher than for the control group.
+        text_zh: >-
+          表 2 显示，实验对实验第一年的就业状态没有任何效应。领取基本收入的组别，全年就业天数平均只比对照组高大约半天。
+        attribution: Kangas、Jauhiainen、Simanainen 与 Ylikännö（编），芬兰基本收入实验初步结果
+        locator: 芬兰社会事务与卫生部报告 2019:9，第 11 页附近，关于 2017 年登记就业结果的段落
+        ref: 2
+      - text: >-
+          Satisfaction with life was measured by a variable where the value 0 on a scale from 0 to 10 means very high dissatisfaction with life and the value 10 very high satisfaction with life. In the test group the average value for satisfaction with life was 7.32 and in the control group 6.76. The difference is statistically highly significant (p=< .0001).
+        text_zh: >-
+          生活满意度用 0 到 10 的变量测量，0 表示对生活非常不满意，10 表示非常满意。实验组的平均值为 7.32，对照组为 6.76。该差异在统计上高度显著（p=< .0001）。
+        attribution: 同报告
+        locator: 同报告关于福祉效应的段落（生活满意度）
+        ref: 2
+    open_parts: >-
+      「可行」仍未被单一指标钉死：预算可支付、政治可立法、劳动供给可承受、对贫困与分配的净效果，四者可以分开失败。
+      美国若以贫困线水平做全民 UBI，具体的税率、赤字和替代清单取决于方案细节；Hoynes 与 Rothstein 给出的是数量级，而不是某一份已立法方案的评分。[1]
+      芬兰之外还有负所得税、现金转移和城市试点等文献，本次没有把它们的全文作为核对对象，故不把「劳动供给效应接近于零」写成普遍规律。芬兰报告本身也是初步的第一年结果。[2]
+    references:
+    - id: 1
+      citation: >-
+        Hoynes, H., & Rothstein, J. (2019). Universal basic income in the United States and advanced countries. Annual Review of Economics, 11, 929–958. https://doi.org/10.1146/annurev-economics-080218-030237
+        本次打开并核对的是作者单位公开的期刊 PDF：https://gspp.berkeley.edu/archived/files/research/pdf/Hoynes-Rothstein-annurev-economics-080218-030237.pdf
+      url: https://gspp.berkeley.edu/archived/files/research/pdf/Hoynes-Rothstein-annurev-economics-080218-030237.pdf
+    - id: 2
+      citation: >-
+        Kangas, O., Jauhiainen, S., Simanainen, M., & Ylikännö, M. (Eds.). (2019). The basic income experiment 2017–2018 in Finland: Preliminary results (Reports and Memorandums of the Ministry of Social Affairs and Health 2019:9). Helsinki: Ministry of Social Affairs and Health. ISBN 978-952-00-4035-2. http://urn.fi/URN:ISBN:978-952-00-4035-2
+        本次打开并核对的是官方 PDF：https://julkaisut.valtioneuvosto.fi/server/api/core/bitstreams/f2041c17-878d-490c-8c5f-f12ab5cbd70b/content
+      url: https://julkaisut.valtioneuvosto.fi/server/api/core/bitstreams/f2041c17-878d-490c-8c5f-f12ab5cbd70b/content

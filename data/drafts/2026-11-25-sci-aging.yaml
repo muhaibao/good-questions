@@ -1,0 +1,110 @@
+- id: 2026-11-25-sci-aging
+  date: '2026-11-25'
+  category: science
+  title_zh: 我们为什么会衰老？是否已有一套衰老理论？
+  title_en: Why do we age? or Do we have a theory of senescence?
+  commentary: >-
+    衰老看起来像一条谁都逃不掉的自然定律，但演化理论要解释的是：自然选择为什么没有把后期的衰退彻底清除。把「磨损」和「选择力随年龄减弱」分开，这个问题才从感叹变成可以论证的科学问题。
+  source_name: Biology Stack Exchange
+  source_url: https://biology.stackexchange.com/questions/344/why-do-we-age-or-do-we-have-a-theory-of-senescence
+  author: Poshpaws
+  source_type: stackexchange
+  tags:
+  - 衰老
+  - 演化生物学
+  - 自然选择
+  - 生命史
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-25'
+    consensus:
+      label: >-
+        当代演化生物学的主流出发点是：衰老不是为了「给物种让路」而被程序化的利他死亡，而与自然选择的力量随年龄减弱有关；在这一总图景下，具体理论路径（有害基因在晚期积累、早年有利而晚年有害的基因、维修资源的权衡等）以及分子机制的清单，仍是开放且多元的
+      note: >-
+        Medawar 在 1951 年的就职演讲、1952 年出版的《An Unsolved Problem of Biology》中，批评了 Weismann 式「衰老个体对物种有害因此被选择掉」的循环论证，并论证：即使在潜在不朽的种群里，只要存在真实的死亡风险，较老年龄组的生殖价值也会下降，从而使晚期才显现的有害遗传因素更难被选择清除。[1]
+        后来的拮抗性多效性、可抛弃躯体等理论，是在同一问题意识下的重要发展；本次未能打开 Williams（1957）、Kirkwood（1977）和 López-Otín 等人关于「衰老标志」的原文，故不把这些后来路径写成已核对的引语或细节主张，只在未决部分标明它们的存在。
+    summary: >-
+      「我们为什么会衰老」至少有两层。一层是机制：细胞和器官里发生了哪些可观测的变化。另一层是演化：为什么这些变化没有被自然选择去掉。Medawar 明确把问题放在第二层，并把它称为生物学中一个尚未解决的问题。[1]
+      他首先区分「仅仅变老」与「衰老」（senescence）：后者指伴随着身体官能、感受力与能量衰退的老化。他强调，野生状态下许多动物活不到能把这种衰退清楚展示出来的年纪；衰老在一种重要意义上是家养或庇护所造成的「人工现象」——不是说衰退不存在，而是说它往往要在避开日常死亡风险之后才变得明显。[1]
+      针对「为了物种而死亡」的说法，他指出 Weismann 的论证预先假定了正要解释的那种衰老，因而落入循环。[1]
+      他自己的核心模型是：一个潜在不朽、但持续面临破碎或死亡风险的种群，会自然形成「年轻组人数多于年老组」的稳定年龄结构。于是，即使每个个体的生育力并不随年龄下降，较老年龄组的总体生殖价值仍然更低。晚期才出现的遗传灾难，影响的是已经变少、对未来种群贡献也更小的那一批个体，选择对它的压力因此减弱。[1]
+      由此可以得到三条彼此关联的机制：反复出现的有害突变若作用足够晚，选择可能弱到无法阻止其立足；把有害基因的作用时间推迟，等价于在某种程度上清除它；选择甚至会强制推迟不利基因的显露、并提前有利基因的显露。Medawar 把后者视为意义最广的一条，并称衰老因此可以是自我加强的过程。[1]
+      这已经构成一套真正的理论，而不是一句「时间会磨损一切」。但它并不是封闭的终局理论：Medawar 自己也说，即使加上这些限定，他的提议还很难被称为自足的理论。[1]
+    definitions:
+    - term: 衰老（senescence）
+      text: >-
+        Medawar 用来指「伴随着身体官能、感受力与能量之衰退的老化」，并把它与仅仅随时间推移的 ageing 区分开。他说，衰老意味着活力的下降。[1]
+    - term: 自然选择的力量随年龄减弱
+      text: >-
+        Medawar 论证的关键：即使个体潜在不朽，只要暴露在真实的死亡风险中，较老的年龄组人数就更少、总体生殖价值更低，因而选择对晚发生的遗传效应更不敏感。[1]
+    - term: 生殖价值（reproductive value）
+      text: >-
+        在他的试管模型里，每个个体对未来种群祖先的贡献可以不随年龄而变，但一个年龄组的总体生殖价值随年龄下降，只是因为这个组的个体更少。[1]
+    milestones:
+    - year: 1891（被 Medawar 引用的文本）
+      name: Weismann 关于生命长度与死亡的演化讨论
+      explanation: >-
+        Medawar 引用 *Weismann on Heredity*（Poulton 等编，Oxford, 1891）中 “The Duration of Life” 与 “Life and Death” 的段落，作为「衰老具有正统演化起源」的早期表述，并批评其循环。[1]
+        本次打开的是 Medawar 的引文与批评，不是 Weismann 原书页。
+    - year: 1951–1952
+      name: Medawar 将衰老的演化起源立为「尚未解决的问题」并给出选择力衰减的论证
+      explanation: >-
+        1951 年 12 月 6 日在 University College London 发表就职演讲，1952 年由学院出版。当时他的署名是伦敦大学比较解剖学与动物学的 Jodrell Professor。[1]
+    views:
+    - position: 衰老不能用「破损组织必须为物种让路」这种循环论证来解释；关键是自然选择的效力随年龄下降，从而使晚发的有害遗传效应更容易留下
+      consensus_role: 演化衰老理论的经典起点，其后的主流工作多在这一图景内推进
+      evidence:
+        label: 一篇被广泛引用的就职演讲/专著小册，是理论论证而非新的分子实验
+        note: >-
+          依据是本次打开的 1952 年文本全文。Medawar 自己把它称为尚未解决的问题，并承认其提议还不是自足理论。[1]
+          论证依赖人口学模型和逻辑，而不是直接鉴定出哪些人类基因因「作用太晚」而逃脱了选择。野生动物少见明显衰老，是他为这个模型提供的经验线索，但并不是对所有物种生命表的完整检验。
+      holders:
+      - name: Peter B. Medawar
+        identity: >-
+          该演讲出版文本署名为 P. B. Medawar，Jodrell Professor of Zoology and Comparative Anatomy in the University of London；演讲于 1951 年 12 月 6 日在 University College London 发表，1952 年首次出版。[1]
+      argument: >-
+        Medawar 先排除一条仍不时出现在通俗讨论里的路。他引 Weismann 的话大意是：死亡发生，是因为耗损的组织不能永远自我更新；衰老个体对物种不仅没有价值，甚至有害，因为他们占了健全者的位置；于是自然选择会缩短理论上不朽的个体的生命，减去对物种无用的那一段。Medawar 认为这是循环：论证预先假定了那些年长者已经耗损衰败，而那正是有待解释的状态。[1]
+        他自己的模型从潜在不朽却会「被打破」的试管种群开始。持续的随机破碎加上补充，会得到稳定的年龄结构：越年长的组人数越少——不是因为它们变得更脆，只是因为暴露于风险的次数更多。年轻组在数量上压倒年老组。[1]
+        于是，一场发生得足够晚的「遗传性解体」，在自然种群里可能几乎不重要，甚至要靠「把试管当宠物养起来」才能确定它真的发生；若发生得早，则可以是灾难性的。这就是选择力随年龄减弱的含义。[1]
+        他进一步给出三条相关的作用途径：晚发有害突变可能抵挡住的选择太弱；推迟有害基因的显露时间等价于某种清除；选择还会强制这种推迟，并提前有利基因的作用，从而使衰老成为一种自我加强的过程。这个定理并不依赖已经存在生殖后期，而只要求各年龄组的生殖价值随年龄下降。[1]
+        对「我们为什么会衰老」的回答因此是：不是因为肉体在形而上学意义上必然用坏，也不是为了给下一代腾位置，而是因为选择在生命较晚阶段本来就看不太清、抓得不紧。
+      quotes:
+      - text: >-
+          This model shows, I hope, how it must be that the force of natural selection weakens with increasing age—even in a theoretically immortal population, provided only that it is exposed to real hazards of mortality. If a genetical disaster that amounts to breakage happens late enough in individual life, its consequences may be completely unimportant.
+        text_zh: >-
+          我希望这个模型能够表明：自然选择的力量为什么必定随年龄增长而减弱——即使在一个理论上不朽的种群中也是如此，只要它暴露在真实的死亡风险之下。如果一场相当于「破裂」的遗传灾难在个体生命中发生得足够晚，其后果就可能完全无关紧要。
+        attribution: P. B. Medawar，An Unsolved Problem of Biology
+        locator: 1952 年出版文本第 18 页，试管模型之后的推论段
+        ref: 1
+      - text: >-
+          I have now suggested three agencies which may have played a part in the evolution of ‘innate’ senescence: (1) the inability of natural selection to counteract the feeble pressure of repetitive mutation when the mutant genes make their effects apparent at ages which the great majority of the members of a population do not in fact attain to; (2) the fact that the postponement of the time of action of a deleterious gene is equivalent to its elimination, and may sometimes be the only way in which elimination can be achieved; and (3) the fact that natural selection may actually enforce such a postponement, and, conversely, expedite the age of onset of the overt action of favourable genes. All these theorems derive from the hypothesis that the efficacy of natural selection deteriorates with increasing age.
+        text_zh: >-
+          我现在提出了三种可能在「内在」衰老之演化中起过作用的机制：（1）当突变基因在种群中绝大多数成员实际上活不到的年龄才显现其效应时，自然选择无力抵消反复突变的微弱压力；（2）推迟有害基因的作用时间等价于清除它，而且有时可能是实现清除的唯一途径；（3）自然选择实际上可能强制这种推迟，并反过来提前有利基因公开作用的起始年龄。所有这些定理都来自这样一个假说：自然选择的效力随年龄增长而衰退。
+        attribution: P. B. Medawar，An Unsolved Problem of Biology
+        locator: 同书第 23 页，对前述论证的收束
+        ref: 1
+
+    - position: 「衰老是为了给健全者让路而被选择出来的」这一说法，在逻辑上预先假定了它所要解释的衰退，因而不能作为衰老的演化起源
+      consensus_role: 被 Medawar 明确批评的历史立场，今天通常不再被当作成功的适应主义解释
+      evidence:
+        label: 对历史文本的转述与反驳，而非本次打开的 Weismann 原书
+        note: >-
+          Medawar 引用了 1891 年英文编译本 *Weismann on Heredity* 中的段落，并批评其循环。本次打开的是 Medawar 的引述与评论，不是 Weismann 原书页，因此不把 Weismann 的句子作为已从原书核对的引语。[1]
+      holders:
+      - name: Peter B. Medawar
+        identity: >-
+          同上，1952 年出版的就职演讲作者。此处他是作为批评者出现，所讨论的是他归之于 August Weismann 的论证。[1]
+      argument: >-
+        通俗讨论里仍不时出现一种听起来很「演化」的故事：老个体占了位置、对物种有害，于是选择缩短了生命。Medawar 认为这是循环。论证一开始就假定年长者已经耗损衰败，而那正是需要解释的状态；再用这种状态去说明选择为何要除掉他们。[1]
+        他并不否认衰老具有演化起源，也不否认 Weismann 把问题放进自然选择框架是有价值的起点；他要改的是机制。正确的方向不是「为了物种而程序化死亡」，而是选择压力如何随年龄结构而减弱。[1]
+        把这一被拒绝的立场写出来，是为了标明：今天若还把「我们会衰老，是为了给下一代腾地方」当成理论，并没有得到 Medawar 这条经典论证路线的支持。
+    open_parts: >-
+      Medawar 本人不认为这已经是自足理论；把选择力衰减落实到具体基因、具体物种的生命表，以及早年利益与晚年代价如何交易，都是后续工作的入口。[1]
+      在他之后，拮抗性多效性（通常追溯到 Williams 1957）和可抛弃躯体理论（通常追溯到 Kirkwood 1977）成为演化衰老讨论中的标准名称；细胞与分子层面还有「衰老的标志」一类综述。本次未能打开这些原文，因此不在已核对观点中展开其定理或引用其句子，以免把二手印象写成已核对的主张。
+      「为什么会衰老」的机制清单（损伤、干细胞耗竭、炎症等）与演化解释之间如何一一对应，仍然是开放的研究领域。
+    references:
+    - id: 1
+      citation: >-
+        Medawar, P. B. (1952). An unsolved problem of biology: An inaugural lecture delivered at University College London, 6 December 1951. London: H. K. Lewis, for University College London.
+        本次打开并核对的是 Internet Archive 提供的文本 PDF：https://dn721909.ca.archive.org/0/items/medawar-1952-unsolved-problem/Medawar1952-Unsolved-Problem_text.pdf
+      url: https://dn721909.ca.archive.org/0/items/medawar-1952-unsolved-problem/Medawar1952-Unsolved-Problem_text.pdf

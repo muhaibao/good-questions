@@ -1,0 +1,157 @@
+- id: 2026-11-24-psych-music
+  date: '2026-11-24'
+  category: psychology
+  title_zh: 听音乐是有助于还是有害于专注与表现？证据怎么说？
+  title_en: Is there evidence that listening to music can aid/hinder concentration or performance?
+  commentary: >-
+    「边听边做」是极常见的工作习惯，也是极容易被记成单一答案的问题。把背景音乐进行中的干扰，和听完莫扎特再做空间测验的短期效应分开，证据才会开始说话。
+  source_name: Psychology Stack Exchange
+  source_url: https://psychology.stackexchange.com/questions/351/is-there-evidence-that-listening-to-music-can-aid-hinder-concentration-or-perfor
+  author: Josh
+  source_type: stackexchange
+  tags:
+  - 音乐
+  - 专注
+  - 认知表现
+  - 莫扎特效应
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-24'
+    consensus:
+      label: >-
+        没有「听音乐一定有助于或一定有害于专注与表现」的单一结论。关于背景音乐的元分析表明总体为零效应，是因为不同任务和不同类型的音乐在互相抵消：阅读和记忆更容易受到干扰，情绪和运动表现则可能受益；在一项针对阅读理解的实验里，又快又响的器乐背景最可能造成损害，慢或轻的则未观察到显著不利。所谓「莫扎特效应」属于听完再测验的短期现象，已被一项关键实验解释为唤醒与心境的副产品，而不是莫扎特音乐对空间智力的特异、持久提升
+      note: >-
+        原问题问的是「在执行任务的同时听音乐」，这与「先听莫扎特再做空间测验」不是同一设计。Kämpfe、Sedlmeier 与 Renkewitz 的元分析把前者作为对象，发现全局为零效应，但认为这很可能来自正负效应被平均掉；他们从可计算效应量的研究中识别出：相对于无音乐，背景音乐干扰阅读过程，对记忆有较小的不利影响，但对情绪反应有正面影响并改善运动成绩；音乐速度还会带动正在进行的活动速度。[2]
+        Thompson、Schellenberg 与 Letnic 用器乐背景直接测验阅读理解，发现速度与强度存在交互：又快又响时理解显著低于安静基线；慢和/或轻的条件没有显著损害。他们并指出，这与 Kämpfe 等人「背景音乐干扰阅读」的总体结论并不完全一致，干扰取决于音乐的结构特征。[3]
+        Thompson、Schellenberg 与 Husain 讨论的是莫扎特效应：被试在听完音乐或安静之后再做空间测验。他们的结论是，该效应是唤醒与心境的产物。本次未能打开 Rauscher、Shaw 与 Ky 1993 年的 Nature 原文，也未能打开 Chabris 1999 年的评论或 Steele 等人的失败复制，因此对 1993 年原始报告的描述，只按 2001 年这篇已打开论文中的转述来写，并标明不是对 Nature 原文的直接核对。[4]
+        本次未找到可引用的认知科学共同体问卷调查，因此不虚构「百分之多少的研究者认为音乐会提高办公效率」。
+    summary: >-
+      原问题来自 Psychology Stack Exchange，提问者显示名为 Josh（2012 年 2 月 11 日）。他以程序员边工作边听音乐的经验为一方，以公司 CEO「音乐会分心、降低生产率」为另一方，问是否有研究检验在执行任务时听音乐会提高还是妨碍表现，以及认知科学是否已有共识。[1]
+      已打开的综述和实验都不支持把答案写成单纯的「有助于」或「有害于」。Kämpfe 等人对成人听众的元分析，第一层全局结果是零效应；他们立刻警告，这不应读成「背景音乐没有作用」，而更可能是具体效应被平均掉了，并且由于当时能够计算效应量的研究并不多，检出这些具体效应的把握并不高。在他们能够分解的比较里，相对无音乐，背景音乐会干扰阅读，对记忆有较小损害，但对情绪有正面作用、并改善运动成绩；不同背景音乐的比较则显示，音乐的速度会影响人们同时进行的活动速度。[2]
+      Thompson、Schellenberg 与 Letnic 把问题收窄到阅读理解，并系统操纵器乐的速度与强度。二十五名被试在四种条件（慢/轻、慢/响、快/轻、快/响）下各读一段文字并回答选择题，另用安静条件作为基线。他们观察到速度与强度的显著交互：又快又响时理解显著低于基线；作者据此认为，背景器乐最可能在又快又响时干扰阅读理解。讨论中他们进一步写：慢和/或轻的音乐没有显著损害，因此干扰取决于音乐的结构特征；同时，听音乐在唤醒和心境上的潜在益处，可能抵消注意资源被占用的代价，从而出现总体无差别。[3]
+      公众讨论里常常把另一条文献混进来，即所谓「莫扎特效应」。Thompson、Schellenberg 与 Husain 把它界定为：人们在听完莫扎特的作品之后，在空间能力测验上表现更好。这是「先听后测」，不是原问题里的「边听边做」，效应本身也被他们描述为短时（原文转述为 10–15 分钟）。在他们的实验里，空间任务成绩仅在听莫扎特之后优于安静，听阿尔比农尼的慢速、悲伤柔板则不然；而当享受、唤醒和心境上的差异被统计控制后，莫扎特效应消失。作者的判断是：该效应是唤醒与心境的副产品。[4]
+      因此，对原问题更审慎的回答是：证据支持「视任务和音乐而定」，而不是支持某一边的日常直觉。需要持续言语加工的任务（尤其是阅读）对响而快的背景更脆弱；把音乐当作先听后测的「智力催化剂」，则缺乏对特异、持久增益的支持。
+    definitions:
+    - term: 背景音乐（background music）
+      text: >-
+        在执行另一项主要任务的同时播放的音乐。Kämpfe 等人的元分析以此为对象，考察它对行为、认知和情绪的伴随效应，而不是把音乐课或主动练琴当作干预。[2]
+    - term: 莫扎特效应（Mozart effect）
+      text: >-
+        Thompson、Schellenberg 与 Husain 的用法是：人们在听完莫扎特的音乐之后，在空间能力测验上表现更好。按他们对 Rauscher、Shaw 与 Ky（1993）的转述，这一差别是短时的（约 10–15 分钟），设计是「听完再测」，与边工作边听不是同一回事。[4]
+    - term: 唤醒—心境假说（arousal-mood hypothesis）
+      text: >-
+        认为音乐对随后认知表现的影响，主要通过改变唤醒水平和心境，而不是通过某种对空间推理的特异神经机制。Thompson 等人 2001 年的实验以此为检验对象，并把它与「莫扎特作品本身提高空间能力」的说法相对立；他们在 2012 年讨论背景音乐时，也把唤醒与心境的潜在益处，写成可能抵消注意资源代价的力量。[3][4]
+    milestones:
+    - year: 1993
+      name: Rauscher、Shaw 与 Ky 关于听莫扎特后空间测验成绩的报告
+      explanation: >-
+        Thompson、Schellenberg 与 Husain 写：这三位作者报告，大学生在听完 10 分钟莫扎特奏鸣曲之后，在标准化空间能力测验上的表现，优于听放松指导或安静坐着。本次未打开 1993 年 Nature 原文，细节仅按 2001 年论文的转述记录。[4]
+    - year: 2001
+      name: 唤醒与心境对莫扎特效应的实验检验
+      explanation: >-
+        Thompson、Schellenberg 与 Husain 比较莫扎特奏鸣曲与阿尔比农尼的慢速柔板，并测量享受、唤醒和心境；在统计上控制这些差异后，莫扎特效应消失。他们据此认为该效应是唤醒与心境的副产品。[4]
+    - year: 2010–2012
+      name: 背景音乐元分析与对阅读理解的速度—强度实验
+      explanation: >-
+        Kämpfe、Sedlmeier 与 Renkewitz 的元分析（期刊卷期为 2011 年 Psychology of Music 39 卷 4 期；文首标注 2010 年）给出「无统一效应」的总体判断，并分解出对阅读、记忆、情绪和运动的不同方向。Thompson、Schellenberg 与 Letnic 随后用实验表明，器乐背景对阅读理解的干扰主要出现在又快又响的条件。[2][3]
+    views:
+    - position: 背景音乐没有统一的作用方向：全局元分析得到零效应，是因为具体的正负效应被平均掉了；阅读和记忆更容易受损，情绪和运动表现则可能受益，音乐速度还会带动活动速度
+      consensus_role: 针对「边听边做」这一问题，最常被后续实验引用的定量综述之一；作者对可计算效应量的研究数量偏少、方法质量参差有明确保留
+      evidence:
+        label: 对成人听众背景音乐研究的元分析，先做全局再做分领域
+        note: >-
+          文章发表于 Psychology of Music 39(4) (2011), 424–448。作者自己写明，检出具体效应的概率并不高，因为允许计算相应效应量的研究不足；他们也批评该领域方法质量差异很大。全局零效应和分领域方向，都是对既有实验的综合，不是一项新的随机试验。[2]
+      holders:
+      - name: Juliane Kämpfe、Peter Sedlmeier、Frank Renkewitz
+        identity: >-
+          论文署名分别为德国开姆尼茨工业大学（Chemnitz University of Technology）与埃尔福特大学（University of Erfurt）；通讯作者为 Peter Sedlmeier。[2]
+      argument: >-
+        作者从一开始就拒绝「音乐通常提高表现」或「音乐不过是噪音」这类单一故事。他们回顾：既有报告有益、有害和无效的结果，并指出公众往往更容易听到「有益」的说法。[2]
+        元分析的第一层是全局结果：零效应。但详细检查能够计算效应量的研究后，他们认为这一零效应最可能来自具体效应被平均掉。相对无音乐的比较显示：背景音乐干扰阅读过程，对记忆有一些较小的不利影响，但对情绪反应有正面影响，并改善运动成绩。不同类型背景音乐的比较则显示，音乐的速度会影响人们同时进行的活动速度。[2]
+        结论段把判断写得更直截了当：不存在背景音乐的统一效应；它有时有益、有时有害、有时对行为、认知和情绪没有作用。因此，第一次全局分析中的零效应，不能解释成「背景音乐没有效果」。在已识别的具体效应里，它似乎干扰阅读和记忆，却对情绪、尤其是运动行为有正面作用；此外，背景音乐的速度强烈影响不同类型行为的速度。[2]
+        对原问题而言：如果 CEO 担心的是需要读和记的工作，这篇综述给出的方向是谨慎的负面；如果有人在健身或情绪调节上感到音乐有帮助，综述并不否认。它明确反对用一个答案覆盖所有任务。
+      quotes:
+      - text: >-
+          A global analysis shows a null effect, but a detailed examination of the studies that allow the calculation of effects sizes reveals that this null effect is most probably due to averaging out specific effects.
+        text_zh: 全局分析显示为零效应，但详细检查那些允许计算效应量的研究后可以发现，这一零效应最可能是由于具体效应被平均掉了。
+        attribution: Juliane Kämpfe、Peter Sedlmeier 与 Frank Renkewitz，The impact of background music on adult listeners
+        locator: 摘要，Psychology of Music 39(4), 2011, 第 424 页
+        ref: 2
+      - text: >-
+          Nevertheless, our results make it quite clear that there is no uniform effect of background music: sometimes it has a beneficial, sometimes a detrimental, and sometimes no effect on behavior, cognition and emotion.
+        text_zh: 尽管如此，我们的结果相当清楚地表明，背景音乐并不存在统一的效应：它对行为、认知和情绪有时有益，有时有害，有时则没有作用。
+        attribution: 同上
+        locator: 结论一节（该段接在 “Discussion” 之后；文件中前一页页眉为第 440 页）
+        ref: 2
+    - position: 在阅读理解这种需要持续注意的言语任务上，又快又响的器乐背景最可能造成干扰；慢或轻的器乐则未必有显著损害，因为注意代价可能被唤醒与心境的益处抵消
+      consensus_role: 直接针对「边听边读」的实验证据，常被用来把元分析中的「干扰阅读」细化为音乐的结构特征；样本较小，只使用器乐
+      evidence:
+        label: 实验室重复测量实验，操纵器乐的速度与强度，并以安静为基线
+        note: >-
+          25 名被试，四种音乐条件加一项安静基线（基线来自预实验 2）。材料为器乐，不包含歌词。作者在讨论中承认偏好、熟悉度、是否有人声、人格和工作记忆等因素仍然大多是推测，并指出他们与 Kämpfe 等人「背景音乐干扰阅读」的总体结论并不完全一致。[3]
+      holders:
+      - name: William Forde Thompson、E. Glenn Schellenberg、Adriana Katharine Letnic
+        identity: >-
+          2012 年论文署名分别为澳大利亚麦考瑞大学、加拿大多伦多大学；文末简介写 Thompson 当时为麦考瑞大学心理系教授兼系主任，Schellenberg 为多伦多大学密西沙加校区心理系教授，Letnic 为麦考瑞大学心理学与法学毕业生。[3]
+      argument: >-
+        这三位作者把「边学习边听音乐」写成一种多任务，并指出阅读既包含自动化过程，也包含需要注意的推理与精加工，因而有理由怀疑音乐会争夺有限的注意资源。[3]
+        实验操纵速度和强度，使四种组合在心理量上大致可比（预实验 1）。主要结果是速度与强度的交互：在快速条件下，音乐更响时理解更差；慢速时，强度操纵没有效应。又快又响条件下的理解显著低于安静基线。摘要把含义概括为：听背景器乐，最可能在音乐又快又响时干扰阅读理解。[3]
+        讨论进一步提出机制性解释：单位时间内听觉事件更多、且因强度而更难忽略时，音乐会占用更多有限的注意资源；慢速音乐即使较响，也可能让人在声学干扰之后持续、自发地恢复，从而仍能同时做言语理解。[3]
+        他们明确写下：慢和/或轻的音乐对阅读理解没有显著损害，因此这类干扰取决于音乐的结构特征。三位作者认为，这与 Kämpfe 等人「背景音乐干扰阅读」的总体结论有出入；三种音乐条件下的零结果不太像是统计效力不足，因为任务对音乐训练的个体差异敏感，而且快而轻的条件正确数还略高于基线。一种可能是，听音乐通过唤醒和心境带来的益处，抵消了注意资源减少的代价，从而总体无效应；另一种可能是，背景音乐对阅读理解常常本来就是良性的。[3]
+        对原问题里的「busywork」和编程工作，这篇论文不能直接外推：它测的是短时阅读理解，用的是器乐。它能够支持的更窄结论是：至少在阅读这类言语任务上，「会不会妨碍」取决于音乐有多快、有多响，而不是取决于「有没有声音」这一件事。
+      quotes:
+      - text: >-
+          These findings reveal that listening to background instrumental music is most likely to disrupt reading comprehension when the music is fast and loud.
+        text_zh: 这些发现表明，听背景器乐时，最可能在音乐又快又响的情况下干扰阅读理解。
+        attribution: William Forde Thompson、E. Glenn Schellenberg 与 Adriana Katharine Letnic，Fast and loud background music disrupts reading comprehension
+        locator: 摘要，Psychology of Music 40(6), 2012, 第 700 页
+        ref: 3
+      - text: >-
+          Music that was slow and/or soft had no significant detrimental effects on reading comprehension, which is in conflict with the general conclusion reached by Kämpfe et al. (2010) based on their comprehensive meta-analysis of studies examining the impact of background music on concurrent task performance.
+        text_zh: 慢和/或轻的音乐对阅读理解没有显著的损害作用，这与 Kämpfe 等人（2010）在其关于背景音乐对并行任务表现之影响的综合元分析中得出的总体结论并不一致。
+        attribution: 同上
+        locator: 讨论一节，Psychology of Music 40(6), 2012, 第 706 页
+        ref: 3
+    - position: 常被拿来证明「听音乐能提高智力表现」的莫扎特效应，是听完再测验的短时现象，并且可以被唤醒与心境解释，而不是莫扎特音乐对空间能力的特异作用
+      consensus_role: 对莫扎特效应机制最常被引用的实验解释之一；它回答的是「先听后测」，只能间接约束原问题中「边听边做能提高表现」的通俗说法
+      evidence:
+        label: 实验室实验，比较两种情绪基调不同的乐曲，并测量享受、唤醒与心境
+        note: >-
+          发表于 Psychological Science 12(3) (2001), 248–251。作者把 1993 年原始发现作为文献起点加以转述，但本次未打开 Rauscher 等人的 Nature 论文，也未打开 Chabris（1999）或 Steele 等人（1999）的失败复制与评论原文，因此不引用那些文本中的原句或其中可能给出的具体效应量。[4]
+      holders:
+      - name: William Forde Thompson、E. Glenn Schellenberg、Gabriela Husain
+        identity: >-
+          2001 年论文署名为约克大学（York University, Toronto）与多伦多大学密西沙加校区（University of Toronto, Mississauga）。[4]
+      argument: >-
+        在通俗讨论里，「听音乐有助于表现」常常被说成「莫扎特让人更聪明」。Thompson、Schellenberg 与 Husain 首先把该说法还原为一个短时、特定任务的实验现象，并提出另一种解释：表现变好，是因为这段愉快而有活力的音乐改变了唤醒和心境，任何同样能做到这一点的刺激都可能有类似作用。[4]
+        实验中，被试在听完音乐或安静坐着之后再做空间测验。音乐对一部分人是莫扎特奏鸣曲（作者称为愉快而有活力），对另一部分人是阿尔比农尼的 G 小调柔板（慢而悲伤）。空间任务成绩在音乐条件优于安静，但只发生在听了莫扎特的被试身上。两种乐曲在享受、唤醒和心境测量上也引发了不同反应；当这些差异被统计控制后，莫扎特效应消失。摘要的结论是：这些发现提供了有力证据，表明莫扎特效应是唤醒与心境的副产品。[4]
+        这一结论并不否定短时之内「先听一段让人振奋的音乐，随后在某项空间任务上更好」可以发生；它否定的是把它理解成莫扎特作品对空间智力的特异、可推广增益。对原问题「边工作边听能否提高表现」，它的相关性是间接的：它提醒我们，把实验室里一段十来分钟的先听后测，说成办公时持续背景音乐的生产率为正，是一次概念上的跳跃。2012 年同一研究组在讨论背景音乐时，反而把唤醒与心境写成可能抵消干扰的力量，而不是稳定的净增益来源。[3][4]
+      quotes:
+      - text: >-
+          These findings provide compelling evidence that the Mozart effect is an artifact of arousal and mood.
+        text_zh: 这些发现提供了有力的证据，表明所谓莫扎特效应是唤醒与心境的伴随产物。
+        attribution: William Forde Thompson、E. Glenn Schellenberg 与 Gabriela Husain，Arousal, Mood, and the Mozart Effect
+        locator: 摘要末句，Psychological Science 12(3), 2001, 第 248 页
+        ref: 4
+    open_parts: >-
+      原问题里的编程与「琐碎事务」（busywork）并没有被上述实验直接测量。把阅读理解或元分析中的运动、记忆结果外推到写代码，仍然是推测；Thompson 等人 2012 年也把歌词、人格、工作记忆、偏好和熟悉度列为尚未被他们的设计充分纳入的因素。[3]
+      大多数实验室任务是短时的，办公场景则是数小时、可自行选择曲目和音量，并可能用音乐掩蔽他人交谈。Kämpfe 等人已经指出该领域方法质量参差，元分析能够分解的研究数量有限；因此「没有统一效应」是对当时文献的判断，不是对一切任务与一切音乐的终审。[2]
+      莫扎特效应的原始 1993 年报告、以及随后的失败复制与评论，本次未能打开全文。2001 年实验支持唤醒—心境解释，但不等于已经代替对那些原文的直接阅读；若要讨论效应量大小、发表偏倚或「是否存在任何特异的莫扎特成分」，需要打开那些未被本次核对的文本。
+      本次没有打开更新近的系统综述或针对带歌词流行音乐、开放办公环境的现场实验，因此不把 2010–2012 年前后的结论写成 2020 年代全部文献的最终状态。
+    references:
+    - id: 1
+      citation: >-
+        Josh. (2012, February 11). Is there evidence that listening to music can aid/hinder concentration or performance? Psychology Stack Exchange. 提问者显示名与标题经官方 API（https://api.stackexchange.com/2.3/questions/351?site=psychology&filter=withbody）于 2026-11-24 核对；对页面 HTML 的直接抓取返回 HTTP 403。规范页面为下列 URL。
+      url: https://psychology.stackexchange.com/questions/351/is-there-evidence-that-listening-to-music-can-aid-hinder-concentration-or-perfor
+    - id: 2
+      citation: >-
+        Kämpfe, J., Sedlmeier, P., & Renkewitz, F. (2011). The impact of background music on adult listeners: A meta-analysis. Psychology of Music, 39(4), 424–448. https://doi.org/10.1177/0305735610376261 。本次打开并核对的是带有期刊页眉的 PDF：https://gwern.net/doc/psychology/music/distraction/2010-kampfe.pdf 。
+      url: https://gwern.net/doc/psychology/music/distraction/2010-kampfe.pdf
+    - id: 3
+      citation: >-
+        Thompson, W. F., Schellenberg, E. G., & Letnic, A. K. (2012). Fast and loud background music disrupts reading comprehension. Psychology of Music, 40(6), 700–708. https://doi.org/10.1177/0305735611400173 。本次打开并核对的是作者提供的期刊 PDF：https://sites.utm.utoronto.ca/sites/sites.utm.utoronto.ca.glenn_website/files/download/ThompsonEtAl2012.pdf 。
+      url: https://sites.utm.utoronto.ca/sites/sites.utm.utoronto.ca.glenn_website/files/download/ThompsonEtAl2012.pdf
+    - id: 4
+      citation: >-
+        Thompson, W. F., Schellenberg, E. G., & Husain, G. (2001). Arousal, mood, and the Mozart effect. Psychological Science, 12(3), 248–251. https://doi.org/10.1111/1467-9280.00345 。本次打开并核对的是作者提供的期刊 PDF：https://sites.utm.utoronto.ca/sites/sites.utm.utoronto.ca.glenn_website/files/download/Thompson2001.pdf 。Rauscher, Shaw, and Ky (1993) 以及 Chabris (1999)、Steele 等人（1999）的原文本次未打开。
+      url: https://sites.utm.utoronto.ca/sites/sites.utm.utoronto.ca.glenn_website/files/download/Thompson2001.pdf

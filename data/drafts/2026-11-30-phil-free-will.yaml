@@ -1,0 +1,173 @@
+- id: 2026-11-30-phil-free-will
+  date: '2026-11-30'
+  category: philosophy
+  title_zh: 一个行动要被看作自由选择，需要哪些必要条件？
+  title_en: What are the necessary conditions for an action to be regarded as a free choice?
+  commentary: 人们争论「有没有自由意志」，却常常还没有说清：一个行动要被算作自由选择，究竟必须满足哪些条件。把必要条件问题单独提出来，才能避免把定义、决定论与道德责任缠成一团。
+  source_name: Philosophy Stack Exchange
+  source_url: https://philosophy.stackexchange.com/questions/966/what-are-the-necessary-conditions-for-an-action-to-be-regarded-as-a-free-choice
+  author: Speldosa
+  source_type: stackexchange
+  tags:
+  - 自由意志
+  - 决定论
+  - 可替代可能性
+  - 道德责任
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-30'
+    consensus:
+      label: 哲学里并不存在一份已被普遍接受的、足以充当「自由选择」充要条件的清单，更没有一个像决定论的形式定义那样无争议的「数学定义」；争论首先发生在这些候选条件本身——尤其是「本来还能另做他事」是否必要，以及自由是否与决定论相容
+      note: >-
+        本题由 Speldosa 于 2011 年 8 月 5 日在 Philosophy Stack Exchange 提出，要求的是自由选择的必要条件，乃至一种可在可能世界中实现的形式化说明；它本身不是一套理论。[5]
+        解答依据本次打开的 Frankfurt 1969 年论文、Hume《人类理解研究》第 8 章的公开学术文本、van Inwagen 后来重述「后果论证」的文章，以及斯坦福哲学百科「Free Will」条目对问题范围的概述。[1][2][3][4]
+        条目作者 Timothy O’Connor 与 Christopher Franklin 在 2022 年 11 月 3 日的实质性修订本中开篇即把自由意志写成对行动的一种控制，并列举「另做他事的自由」与「自我决定的能力」等仍在争论的候选要素；这支持「没有一份已结算清单」的判断，但不能代替对原论文的引用。[4]
+    summary: >-
+        若把「自由选择」理解成对行动的一种有道德分量的控制，历史上最常被当作必要条件的，是所谓可替代可能性原则：一个人对其所做之事负道德责任，仅当他本来还能另做他事。[1]
+        Frankfurt 把这一原则写成当时探讨中几乎无人否认的共同出发点，并主张它是假的：一个人即使本来不能另做他事，仍可能对其所做之事负道德责任。[1]
+        与之相对，Hume 在《人类理解研究》第 8 章「论自由与必然」中，把这场争论首先写成用词之争。他把应用于自愿行动的自由，定义为一种按意志的决定去行动或不去行动的能力——若我们选择静止就可以静止，选择运动也可以运动——并称这种「假设的自由」普遍被承认属于一切并非囚徒、并非身披锁链的人；在他看来，如此理解的自由与必然（齐一性与由此而来的推断）并不冲突，甚至为道德所需要。[2]
+        van Inwagen 则以「后果论证」为不相容论提供了一个有影响的形式轮廓：若决定论为真，则我们的行动是自然律与遥远过去的后果；过去与自然律都不由我们做主，因而这些后果（包括我们现在的行动）也不由我们做主。[3] 若该论证成立，则「自由意志」（在「有些事情由我们做主、我们能够另做他事」的意义上）与决定论不能两立；自由选择若要存在，决定论就必须是假的——但这并不自动给出一份与 Frankfurt、Hume 共享的必要条件清单。
+        因此，对原问题的负责任回答是：候选条件很多，而且相互冲突；不能假装哲学已经提出了一组唯一的必要条件，尤其不能假装已经有一个与决定论的形式定义相对称的、无争议的数学定义。
+    definitions:
+    - term: 可替代可能性原则（principle of alternate possibilities, PAP）
+      text: >-
+        Frankfurt 的表述是：一个人对其所做之事负道德责任，仅当他本来还能另做他事。他指出，该原则的精确含义——尤其是接受它是否便承诺了责任与决定论不相容——仍有争议，但当时几乎无人倾向否认它为真。[1]
+    - term: Hume 所谓的假设的自由（hypothetical liberty）
+      text: >-
+        Hume 写到，应用于自愿行动的自由，只能指一种按意志的决定去行动或不去行动的能力；这种假设的自由被普遍承认为属于一切并非囚徒、并非身披锁链的人。[2]
+    - term: 决定论与不相容论（determinism; incompatibilism）
+      text: >-
+        在 van Inwagen「后果论证」文的用法中，决定论是指过去与自然律一起决定一个唯一的未来。不相容论则是该论证的结论：若决定论为真，则自由意志不存在——没有人能够做出与其实际所做恰不相同的事情。[3] 他在 2008 年的另一篇文章中写明自己是不相容论者；该文并未在本次打开的文本中把决定论本身断言为真。[3]
+    milestones:
+    - year: '1777'
+      name: Hume《人类理解研究》第 8 章的标准后期文本
+      explanation: >-
+        Hume Texts Online 将 An Enquiry concerning Human Understanding 标为 1748、1777 年文本。本次打开并引用的是第 8 章「Of Liberty and Necessity」，段落编号 E 8.23，Selby-Bigge/Nidditch 页码 SBN 95。[2] 1748 年初版与 1777 年文本之间的逐字对勘，以该站标注为准，本次不另开纸本。
+    - year: '1969'
+      name: Frankfurt 发表《可替代可能性与道德责任》
+      explanation: >-
+        The Journal of Philosophy 第 66 卷第 23 期，第 829–839 页。文末署名为 The Rockefeller University。[1]
+    - year: '1983'
+      name: van Inwagen 在《自由意志论》中提出「后果论证」的经典表述
+      explanation: >-
+        1983 年原书 An Essay on Free Will（牛津 Clarendon Press）本次并未打开。van Inwagen 在后来收入 Metaphysics: The Big Questions 的文章「The Consequence Argument」中，把那段简要表述重述为他「曾经写过的一本关于自由意志的书」里、在若干更精细陈述之前给出的提要；本次引用的是这篇已打开的后来文本，而不是未打开原书的页码。[3] 作者在 2008 年发表于 Journal of Ethics 的 How to Think about the Problem of Free Will 中，署名为 University of Notre Dame 哲学系。[3]
+    views:
+    - position: 一个行动要被看作（至少在道德责任所要求的意义上）自由的，必须满足可替代可能性：行动者本来还能另做他事
+      consensus_role: 长期被当作讨论自由意志与责任的共同出发点；自 Frankfurt 之后，它是否仍是必要条件本身成为争论的核心，而不是一项已结算的公理
+      evidence:
+        label: 这一原则在 Frankfurt 1969 年论文中被作为他要反驳的主流原则来陈述，而不是一篇为 PAP 作独立辩护的长文
+        note: >-
+          Frankfurt 写到，该原则显得如此有说服力，以致有些哲学家甚至称之为先验真理，而立场严重对立的人也能把它当作共同地基。[1]
+          本次没有另开一篇以辩护 PAP 为宗旨的经典文本（例如对 Frankfurt 案例的早期反批评），因此把 PAP 作为「有影响的候选必要条件」来介绍，依据的是 Frankfurt 对当时讨论状况的陈述，以及该原则在随后争论中的持续角色。SEP「Free Will」把「另做他事的自由」列为仍在追问的控制要素之一，但这是概述，不是新的证明。[4]
+      holders:
+      - name: Harry G. Frankfurt
+        identity: 在陈述并反驳该原则的 1969 年论文文末，署名为 The Rockefeller University。[1]
+      argument: >-
+        原问题要的是「自由选择」的必要条件。若把自由与道德责任连在一起——许多讨论正是这样做的——则最常被提出的条件就是：行动者必须本来还能另做他事。没有这项条件，决定论似乎会立刻威胁自由：若过去与定律已经确定了唯一的未来，行动者便不能另做他事，也就不能对其行动负责任。
+        Frankfurt 正是因为看到这一原则被当作几乎无可置疑的共同出发点，才把它单独提出来检验。[1] 他并不否认该原则「精确含义」仍有争议，尤其是接受它是否便承诺了责任与决定论不相容；他否认的是：无论把「本来还能另做他事」理解成何种通常含义，它都是责任的必要条件。[1]
+        把 PAP 写成唯一正确的清单，既不是 Frankfurt 的结论，也不是一种已经没有对手的共识。它仍然是必须认真对待的候选条件，因为它抓住了「选择」一词最直观的对比含义：若在那个时刻并不存在开放的替代项，称之为自由选择就需要额外的辩护。
+      quotes:
+      - text: >-
+          This principle states that a person is morally responsible for what he has
+          done only if he could have done otherwise.
+        text_zh: 这一原则说的是：一个人对其所做之事负道德责任，仅当他本来还能另做他事。
+        attribution: Harry G. Frankfurt, Alternate Possibilities and Moral Responsibility
+        locator: The Journal of Philosophy 66(23), 1969, 第 829 页，对「principle of alternate possibilities」的陈述
+        ref: 1
+    - position: 可替代可能性并不是道德责任的必要条件；一个人即使本来不能另做他事，仍可能对其所做之事负责
+      consensus_role: 当代相容论与责任理论中影响极大的挑战性主张，开启了所谓 Frankfurt 风格的案例传统；它否定的是 PAP 的必要性，而不是提供一份完整的自由选择定义
+      evidence:
+        label: 一篇概念分析论文，依赖思想实验与对「只是因为不能另做他事才去做」这一借口的直观，而不是经验调查
+        note: >-
+          Frankfurt 设计的是这样一些情形：某些充分条件使行动者不能另做他事，但这些条件实际上并不推动他行动；他认为，对这类情形的道德直观不利于 PAP。[1]
+          后来文献对这些案例是否成功、PAP 应如何修正，有大量争论；本次没有打开这些后续论文，故不把「PAP 已被驳倒」写成已结算的结果。Frankfurt 自己在文末提出的修正原则是：若一个人做某事只是因为他不能另做他事，则他对此不负道德责任；他并认为这一修正不必与决定论下的责任不相容。[1]
+      holders:
+      - name: Harry G. Frankfurt
+        identity: 同上。[1]
+      argument: >-
+        若 PAP 为假，则「本来还能另做他事」就不能再被不加限制地列为自由或责任的必要条件。Frankfurt 的策略是把「不能另做他事」与「被那些使你不能另做他事的因素推动去行动」区分开来：一个人可能在事实上没有开放的替代项，但其行动仍出自他真正想做的事，而不是只因为别无选择。[1]
+        他因此建议用另一条原则替换 PAP：若一个人做某事只是因为他不能另做他事，则他对此不负道德责任。在他看来，这样修正后的原则并不与「道德责任可以与决定论相容」相冲突。[1]
+        对原问题而言，这意味着：一份只包含「必须有开放的替代可能性」的必要条件清单，至少是不完整的，并且可能是错的。即便接受 Frankfurt 的反例，我们仍须另寻：究竟是何种对行动的控制——认同、理由反应，还是别的——在替代项缺失时仍然构成自由选择。1969 年这篇论文本身并没有给出那份完整清单。
+      quotes:
+      - text: >-
+          But the principle of alternate possibilities is false. A person may well be
+          morally responsible for what he has done even though he could not have done
+          otherwise.
+        text_zh: 但是，可替代可能性原则是假的。一个人即使本来不能另做他事，仍很可能对其所做之事负道德责任。
+        attribution: Harry G. Frankfurt, Alternate Possibilities and Moral Responsibility
+        locator: The Journal of Philosophy 66(23), 1969, 第 829–830 页，原则陈述之后的转折句（句跨页）
+        ref: 1
+    - position: 自由选择所要求的，是按意志的决定去行动或不行动的能力（不受强制），而这与把人类行动置于齐一的因果推断之下的「必然」可以并存，甚至为道德责任所需要
+      consensus_role: 经典相容论的标准表述之一，把自由与强制相对，而不是与因果必然相对
+      evidence:
+        label: 《人类理解研究》第 8 章中的概念论证，而不是对决定论物理学或当代神经科学的经验主张
+        note: >-
+          Hume 认为，一旦给出他所谓合理的定义，全人类在自由与必然问题上其实意见一致，争论「迄今只是字词之争」。[2] 这是一项和解性的哲学诊断，不是一项已由后来学界投票确认的共识。他的「必然」指的是相似对象的恒常会合，以及知性由此做的推断，而不是一种在经验中还可再发现的隐秘力量。[2]
+      holders:
+      - name: David Hume
+        identity: An Enquiry concerning Human Understanding 的作者；本次打开的是 Hume Texts Online 所收第 8 章「Of Liberty and Necessity」（站点将该书标为 1748、1777 年文本）。[2]
+      argument: >-
+        若原问题要的是「自由」的可理解条件，Hume 给出的不是一份与决定论为敌的清单，而是一种重新定义。他否认，应用于自愿行动的自由能够指行动与动机、倾向、情境几乎没有齐一联系；因为这些联系是公认的事实。剩下的，只能是按意志的决定去行动或不行动的能力，即他所谓假设的自由，并为一切并非囚徒、并非身披锁链的人所拥有。[2]
+        在这一用法下，「自由选择」的必要条件更接近：行动出自行动者的意志决定，且不受外在强制——而不是：行动处于因果齐一性之外。Hume 在第 8 章第二部分进一步主张，如此理解的必然与自由不仅与道德相容，而且为道德所必需，因为若行动并不出自性格与倾向中持久的东西，赏罚与责备就会失去对象。[2]
+        这一相容论方案直接回应了原问题里「自由与决定论迎头相撞」的设定：碰撞也许来自对「自由」的定义，而不是来自一个已证明的不相容性。它是否成功，取决于人们是否接受把自由写成这种假设的、与强制相对的能力；不相容论者正是拒绝这一写法。
+      quotes:
+      - text: >-
+          By liberty, then, we can only mean a power of acting or not acting, according
+          to the determinations of the will; that is, if we chuse to remain at rest, we
+          may; if we chuse to move, we also may. Now this hypothetical liberty is
+          universally allowed to belong to every one, who is not a prisoner and in chains.
+        text_zh: 因此，所谓自由，我们只能指一种按意志的决定去行动或不去行动的能力；也就是说，若我们选择保持静止，我们可以如此；若我们选择运动，我们也可以如此。这种假设的自由，被普遍承认为属于每一个并非囚徒、并非身披锁链的人。
+        attribution: David Hume, An Enquiry concerning Human Understanding, Section 8, “Of Liberty and Necessity”
+        locator: Hume Texts Online 文本，段落 E 8.23，SBN 95；拼写 chuse 依 1777 年文本
+        ref: 2
+    - position: 若决定论为真，则没有什么是由我们做主的，因而自由意志不存在；在「能够另做他事、有些事情由我们做主」的意义上，自由选择与决定论不相容
+      consensus_role: 当代不相容论最有影响的论证轮廓之一；它是一项条件式结论（若决定论为真，则无自由意志），本身并不等于强硬决定论，也不自动证明自由意志存在
+      evidence:
+        label: 对「后果论证」的概念与模态论证，其关键推理规则（尤其是关于「不可触及」真理的条件规则）本身仍是批评焦点
+        note: >-
+          本次打开的是 van Inwagen 后来对那段简要表述的重述，以及他在文中给出的更形式的「不可触及」说法；1983 年原书未打开，故不引用其页码。[3]
+          作者在文末写明：多数批评者与许多辩护者都把条件规则的有效性视为该论证的薄弱点，因而相容性问题「归根结底」取决于这条规则是否有效。[3] 这是作者自己的方法论判断，不是一项已关闭的证明。
+      holders:
+      - name: Peter van Inwagen
+        identity: "「The Consequence Argument」一文的作者。其 2008 年论文 How to Think about the Problem of Free Will（Journal of Ethics 12: 327–341）署名为 Department of Philosophy, University of Notre Dame, Notre Dame, IN 46556, USA；他在该文中写明「I am an incompatibilist」。[3]"
+      argument: >-
+        van Inwagen 把自由意志写成：有些事情由我们做主，我们能够做出与实际所做不同的事情。后果论证则试图表明，决定论会把所有真理变成「不可触及的」——没有任何人类能够或曾经能够去做的事情，可能会使它为假。[3]
+        其简要表述是：若决定论为真，则我们的行动是自然律与遥远过去之事件的后果；但我们出生以前的事情不由我们做主，自然律也不由我们做主，因此这些事情的后果（包括我们现在的行动）不由我们做主。[3] 若这一步成立，则在他所使用的意义上，自由意志与决定论不能并存。
+        对原问题而言，不相容论给出的不是一份与 Hume 共享的「意志不受强制即可」的清单，而是一项限制：若自由选择包含「另做他事由我们做主」，则一个完全由过去与定律决定的世界里，就不存在自由选择。要挽救自由，就必须否认决定论，或否认论证中的某条规则（或对「不可触及」「由我们做主」的理解）。van Inwagen 并未在本次打开的文本中声称已经证明决定论为假，或已经给出一种在非决定论世界里如何「实现」自由选择的数学构造——而这正是原提问所额外要求、却尚未被哲学以无争议方式交付的东西。
+      quotes:
+      - text: >-
+          If determinism is true, then our acts are the consequences of the laws of
+          nature and events in the remote past. But it is not up to us what went on
+          before we were born, and neither is it up to us what the laws of nature are.
+          Therefore, the consequences of these things (including our present acts) are
+          not up to us.
+        text_zh: 若决定论为真，则我们的行动是自然律与遥远过去之事件的后果。但我们出生以前发生了什么，并不由我们做主；自然律是什么，同样不由我们做主。因此，这些事情的后果（包括我们现在的行动）并不由我们做主。
+        attribution: Peter van Inwagen, The Consequence Argument
+        locator: >-
+          作者在该文开篇把他「曾经写过的一本关于自由意志的书」中的简要表述重新写出；1983 年原书本次未打开，故不标注该书页码。打开的文本见 https://andrewmbailey.com/pvi/Consequence_Argument.doc
+        ref: 3
+    open_parts: >-
+      原问题还希望有一种可在某一可能世界中实现的、近乎数学的说明，以便与「决定论过程」的形式定义相对称。本次打开的文献给出的是相互竞争的概念条件，而不是一个已被接受的形式实现。非决定论本身是否足以构成自由（而非只是随机性），Hume 已表示怀疑，当代相容论与自由论也仍在争论；本次没有打开事件因果或行动者因果的代表论文，故不详述其技术主张。
+      Frankfurt 1969 年论文处理的是道德责任与 PAP，并不等于已经定义了「自由选择」的全部必要与充分条件；他后来关于二阶意志与人格认同的工作本次未打开，不能在此代替原文。理由反应等后续相容论方案，亦仅能作为未核对细节的方向被提及。
+      强硬决定论（承认不相容论并否认自由意志）是逻辑上可占据的位置，但本次没有打开其代表原著，故不把它写成已引用的独立理论。SEP「Free Will」有助于定位这些选项，却不能充当一份已结算的必要条件表。[4]
+    references:
+    - id: 1
+      citation: >-
+        Frankfurt, H. G. (1969). Alternate possibilities and moral responsibility. The Journal of Philosophy, 66(23), 829–839. 本次打开并核对的是教学用 JSTOR 扫描 PDF：https://personal.lse.ac.uk/ROBERT49/teaching/ph103/pdf/Frankfurt1969.pdf （扫描件为图像，引文经 OCR 并对照页面图像核对。）
+      url: https://personal.lse.ac.uk/ROBERT49/teaching/ph103/pdf/Frankfurt1969.pdf
+    - id: 2
+      citation: >-
+        Hume, D. An Enquiry concerning Human Understanding, Section 8, “Of Liberty and Necessity.” Hume Texts Online 将该书标为 1748、1777 年文本。本次打开并核对：https://davidhume.org/texts/e/8 （段落 E 8.23，SBN 95）。目录页：https://davidhume.org/texts/e/
+      url: https://davidhume.org/texts/e/8
+    - id: 3
+      citation: >-
+        van Inwagen, P. The consequence argument. In P. van Inwagen & D. Zimmerman (Eds.), Metaphysics: The Big Questions (2nd ed.). 作者在文中说明，此文是应第一版教材使用者之请，对后果论证作更直白的陈述。本次打开并核对的是作者论文页上的 Word 文稿：https://andrewmbailey.com/pvi/Consequence_Argument.doc  作者身份与「我是不相容论者」的自我说明，核自同一站点上的 van Inwagen, P. (2008). How to think about the problem of free will. Journal of Ethics, 12, 327–341. https://andrewmbailey.com/pvi/How_to_Think_About_Free_Will.pdf
+      url: https://andrewmbailey.com/pvi/Consequence_Argument.doc
+    - id: 4
+      citation: >-
+        O’Connor, T., & Franklin, C. Free will. The Stanford Encyclopedia of Philosophy. First published 7 January 2002; substantive revision 3 November 2022. https://plato.stanford.edu/entries/freewill/
+      url: https://plato.stanford.edu/entries/freewill/
+    - id: 5
+      citation: >-
+        Speldosa. (2011, August 5, question). What are the necessary conditions for an action to be regarded as a free choice? Philosophy Stack Exchange. https://philosophy.stackexchange.com/questions/966/what-are-the-necessary-conditions-for-an-action-to-be-regarded-as-a-free-choice
+      url: https://philosophy.stackexchange.com/questions/966/what-are-the-necessary-conditions-for-an-action-to-be-regarded-as-a-free-choice

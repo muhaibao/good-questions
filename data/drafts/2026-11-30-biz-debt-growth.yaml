@@ -1,0 +1,167 @@
+- id: 2026-11-30-biz-debt-growth
+  date: '2026-11-30'
+  category: business
+  title_zh: 美国能否靠增长走出债务？
+  title_en: Can America grow its way out of debt?
+  commentary: 债务可持续与否，并不只是「债多了会不会还得起」的口号，而是利率、增长率与初级赤字如何共同决定债务比率的路径。把「靠增长走出债务」写成可以核对的公共财政问题，才能看清增长帮得上多少、又补不上什么。
+  source_name: Marginal Revolution
+  source_url: https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html
+  author: Tyler Cowen
+  source_type: rss
+  tags:
+  - 公共债务
+  - 经济增长
+  - 债务可持续
+  - 利率
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-30'
+    consensus:
+      label: 这是一场仍在进行的政策辩论，而不是已有定论的经验问题：增长可以通过扩大分母、并可能改善初级余额来降低债务比率，但现行法律下的官方基线仍显示债务上升，增长单独是否足够取决于 r 与 g 的关系、初级赤字路径，以及政策会不会把增长带来的财政改善花掉
+      note: >-
+        本题出自 Tyler Cowen 2026 年 11 月 29 日在 Marginal Revolution 的评论文章，他不同意 Justin Wolfers 的否定判断，并援引 Dynan、Elmendorf 与 Sheiner 的研究；该帖是评论来源，不是一手公共财政证据。[5] 解答依据本次打开的
+        Domar 1944 年论文、Blanchard 2019 年彼得森研究所工作论文（基于当年 AEA 主席演讲、为《美国经济评论》准备，并非已核对页码的 AER 排印本）、CBO 2026 年 2 月《预算与经济展望：2026–2036》执行摘要，以及 Dynan、Elmendorf 与 Sheiner 的
+        NBER 工作论文 35437（2026 年 7 月）。[1][2][3][4] Cowen 文中的若干数字来自他所谓的
+        GPT 摘要，本次不以该摘要为据，数字一律回到已打开的官方文本与论文。
+    summary: >-
+        公共债务的「负担」首先应相对于国民收入来看，而不是看债务的绝对规模。Domar 在 1944 年指出：若收入按一个恒定的百分率
+        r 增长、政府按收入的一个比例持续借款，则债务对收入的比率会趋于 a/r，利息税负近似与 a、i 成正比、与 r 成反比；要把负担保持得轻，收入就必须较快上升。[1]
+        这一逻辑在当代被改写成债务动态中的 r−g：若安全利率低于增长率，滚动续借债务、而不在事后增税，在算术上可以是可行的。Blanchard 强调，就美国历史而言，安全利率低于增长率更多是常态而非例外；但他同时声明，讲座的目的绝不是主张更高的债务本身，并且即便没有财政成本，债务仍可能通过挤出资本积累而带来福利成本，还须面对多重均衡等反证。[2]
+        把这套逻辑接到当前美国数字上：CBO 在 2026 年 2 月的执行摘要中，按现行法律基线预测，公众持有的联邦债务将从 2026 年的 GDP 的 101% 升至 2036 年的 120%，并写明在随后二十年里，不断扩大的赤字会把联邦债务推到 GDP 的 175%（附图横轴延伸至 2056 年）。[3]
+        Dynan、Elmendorf 与 Sheiner 在 CBO 这一延伸基线之上估计：若非农企业全要素生产率的年均增速再高出 0.5 个百分点，三十年结束时公众持有债务对 GDP 的比率会比延伸基线低 39 个百分点，大约抵消该基线所预测升幅的一半——因而增长有帮助，但并不会在现行法律下把债务比率压回起点。[4]
+        他们还提醒：这种改善很大一部分来自非利息支出相对 GDP 下降，若决策者选择维持若干支出类别与 GDP 的历史关系，账面改善可能至少部分是表面的。[4] 因此，「靠增长走出债务」既不是不可能，也不能被写成不必进行任何财政调整的承诺。
+    definitions:
+    - term: 债务对 GDP（或对国民收入）比率
+      text: >-
+        Domar 强调，债务增长的影响应就其与国民收入等变量的关系来评价，而不是看绝对数额；在收入按恒定百分率 r 增长的情形下，债务对收入的比率在极限上等于借款比例 a 除以 r。[1]
+    - term: 初级赤字（primary deficit）
+      text: >-
+        CBO 将其定义为不包括净利息支出的赤字。该机构 2026 年 2 月的执行摘要写明：2026 年初级赤字为 GDP 的 2.6%，到 2036 年降至 2.1%；同期总赤字却因净利息上升（从 GDP 的 3.3% 升至 4.6%）而从 5.8% 扩大到 6.7%。[3]
+    - term: r−g 与债务滚动（debt rollover）
+      text: >-
+        若政府支付的安全利率 r 低于经济增长率 g，债务对 GDP 的比率在初级余额为零时也可以随时间下降。Blanchard 把「债务滚动」表述为：发行债务并实现债务对 GDP 比率下降，而事后不必增税；若未来像过去一样，他认为美国政府能够这样做的概率很高。这些判断写于 2019 年的工作论文，其中的当时利率与增长预测不能当作 2026 年的官方数字。[2]
+    milestones:
+    - year: '1944'
+      name: Domar 发表《债务的「负担」与国民收入》
+      explanation: >-
+        American Economic Review 第 34 卷第 4 期，第 798–827 页。文首脚注写明作者当时在美国联邦储备体系理事会（Board of Governors of the Federal Reserve System），意见不代表理事会立场。[1]
+    - year: '2019'
+      name: Blanchard 发表关于低利率与公共债务的主席演讲文稿
+      explanation: >-
+        本次打开的是彼得森国际经济研究所工作论文 19-4（2019 年 2 月）。作者说明该文基于 2019 年 1 月的 AEA 主席演讲，并为《美国经济评论》准备；作者当时署名为该所 C. Fred Bergsten 高级研究员、麻省理工学院 Robert M. Solow 经济学荣休教授。[2] 已排印的 AER 109(4), 1197–1229 页本次未能作为 PDF 打开，故不引用其期刊页码。
+    - year: '2026'
+      name: CBO 发布《预算与经济展望：2026 至 2036》
+      explanation: >-
+        2026 年 2 月执行摘要（出版物 61882）给出现行法律下未来十年的赤字、债务与利息路径，并附带说明其后二十年债务可升至 GDP 的 175%。[3] Dynan、Elmendorf 与 Sheiner 的 NBER 工作论文 35437 于 2026 年 7 月发布，在这一延伸基线上估计更快生产率增长对债务比率的影响。[4]
+    views:
+    - position: 若收入（或 GDP）增长足够快，持续借款也不必然使债务负担（税负或债务比率）趋向失控；在 r 低于 g 时，甚至可能滚动债务而不必事后增税
+      consensus_role: 公共财政中关于债务动态的经典分析框架，也是当代「低利率使债务财政成本可能较小」论的直接来源；它说明的是可能性与机制，而不是对任何一年政策的推荐
+      evidence:
+        label: 一篇 1944 年的理论与算术论文，加上一篇 2019 年的主席演讲工作论文；二者都不是对 2020 年代美国财政路径的计量预测
+        note: >-
+          Domar 明确讨论的是私人投资长期不足以吸收计划储蓄、因而须持续赤字融资的「较不乐观」情形，并假定利息由税收支付、价格水平不变。[1] Blanchard 使用的是截至约 2018 年的美国利率与增长史，并列出扭曲、未来可能不同于过去、以及多重均衡等反证；他写道，这些反证「的确成立」，并可能意味着更大的财政与福利成本。[2] 这两篇都不能单独回答「2026 年起美国能否只靠趋势增长就把债务稳住」。
+      holders:
+      - name: Evsey D. Domar
+        identity: 该文作者；文首脚注写明当时在美国联邦储备体系理事会任职，并声明意见不代表理事会立场。[1]
+      - name: Olivier Blanchard
+        identity: 本次打开的工作论文作者简介为彼得森国际经济研究所 C. Fred Bergsten 高级研究员、麻省理工学院 Robert M. Solow 经济学荣休教授；曾任国际货币基金组织经济顾问兼研究部主任。[2]
+      argument: >-
+        Domar 要把「负担」从债务的绝对水平，改写为为支付利息所需的税率，并证明该税率并不必然随连续借款而上升。[1] 在收入按恒定百分率增长的核心情形（他的 Case 3）中，债务对收入的极限比率是 a/r，近似税率是 (a/r)·i；因此负担与借款比例、利率成正比，与增长率成反比，「若负担要轻（在给定的 a 与 i 下），就必须有迅速上升的收入」。[1]
+        Blanchard 把同一算术推进到 r < g 的经验判断：若未来像过去，美国政府进行债务滚动——发行债务并实现债务对 GDP 比率下降、而事后不必增税——的概率很高；但他立刻补充，可行并不等于可欲，因为债务仍会影响资本积累与福利，并在结论中声明讲座的目的「绝不是主张更高的债务本身」，而是为了更丰富地讨论债务政策与规则。[2]
+        这一观点能够支持的是：更快的增长，尤其当它伴随 r 持续低于 g 时，可以显著改善债务比率的轨迹。它不能支持的是：增长会自动取消对初级余额的任何关注。
+      quotes:
+      - text: >-
+          Expression (8) clearly shows that the burden of the debt is directly
+          proportional to α and i and inversely to r. If the burden is to be light
+          (with given α and i), there must be a rapidly rising income.
+        text_zh: 表达式（8）清楚地表明，债务负担与 α 和 i 成正比，与 r 成反比。若负担要轻（在给定的 α 与 i 下），就必须有迅速上升的收入。
+        attribution: Evsey D. Domar, The "Burden of the Debt" and the National Income
+        locator: American Economic Review 34(4), 1944, 第 816 页，第 IV 节，表达式（8）之后
+        ref: 1
+      - text: >-
+          If the future is like the past, the probability that the U.S. government can
+          do a debt rollover—that it can issue debt and achieve a decreasing debt to GDP
+          ratio without ever having to raise taxes later—is high.
+        text_zh: 若未来像过去一样，美国政府能够进行债务滚动——即发行债务并实现债务对 GDP 比率下降，而事后不必增税——的概率很高。
+        attribution: Olivier Blanchard, Public Debt and Low Interest Rates
+        locator: 彼得森国际经济研究所工作论文 19-4（2019 年 2 月），导论中「Section 1」的预告段落
+        ref: 2
+      - text: >-
+          The purpose of this lecture is most definitely not to argue for higher debt
+          per se, but to allow for a richer discussion of debt policy and appropriate
+          debt rules than is currently the case.
+        text_zh: 本次讲座的目的绝不是主张更高的债务本身，而是为了使关于债务政策与适当债务规则的讨论，比当前的情形更为丰富。
+        attribution: Olivier Blanchard, Public Debt and Low Interest Rates
+        locator: 同一工作论文，第 VII 节「Conclusions」末句（文稿在句中分页）
+        ref: 2
+    - position: 在现行法律与官方基线下，趋势增长并不足以阻止美国公众持有债务对 GDP 的比率继续上升；更快的生产率增长可以抵消部分升幅，但未必能「走出」债务，且账面改善可能部分取决于支出与税收如何随收入调整
+      consensus_role: 与官方基线预测及近期情景分析相一致的审慎立场：增长有帮助，但不是在不必调整政策的前提下保证债务稳定的充分条件
+      evidence:
+        label: CBO 2026 年 2 月执行摘要中的现行法律基线，以及一篇 2026 年 7 月的 NBER 工作论文对「再快 0.5 个百分点的全要素生产率增长」所做的情景推算
+        note: >-
+          CBO 执行摘要覆盖的正式预测期是 2026–2036 年；「随后二十年债务升至 GDP 的 175%」写在同一摘要的债务图说中，附图横轴延伸至 2056 年，但更完整的长期数据表（Dynan 等人所称的 CBO 2026d）本次没有作为独立文件打开。[3][4]
+          Dynan 等人的 39 个百分点与「约一半」是作者把 CBO 较早的敏感性分析应用到 2026 年延伸基线上的估计，论文写明情景不是具体预测，也未分配概率。[4] 若利率完全不因更快增长而上升，他们估计债务到三十年结束时还会再低 GDP 的 12 个百分点；这一点对利率假设敏感。[4]
+      holders:
+      - name: Congressional Budget Office
+        identity: 美国国会预算办公室；本次打开的是其 2026 年 2 月《预算与经济展望：2026 至 2036》执行摘要。[3]
+      - name: Karen Dynan
+        identity: NBER 工作论文 35437 作者之一，署名为哈佛大学经济系与 NBER。[4]
+      - name: Douglas Elmendorf
+        identity: 同一论文作者之一，署名为哈佛大学肯尼迪学院与 NBER。[4]
+      - name: Louise Sheiner
+        identity: 同一论文作者之一，署名为布鲁金斯学会（The Brookings Institution）。[4]
+      argument: >-
+        CBO 的十年基线已经把问题说得很硬：即便初级赤字相对 GDP 略有下降，净利息仍从 GDP 的 3.3% 升至 4.6%，总赤字扩大，公众持有债务从 GDP 的 101% 升至 120%，并超过 1946 年 106% 的前高点；摘要进而写明，在随后二十年，不断扩大的赤字会把联邦债务推到 GDP 的 175%。[3]
+        这是「现行法律大体不变」下的基线，不是对立法将如何改变的预测，但它足以表明：把目前的增长轨迹称作已经足够「走出债务」，与这份官方基线不符。
+        Dynan、Elmendorf 与 Sheiner 则问：若人工智能使全要素生产率再快 0.5 个百分点，情况会好多少。他们估计，三十年结束时债务比率会比延伸基线低 39 个百分点；按他们所引的 CBO 延伸基线（从 2026 年的 101% 升至三十年后的 175%）计算，这一增幅大约被抵消一半，也就是说债务仍可能落在远高于起点的水平上（175% 减去 39 个百分点为 136%）。[4]
+        更关键的保留是机制，而不是这一个算术结果：他们发现这 39 个百分点里约有 30 个来自非利息支出相对 GDP 下降，而这在相当程度上依赖现行法律与 CBO 方法使部分支出跟不上收入；若决策者像过去那样把若干支出和收入类别维持在相对 GDP 稳定的水平上，「看起来自然来自更快 TFP 增长的预算改善，最终可能至少部分是表面的」。[4]
+        因此，增长是债务动态中的一个强大变量，但把「美国能否靠增长走出债务」理解成「不必调整初级余额、只等生产率」——官方基线与这篇情景分析都不支持这样的充分性宣称。
+      quotes:
+      - text: >-
+          Debt held by the public rises each year of the projection period, from 101
+          percent of GDP this year to 120 percent in 2036—higher than at any point in
+          the nation’s history. Over the following two decades, growing deficits push
+          federal debt to 175 percent of GDP.
+        text_zh: 在预测期内，公众持有的债务逐年上升，从今年 GDP 的 101% 升至 2036 年的 120%——高于美国历史上的任何时点。在随后的二十年里，不断扩大的赤字将把联邦债务推到 GDP 的 175%。
+        attribution: "Congressional Budget Office, The Budget and Economic Outlook: 2026 to 2036, Executive Summary"
+        locator: 2026 年 2 月执行摘要第 4 页，「Federal Debt Held by the Public」图说；附图横轴标注至 2056 年
+        ref: 3
+      - text: >-
+          Taking these channels together, we estimate that 0.5 percentage points of
+          additional annual TFP growth would lower the ratio of publicly held federal
+          debt to GDP by 39 percentage points relative to the extended baseline at the
+          end of three decades, as shown in Table 2. CBO’s (2026d) extended baseline
+          shows federal debt rising from 101 percent of GDP in 2026 to 175 percent in
+          three decades, so this hypothesized increase in growth would offset roughly
+          half of that projected rise, as can be seen by comparing the
+          bold line and the thin solid line in Figure 1.
+        text_zh: 把这些渠道合在一起，我们估计：每年额外 0.5 个百分点的全要素生产率增长，会在三十年结束时使公众持有的联邦债务对 GDP 的比率相对延伸基线降低 39 个百分点，见表 2。CBO（2026d）的延伸基线显示联邦债务从 2026 年 GDP 的 101% 升至三十年后的 175%，因此这一假设的增长提高大约会抵消该预测升幅的一半。
+        attribution: Karen Dynan, Douglas Elmendorf, and Louise Sheiner, How Might Fiscal Policy Respond to the Rise of Artificial Intelligence?
+        locator: NBER Working Paper 35437, 2026 年 7 月，第 8–9 页，情景一的债务效应段落
+        ref: 4
+    open_parts: >-
+      未被关闭的首先是经验路径，而不是公式本身。r 是否会在高债务、战争、或增长加快后持续低于 g，是 Blanchard 已列出、但无法事先裁定的反证；CBO 执行摘要给出了 2026–2036 年的名义利率方向（例如十年期国债利率在 2026–2036 年间逐渐上升），但本次没有从这份摘要中抽出一个已核对的 r−g 时序，故不编造当前的 r−g 数值。[2][3]
+      Dynan 等人只分析了若干说明性情景，并写明不试图为人工智能的效果分配概率；若更快增长把利率推得更高，或决策者把支出按 GDP 比例补回去，39 个百分点的改善就会缩小。[4]
+      Cowen 的评论还提出债务货币化、把国债置换为对公司税收入的权益等「其他政策工具」，这些主张本次没有打开其理论基础文本，故不展开。[5]
+      「走出债务」本身也可以指不同的目标——稳住比率、降回某一历史水平、还是避免危机——目标不同，对增长需要多快、初级余额需要调整多少的答案也会不同。这仍是开放的政策判断，而不是已经由某一篇论文结算的事实。
+    references:
+    - id: 1
+      citation: >-
+        Domar, E. D. (1944). The "burden of the debt" and the national income. American Economic Review, 34(4), 798–827. 本次打开并核对的是 Internet Archive 所藏 1944 年 12 月号全文扫描件：https://archive.org/download/sim_american-economic-review_1944-12_34_4/sim_american-economic-review_1944-12_34_4.pdf
+      url: https://archive.org/download/sim_american-economic-review_1944-12_34_4/sim_american-economic-review_1944-12_34_4.pdf
+    - id: 2
+      citation: >-
+        Blanchard, O. (2019). Public debt and low interest rates (PIIE Working Paper 19-4, February). Peterson Institute for International Economics. 作者说明该文基于 2019 年 1 月 AEA 主席演讲，并为 American Economic Review 准备。本次打开的是该工作论文 PDF，不是已排印的 AER 109(4), 1197–1229 页。https://www.piie.com/sites/default/files/documents/wp19-4.pdf
+      url: https://www.piie.com/sites/default/files/documents/wp19-4.pdf
+    - id: 3
+      citation: >-
+        Congressional Budget Office. (2026, February). The budget and economic outlook: 2026 to 2036. Executive summary. https://www.cbo.gov/publication/61882  官方 PDF 为 https://www.cbo.gov/system/files/2026-02/61882-Executive-Summary.pdf ；本次对 cbo.gov 的直接抓取返回 HTTP 403，打开并核对的是 Internet Archive Wayback Machine 上该文件的副本（CDX 显示 2026-02-14 起已有 HTTP 200 快照）。
+      url: https://www.cbo.gov/publication/61882
+    - id: 4
+      citation: >-
+        Dynan, K., Elmendorf, D., & Sheiner, L. (2026). How might fiscal policy respond to the rise of artificial intelligence? (NBER Working Paper No. 35437, July). https://www.nber.org/papers/w35437  本次打开并核对的 PDF：https://www.nber.org/system/files/working_papers/w35437/w35437.pdf
+      url: https://www.nber.org/system/files/working_papers/w35437/w35437.pdf
+    - id: 5
+      citation: >-
+        Cowen, T. (2026, November 29). Can America grow its way out of debt? Marginal Revolution. https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html
+      url: https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html

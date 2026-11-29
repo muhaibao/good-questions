@@ -1,0 +1,128 @@
+- id: 2026-11-25-ai-cnn-channels
+  date: '2026-11-25'
+  category: ai
+  title_zh: 在卷积神经网络里，每个新滤波器是对每个输入通道都有一套不同的权重，还是同一套权重用在所有输入通道上？
+  title_en: In a CNN, does each new filter have different weights for each input channel, or are the same weights of each filter used across input channels?
+  commentary: >-
+    许多人第一次看到彩色图像上的卷积，会以为一张 5×5 的小模板被原样印在红、绿、蓝三个通道上。把「空间上局部、深度上铺满」这一不对称性说清楚，才能理解滤波器到底在学什么，以及参数究竟有多少。
+  source_name: AI Stack Exchange
+  source_url: https://ai.stackexchange.com/questions/5769/in-a-cnn-does-each-new-filter-have-different-weights-for-each-input-channel-or
+  author: Ryan Chase
+  source_type: stackexchange
+  tags:
+  - 卷积神经网络
+  - 滤波器
+  - 通道
+  - 深度学习
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-25'
+    consensus:
+      label: >-
+        在标准的多通道卷积里，每一个输出通道（每一个滤波器）对每一个输入通道都有自己的一套空间权重，而不是把同一张二维模板重复用到所有输入通道上；同一滤波器在空间位置上则共享这套权重
+      note: >-
+        Stanford CS231n 讲义明确写出：神经元沿深度轴的连接范围「始终等于输入体的深度」；若输入是 $[32\\times 32\\times 3]$、感受野为 $5\\times 5$，则每个神经元的权重覆盖 $[5\\times 5\\times 3]$ 区域，共 75 个权重（另加偏置）。带参数共享时，每个滤波器引入 $F\\cdot F\\cdot D_1$ 个权重。[1]
+        Goodfellow、Bengio 与 Courville 把多通道卷积的核写成四维张量 $K_{i,j,k,l}$：它给出输出通道 $i$ 与输入通道 $j$ 之间、在空间偏移 $(k,l)$ 上的连接强度——下标里已经为「每个输入通道一套权重」留了位置。[2]
+        以上是对标准实现的教科书描述，不是一项需要抽样才能成立的经验定律；特殊结构（例如对所有输入通道强制共用同一张二维核）可以人为加进去，但不属于上述默认定义。
+    summary: >-
+      问题里的「新滤波器」对应一个输出通道。图像或上一层的特征图通常被看成三维张量：两个空间坐标，再加上通道下标。[2]
+      卷积在空间上是局部的：一个单元只看输入的一个小窗口。但在通道这个方向上，标准做法是看「全部」输入通道，而不是只看其中一个，也不是把同一张二维小模板拿去乘每一个通道再简单相加时还强制权重相同。[1][2]
+      CS231n 用数字把这一点写死：输入若有 3 个通道、滤波器空间尺寸为 5×5，则该滤波器的权重块是 $5\\times 5\\times 3$，参数个数是 75，而不是 25。[1]
+      Goodfellow 等人则用四维核 $K_{i,j,k,l}$ 把「输出通道 $i$、输入通道 $j$、空间偏移 $k,l$」四个轴同时写出来。只要 $j$ 这个轴是独立的，每个输入通道的空间权重就可以不同。[2]
+      需要同时记住另一半：「参数共享」指的是这同一个四维核（对固定的 $i$）在空间位置上平移复用，而不是在输入通道之间复用。[1][2]
+      因此，对这个问题的直接回答是：在通常的 CNN 里，每个滤波器对每个输入通道都有自己的权重；「同一套权重用在所有输入通道上」不是默认定义。
+    definitions:
+    - term: 输入体的深度 / 通道（depth / channels）
+      text: >-
+        CS231n 提醒：这里的 depth 指激活体的第三维，不是整个网络有多少层。例如 CIFAR-10 的输入图像是宽度、高度再加 3 个颜色通道。[1]
+    - term: 滤波器 / 卷积核（filter / kernel）
+      text: >-
+        在 CS231n 的用法里，一个滤波器学习在输入中寻找某种模式，并在输出体中占据一个深度切片；带参数共享时，每个滤波器有 $F\\cdot F\\cdot D_1$ 个权重。[1]
+        在 Goodfellow 等人的记号里，核是四维张量，同时索引输出通道、输入通道和两个空间偏移。[2]
+    - term: 参数共享（parameter sharing）
+      text: >-
+        同一滤波器的权重在输入的不同空间位置上重复使用，从而大幅减少参数并赋予平移等变的归纳偏置。它不意味着这些权重在不同输入通道之间也必须相同。[1][2]
+    milestones:
+    - year: 1989–1998
+      name: 卷积神经网络作为处理网格数据的专用结构被系统表述
+      explanation: >-
+        Goodfellow 等人把卷积网络追溯到 LeCun 1989 年的工作，并指出其名称来自网络在至少一层里用卷积代替一般的矩阵乘法。[2]
+        1998 年 LeCun、Bottou、Bengio 与 Haffner 的文献识别系统是这一路线的经典实现之一；本次打开了该文 PDF，但下面的通道定义以更直接的教科书表述为准，不把 1998 年论文未核到的句子写进引语。[3]
+    - year: 2016
+      name: 《Deep Learning》第 9 章给出多通道卷积的四维核记号
+      explanation: >-
+        Ian Goodfellow、Yoshua Bengio 与 Aaron Courville 在公开的第 9 章中，用 $K_{i,j,k,l}$ 写出输出通道、输入通道与空间偏移之间的连接，成为此后课程中常用的标准写法。[2]
+    views:
+    - position: 每个滤波器在深度方向上覆盖全部输入通道，并且对各输入通道使用各自的空间权重；参数个数按「空间尺寸 × 输入通道数」计算
+      consensus_role: 标准教材与课程讲义中的默认定义
+      evidence:
+        label: 公开课程讲义与教材章节中的定义和例算，不是新实验
+        note: >-
+          CS231n 讲义给出了 $[5\\times 5\\times 3]$ 与 75 个权重的具体算术，以及「每个滤波器 $F\\cdot F\\cdot D_1$ 个权重」的汇总公式。[1]
+          Goodfellow 等人的四维核记号把输入通道写成独立下标，从结构上排除了「同一套二维权重用于所有输入通道」这一默认假设。[2]
+          二者都是对常规实现的说明；它们并不禁止有人设计通道间权值绑定的变体。
+      holders:
+      - name: Stanford CS231n 课程讲义
+        identity: >-
+          本次打开并核对的是公开页面 https://cs231n.github.io/convolutional-networks/ 上的 “Convolutional Neural Networks (CNNs / ConvNets)” 讲义。该页未在本次核对本中以文首署名的方式给出单一作者，故不以未核到的个人名字作为作者。[1]
+      - name: Ian Goodfellow、Yoshua Bengio、Aaron Courville
+        identity: >-
+          《Deep Learning》（MIT Press, 2016）作者。本次打开并核对的是官方站点 https://www.deeplearningbook.org/contents/convnets.html 提供的第 9 章「Convolutional Networks」。[2]
+      argument: >-
+        先看空间与深度的不对称。CS231n 写明：连接在宽度和高度上是局部的，但沿输入深度始终是铺满的。因此，一个 $5\\times 5$ 的「滤波器」在 RGB 输入上并不是 25 个数，而是对三个通道各有 25 个数。[1]
+        汇总公式把这件事说成计数问题：若有 $K$ 个滤波器、空间尺寸为 $F$、输入深度为 $D_1$，则参数共享之后总权重是 $(F\\cdot F\\cdot D_1)\\cdot K$，再加 $K$ 个偏置。若同一套二维权重被用在所有输入通道上，每个滤波器就只应有 $F\\cdot F$ 个权重，与这里的公式不合。[1]
+        Goodfellow 等人从张量形状给出同一事实。他们写：处理图像时，卷积的输入和输出通常被看成三维张量，其中一个指标进入不同通道，另外两个进入每个通道的空间坐标。核 $K_{i,j,k,l}$ 是输出通道 $i$ 与输入通道 $j$ 之间、偏移 $k$ 行 $l$ 列的连接强度。只要不同的 $j$ 可以对应不同的数值，各输入通道的权重就是分开学的。[2]
+        所以，对原问题两个选项的取舍是明确的：默认是「每个输入通道一套不同的权重」。
+      quotes:
+      - text: >-
+          The extent of the connectivity along the depth axis is always equal to the depth of the input volume. It is important to emphasize again this asymmetry in how we treat the spatial dimensions (width and height) and the depth dimension: The connections are local in 2D space (along width and height), but always full along the entire depth of the input volume.
+        text_zh: >-
+          沿深度轴的连接范围始终等于输入体的深度。必须再次强调我们对待空间维（宽与高）和深度维的这种不对称：连接在二维空间上是局部的（沿宽与高），但沿输入体的整个深度始终是铺满的。
+        attribution: Stanford CS231n 课程讲义，Convolutional Neural Networks (CNNs / ConvNets)
+        locator: 小节 “Local Connectivity”，本次打开的 cs231n.github.io 页面
+        ref: 1
+      - text: >-
+          For example, suppose that the input volume has size [32x32x3], (e.g. an RGB CIFAR-10 image). If the receptive field (or the filter size) is 5x5, then each neuron in the Conv Layer will have weights to a [5x5x3] region in the input volume, for a total of 5*5*3 = 75 weights (and +1 bias parameter).
+        text_zh: >-
+          例如，设输入体的尺寸为 [32×32×3]（如 RGB 的 CIFAR-10 图像）。若感受野（或滤波器尺寸）为 5×5，则卷积层中的每个神经元将对输入体中一块 [5×5×3] 的区域拥有权重，共计 5×5×3 = 75 个权重（再加 1 个偏置参数）。
+        attribution: Stanford CS231n 课程讲义
+        locator: 同上，“Local Connectivity” 中的 Example 1
+        ref: 1
+      - text: >-
+          When working with images, we usually think of the input and output of the convolution as being 3-D tensors, with one index into the different channels and two indices into the spatial coordinates of each channel. [...] Assume we have a 4-D kernel tensor K with element K i,j,k,l giving the connection strength between a unit in channel i of the output and a unit in channel j of the input, with an offset of k rows and l columns between the output unit and the input unit.
+        text_zh: >-
+          在处理图像时，我们通常把卷积的输入和输出看成三维张量，其中一个指标进入不同的通道，另外两个指标进入每个通道的空间坐标。[…] 设我们有一个四维核张量 K，其元素 K i,j,k,l 给出输出通道 i 中的一个单元与输入通道 j 中的一个单元之间的连接强度，两者在空间上相差 k 行、l 列。
+        attribution: Ian Goodfellow、Yoshua Bengio 与 Aaron Courville，《Deep Learning》第 9 章
+        locator: 官方 HTML 第 9 章中关于多通道卷积与四维核 $K_{i,j,k,l}$ 的段落（印刷版页码在该 HTML 中标为第 342 页附近）
+        ref: 2
+
+    - position: 「同一套二维权重用在所有输入通道上」不是标准卷积的默认定义；若要那样做，必须额外施加通道间的权值绑定，而这会改变参数计数
+      consensus_role: 对常见误解的澄清，与教材默认定义相配套
+      evidence:
+        label: 由标准公式反推，不是一篇独立的实验论文
+        note: >-
+          CS231n 的汇总公式是每个滤波器 $F\cdot F\cdot D_1$ 个权重；若同一张二维核被用于全部输入通道，每个滤波器应只有 $F\cdot F$ 个权重，与该公式不合。[1]
+          深度可分离卷积等变体会以不同方式处理通道，本次没有打开那些原始论文，故不把变体写成对默认定义的否定，只指出默认与「全通道共用一套二维权重」不是一回事。
+      holders:
+      - name: Stanford CS231n 课程讲义
+        identity: >-
+          与上一观点相同，依据仍是本次打开的公开讲义中的参数计数公式。[1]
+      argument: >-
+        原问题给出的两个选项里，第二个选项不是不能被实现，而是它不是教材中的标准卷积。标准计数已经把输入深度 $D_1$ 乘进了每个滤波器的参数个数。[1]
+        因此，看到「一个 5×5 滤波器」时，若输入有 3 个通道，不应把它想成只有 25 个独立权重。除非模型被显式写成通道间共享那 25 个数，否则每个输入通道都有自己的 5×5。
+    open_parts: >-
+      教科书描述的是最常见的多层、多通道卷积。深度可分离卷积、分组卷积或显式的通道间权值绑定，会改变「每个输入通道是否有独立空间核」这一默认设定；本次没有把这些变体的原始论文作为核对对象，因此不把它们写成对标准定义的否定。
+      「滤波器」一词在口语里有时只指一张二维模板，有时指整个 $F\\times F\\times D_1$ 的权重块，混用会造成重复提问。上面的计数以讲义与教材的记号为准。[1][2]
+    references:
+    - id: 1
+      citation: >-
+        CS231n: Convolutional Neural Networks for Visual Recognition. 课程讲义页面 “Convolutional Neural Networks (CNNs / ConvNets)”。本次按 2026-11-25 打开的页面核对。https://cs231n.github.io/convolutional-networks/
+      url: https://cs231n.github.io/convolutional-networks/
+    - id: 2
+      citation: >-
+        Goodfellow, I., Bengio, Y., & Courville, A. (2016). Deep Learning. MIT Press. 第 9 章 “Convolutional Networks”。本次打开并核对的是作者官方站点上的章节 HTML：https://www.deeplearningbook.org/contents/convnets.html
+      url: https://www.deeplearningbook.org/contents/convnets.html
+    - id: 3
+      citation: >-
+        LeCun, Y., Bottou, L., Bengio, Y., & Haffner, P. (1998). Gradient-based learning applied to document recognition. Proceedings of the IEEE, 86(11), 2278–2324. 本次打开的是公开转载 PDF：https://gwern.net/doc/ai/nn/cnn/1998-lecun.pdf （用于核对这一文献路线的存在与年份，通道定义的引语取自 [1][2]）
+      url: https://gwern.net/doc/ai/nn/cnn/1998-lecun.pdf

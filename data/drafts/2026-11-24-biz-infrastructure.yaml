@@ -1,0 +1,181 @@
+- id: 2026-11-24-biz-infrastructure
+  date: '2026-11-24'
+  category: business
+  title_zh: 基础设施到底怎么了？为什么现在造得又慢又贵？
+  title_en: What's going on with infrastructure?
+  commentary: >-
+    同一座城市，百年前用几年开通几十座地铁站，如今三条车站就要耗去数十亿美元——问题把「单位造价为何上升」从印象变成可核对的经验问题，并且迫使我们分清：超支相对预算，与造价相对历史，并不是同一件事。
+  source_name: Patrick Collison — Questions
+  source_url: https://patrickcollison.com/questions
+  author: Patrick Collison
+  source_type: curated
+  tags:
+  - 基础设施
+  - 建设成本
+  - 巨型项目
+  - 公共交通
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-24'
+    consensus:
+      label: >-
+        美国若干标志性交通基础设施的单位造价在过去半个多世纪里确实大幅上升，这一现象有官方历史数据和专项研究支持；但对「为什么」，文献给出的是互补而非已经统一的解释——巨型项目系统性超支、制度与采购能力、以及 1970 年代前后公路造价拐点——而「改造物理世界的有效技术已经恶化」仍是有待检验的假说，不是既成结论
+      note: >-
+        Flyvbjerg 把巨型项目的表现概括为「铁律」：超预算、超工期，一次又一次；他所依据的是相对批准预算与计划工期的超支、超时，以及效益短收，而不是一条已经过通货膨胀调整的百年单位造价曲线。[2]
+        Transit Costs Project 的终期报告则做跨国、按项目的比较，认为纽约第二大道地铁一期相对其合成的低成本基线贵 8 到 12 倍，并把溢价分解为车站体量与系统设计、劳动力使用，以及采购与软成本等制度因素；作者同时认为高成本城市可以转向低成本国家的做法。[3]
+        Brooks 与 Liscow 利用他们整理的州际公路建设支出数据，发现实际每英里支出从 1960 年代到 1980 年代上升了三倍以上，并把拐点定在 1970 年代初；他们排除了可观察地理条件和单位劳动力、材料价格作为主要解释，同时给出与「公民发声」制度变化以及收入、房价相关的提示性证据。[4]
+        本次未找到可引用的系统专家调查，因此不把「学界已就单一原因达成共识」写成事实。Collison 把上述对照表述为一个问题，并写下「我们改造物理世界的有效技术似乎已大幅恶化」这一判断；它应作为有待解释的假说阅读，其页中若干美元数字也须与他所引原始出处分开核对。[1]
+    summary: >-
+      Collison 提出的问题，核心不是「个别工程是否延期」，而是：在施工技术按理应当进步的一个世纪里，为什么美国建造同类基础设施的代价和速度看起来急剧恶化。[1]
+      他给出两组对照。纽约地铁首份合同于 1900 年 2 月 21 日授予，28 座车站在 1904 年 10 月 27 日开通，历时约 4.7 年；他写总成本约为 11 亿美元（2019 年美元）。2000 年 4 月，大都会交通署（MTA）决定修建第二大道地铁，一期三条车站于 2017 年 1 月 1 日开通，他写造价为 44.5 亿美元，按每站计算约为前者的 37 倍。另一组对照是：州际公路系统早期造价约为每英里 150 万美元（2019 年美元），而旧金山一条公交道当时预计 2.2 英里花费 3.093 亿美元，即每英里约 1.4 亿美元。他承认后一组并非同类比较（旧金山是在既有城市环境中做改善，而不是新建公路），但仍称之为每英里多付约 93 倍。[1]
+      这些美元数字首先是 Collison 的表述。他所注的州际公路出处，是联邦公路管理局局长 J. Richard Capka 2006 年在国会的证词；本次打开的证词文本写的是：艾森豪威尔 1953 年就任时，已完工 6,000 英里，花费 9.55 亿美元——这是当时美元，证词中并未出现「2019 年美元计每英里约 150 万美元」这一换算。[1][5]
+      第二大道地铁一期的造价，本次打开的 MTA 项目页确认了 2017 年 1 月开通，但未给出总造价。[6] Transit Costs Project 终期报告写：这段约 2.7 公里、三座车站的延期线于 2017 年开通，造价为 46 亿美元（支出年度美元），或按他们的换算为 53 亿美元（2020 年美元）；其中十份施工合同的「硬成本」为 31.6 亿美元。该报告并称，按他们收录的九百余个快速轨道交通项目看，一期是全球每公里最贵的地铁之一。[3]
+      旧金山 Van Ness 公交优先走廊的官方项目页，在本次打开时把「成本估算」写作 3.459 亿美元，并注明其中包含公用设施更换、重铺路面和接触网系统等不仅限于公交提升的范围；页面标注预测完工时间为 2022 年 4 月，状态为已完成。Collison 当时所用的 3.093 亿美元是更早的预测数字，且本次打开的官方页未核对「2.2 英里」这一长度。[1][7]
+      把对照从「例子」推进到「机制」，已有文献至少做了三件不同的事。Flyvbjerg 讨论的是巨型项目相对于自身预算与工期的系统性失败。[2] Transit Costs Project 讨论的是同时期不同城市、不同制度下单位造价的巨大差异。[3] Brooks 与 Liscow 讨论的是美国州际公路这一相对同质产品在时间上的实际每英里支出上升。[4] 三者都支持「美国现在造得更贵」这一现象的某些面向，但它们解释的并不是同一个统计量；也不自动等于「工程技术本身退步了」。
+    definitions:
+    - term: 巨型项目（megaproject）
+      text: >-
+        Flyvbjerg 将其概括为通常造价十亿美元或以上、耗时多年、涉及众多公私利益相关方、具有转型性并影响数百万人的大型复杂事业；他强调它们在 Aspiration、周期、复杂性和利益相关方上不同于把常规项目简单放大。[2]
+    - term: 造价超支与单位造价上升
+      text: >-
+        超支比较的是决算（或实施中的成本）与最初批准的预算；单位造价上升比较的是不同时期或不同地方建成每一英里、每一公里或每一座车站的实际支出。前者可以在单位造价并不更高的情况下发生（预算订得过低），后者即使项目「按预算完成」也可能很高。Flyvbjerg 的「铁律」主要针对前者；Brooks 与 Liscow 以及 Transit Costs Project 的国际比较主要针对后者。[2][3][4]
+    - term: 软成本（soft costs）
+      text: >-
+        Transit Costs Project 将其包括设计、规划、强制账户（force account）、保险、施工管理和预备费等；他们为了跨国比较，把第三方设计、规划和项目管理成本做了口径对齐。在其对照案例中，这类费用通常在硬合同成本之上再加 5%–10%（最常见为 7%–8%），而第二大道地铁一期达到 21%。[3]
+    milestones:
+    - year: 1953–1956
+      name: 州际公路系统的早期完工规模与 1956 年法案
+      explanation: >-
+        Capka 在 2006 年证词中写道，艾森豪威尔 1953 年就任时，已完成 6,000 英里、花费 9.55 亿美元；1956 年 6 月 29 日签署的《1956 年联邦援助公路法》把州际系统扩大到 41,000 英里，并确立了新的融资安排。[5]
+    - year: 1970s
+      name: 州际公路每英里支出的拐点
+      explanation: >-
+        Brooks 与 Liscow 发现，实际每英里建设支出从 1960 年代到 1980 年代上升三倍以上，并把上升的拐点定在 1970 年代初；他们指出这一时间与「公民发声」进入政府决策的制度变化重合，且收入与房价在统计上几乎完全解释了成本上升，而单位劳动力和材料价格不能。[4]
+    - year: 2017
+      name: 纽约第二大道地铁一期开通
+      explanation: >-
+        MTA 官方项目页写明，一期于 2017 年 1 月 1 日开通运营，将 Q 线从 63 街延伸至 96 街，并新增 72 街与 86 街车站。[6] Transit Costs Project 将其造价记为 46 亿美元（支出年度美元），并作为美国高成本案例的核心解剖对象。[3]
+    views:
+    - position: 巨型项目系统性超预算、超工期，根源在于激励、乐观偏差与「最不适者得以建成」，而不是偶然的管理失手
+      consensus_role: 工程与项目管理文献中被广泛引用的概括；它说明「当代巨型项目平均表现很差」，但直接回答的是相对预算的超支，而不是百年单位造价为何上升
+      evidence:
+        label: 对既有巨型项目绩效数据的综述，而非对单一城市地铁造价的历史重建
+        note: >-
+          本次打开的是 2014 年 Project Management Journal 论文的作者稿（arXiv:1409.0003，Draft 9.2）。作者给出「十项中有九项超支」、50% 以上的超支并不罕见等概括，并列举英法海峡隧道、丹佛机场、波士顿 Big Dig 等例子；这些比例与案例来自他及其合作者此前的数据库与论文，本文按其在该综述中的表述使用，不另充作本次独立复算。[2]
+      holders:
+      - name: Bent Flyvbjerg
+        identity: >-
+          本次打开的作者稿署名为牛津大学赛德商学院 Major Programme Management 讲席教授及创始主任（Professor and Founding Chair）。[2]
+      argument: >-
+        Flyvbjerg 把巨型项目写成一种与常规项目不同的类型，并认为政治、技术、经济与美学四种「崇高」共同推高了这类项目的规模与频率。[2]
+        在「铁律」一节，他根据绩效数据写道：十个这类项目中有九个发生成本超支；实际超支达 50% 很常见，超过 50% 也不罕见。效益短收同样常见，并且在他看来，在可比较数据覆盖的约七十年里，超支幅度并未随时间或地理而明显改善。[2]
+        他把成功定义为同时达到预算、工期与效益目标，并估计若这三项各自大约只有十分之一达标，则三项同时达标大约是千分之一；即便这些比例错了一倍，成功率仍极低。他用这句话来说明所谓「巨型项目的铁律」：超预算、超工期，一次又一次。「最佳实践是离群值，平均实践则是灾难。」[2]
+        在解释上，他后来把乐观偏差（optimism bias）与策略性误报（strategic misrepresentation）视为比 Hirschman「隐藏的手」更好的原因说明，并讨论「最不适者得以生存」：被建成的往往不是最好的项目。[2]
+        对原问题而言，这一传统有力地说明：当代巨型项目经常比承诺的更贵、更慢。但它比较的是项目与其自己的预算，不能单独证明 1904 年的地铁或 1960 年代的州际公路在单位产出上必然更便宜，也不等于已经证明「施工技术退化了」。
+      quotes:
+      - text: >-
+          Nine out of ten such projects have cost overruns. Overruns of up to 50 percent in real terms are common, over 50 percent not uncommon.
+        text_zh: 这类项目十项中有九项出现成本超支。按实际值计，高达 50% 的超支很常见，超过 50% 也不罕见。
+        attribution: Bent Flyvbjerg，What You Should Know About Megaprojects and Why
+        locator: arXiv:1409.0003 作者稿 Draft 9.2，PDF 第 9 页（文内页码 9），“The Iron Law of Megaprojects”一节
+        ref: 2
+      - text: >-
+          This serves to illustrate what may be called the "iron law of megaprojects": Over budget, over time, over and over again (Flyvbjerg, 2011). Best practice is an outlier, average practice a disaster in this interesting and very costly area of management.
+        text_zh: 这可以用来说明所谓「巨型项目的铁律」：超预算、超工期，一次又一次。在这一既有趣又代价高昂的管理领域里，最佳实践是离群值，平均实践则是灾难。
+        attribution: Bent Flyvbjerg，What You Should Know About Megaprojects and Why
+        locator: 同一作者稿 PDF 第 11 页（文内页码 11）
+        ref: 2
+    - position: 纽约等地的超高地铁造价，主要来自车站过度建设、劳动力使用方式和采购—软成本等制度因素，而不是「原子变重了」；高成本城市可以通过改制度向低成本国家看齐
+      consensus_role: 近年来对美国轨道交通造价国际差异最系统的专项研究之一；证据来自案例解剖与成本数据库，不是随机实验，作者自己对乘数的精确性有保留
+      evidence:
+        label: 多国案例研究与自建的快速轨道交通造价数据库
+        note: >-
+          终期报告作者为 Eric Goldwyn、Alon Levy、Elif Ensari 与 Marco Chitti，PDF 创建于 2023 年 2 月；项目站点页脚标明 Marron Institute。报告把第二大道地铁一期相对合成基线的溢价写作 8 到 12 倍，并说明各因子是相乘的，看上去精确到 9.34 的计算，最好只读作 8–12 的区间。比较依赖于会计口径、项目范围和数据可得性，作者承认精确比较困难。[3]
+      holders:
+      - name: Eric Goldwyn、Alon Levy、Elif Ensari、Marco Chitti
+        identity: >-
+          Transit Costs Project 终期报告《Understanding Transit Infrastructure Costs in American Cities》作者；报告致谢感谢 NYU Marron 在项目进行期间的支持，项目站点页脚版权为 Marron Institute。[3]
+      argument: >-
+        报告开篇即提出：美国的轨道交通基础设施造价属于世界最高之列；但若能把制度实践调整到与瑞典、意大利、土耳其等高效率、低成本国家一致，造价可以下降。[3]
+        在「成本溢价」一节，他们把第二大道地铁一期相对合成基线（主要依据意大利、伊斯坦布尔和瑞典，并参考巴黎、柏林以及赫尔辛基、西班牙等）贵出 8 到 12 倍，归因于三项一次乘数：实体结构（车站与隧道，以及系统与标准化）、劳动力、以及采购与软成本。[3]
+        就车站而言，他们认为纽约的车站施工方法本身就使车站成本增至三倍：96 街车站的开挖长度是 187 米站台的 2.6 倍，另外两座车站约是站台的两倍长，且因采用更昂贵的深挖技术，每立方米成本更高；对照案例中，车站开挖通常只比站台长 3%–20%。一期硬成本中 77% 是车站。他们估计，仅车站过大一项就把项目成本提高约 2.06 倍。[3]
+        劳动力方面，美国东北部劳动力约占硬成本的 40%–60%，低成本案例为 19%–30%；若劳动力份额从 25% 升至 50%、其余不变，总体项目成本约为 1.5 倍。他们判断，差异至多只有四分之一来自薪酬水平，更多来自蓝领冗余和白领过度配备。[3]
+        采购规范（对立关系、机构内部能力不足、竞争不足、把风险转移给承包商从而导致加价）据他们估计使成本提高约 1.85 倍；第二大道地铁的软成本为硬成本之上再加 21%，高于对照案例常见的 7%–8%。[3]
+        第一章给出的硬成本总额是 31.6 亿美元（他们在计算中排除了 2.29 亿美元的 63 街车站改造，因为无法拆分土建与装修）。第七章写一期于 2017 年开通，造价 46 亿美元（支出年度美元）。[3]
+        这一解释与 Collison 的问题直接相关：如果同时期的意大利或瑞典能够以低得多的单位造价建地铁，那么主要约束就不像是「施工技术整体退化」，而更像是可改革的设计标准、用工和采购制度。报告自己也把这一点写成「好消息」。[3]
+      quotes:
+      - text: >-
+          Based on our detailed case studies and data collection, we identified three primary factors that comprise total project costs and explain why Phase 1 of New York’s Second Avenue Subway is 8 to 12 times more expensive than our composite baseline case.
+        text_zh: 基于详细的案例研究和数据收集，我们识别出构成项目总成本的三项主要因素，并以此来解释：为什么纽约第二大道地铁一期比我们的合成基线案例贵 8 到 12 倍。
+        attribution: Eric Goldwyn、Alon Levy、Elif Ensari 与 Marco Chitti，Transit Costs Project 终期报告
+        locator: 终期报告第 1.4 节 “The cost premium, in brief”，文内第 13 页
+        ref: 3
+      - text: >-
+          This short extension opened for revenue service in 2017 and cost $4.6 billion in current year-of-expenditure dollars, or $5.3 billion in 2020 dollars.
+        text_zh: 这段短延伸线于 2017 年开通运营，造价为 46 亿美元（按支出年度美元计），或 53 亿美元（2020 年美元）。
+        attribution: 同上
+        locator: 第 7 章引言，文内第 326 页；脚注说明换算以施工中点 2011 年为准、按 CPI 把 46 亿调至 2020 年美元
+        ref: 3
+    - position: 美国州际公路的实际每英里建设支出在 1960–1980 年代上升了三倍以上，主要不像是单位投入品价格或「把最难路段留到最后」，而与 1970 年代初的制度变化以及收入、房价上升相伴随
+      consensus_role: 针对相对同质的公路产品、跨越数十年州级支出数据的重要经验研究；作者把因果分解称为提示性证据
+      evidence:
+        label: 数字化的州际公路州级支出与完工里程面板（1956 年以降），以及与地理、政治、法律变量的合并分析
+        note: >-
+          本次打开的是 Brookings Hutchins Center Working Paper #54（2019 年 8 月），不是其后可能存在的期刊正式发表本；页码与可能的修订不以期刊版为准。作者明确区分「记录时间趋势」与「对原因给出提示性证据」，并写明若干常见解释（单位劳动力或材料价格、可观察的地理难度）与数据不符。[4]
+      holders:
+      - name: Leah Brooks、Zachary Liscow
+        identity: >-
+          工作论文署名分别为乔治·华盛顿大学 Trachtenberg 公共政策与公共管理学院、耶鲁法学院。[4]
+      argument: >-
+        与地铁项目的国际横截面不同，Brooks 与 Liscow 选择州际公路，正是因为它在空间和时间上相对同质，并且总里程大体固定，从而有可能追踪「每一英里花了多少钱」的长期变化。[4]
+        他们的两项主要贡献是：第一，记录实际每英里建设支出从 1960 年代到 1980 年代上升三倍以上，拐点在 1970 年代初；即使控制预先存在的地理条件，这一上升仍然存在，因此不能主要归因于规划者把「最难修的路段」留到最后（至少在可观察的地理变量意义上）。[4]
+        第二，他们利用后期各州成本的巨大离散来检视常见假说。单位劳动力和材料的实际价格在此期间变动很小，因而不能驱动大部分上升；他们把这一点类比于医疗文献中「价格对数量」的区分，认为更像是数量（做了更多、或不同的事情）而非单价。对时间不变的因素，以及加入州固定效应，也几乎不改变这一时间趋势。[4]
+        在提示性解释里，支出上升的时间与 1970 年代初「公民发声」进入政府决策相重合；并且上升的收入与房价在统计上几乎完全解释了成本增加。[4]
+        这一结果直接支撑 Collison「大多数人已经知道基础设施越来越贵，但幅度令人吃惊」的观察中，关于公路的那一半：至少就州际公路新建设而言，实际单位支出的大幅上升是可以在官方支出与完工里程中读到的。但它并不自动外推到地铁或高铁，也不把「公民发声」或房价写成已被识别的唯一因果机制；作者自己用了「suggestive evidence」。[1][4]
+      quotes:
+      - text: >-
+          First, we find that spending per mile on Interstate construction increased more than three-fold (in real terms) from the 1960s to the 1980s. We date the inflection point of increase to the early 1970s.
+        text_zh: 第一，我们发现州际公路建设的每英里支出（按实际值计）从 1960 年代到 1980 年代上升了三倍以上。我们把这一上升的拐点定在 1970 年代初。
+        attribution: Leah Brooks 与 Zachary Liscow，Infrastructure Costs
+        locator: Brookings Hutchins Center Working Paper #54（2019 年 8 月）摘要
+        ref: 4
+      - text: >-
+          In particular, the increased spending per mile coincides with the rise of “citizen voice” in government decision-making in the early 1970s. And rising incomes and housing prices nearly completely statistically explain the increase in costs. We also largely rule out several common explanations for rising costs, such as increases in per-unit labor or materials prices.
+        text_zh: 具体而言，每英里支出的上升与 1970 年代初「公民发声」进入政府决策相重合。而且，收入与房价的上升在统计上几乎完全解释了成本的增加。我们也在很大程度上排除了若干常见解释，例如单位劳动力或材料价格的上涨。
+        attribution: 同上
+        locator: 同一摘要
+        ref: 4
+    open_parts: >-
+      Collison 把对照的幅度写成一个更强的判断：「如果技术意味着用更少做更多，那么我们改造物理世界的有效技术似乎已大幅恶化。」[1] 已打开的研究更支持把现象读作制度、激励、设计标准和投入数量的变化，而不是物理学或施工机械本身退步；Transit Costs Project 甚至明确认为纽约可以学到意大利或斯堪的纳维亚的造价水平。[3] 但这仍是一项关于「有效技术」的假说，尚未被单一因果识别所关闭。
+      历史对照本身也不完全同类。1904 年的地铁与 2017 年的第二大道地铁在安全、无障碍、劳工、环保和城市密集度上的标准不同；Collison 对公交道与州际公路的比较，他自己已标明不是 like-for-like。[1] 他所引 11 亿美元（2019 年美元）的早期地铁总造价，出处是一本本次未能打开的专著，本文只作为他的表述记录，不以官方统计复核。
+      「相对预算超支」与「单位造价的长期上升」仍需要被分开追踪：一个按预算完成、但预算已经极高的项目，不会出现在 Flyvbjerg 的超支统计里，却正是 Brooks–Liscow 与 Transit Costs Project 所关心的对象。[2][3][4]
+      趋势是否会持续、维护现有存量是否也会失去能力、哪些国家是例外，仍是 Collison 原问题中未决的部分。[1] 本次没有打开一份已完成的全球「例外国家」清单的独立评估，因此不把个别低成本案例写成已经完成的国际排名。
+    references:
+    - id: 1
+      citation: >-
+        Collison, P. Questions. 个人站点页面中 “What's going on with infrastructure?” 一条。本次按 2026-11-24 打开的页面核对，地址为 https://patrickcollison.com/questions 。
+      url: https://patrickcollison.com/questions
+    - id: 2
+      citation: >-
+        Flyvbjerg, B. (2014). What You Should Know about Megaprojects and Why: An Overview. Project Management Journal, 45(2), 6–19. https://doi.org/10.1002/pmj.21409 。本次打开并核对的是作者稿 arXiv:1409.0003，Draft 9.2；文内页码与引语均以该 PDF 为准，不以期刊印刷页码为准。
+      url: https://arxiv.org/pdf/1409.0003
+    - id: 3
+      citation: >-
+        Goldwyn, E., Levy, A., Ensari, E., & Chitti, M. (2023). Transit Costs Project: Understanding Transit Infrastructure Costs in American Cities. 终期报告 PDF 署名为上述四位作者，创建时间为 2023 年 2 月；项目页注明报告最近更新于 2023-02-11。
+      url: https://transitcosts.com/wp-content/uploads/TCP_Final_Report.pdf
+    - id: 4
+      citation: >-
+        Brooks, L., & Liscow, Z. (2019). Infrastructure Costs. Hutchins Center Working Paper #54, Brookings Institution, August 2019. 本次打开的是 https://www.brookings.edu/wp-content/uploads/2019/08/WP54_Brooks-Liscow_updated.pdf ；检索可见其后或有期刊版本，但本次未打开期刊 PDF，不以期刊版页码或可能的修订为准。
+      url: https://www.brookings.edu/wp-content/uploads/2019/08/WP54_Brooks-Liscow_updated.pdf
+    - id: 5
+      citation: >-
+        Capka, J. R. (2006, June 27). Celebrating 50 Years: The Eisenhower Interstate Highway System. 美国联邦公路管理局局长在众议院交通运输与基础设施委员会公路、公交与管道小组委员会的证词。本次因 transportation.gov 对自动抓取返回 403，打开并核对的是 Internet Archive 快照 https://web.archive.org/web/20200924153046/https://www.transportation.gov/testimony/celebrating-50-years-eisenhower-interstate-highway-system 。
+      url: https://web.archive.org/web/20200924153046/https://www.transportation.gov/testimony/celebrating-50-years-eisenhower-interstate-highway-system
+    - id: 6
+      citation: >-
+        Metropolitan Transportation Authority. Second Avenue Subway Phase 1. 官方项目页，本次按 2026-11-24 打开；页面写明一期于 2017 年 1 月开通，但未给出总造价数字。
+      url: https://www.mta.info/project/second-avenue-subway-phase-1
+    - id: 7
+      citation: >-
+        San Francisco Municipal Transportation Agency. Van Ness Bus Rapid Transit / Van Ness Improvement Project. 官方项目页，本次按 2026-11-24 打开，地址为 https://www.sfmta.com/projects/van-ness-improvement-project ；页内「Cost Estimate」为 3.459 亿美元。
+      url: https://www.sfmta.com/projects/van-ness-improvement-project

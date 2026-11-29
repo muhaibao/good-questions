@@ -1,0 +1,103 @@
+- id: 2026-11-29-sci-origin-life
+  date: '2026-11-29'
+  category: science
+  title_zh: 地球上的生命是如何起源的？
+  title_en: How did life originate on Earth?
+  commentary: 从无机世界到可以复制、代谢的系统，中间缺的不是一个传说，而是一条仍然没有被实验室完全走通的化学与演化路径。
+  source_name: Science — Miller (1953)
+  source_url: https://labs.bio.unc.edu/goldstein/miller1953.pdf
+  author: Stanley L. Miller
+  source_type: curated
+  tags:
+  - 生命起源
+  - 前生物化学
+  - RNA世界
+  - Miller-Urey
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-29'
+    consensus:
+      label: 生命由前生物化学过程在早期地球上产生，是自然科学内部的工作前提；但具体路径——先有遗传分子、先有代谢，还是二者纠缠——仍无共识
+      note: 本题以 Miller 1953 年在 Science 上的实验为经验起点，该实验把 Oparin、Urey 等人关于还原性原始大气可生成有机分子的想法付诸检验。[1]
+        RNA 世界是随后最有影响的一种路径假说，本次打开并核对的是 Walter Gilbert 1986 年在 Nature 的短评。[2] 代谢优先等替代路线存在，但本次未能打开其代表性原论文（例如
+        Wächtershäuser 1988）的全文，故只作为未核对细节的对立假说来提及，不摘句、不补充未核到的实验数据。
+    summary: 1953 年，Miller 在封闭装置中让甲烷、氨、氢和水蒸气循环通过放电，一周后用纸色谱鉴定出甘氨酸、丙氨酸等氨基酸，从而表明：在假定的原始地球条件下，生命所需的某些有机小分子可以非生物地生成。[1]
+      这回答的是「原料从哪来」，不是「生命如何成为生命」。1986 年，Gilbert 在 Cech、Altman 等人发现 RNA 可具催化活性之后提出：可以设想一个只由
+      RNA 构成的世界，RNA 既保存信息、又催化自身的合成，蛋白质与 DNA 是随后才出现的。[2] 这一图景把「先有基因还是先有代谢」中的一条路线说清楚了，但前生物条件下完整的、可持续自我复制的
+      RNA 系统仍未在实验室中被复现；其他实验室与理论传统则主张代谢或表面化学可能更早。生命起源至今仍是未解的科学问题。
+    definitions:
+    - term: 前生物化学（prebiotic chemistry）
+      text: 在尚无生命的条件下，由无机或简单有机物生成氨基酸、核苷酸等生物相关分子的化学。Miller 的放电实验是这一进路的早期实验室示范。[1]
+    - term: RNA 世界（RNA world）
+      text: Gilbert 的表述是：可以设想一个只包含 RNA 分子的世界，这些 RNA 分子催化自身的合成；若 RNA 酶能够按模板合成新的 RNA，则演化开端不必先有蛋白质酶。[2]
+    milestones:
+    - year: '1953'
+      name: Miller 发表放电合成氨基酸的实验
+      explanation: Science 第 117 卷，第 528–529 页。作者当时在芝加哥大学 G. H. Jones 化学实验室，并致谢 Harold C.
+        Urey 的指导。[1]
+    - year: '1986'
+      name: Gilbert 提出「RNA 世界」这一表述
+      explanation: Nature 第 319 卷，第 618 页的 News and Views 短评。作者当时署名为哈佛大学生物实验室。[2] 其背景是 1980
+        年代核糖酶（ribozyme）的发现，本次未逐一打开 Cech、Altman 的原论文来摘句。
+    views:
+    - position: 在假定的还原性原始大气中，放电等能源可以使氨基酸等生命所需的有机小分子非生物地生成
+      consensus_role: 前生物「原料」问题上影响最大的早期实验示范；对「当时大气是否真是这样」以及「下一步如何变成细胞」并不自动给出答案
+      evidence:
+        label: 一项小型实验室模拟，产物用纸色谱鉴定
+        note: Miller 报告主要鉴定出甘氨酸、α-丙氨酸和 β-丙氨酸，天冬氨酸与 α-氨基正丁酸的鉴定较不确定；氨基酸总产率估计在毫克量级。[1] 实验设计是「尝试复制原始大气」，而不是寻找生成氨基酸的最优条件。[1]
+          后来对早期地球大气成分的修正会限制该装置作为历史重演的直接性，但那是后续文献的问题，本次没有打开这些修正论文，故不把它们的具体结论写成已核对事实。
+      holders:
+      - name: Stanley L. Miller
+        identity: 该文作者，当时署名为芝加哥大学 G. H. Jones Chemical Laboratory；文中注明其为 1952–53 年美国国家科学基金会fellow，并致谢
+          Harold C. Urey 的建议与指导。[1]
+      argument: Oparin、Urey 和 Bernal 提出：构成生命基础的有机化合物，可能形成于甲烷、氨、水和氢组成的大气，而不是后来的二氧化碳、氮、氧与水。[1]
+        Miller 建造装置，让这些气体循环通过放电，以自由自由基化学代替被石英吸收的短波紫外。一周后溶液变深，并检出多种氨基酸，且作者论证它们不是活的微生物污染的产物（实验过程中水在沸腾，分析时又加入氯化汞等）。[1]
+        实验的意义是把「有机分子从哪来」变成可以在实验室里做的事情；它并不声称已经做出了生命。
+      quotes:
+      - text: The idea that the organic compounds that serve as the basis of life were formed
+          when the earth had an atmosphere of methane, ammonia, water, and hydrogen instead
+          of carbon dioxide, nitrogen, oxygen, and water was suggested by Oparin (1) and has
+          been given emphasis recently by Urey (2) and Bernal (3).
+        text_zh: 生命所依赖的有机化合物，是在地球还拥有甲烷、氨、水和氢而非二氧化碳、氮、氧和水的大气时形成的——这一想法由 Oparin 提出，并最近由 Urey
+          和 Bernal 加以强调。
+        attribution: Stanley L. Miller, A Production of Amino Acids Under Possible Primitive
+          Earth Conditions
+        locator: Science 117 (1953)，正文首段，第 528 页
+        ref: 1
+      - text: In this apparatus an attempt was made to duplicate a primitive atmosphere of
+          the earth, and not to obtain the optimum conditions for the formation of amino acids.
+        text_zh: 在这套装置里，尝试的是复制地球的原始大气，而不是获得生成氨基酸的最佳条件。
+        attribution: Stanley L. Miller, A Production of Amino Acids Under Possible Primitive
+          Earth Conditions
+        locator: Science 117 (1953)，第 529 页
+        ref: 1
+    - position: 早期演化可以先经过一个由 RNA 既担任基因、又担任催化剂的阶段，蛋白质与 DNA 是随后才出现的
+      consensus_role: 遗传优先路线中最有影响的工作假说之一，不是已被实验完全复现的历史重演
+      evidence:
+        label: 基于核糖酶发现的概念综合，发表为 Nature 的短评而非一篇新的实验长文
+        note: Gilbert 的关键条件是：若 RNA 酶中存在能够按模板从前体合成新 RNA 的催化活性，则演化开端不必先有蛋白质酶。[2] 1986 年的文本把这一点表述为可以「设想」的世界，并援引当时已报道的
+          RNA 催化活性；本次没有打开被他引用的 Cech、Altman 原论文来复核实验细节。
+      holders:
+      - name: Walter Gilbert
+        identity: 该短评作者，文末署名为哈佛大学生物实验室（Biological Laboratories, Harvard University），地址 16
+          Divinity Avenue, Cambridge, Massachusetts 02138。[2]
+      argument: 一旦 RNA 被证明可以做催化，信息大分子与酶不必从一开始就是两种东西。Gilbert 设想：RNA 分子在核苷酸汤中组装自身、以自我复制的模式演化，再利用
+        RNA 辅因子发展出更广的催化能力，随后才合成蛋白质，再过渡到 DNA。[2] 这条路线的吸引力在于它同时处理复制与催化；它的未完成之处在于，前生物条件下足够稳定、足够高效的自我复制
+        RNA 系统，仍是研究中的目标而不是已交付的历史事实。
+      quotes:
+      - text: One can contemplate an RNA world, containing only RNA molecules that serve to
+          catalyse the synthesis of themselves.
+        text_zh: 可以设想一个 RNA 世界，其中只包含用来催化自身合成的 RNA 分子。
+        attribution: 'Walter Gilbert, Origin of life: The RNA world'
+        locator: Nature 319 (20 February 1986)，第 618 页。本次打开的是含该页的扫描件。
+        ref: 2
+    open_parts: 即便接受氨基酸可以非生物生成，以及 RNA 可能曾经既是基因又是酶，仍然缺少一条从原料到具有细胞结构、能量代谢和可靠遗传的连续路径。代谢优先或表面化学等替代假说认为，复制分子可能出现在已经运转的化学反应网络之后；本次未能打开其代表性原文，故不详述其实验主张。早期地球的实际大气、能量来源和地质环境，也会改写哪一种实验室模拟更有历史相关性。生命起源因此仍是开放的经验问题，而不是已经只差最后一个中间体的定论。
+    references:
+    - id: 1
+      citation: Miller, S. L. (1953). A production of amino acids under possible primitive
+        earth conditions. Science, 117(3046), 528–529. https://doi.org/10.1126/science.117.3046.528  本次打开并核对的
+        PDF：https://labs.bio.unc.edu/goldstein/miller1953.pdf
+      url: https://labs.bio.unc.edu/goldstein/miller1953.pdf
+    - id: 2
+      citation: 'Gilbert, W. (1986). Origin of life: The RNA world. Nature, 319, 618. https://doi.org/10.1038/319618a0  本次打开并核对的扫描件：https://williams.chemistry.gatech.edu/course_Information/6532_OOL/2026_reading/Chapter_11_RNA.pdf'
+      url: https://williams.chemistry.gatech.edu/course_Information/6532_OOL/2026_reading/Chapter_11_RNA.pdf

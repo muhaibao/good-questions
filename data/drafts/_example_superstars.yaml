@@ -1,0 +1,87 @@
+- id: 2026-11-28-biz-superstars
+  date: '2026-11-28'
+  category: business
+  title_zh: 为什么名人能获得极高的薪酬？
+  title_en: Why do celebrities get high wages?
+  commentary: 若只是「因为他们更有才华」，很难解释为何顶尖与第二档之间那点外行几乎听不出的差别，会变成收入上如此陡峭的鸿沟。Rosen 把问题从感叹改写成了市场规模与不完全替代。
+  source_name: Economics Stack Exchange
+  source_url: https://economics.stackexchange.com/questions/10742/why-do-celebrities-get-high-wages
+  author: Stephan Kulla
+  source_type: stackexchange
+  tags:
+  - 超级明星经济学
+  - 收入分配
+  - 不完全替代
+  - 联合消费
+  - 媒体技术
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-28'
+    consensus:
+      label: 在劳动与产业组织文献中，Rosen 1981 年的「超级明星经济学」仍是解释「少数顶尖者占据极大市场份额与收入」的标准出发点；它并不声称能解释一切高薪，也不提供「何谓票房魅力」的心理学理论
+      note: 本题来自 Economics Stack Exchange 上 Stephan Kulla 的提问。[2] 解答所依据的一手文献是本次打开的 Rosen,《The
+        Economics of Superstars》, American Economic Review 71(5), 1981, 第 845–858 页。[1] Rosen
+        自己强调，保密与数据限制使他几乎不可能获得该领域的系统数据，因而文章主要是理论框架加若干可观察的例证，而不是一篇完整的计量估计。[1]
+    summary: 名人的极高薪酬，并不是标准供求图景里「卖得更多就赚得更多」那句话的简单推论——正如 Rosen 所说，这句话对鞋匠和摇滚乐手同样适用，所以还需要额外的结构。[1]
+      他指出这类活动有两个共同要素：个人报酬与其自身市场规模紧密相连；市场规模和报酬都强烈地向最有才华的人倾斜。[1] 造成报酬函数凸性的，首先是不同卖方之间的不完全替代：次一等的才华往往很难替代更高的才华，于是才华上的小差异会被放大成收入上的大差异，在顶端尤其如此。[1]
+      但偏好或替代性本身还不足以解释产出为何如此集中在少数最有才华的卖方身上。这第二点更应由技术来解释：许多表演具有联合消费的规模经济，相对少数卖方就能服务整个市场；复制与传播成本越低，越不需要那么多卖方。[1]
+      把不完全替代与联合消费放在一起，才华出众的人同时拥有极大市场和极高收入，就变得可以理解。电视等媒介扩大了个人市场的容量，也就提高了顶端收入的可能性。[1] 这一理论说明的是市场机制，而不是「名人为何有魅力」，更不是对一切行业高薪的通用解释。
+    definitions:
+    - term: 超级明星现象（Superstars）
+      text: Rosen 用来指：相对少数人赚到极高收入，并在其所从事的活动中占据支配地位；伴随而来的是产出集中、收入分配明显右偏，以及顶端的巨大报酬。[1]
+    - term: 不完全替代（imperfect substitution）
+      text: 不同质量的卖方不能被彼此完美替换。Rosen 写到，次一等的才华往往是更高才华的糟糕替代品；替代性越差，更高质量卖方所能维持的租金就越大。[1]
+    - term: 联合消费（joint consumption）
+      text: 同一场表演或同一份复制品可以被许多消费者同时消费。这种技术带来的规模经济，使相对少数卖方就能服务整个市场。[1]
+    milestones:
+    - year: '1981'
+      name: Rosen 发表《超级明星的经济学》
+      explanation: American Economic Review 第 71 卷第 5 期，第 845–858 页。作者当时署名为 University of
+        Chicago and NORC。[1]
+    views:
+    - position: 顶尖收入的凸性，首先来自才华或质量之间的不完全替代：很小的才华差异可以变成很大的报酬差异
+      consensus_role: 该经典论文的第一条核心机制
+      evidence:
+        label: 一篇理论文章中的正式论证，辅以音乐、喜剧、教科书等当时可观察的例子，而不是对当代名人合同的计量估计
+        note: Rosen 举过这样的例子：多数听众在「盲听」中很难听出一流与二流演奏者的细微差别，但两者收入可以相差悬殊；若一位外科医生在挽救生命上比同行成功 10%，多数人愿意支付的溢价会超过
+          10%。[1] 这些是说明性例证。文章明确承认系统数据难以获得。[1]
+      holders:
+      - name: Sherwin Rosen
+        identity: 该文署名单位为 University of Chicago and NORC。[1]
+      argument: 把才华写成一个可观察的质量指数 q，卖方的净收入函数 R(q) 若是凸的，收入分布就会比才华分布在右尾被拉得更长。不完全替代是维持这种凸性的条件之一：人们不愿用「多一点平庸」去替代「少一点卓越」，尤其当结果关系重大时。[1]
+      quotes:
+      - text: Convexity of R(q) literally means that small differences in talent become magnified
+          in larger earnings differences, with great magnification if the earnings-talent
+          gradient increases sharply near the top of the scale.
+        text_zh: R(q) 的凸性，字面上意味着才华上的小差异会被放大成收入上的更大差异；若收入–才华梯度在靠近顶端处变得很陡，这种放大就会非常可观。
+        attribution: Sherwin Rosen, The Economics of Superstars
+        locator: American Economic Review 71(5), 1981, 约第 846 页，引入 R(q) 凸性的段落
+        ref: 1
+    - position: 产出高度集中在少数最有才华的卖方，主要来自联合消费这类技术：一个人的表演可以同时服务一个很大的市场
+      consensus_role: 该论文的第二条核心机制，用来补足「仅有不完全替代还不够」的缺口
+      evidence:
+        label: 同一理论框架中的需求分析，不是对数字平台时代的新估计
+        note: Rosen 强调，偏好单独不能解释产出为何集中于少数最有才华者，这一点最好由技术而非口味来说明。[1] 联合消费的规模经济使相对少数卖方就能服务整个市场。[1]
+          电视被他当作能够产生高收入、扩大个人市场容量的技术例子。[1] 对 1981 年之后流媒体如何进一步降低复制成本，本文没有打开后续估计，故不把「今天的放大倍数是多少」写成已核对数字。
+      holders:
+      - name: Sherwin Rosen
+        identity: 同上。[1]
+      argument: 不完全替代解释了为什么更有才华的人能索取更高单价；联合消费解释了为什么他们还能同时拥有极大的「数量」。两者相乘，顶端薪酬才会达到看起来不合比例的水平。这也说明，媒介技术一旦让同一场表演接触到更多人，超级明星现象就会加剧，而不必假定顶尖才华本身突然变得更稀缺。[1]
+      quotes:
+      - text: The implied scale economy of joint consumption allows relatively few sellers
+          to service the entire market.
+        text_zh: 联合消费所蕴含的规模经济，使得相对少数的卖方就能服务整个市场。
+        attribution: Sherwin Rosen, The Economics of Superstars
+        locator: American Economic Review 71(5), 1981, 第 847 页附近，讨论联合消费技术的段落
+        ref: 1
+    open_parts: Rosen 的模型把「票房魅力」当作给定的质量指数，明确声明不指导如何制造魅力。[1] 因此，它不能回答「为什么是这个人而不是那个人成为名人」。后天培训、网络效应、运气，以及后来文献中讨论的「因为其他人关注所以我关注」都可能重要，但本次没有打开这些原文，故不展开其定理。超级明星机制也不是一切高薪的通解：有的高收入来自管制或锦标赛合同，需要另外的证据。把
+      1981 年的技术条件直接外推到全球流媒体，还需要新的经验估计。
+    references:
+    - id: 1
+      citation: Rosen, S. (1981). The economics of superstars. American Economic Review, 71(5),
+        845–858. 本次打开并核对的 PDF：https://jenni.uchicago.edu/econ341/readings/Rosen_1981_AER_v71_n5.pdf
+      url: https://jenni.uchicago.edu/econ341/readings/Rosen_1981_AER_v71_n5.pdf
+    - id: 2
+      citation: Kulla, S. (2015, question). Why do celebrities get high wages? Economics Stack
+        Exchange. https://economics.stackexchange.com/questions/10742/why-do-celebrities-get-high-wages
+      url: https://economics.stackexchange.com/questions/10742/why-do-celebrities-get-high-wages

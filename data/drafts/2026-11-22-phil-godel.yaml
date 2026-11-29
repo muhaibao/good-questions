@@ -1,0 +1,200 @@
+- id: 2026-11-22-phil-godel
+  date: '2026-11-22'
+  category: philosophy
+  title_zh: 哥德尔不完备定理是不是一种廉价把戏？
+  title_en: Is Gödel's incompleteness theorem a cheap trick?
+  commentary: 「这句话说自己不可证」听起来像说谎者悖论的文字游戏。可定理真正限制的是足够强的形式系统内部的可证性；把这种限制写成对上帝、心灵或物理的廉价证明，才是更常见的把戏。
+  source_name: Philosophy Stack Exchange
+  source_url: https://philosophy.stackexchange.com/questions/210/is-godels-incompleteness-theorem-a-cheap-trick
+  author: Jon Ericson
+  source_type: stackexchange
+  tags:
+  - 哥德尔
+  - 不完备定理
+  - 形式系统
+  - 自指
+  - 数学哲学
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-22'
+    consensus:
+      label: 在数理逻辑内部，不完备定理是被广泛接受的限制定理，而不是可以揭穿后便「什么也不剩下」的文字把戏；真正站得住的「把戏」批评，针对的是把定理搬到圣经、心灵、物理学或上帝存在等非形式系统上的滥用
+      note: >-
+        原问题里的「廉价把戏」，来自 Chip Morningstar 对解构的嘲讽：把一部作品解释成关于它自己的陈述，被比作哥德尔在 1930 年代用来「吓唬数学家」的同一种把戏。提问者承认定理在数学中有效，但想知道哲学上是否因此「到头来什么也没有」。
+        Gödel 1931 年的论文自己就指出，不可判定命题与理查德悖论、说谎者悖论有密切关系，因为它「恰恰在断言自身的不可证性」；但他随即把这一纲要写成对一类广泛形式系统的严格证明，并得到关于一致性证明的「令人惊讶的结果」。[1]
+        Stanford Encyclopedia 把两条定理表述为关于形式公理系统中可证性界限的结果，并警告：把对角化句子说成「在谈论它自己」只是启发式说法，容易暗示过多；一个常见误解是把第一定理读成「存在绝对不可证明的真理」。[2]
+        Franzén 则专门处理通俗挪用：把量子力学、圣经、法律体系等说成「不完备或不一致」，通常忽略了定理只适用于具有数学上被定义的一致性与完备性概念的形式系统。[3]
+        本次打开了 Gödel 1931 年论文的 Meltzer 英译、SEP 现行条目，以及 Franzén 2006 年 Notices 文章；未能打开 Franzén 专著全书或 Nagel 与 Newman 原书，故不从这些未打开文本中引用。
+    summary: >-
+      「廉价把戏」若是指：不完备定理不过是把说谎者悖论改写成「本句不可证」，因而在数学上无实质内容——这个判断与定理的实际内容不符。[1][2]
+      Gödel 证明的是：像《数学原理》（PM）和集合论公理系统这样足够强的形式系统，并不能判定所有可以在其中形式表达的数学问题；即使在普通整数理论里，也存在相对简单、却不能由这些公理判定的问题。而且这种情况并非这两个系统的特殊性质，对很广泛的一类形式系统都成立。[1] 第一定理的常见表述是：任何一致、且其中可开展一定算术的形式系统都是不完备的，即存在该系统语言中的语句，系统既不能证明也不能否定。[2] 第二定理则说：这样的一致系统不能在自身内部证明自己的一致性。[1][2]
+      自指或「对角化」确实是证明的关键配料。Gödel 在非正式纲要里直接承认与说谎者悖论的密切关系。[1] 但 SEP 强调，对角引理给出的是一个语句 D 与「D 具有某性质」之间的、可在系统内证明的实质等值，并不宣称二者意义相同；把 D 说成「在说自己」可能有启发性，也容易误导。[2] 定理并不是在形式系统之外变一句口语魔术，而是用哥德尔配数把关于证明的元数学陈述，写成系统内部的算术语句，再证明它不可判定。
+      另一方面，若「把戏」指的是大众读物与部分哲学讨论中的过度引申——用定理证明上帝、证明心灵超越机器、或宣布物理学、圣经、法律「必不完备」——那么这一批评是严肃的。Franzén 指出，这些「系统」并不是逻辑意义上的形式系统，定理对它们无所增加；SEP 也把从定理直接推出神秘主义或上帝存在，写成建立在已被讨论过的误解之上。[3][2]
+      所以：定理本身不是廉价把戏；把定理当成可以随处使用的修辞装置，才常常是。
+    definitions:
+    - term: 形式系统（formal system）
+      text: SEP 的粗略界定是：一组公理加上推理规则，用以产生新定理。公理集须是有限的，或至少是可判定的，即存在算法可以机械地决定某陈述是否为公理；推理规则也必须是能行运算。因此，对任何有限的公式序列，都可以机械地判定它是否构成该系统中的一个证明。[2]
+    - term: 完备性与一致性（completeness and consistency）
+      text: 按 SEP：一个形式系统是完备的，若对其语言中的每一语句，该语句或其否定可以在系统中推出；它是一致的，若不存在某个语句使得该语句及其否定都能在系统中推出。不一致的形式系统可以推出一切语句，因而平凡地完备，所以此处只关心一致系统。[2] 第一不完备定理说的是后一种意义上的不完备。
+    - term: 对角化 / 「自指」引理（diagonalization / “self-reference” lemma）
+      text: SEP 所述：对系统语言中任一仅含一个自由变元的公式 A(x)，可以机械地构造语句 D，使得系统证明 D 当且仅当 A(「D」)。文学上常把 D 说成「声称自己具有性质 A」；SEP 提醒，引理只给出可证的实质等值，并不主张意义同一。[2]
+    milestones:
+    - year: '1931'
+      name: Gödel 发表不完备性论文
+      explanation: Kurt Gödel 的《Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I》刊于 Monatshefte für Mathematik und Physik 第 38 卷，第 173–198 页。本文按 Meltzer 英译核对，该译本在页边保留了原刊页码。[1]
+    - year: '1936'
+      name: Rosser 对第一定理的加强
+      explanation: SEP 在介绍第一定理时写明：容纳 J. Barkley Rosser 1936 年的改进后，定理可大致表述为任何一致且可开展一定初等算术的形式系统都是不完备的。本次未打开 Rosser 原文，只记录 SEP 的这一说明。[2]
+    - year: '2006'
+      name: Franzén 清理通俗滥用
+      explanation: Torkel Franzén 在《美国数学会通讯》发表《The Popular Impact of Gödel’s Incompleteness Theorem》，说明第一定理在非数学语境中的常见援引，为何通常不成立；该文与他 2005 年的导论性著作相呼应，但本次只打开了这篇 Notices 文章。[3]
+    views:
+    - position: 不完备定理是关于足够强的一致形式系统的限制定理：系统既不能同时完备，也不能（在自身内部）证明自己的一致性；这不是揭穿后便消失的口头把戏
+      consensus_role: 数理逻辑中的标准结果，对其数学内容几乎没有争议
+      evidence:
+        label: 原始论文的可核对英译，以及权威百科对定理的标准表述
+        note: 本次打开的是 B. Meltzer 的英译（含 R. B. Braithwaite 导言），译本在页边标出原刊页码；引文取自 Gödel 正文，不取自导言改写。van Heijenoort 编《From Frege to Gödel》中的另一英译本次只下载到目录页，故不使用。[1] SEP 条目作者为 Panu Raatikainen，本次打开的是 2026 年 11 月 22 日的现行页面（条目首次发布于 2013 年 11 月 11 日，实质性修订标注为 2025 年 10 月 8 日）。[2]
+      holders:
+      - name: Kurt Gödel
+        identity: 1931 年论文作者，文末署 Vienna；论文标题标明讨论《数学原理》及相关系统中的形式不可判定命题。[1]
+      - name: Panu Raatikainen
+        identity: Stanford Encyclopedia of Philosophy 条目《Gödel’s Incompleteness Theorems》作者。[2]
+      argument: >-
+        Gödel 在开篇先陈述一种当时可以理解的预期：PM 与集合论公理系统已经把当时数学中使用的证明方法形式化了，因此人们或许会推测，这些公理与推理规则也足以判定一切可在其中形式表达的数学问题。他随即说，情形并非如此：即使在普通整数理论里，也存在相对简单、却不能由这些公理判定的问题；并且这不是两个系统的特殊性质，对很广泛的一类形式系统都成立。[1]
+        第一定理的现代标准表述（SEP，并计入后来的 Rosser 改进）是：任何一致、且可在其中开展一定初等算术的形式系统都是不完备的。[2] Gödel 自己把一般结果写成命题 VI：对每一个 ω-一致的递归公式类 c，都存在递归的类记号 r，使得 v Gen r 与其否定都不属于 c 的后承集。[1] 第二定理是命题 XI：若 c 是给定的递归且一致的公式类，则陈述「c 一致」的命题公式不是 c-可证的；特别地，在假定 P 一致的前提下，P 的一致性在 P 中不可证。[1] SEP 以更通行的语言复述了同一界限，并强调两条定理谈的都是相对于某个形式系统的形式可证性或可推演性，而不是绝对意义上的「不可证明」。[2]
+        若「把戏」意味着「到头来定理什么也没有」，这些文本不允许这样的结论：它们给出的是可被检验的、关于形式系统能力的数学定理。
+      quotes:
+      - text: >-
+          It may therefore be surmised that these axioms and rules of inference are
+          also sufficient to decide all mathematical questions which can in any way
+          at all be expressed formally in the systems concerned. It is shown below
+          that this is not the case, and that in both the systems mentioned there
+          are in fact relatively simple problems in the theory of ordinary whole
+          numbers which cannot be decided from the axioms.
+        text_zh: 因此人们或许会推测，这些公理与推理规则也足以判定一切可以在这些系统中以任何方式形式表达的数学问题。下文将表明情形并非如此：在上述两个系统中，实际上存在着普通整数理论里相对简单、却不能由这些公理判定的问题。
+        attribution: Kurt Gödel，On Formally Undecidable Propositions of Principia Mathematica and
+          Related Systems I（B. Meltzer 英译）
+        locator: 原刊第 173–174 页（译本第 37–38 页），论文开篇
+        ref: 1
+      - text: >-
+          Proposition XI: If c be a given recursive, consistent class of formulae,
+          then the propositional formula which states that c is consistent is not
+          c-provable; in particular, the consistency of P is unprovable in P, it
+          being assumed that P is consistent (if not, of course, every statement is
+          provable).
+        text_zh: 命题 XI：若 c 是一个给定的递归且一致的公式类，则陈述「c 是一致的」的命题公式不是 c-可证的；特别地，在假定 P 一致的前提下，P 的一致性在 P 中不可证（若不然，当然每个语句都可证）。
+        attribution: Kurt Gödel，On Formally Undecidable Propositions…（B. Meltzer 英译）
+        locator: 译本第 70 页（随后的原刊页码标记为 197），命题 XI 的陈述
+        ref: 1
+    - position: 证明确实与说谎者悖论有「密切关系」，但把对角化说成廉价自指把戏，是把启发式说法当成了定理本身；形式构造比这句口头概括要弱得多，也精确得多
+      consensus_role: 对定理证明结构的标准说明，用来回应「这不过是说谎者悖论翻版」的质疑
+      evidence:
+        label: 原始论文中的非正式纲要，以及 SEP 对角引理一节的概念澄清
+        note: Gödel 在「进入细节之前」先给出「不自命精确」的主要思路，并在此处讨论与理查德悖论、说谎者悖论的类似；严格证明从第 2 节才开始，并用更弱的形式假定替换「凡可证公式在内容上也正确」这一条。[1] SEP 关于「不要把实质等值读成意义同一」的警告，是概念性澄清，不是新的数学定理。[2] 本次未打开专门的证明论教科书来复核对角引理的全部技术细节，故只引用 SEP 已写出的表述。
+      holders:
+      - name: Kurt Gödel
+        identity: 1931 年论文作者；在非正式纲要中主动讨论与说谎者悖论的关系。[1]
+      - name: Panu Raatikainen
+        identity: SEP 该条目「Diagonalization, or, “Self-reference”」一节的作者。[2]
+      argument: >-
+        原问题把「把戏」理解成：一种文学作品式的自指，使得最后会发现定理其实空洞。Gödel 并不回避类似性。他写：这一结果与理查德悖论的类比一目了然；与「说谎者」悖论也有密切关系，因为那个不可判定命题恰恰在说，它自己不可证。「我们因此面对的是一个断言自身不可证性的命题。」[1] 若停留在这一句，的确很像把戏。
+        但他立刻把方法的适用范围写成两个形式条件：系统在内容解释上须有足够的表达手段来定义上述论证中的概念（尤其是「可证公式」）；并且其中每个可证公式在内容上也正确。随后的精确陈述，其任务之一就是用「纯粹形式的、弱得多的」假定替换第二条。[1] 换言之，口头上的自指只是纲要，真正的定理是在更弱、可检查的条件上完成的。
+        SEP 从另一侧限制了「自指」这句话。对角引理只保证 D 与 A(「D」) 之间可证的实质等值，即两边真值相同，并不主张意义相同；尤其是，D 与 A(「D」) 绝非同一公式。[2] 把不完备定理看成「写下一句说自己不可证的话，然后吓唬数学家」，忽略了哥德尔配数、可表示性以及这些等值必须在系统内部可证这些步骤。类似性存在，并不等于定理被还原为悖论。
+      quotes:
+      - text: >-
+          The analogy between this result and Richard’s antinomy leaps to the eye;
+          there is also a close relationship with the “liar” antinomy, since the
+          undecidable proposition [R(q); q] states precisely that q belongs to K,
+          i.e. according to (1), that [R(q); q] is not provable. We are therefore
+          confronted with a proposition which asserts its own unprovability.
+        text_zh: 这一结果与理查德悖论的类比一目了然；它与「说谎者」悖论也有密切关系，因为不可判定命题 [R(q); q] 恰恰在陈述 q 属于 K，也就是——根据 (1)——[R(q); q] 不可证。我们因此面对的是一个断言自身不可证性的命题。
+        attribution: Kurt Gödel，On Formally Undecidable Propositions…（B. Meltzer 英译）
+        locator: 原刊第 175–176 页（译本第 40–41 页），正式证明之前的纲要
+        ref: 1
+      - text: >-
+          It is often said that given a property denoted by A(x), the sentence D
+          is a self-referential sentence which “says of itself” that it has the
+          property A. Such figures of speech may be heuristically useful, but they
+          are also easily misleading and suggest too much. For example, note that
+          the lemma only provides a (provable) material equivalence between D and
+          A(⌜D⌝) (which states that both sides must have the same truth-value) and
+          does not claim any sort of sameness of meaning.
+        text_zh: 人们常说，给定 A(x) 所表示的性质，语句 D 是一个自指句子，它「谈论自己」具有性质 A。这类说法或许有启发式用处，但也容易误导，并且暗示了过多的东西。例如应注意：该引理只提供 D 与 A(⌜D⌝) 之间（可证的）实质等值（即两边必须有相同的真值），并不主张任何意义上的意义同一。
+        attribution: Panu Raatikainen，Gödel’s Incompleteness Theorems（Stanford Encyclopedia of
+          Philosophy）
+        locator: 第 2.4 节「Diagonalization, or, “Self-reference”」
+        ref: 2
+    - position: 对大众读物与部分哲学讨论中的滥用，批评是成立的：定理并不证明上帝、也不自动推出心灵超越机器，更不能把圣经、物理学或法律说成形式系统意义上的不完备
+      consensus_role: 数学哲学与逻辑普及中的主流澄清；争议保留在对心灵与机制论的专门论证上，而不是保留在「圣经也必不完备」这类推论上
+      evidence:
+        label: 面向一般数学读者的澄清文章，以及百科中的哲学误用专节
+        note: Franzén 的 Notices 文章共 4 页（第 440–443 页），处理的是「通俗影响」而非给出新定理。他讨论的对象包括把定理用于量子力学、圣经、安·兰德哲学、进化生物学与法律体系等。[3] SEP 第 6.5 节以很短的篇幅处理「神秘主义与上帝存在」，并指向作者 2005 年论文与 Franzén 2005 年书作进一步阅读；本次未打开这两份文献，故不转述其未在已打开文本中出现的具体论点。[2] 关于 Lucas–Penrose 式反机制论论证，SEP 将其列为「更具争议的尝试」，并概述了主要反驳方向；本文只记录存在这场争论，不假装已在本次打开 Lucas 或 Penrose 原书并作出裁决。[2]
+      holders:
+      - name: Torkel Franzén
+        identity: 瑞典吕勒奥理工大学 Universitetslektor；《The Popular Impact of Gödel’s Incompleteness
+          Theorem》，Notices of the AMS, 53(4), 2006。[3]
+      - name: Panu Raatikainen
+        identity: SEP 该条目「Mysticism and the existence of God?」一节及关于心灵哲学应用的综述作者。[2]
+      argument: >-
+        原问题关心的另一层是：这个定理是否在哲学上把讨论「往前推了一截」，还是主要在提供修辞。Franzén 的判断很直接：非数学语境中对第一定理的所谓应用，通常忽略了它是一条关于形式系统的定理，并且是用数学上被定义的一致性与完备性来陈述的。「完备」「一致」「系统」这些词在形式逻辑之外有许多用法，于是定理被拉来为「量子力学、圣经、安·兰德哲学、进化生物学、法律体系等等必不完备或不一致」作证。[3]
+        他给出两个互不依赖的理由。第一，这些「系统」根本不是逻辑意义上的形式系统：没有形式规定的语言，也没有逻辑意义上的形式推理规则，因而谈不上定理所讨论的那种可推演性。第二，即便强行形式化，定理所确立的不完备性也只涉及该理论的算术部分；没有人指望圣经或一国的法律去判定每一个算术问题。[3]
+        SEP 把另一类「相当荒诞的结论」单独写出：有人认为定理即便不是严格证明、至少也有力支持了神秘主义或上帝存在。这些解释似乎假定了上文已经讨论过的一种或多种误解：或者假定 Gödel 提供了一个绝对不可证的句子，或者假定定理蕴涵柏拉图主义、反机制论，或二者兼有。[2] SEP 同时提醒一个更常见的误解：把第一定理解释成「存在不可证明的真理」；这是不正确的，因为它并不处理任何绝对意义上的可证性，而只涉及在某个特定形式系统中的可推演性。[2]
+        因此，「廉价把戏」用在定理本身上是不公平的；用在这些越界推论上，往往是准确的。
+      quotes:
+      - text: >-
+          Supposed applications of the first incompleteness theorem in nonmathematical
+          contexts usually disregard the fact that the theorem is a statement about
+          formal systems and is stated in terms of mathematically defined concepts
+          of consistency and completeness. This mathematically essential aspect is
+          easily set aside, since “complete”, “consistent”, and “system” are words
+          that are used in many different ways outside formal logic.
+        text_zh: 第一不完备定理在非数学语境中的所谓应用，通常忽略了如下事实：该定理是一条关于形式系统的陈述，并且是用数学上被定义的一致性与完备性概念来表述的。这一在数学上至关重要的方面很容易被搁置，因为「完备」「一致」和「系统」这些词在形式逻辑之外有许多不同用法。
+        attribution: Torkel Franzén，The Popular Impact of Gödel’s Incompleteness Theorem
+        locator: Notices of the AMS 第 53 卷第 4 期（2006 年 4 月），第 440 页右栏
+        ref: 3
+      - text: >-
+          A common misunderstanding is to interpret Gödel’s first theorem as showing
+          that there are truths that cannot be proved. This is, however, incorrect,
+          for the incompleteness theorem does not deal with provability in any absolute
+          sense, but only concerns derivability in some particular formal system or
+          another.
+        text_zh: 一个常见的误解是把哥德尔第一定理解释成表明：存在不可证明的真理。然而这是不正确的，因为不完备定理并不处理任何绝对意义上的可证性，而只涉及在某个特定形式系统中的可推演性。
+        attribution: Panu Raatikainen，Gödel’s Incompleteness Theorems（Stanford Encyclopedia of
+          Philosophy）
+        locator: 第 1.1 节，对第一定理的说明之后
+        ref: 2
+      - text: >-
+          Sometimes quite fantastic conclusions are drawn from Gödel’s theorems.
+          It has been even suggested that Gödel’s theorems, if not exactly prove,
+          at least give strong support for mysticism or the existence of God. These
+          interpretations seem to assume one or more misunderstandings which have
+          already been discussed above: it is either assumed that Gödel provided
+          an absolutely unprovable sentence, or that Gödel’s theorems imply Platonism,
+          or anti-mechanism, or both.
+        text_zh: 有时人们会从哥德尔定理中引出相当荒诞的结论。甚至有人提出：这些定理即便不是严格证明，至少也为神秘主义或上帝存在提供了有力支持。这些解释似乎假定了上文已经讨论过的一种或多种误解：或者假定哥德尔提供了一个绝对不可证的句子，或者假定他的定理蕴涵柏拉图主义、反机制论，或二者兼有。
+        attribution: Panu Raatikainen，Gödel’s Incompleteness Theorems（Stanford Encyclopedia of
+          Philosophy）
+        locator: 第 6.5 节「Mysticism and the existence of God?」
+        ref: 2
+    open_parts: >-
+      定理在数学哲学中的含义——对希尔伯特纲领、数学真理概念、以及形式主义立场的影响——仍是可以继续争论的题目。Gödel 本人在命题 XI 之后特意写下：这一结果并不构成对希尔伯特形式主义立场的矛盾，因为该立场只预设存在一种由有穷手段完成的一致性证明，而也许存在不能在 P（或集合论系统 M、经典数学系统 A）中陈述的有穷证明。[1] 这一句话本身就表明，第二定理的哲学收尾并不等于「形式主义已被彻底反驳」。
+      用定理论证「心灵超越任何机器」的 Lucas–Penrose 路线，SEP 将其列为争议中的应用，并指出论证还需要额外、且很成问题的前提；本次未打开 Lucas、Penrose 或专门反驳论文的全文，故不把这场辩论写成已经结束。[2]
+      Franzén 的 2005 年专著以及 Nagel 与 Newman 的科普名著，是讨论「使用与滥用」时常见的进一步读物，但本次未能打开全书，因此不以它们的页码或未核对的句子作为证据。
+    references:
+    - id: 1
+      citation: 'Gödel, K. (1931). Über formal unentscheidbare Sätze der Principia
+        Mathematica und verwandter Systeme I. Monatshefte für Mathematik und Physik,
+        38, 173–198. 本次按 B. Meltzer 英译 On Formally Undecidable Propositions of Principia
+        Mathematica and Related Systems 核对全文（该译本在页边保留原刊页码）。'
+      url: https://homepages.uc.edu/~martinj/History_of_Logic/Godel/Godel%20%E2%80%93%20On%20Formally%20Undecidable%20Propositions%20of%20Principia%20Mathematica%201931.pdf
+    - id: 2
+      citation: 'Raatikainen, P. (2013/2025). Gödel’s incompleteness theorems. In
+        E. N. Zalta & U. Nodelman (Eds.), The Stanford Encyclopedia of Philosophy.
+        本次打开并核对的是 2026-11-22 的现行条目（首次发布 2013-11-11，实质性修订标注为 2025-10-08）。SEP 建议引用其稳定存档本；现行条目见下列
+        URL。'
+      url: https://plato.stanford.edu/entries/goedel-incompleteness/
+    - id: 3
+      citation: 'Franzén, T. (2006). The popular impact of Gödel’s incompleteness
+        theorem. Notices of the American Mathematical Society, 53(4), 440–443. 本次按
+        DiVA 提供的与 Notices 版式一致的 PDF 核对；AMS 官网同一 PDF 本次返回 403。'
+      url: https://www.diva-portal.org/smash/get/diva2:978807/FULLTEXT01.pdf

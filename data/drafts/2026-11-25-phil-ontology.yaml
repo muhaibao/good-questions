@@ -1,0 +1,107 @@
+- id: 2026-11-25-phil-ontology
+  date: '2026-11-25'
+  category: philosophy
+  title_zh: 形而上学和本体论有什么区别？
+  title_en: What is the difference between metaphysics and ontology?
+  commentary: >-
+    这两个词经常被互换，又都大到几乎可以装下半部哲学。真正有用的区分不是再造两个互不来往的学科，而是看清：本体论首先追问「有什么」，而当代形而上学早已把模态、心灵、因果等更宽的问题也包括进来。
+  source_name: Philosophy Stack Exchange
+  source_url: https://philosophy.stackexchange.com/questions/1534/what-is-the-difference-between-metaphysics-and-ontology
+  author: wajed
+  source_type: stackexchange
+  tags:
+  - 形而上学
+  - 本体论
+  - 存在
+  - 哲学概念
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-25'
+    consensus:
+      label: >-
+        一种在当代英文哲学里相当标准的说法是：本体论是形而上学的一部分，初步而言研究「有什么」以及存在者最一般的特征与关系；形而上学则是一个更宽、历史含义多次变化的学科，今天也包括模态、时间、因果、心身等不一定等于「开一份存在清单」的问题。用词并非完全统一，边界也被承认为模糊
+      note: >-
+        Thomas Hofweber 的 SEP 条目 “Logic and Ontology”（2023 年 3 月 13 日实质性修订）把本体论初步表述为对「有什么」的研究，并说它通常也被认为涵盖存在者最一般的特征与关系；这类问题很快会转入更一般的形而上学，而形而上学是把本体论作为其一部分包含在内的哲学学科。他明确写：这里的边界有一点模糊。[1]
+        Peter van Inwagen、Meghan Sullivan 与 Sara Bernstein 的 SEP 条目 “Metaphysics”（2023 年 5 月 4 日实质性修订）开篇即说明：已经不容易说清形而上学是什么。古代和中世纪哲学家或许会按题材把它定义成研究「作为存在的存在」、事物的第一因或不变化之物的科学；但这样定义在今天不再可行，既因为否定这些对象的哲学家仍在做形而上学断言，也因为许多现在被看作形而上学的问题并不涉及第一因或不变化之物，例如自由意志或心身问题。[2]
+    summary: >-
+      先说一个不会太错的工作区分。本体论首先问：有什么？现实是由什么构成的？已存在的那些东西之间最一般的特征与关系是什么？Hofweber 把这当作对本体论的初步理解，并立刻补充：如何着手回答这些问题（本体论承诺）、这些问题本身究竟是什么（元本体论），已经使这个学科比「开清单」更复杂。[1]
+      形而上学则是一个更宽、也更不稳定的名称。van Inwagen、Sullivan 与 Bernstein 强调，今天不能再把它简单地定义成研究第一因或不变化之物；当代形而上学的问题清单已经扩展到模态、时空、持存与构成、因果与自由、心与物、社会形而上学等。[2]
+      二者的包含关系，在 Hofweber 的表述里相当直接：刚才那些关于共相与殊相、事件与关系的问题，会很快变成更一般的形而上学；而形而上学是把本体论作为其一部分包括进来的学科。[1]
+      因此，合理的用法通常是：凡是「有没有数、有没有共相、有没有上帝」这类存在问题，都算本体论，也算形而上学；但不是所有形而上学问题都只是在列存在清单，例如自由意志或心物关系，即便它们会牵出存在问题。
+      仍须保留的弹性是：不同传统对两个词的用法并不一致，「本体论」有时几乎被当作「形而上学」的同义词，有时又被收窄为形式化的范畴理论。权威条目选择的是说明这种含混，而不是颁布一条法律定义。[1][2]
+    definitions:
+    - term: 本体论（ontology）
+      text: >-
+        Hofweber 的初步表述：本体论是对「有什么」的研究；通常也被认为包括对已存在实体之最一般特征与关系的研究。除此之外，广义的本体论还包含如何裁定「有什么」（本体论承诺）以及这些问题本身是什么（元本体论）。[1]
+    - term: 形而上学（metaphysics）
+      text: >-
+        在 van Inwagen、Sullivan 与 Bernstein 的条目中，它不再能被稳定地定义成研究「作为存在的存在」、第一因或不变化之物的科学；当代用法覆盖一组已经明显扩大的问题，其中有些与第一因全然无关。[2]
+        在 Hofweber 的用法里，它是把本体论作为一部分包含在内的、更宽的哲学学科。[1]
+    - term: 元本体论（meta-ontology）
+      text: >-
+        Hofweber 用来指对「本体论问题究竟是什么、本体论要完成什么」的研究。狭义上它严格来说不是本体论，但广义的本体论通常包含这一自我研究。[1]
+    views:
+    - position: 本体论初步而言是研究「有什么」以及存在者最一般的特征与关系；这些问题会进入更宽的形而上学，而形而上学把本体论当作自己的一部分
+      consensus_role: 当代英文哲学中很常见的工作区分
+      evidence:
+        label: 权威哲学百科中的概念澄清，不是一项历史计量
+        note: >-
+          依据是 Hofweber 条目第 3.1 节的初步界定。他强调这只是 first approximation，有人会抗议这一定义，并且边界是模糊的。[1]
+      holders:
+      - name: Thomas Hofweber
+        identity: >-
+          *Stanford Encyclopedia of Philosophy* 条目 “Logic and Ontology” 的作者。本次打开的页面标明首次发布于 2004 年 10 月 4 日，实质性修订于 2023 年 3 月 13 日。[1]
+      argument: >-
+        Hofweber 先给出一个足够用的近似：本体论研究有什么。诸如有没有上帝、有没有共相，都是本体论问题，因为它们处理某类事物或更宽泛的实体是否存在。[1]
+        但他马上把范围扩大一圈：本体论通常也涵盖已存在实体的最一般特征与关系，例如共相如何与具有它的殊相关联，或「约翰吃饼干」这类事件如何关联到约翰、饼干和「吃」这个关系——前提是承认有事件、殊相和关系。[1]
+        正是在这里，他写下对原问题最直接的一句话：这类问题很快会转入更一般的形而上学，而形而上学是把本体论作为其一部分包含进来的哲学学科。边界有一点模糊，但至少可以分出两截工作：说出有什么，以及说出这些东西最一般的特征与关系。[1]
+        这个区分的用处在于避免两种夸大：既不要把本体论说成与形而上学互不相干的另一门科学，也不要把二者当成可以无损失地对调的同义词。
+      quotes:
+      - text: >-
+          As a first approximation, ontology is the study of what there is.
+        text_zh: >-
+          作为初步的近似，本体论是对「有什么」的研究。
+        attribution: Thomas Hofweber，Stanford Encyclopedia of Philosophy 条目 “Logic and Ontology”
+        locator: 第 3.1 节 “Different conceptions of ontology” 首句，页面标明实质性修订于 2023 年 3 月 13 日
+        ref: 1
+      - text: >-
+          These kinds of problems quickly turn into metaphysics more generally, which is the philosophical discipline that encompasses ontology as one of its parts. The borders here are a little fuzzy. But we have at least two parts to the overall philosophical project of ontology, on our preliminary understanding of it: first, say what there is, what exists, what the stuff of reality is made out of, secondly, say what the most general features and relations of these things are.
+        text_zh: >-
+          这类问题很快会转入更一般的形而上学，而形而上学是把本体论作为其一部分包含在内的哲学学科。这里的边界有一点模糊。但按照我们的初步理解，本体论这项整体的哲学规划至少有两个部分：第一，说出有什么、存在着什么、实在是由什么构成的；第二，说出这些事物最一般的特征与关系是什么。
+        attribution: Thomas Hofweber，同上
+        locator: 同节随后段落
+        ref: 1
+    - position: 形而上学不能再按古代的题材定义来划界；许多今天的形而上学问题并不等于「作为存在的存在」或「不变化之物」，因此它比本体论的初步定义更宽、也更杂
+      consensus_role: 对当代形而上学外延的标准说明
+      evidence:
+        label: 权威百科条目的开篇界定
+        note: >-
+          依据是 van Inwagen、Sullivan 与 Bernstein 条目的导论。它给出的是概念史和方法论上的判断，并说明古代定义为何失效。[2]
+      holders:
+      - name: Peter van Inwagen、Meghan Sullivan、Sara Bernstein
+        identity: >-
+          *Stanford Encyclopedia of Philosophy* 条目 “Metaphysics” 的作者。本次打开的页面标明首次发布于 2007 年 9 月 10 日，实质性修订于 2023 年 5 月 4 日。[2]
+      argument: >-
+        如果有人把形而上学直接等同于本体论，或等同于「研究存在本身的科学」，这个条目的开篇就是在劝阻这种过时的简便定义。
+        古代和中世纪哲学家或许还可以按题材来定义它：作为存在的存在、第一因、不变化之物。今天之所以不行，条目给出两个理由。第一，否认这些对象存在的哲学家，由此作出的仍然会被看作形而上学断言。第二，许多现在被视为形而上学（或至少部分是形而上学）的问题，与第一因或不变化之物毫无关系，例如自由意志，或心与物的问题。[2]
+        把这一点接回原问题：本体论仍然可以相对稳定地从「有什么」说起；形而上学则已经是一个外延扩大、内部不那么统一的领域。二者重叠很大，但当代形而上学的问题清单并不能全部还原成一份存在者目录。[2]
+      quotes:
+      - text: >-
+          It is not easy to say what metaphysics is. Ancient and Medieval philosophers might have said that metaphysics was, like chemistry or astrology, to be defined by its subject-matter: metaphysics was the “science” that studied “being as such” or “the first causes of things” or “things that do not change”. It is no longer possible to define metaphysics that way, for two reasons. First, a philosopher who denied the existence of those things that had once been seen as constituting the subject-matter of metaphysics—first causes or unchanging things—would now be considered to be making thereby a metaphysical assertion. Second, there are many philosophical problems that are now considered to be metaphysical problems (or at least partly metaphysical problems) that are in no way related to first causes or unchanging things—the problem of free will, for example, or the problem of the mental and the physical.
+        text_zh: >-
+          要说清形而上学是什么并不容易。古代和中世纪的哲学家或许会说，形而上学像化学或占星术一样，应由其题材来定义：形而上学是研究「作为存在的存在」、或「事物的第一因」、或「不变化之物」的「科学」。今天已经不能再那样定义形而上学，原因有二。第一，一位否认那些曾经被视为构成形而上学题材之物——第一因或不变化之物——之存在的哲学家，现在会被认为由此作出了一个形而上学断言。第二，有许多现在被视为形而上学问题（或至少部分是形而上学问题）的哲学问题，与第一因或不变化之物毫无关系——例如自由意志问题，或心与物的问题。
+        attribution: Peter van Inwagen、Meghan Sullivan 与 Sara Bernstein，Stanford Encyclopedia of Philosophy 条目 “Metaphysics”
+        locator: 条目开篇第一段，页面标明实质性修订于 2023 年 5 月 4 日
+        ref: 2
+    open_parts: >-
+      即使用上这两条权威界定，用词实践仍不统一：有的作者几乎互换这两个词，有的把本体论收窄为范畴表或形式本体论，有的传统（包括一些非欧洲传统）并不按这对英文标签来划分。两条 SEP 条目都提示了这种历史与跨传统的差异，本次没有把那些专条作为本题的核对对象。[1][2]
+      「本体论承诺」和元本体论会继续改变人们对「有什么」这个问题本身的理解；那已经是下一层争论，而不是对两个词的词典定义。
+    references:
+    - id: 1
+      citation: >-
+        Hofweber, T. (2023). Logic and ontology. In E. N. Zalta & U. Nodelman (Eds.), The Stanford Encyclopedia of Philosophy. 页面标明首次发布于 2004 年 10 月 4 日，实质性修订于 2023 年 3 月 13 日。本次按 2026-11-25 打开的页面核对。https://plato.stanford.edu/entries/logic-ontology/
+      url: https://plato.stanford.edu/entries/logic-ontology/
+    - id: 2
+      citation: >-
+        van Inwagen, P., Sullivan, M., & Bernstein, S. (2023). Metaphysics. In E. N. Zalta & U. Nodelman (Eds.), The Stanford Encyclopedia of Philosophy. 页面标明首次发布于 2007 年 9 月 10 日，实质性修订于 2023 年 5 月 4 日。本次按 2026-11-25 打开的页面核对。https://plato.stanford.edu/entries/metaphysics/
+      url: https://plato.stanford.edu/entries/metaphysics/

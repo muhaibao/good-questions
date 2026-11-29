@@ -1,0 +1,148 @@
+- id: 2026-11-30-psych-spaced
+  date: '2026-11-30'
+  category: psychology
+  title_zh: 间隔重复的闪卡真的有助于学习吗？
+  title_en: Are spaced flashcards effective for learning?
+  commentary: >-
+    许多学习软件把卡片按遗忘曲线反复推送，听起来既科学又省心；但实验室里「间隔优于集中」的稳健结论，并不能自动变成「任何科目上的 Anki 都有效」。需要分清间隔效应、提取练习，以及真正用闪卡做的实验各自测了什么。
+  source_name: Psychology Stack Exchange
+  source_url: https://psychology.stackexchange.com/questions/480/are-spaced-flashcards-effective-for-learning
+  author: Chris S
+  source_type: stackexchange
+  tags:
+  - 间隔效应
+  - 闪卡
+  - 记忆
+  - 学习
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-30'
+    consensus:
+      label: >-
+        在语词回忆等实验室任务以及若干偏教育情境的材料上，间隔练习与提取练习（测验效应）的证据相当强；专门用闪卡程序比较「大牌堆间隔」与「小牌堆集中/考前突击」的实验也支持间隔，但这些结果不能无条件外推到一切科目、一切软件算法或无限延长的间隔
+      note: >-
+        本题出自 Psychology Stack Exchange 上 Chris S 的提问，原问关心的是按错误程度加密重复的闪卡系统（如 SuperMemo）是否有严谨的经验支持、以及它们是否利用了已知的记忆机制。[5]
+        Cepeda、Pashler、Vul、Wixted 与 Rohrer 对语词回忆任务中分散练习的元分析（184 篇文章、317 项实验、839 次评估）表明：间隔学习相对集中学习稳定有益，且使保持最大化的学习间隔（ISI）会随保持间隔的延长而增大。[1]
+        Roediger 与 Karpicke 用短文材料表明，测验本身能提高长期保持，而且这种益处不能还原为测验提供了额外复习机会。[2]
+        Kornell 用基于网络的 GRE 式同义闪卡，在较接近真实使用的程序里比较大牌堆与小牌堆、以及跨日间隔与考前突击，同样得到间隔优势；但材料是同义对，被试主要是加州大学洛杉矶分校学生。[3]
+        间隔与提取练习的实验室证据强，不等于已经证明每一种商业间隔重复算法、或闪卡在一切学科上的迁移效果。
+    summary: >-
+      「间隔重复的闪卡是否有助于学习」，至少包含两层已经分开研究过的机制，以及一层更贴近原问的应用问题。[5] 第一层是间隔效应或分散练习：把同一材料的学习时段分开，通常比把它们挤在一起（集中练习）更有利于随后的回忆。Cepeda 等人的定量综述发现，这一效应在语词记忆任务中反复出现；不仅「隔开」优于「紧挨着」，在一定范围内拉长两次学习之间的间隔（滞后效应）也会提高成绩，但过长之后可能不再增益甚至下降，而且最佳 ISI 取决于你打算隔多久再来检验。[1]
+      第二层是提取练习或测验效应。闪卡之所以不同于单纯重读，是因为使用者往往要先尝试回忆再翻看答案。Roediger 与 Karpicke 让大学生学习科学短文：在五分钟后的即时测验上，反复学习还优于反复测验；但在两天或一周后，先前接受测验（即使没有反馈）的保持明显更好。在他们的实验 2 中，一周后重复测验组回忆出约 61%，重复学习组约 40%，尽管后者在学习阶段把材料读了更多遍，并且对自己一周后的记忆更有信心。[2]
+      第三层才是「闪卡」本身。Kornell 指出，许多间隔实验里的「集中」条件并不像真实使用闪卡：真实使用者很少把同一张卡片连续看两遍，而更常决定的是牌堆该有多大、各次学习该不该分在不同天。[3] 他让被试用网络程序学习 40 对 GRE 式同义词，20 对放在一个大牌堆里（间隔），20 对分成四个小牌堆（相对集中）。实验 1（20 名 UCLA 学生，约 24 小时后测验）中间隔组回忆 49%，集中组 36%。实验 2 与 3（各 25 人，学习跨越多日）中间隔相对集中的优势分别约为 33 与 31 个百分点；间隔也优于把材料集中到考前那天突击。把三次实验共 70 名被试合在一起，90% 的人在间隔条件下学得更好；然而在第一次学习结束时，做出偏向判断的人里有 72% 相信集中学习更有效。[3]
+      因此，对「这类闪卡系统有没有经验支持」的审慎回答是：间隔与提取练习本身有很强的实验基础，而且至少在同义词汇这类配对联想材料上，接近真实的闪卡程序也复制了间隔优势。但这仍是语词/短文记忆与大学生样本上的证据；最佳间隔随保持时间而变，扩展间隔是否优于固定间隔在 Cepeda 等人看来仍数据不足——尽管一些软件已假定扩展间隔更优。[1] 原问所举的 SuperMemo 式「错得越狠、重复越密」的具体公式，不能从这些综述里直接得到验证。
+    definitions:
+    - term: 分散练习 / 间隔效应（distributed practice / spacing effect）
+      text: >-
+        Cepeda 等人把分散练习效应定义为学习间隔（ISI，即同一材料不同学习时段之间的间隔）对随后测验成绩的影响。他们把「集中学习」限于同一项目的两次呈现之间相隔 0 个项目、且时间滞后小于 1 秒的情形；间隔效应指间隔学习相对于这种集中学习的增益，滞后效应则指「隔得更开」相对于「隔得较近」（但仍是间隔）的差异。[1]
+    - term: 学习间隔与保持间隔（ISI and retention interval）
+      text: >-
+        ISI 是两次学习同一材料之间的时间；保持间隔是最后一次学习与后来测验之间的时间。该综述的核心经验结论是：两者共同起作用，使保持最大化的 ISI 会随保持间隔的延长而增大。例如，保持间隔不到 1 分钟时，小于 1 分钟的 ISI 最好；保持间隔达 6 个月或更长时，至少 1 个月的 ISI 才最大化保持。[1]
+    - term: 测验效应 / 提取练习（testing effect / retrieval practice）
+      text: >-
+        指参加记忆测验不仅评估已有知识，还能提高随后的保持。Roediger 与 Karpicke 强调，这一效应不能简单归因于测验提供了再学习机会：他们的短文实验中，测验没有反馈，重学组在学习阶段接触到全部材料，但在延迟测验上仍不如先接受测验的被试。[2]
+    - term: 集中练习与考前突击（massing and cramming）
+      text: >-
+        在 Kornell 的闪卡实验里，「集中」并不是同一张卡片连续出现两次，而是把材料分成较小的牌堆，从而缩短一次学习会话内部两次见到同一张卡片的间隔；「突击」则指把等量学习集中到测验前最后一天。他发现，较大牌堆的间隔学习既优于小牌堆，也优于这种考前突击。[3]
+    milestones:
+    - year: '1885'
+      name: Ebbinghaus 发表《记忆》
+      explanation: >-
+        Hermann Ebbinghaus 的 Memory: A Contribution to Experimental Psychology（1885；本次打开的是 1913 年 Ruger 与 Bussenius 的英译本）用无意义音节在他本人身上做了精确测量。在讨论重复学习的一节里，他比较了把重复分布在若干天与把重复集中在前一天，并认为即便考虑到自己样本很小，差异也大到值得注意：适当的时间分布明显比一次集中更有利。这是间隔研究的历史起点，材料与程序都不是现代闪卡，也不能当作闪卡有效的主要证据。[4]
+    - year: '2006'
+      name: Cepeda 等人发表语词回忆中分散练习的定量综述
+      explanation: >-
+        Psychological Bulletin 第 132 卷第 3 期，第 354–380 页。作者当时的署名单位为：Cepeda，加州大学圣地亚哥分校与科罗拉多大学博尔德分校；Pashler、Vul 与 Wixted，加州大学圣地亚哥分校；Rohrer，南佛罗里达大学。通讯作者为 Cepeda。[1]
+    - year: '2006'
+      name: Roediger 与 Karpicke 发表短文材料上的测验效应实验
+      explanation: >-
+        “Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention”，Psychological Science 第 17 卷第 3 期，第 249–255 页。两位作者当时署名为华盛顿大学圣路易斯分校。[2]
+    - year: '2009'
+      name: Kornell 发表闪卡情境中的间隔与突击实验
+      explanation: >-
+        “Optimising Learning Using Flashcards: Spacing Is More Effective Than Cramming”，Applied Cognitive Psychology 第 23 卷，第 1297–1317 页。通讯信息写明作者当时在加州大学洛杉矶分校心理学系。[3]
+    views:
+    - position: 在语词回忆任务中，间隔学习相对集中学习有稳定益处，但最佳学习间隔取决于打算保持多久，并非「隔得越开越好」
+      consensus_role: 学习与记忆文献中最为稳健的经验概括之一，也是闪卡软件所援引的主要实验室基础
+      evidence:
+        label: 针对语词回忆任务的大型定量综述，不是对闪卡软件或课堂成绩的直接元分析
+        note: >-
+          纳入 184 篇文章中的 317 项实验、839 次评估；分析区分了间隔效应与滞后效应，并考察扩展 ISI 的证据。[1] 作者提醒：约 85% 的成绩差异数据来自 18–35 岁的年轻成人；关于儿童在一天或更长保持间隔上的证据仍不足，他们明确说，在以月或年为保持间隔、以日或月为 ISI 的条件下，当时没有可用数据来断言儿童的长期记忆一定受益于分散练习。[1] 对教育上相关的周、月、年尺度，他们也呼吁更多研究。在保持间隔超过一个月的那些被讨论的研究中，分散练习相对集中练习的平均观察收益为 15%。[1] 文件抽屉问题被承认，但作者认为，在效应较大时，需要极高比例的未发表零结果才能推翻结论。[1]
+      holders:
+      - name: Nicholas J. Cepeda、Harold Pashler、Edward Vul、John T. Wixted、Doug Rohrer
+        identity: >-
+          该文作者。署名单位分别为：Cepeda，加州大学圣地亚哥分校与科罗拉多大学博尔德分校心理学系（通讯地址在博尔德）；Pashler、Vul、Wixted，加州大学圣地亚哥分校心理学系；Rohrer，南佛罗里达大学心理学系。[1]
+      argument: >-
+        这篇综述要回答的不是「闪卡好不好用」，而是：在语词回忆传统里，把学习时间怎样排开才会改变后来的测验成绩。[1] 他们的总括是：间隔相对集中的益处一再出现，且不取决于保持间隔的长短；在一定范围内，拉长学习之间的时间滞后还会带来额外好处；可是一旦学习会话之间的间隔变得相当长，再增加间隔对后来测验要么没有作用，要么会损害记忆。[1] 使成绩最高的那个 ISI，本身会随保持间隔变长而变长，因此不存在一个对所有使用情境都最优的单一间隔。[1]
+        对教育实践，他们明确肯定：把既定量的学习分配到不同天，而不是挤在同一天，会大大改善在较长时期内的保持，并认为文献已经提示这种分配很可能显著改善学生对课程材料的保持。[1] 但他们同时写到，扩展间隔（越记越牢就隔得越久）总体上或有益处、或与固定间隔相似，而损害与获益的例子都存在，现有数据还不足以断定它是否真有帮助——尽管有些软件开发者已经假定扩展间隔优于固定间隔，并举 SuperMemo 相关工作为例。[1] 这一点直接关系到原问里那种「错得越狠、重复越密」的算法：机制上它利用的是间隔与提取，但其具体公式并不能从这篇综述得到检验。
+      quotes:
+      - text: >-
+          More than 100 years of distributed practice research have demonstrated that learning is powerfully affected by the temporal distribution of study time. More specifically, spaced (vs. massed) learning of items consistently shows benefits, regardless of retention interval, and learning benefits increase with increased time lags between learning presentations. On the other hand, it seems clear that once the interval between learning sessions reaches some relatively long amount of time, further increases either have no effect upon or decrease memory as measured in a later test.
+        text_zh: 一百多年的分散练习研究已经表明，学习受到学习时间之时间分布的有力影响。更具体地说，项目的间隔学习（相对集中学习）稳定地显示出益处，无论保持间隔如何，而且学习之间的时间滞后增加时，学习收益也会增加。另一方面，似乎可以清楚看到：一旦学习会话之间的间隔达到某个相当长的时间，再增加间隔对后来测验所测的记忆要么没有作用，要么会使之下降。
+        attribution: Cepeda, Pashler, Vul, Wixted, and Rohrer, Distributed Practice in Verbal Recall Tasks
+        locator: Psychological Bulletin 132(3), 2006, Summary 一节，约第 370–371 页
+        ref: 1
+    - position: 提取练习（测验）能提高长期保持，其作用超过单纯的额外学习；这是闪卡可能有效的第二条机制，但所证明的是对短文的自由回忆，而不是闪卡软件本身
+      consensus_role: 测验效应文献中的经典实验示范，常被用来解释「为何翻卡片比重读更有用」
+      evidence:
+        label: 两项以教育相关短文为材料、无反馈自由回忆测验的实验室实验
+        note: >-
+          实验 1 有 120 名华盛顿大学本科生，在五分钟、两天或一周后测验；五分钟时重学优于测验（81% 对 75%），两天后则为 68% 对 54%，一周后 56% 对 42%。实验 2 有 180 名 18 至 24 岁的华盛顿大学本科生，比较 SSSS、SSST 与 STTT，五分钟或一周后测验。[2] 材料是两篇科学主题短文，不是闪卡或词对；测验没有反馈。作者也讨论了边界条件，但本文只依据这篇已打开的报告，不转述其中仅作为引文出现、本次未打开的后续研究的具体数字。
+      holders:
+      - name: Henry L. Roediger, III、Jeffrey D. Karpicke
+        identity: 该文作者，当时署名为华盛顿大学圣路易斯分校（Washington University in St. Louis）。通讯地址为华盛顿大学心理学系。[2]
+      argument: >-
+        如果闪卡只是把材料再展示一遍，那么它的好处也许不过是多读了几次。Roediger 与 Karpicke 正是要排除这种解释：测验组在测验阶段得不到反馈，因而并不重新看到全部短文，而重学组可以再次经历 100% 的材料。[2] 结果却出现交叉：刚学完时，读得越多记得越多；隔两天或一周再测，先前被要求回忆的人忘得更少。实验 2 把这一模式表现得更清楚——一周后，重复测验组回忆约 61%，只测一次的组约 56%，四次都在学习的组约 40%；按比例计算，SSSS 组忘掉约 52%，SSST 组约 28%，STTT 组约 14%。[2] 与此同时，重复学习组对一周后成绩的信心反而更高。[2]
+        这对闪卡的含义是机制性的，而不是对某一款软件的产品评估：要求自己先提取、再核对，可能比反复阅读更能抵抗遗忘。它并不自动证明，所有使用闪卡的科目、题型或评分标准都会得到同样大的效应，因为这里测量的是对短文意元的自由回忆。
+      quotes:
+      - text: >-
+          Taking a memory test not only assesses what one knows, but also enhances later retention, a phenomenon known as the testing effect. We studied this effect with educationally relevant materials and investigated whether testing facilitates learning only because tests offer an opportunity to restudy material. In two experiments, students studied prose passages and took one or three immediate free-recall tests, without feedback, or restudied the material the same number of times as the students who received tests. Students then took a final retention test 5 min, 2 days, or 1 week later. When the final test was given after 5 min, repeated studying improved recall relative to repeated testing. However, on the delayed tests, prior testing produced substantially greater retention than studying, even though repeated studying increased students’ confidence in their ability to remember the material.
+        text_zh: 参加记忆测验不仅评估一个人知道什么，还能增强随后的保持，这一现象被称为测验效应。我们用与教育相关的材料研究这一效应，并考察测验促进学习是否仅仅因为测验提供了重新学习材料的机会。在两项实验中，学生先学习散文短文，再接受一次或三次即时的、无反馈的自由回忆测验，或者把材料重新学习与接受测验的学生相同的次数。然后他们在五分钟、两天或一周后接受最终保持测验。当最终测验在五分钟后进行时，重复学习相对重复测验提高了回忆。然而在延迟测验上，先前的测验带来了比学习明显更大的保持，尽管重复学习提高了学生对自己记住该材料之能力的信心。
+        attribution: Henry L. Roediger, III, and Jeffrey D. Karpicke, Test-Enhanced Learning
+        locator: Psychological Science 17(3), 2006, 摘要，第 249 页
+        ref: 2
+    - position: 在接近真实使用的词汇闪卡程序中，较大牌堆带来的间隔优于小牌堆集中，也优于考前突击；但学习者常常误以为集中学习更有效
+      consensus_role: 直接用闪卡程序检验间隔与突击的关键实验证据，范围限于 GRE 式同义对与大学生样本
+      evidence:
+        label: 三项被试内的网络闪卡实验，材料为 40 对同义词
+        note: >-
+          实验 1：20 名 UCLA 学生，只操纵一次会话内部的牌堆大小，约 24 小时后测验，间隔 49%（SD 27）对集中 36%（SD 26），d = 0.48；两组学习时间无显著差异。[3] 实验 2：25 名 UCLA 学生，学习跨四天，第五天测验，间隔 54%（SD 35）对集中 21%（SD 19），d = 1.18；间隔也优于第四天突击（34%）。[3] 实验 3：25 名 UCLA 本科生在线参与，四天学习后第五天有总复习、第六天测验，间隔 65%（SD 28）对集中 34%（SD 28）；相对第四天首次学习的突击项目为 37%。[3] 合在一起 70 人中 90% 间隔更好。这些是配对联想词汇，不是概念理解、问题解决或运动技能；也不是对 Anki 或 SuperMemo 算法的产品试验。Kornell 还指出，集中条件并不是同一张卡片连续出现两次，时间由被试自定步调。[3]
+      holders:
+      - name: Nate Kornell
+        identity: >-
+          该文唯一作者；通讯信息为加州大学洛杉矶分校心理学系（Department of Psychology, University of California, Los Angeles）。[3]
+      argument: >-
+        Kornell 的出发点，正是实验室间隔效应与真实学习行为之间的缝隙：间隔效应已被数百项实验证明，却迟迟进不了教室与自学，部分原因是许多实验的「集中」条件并不像学生实际使用闪卡的方式。[3] 他因此比较两种学生真会做的决定——一次拿多少张卡片、要不要把学习分到不同天——并另设考前突击对照。三次实验都显示大牌堆（间隔）优于小牌堆；在跨日程序里，间隔也优于把同等时间压到测验前一天。[3]
+        同样重要的是元认知：第一次学习结束时，被试常常预测集中条件会记得更多，而这与后来的真实成绩相反。实验 3 中，间隔条件的最终成绩比集中高出 31 个百分点，被试却预测间隔会低 14 个百分点。[3] 一个自然的解释是：小牌堆里重复来得快，当时提取更流利，于是被误当成长期学会了。[3] 所以，即使「间隔闪卡有效」在这类词汇任务上得到支持，使用者的直觉仍可能把他们推向更无效的小牌堆或突击。
+      quotes:
+      - text: >-
+          The spacing effect—that is, the benefit of spacing learning events apart rather than massing them together—has been demonstrated in hundreds of experiments, but is not well known to educators or learners. I investigated the spacing effect in the realistic context of flashcard use. Learners often divide flashcards into relatively small stacks, but compared to a large stack, small stacks decrease the spacing between study trials. In three experiments, participants used a web-based study programme to learn GRE-type word pairs. Studying one large stack of flashcards (i.e. spacing) was more effective than studying four smaller stacks of flashcards separately (i.e. massing). Spacing was also more effective than cramming—that is, massing study on the last day before the test. Across experiments, spacing was more effective than massing for 90% of the participants, yet after the first study session, 72% of the participants believed that massing had been more effective than spacing.
+        text_zh: 间隔效应——即把学习事件隔开、而不是把它们集中在一起所带来的益处——已在数百项实验中得到证明，但并不为教育者或学习者所熟知。我在闪卡使用这一现实情境中考察了间隔效应。学习者常常把闪卡分成较小的牌堆，但与一个大牌堆相比，小牌堆会缩短各次学习尝试之间的间隔。在三项实验中，被试使用一个基于网络的学习程序来学习 GRE 类型的词对。学习一整大叠闪卡（即间隔）比把闪卡分成四小叠分别学习（即集中）更有效。间隔也比突击更有效——所谓突击，就是把学习集中在测验前最后一天。在各项实验中，对 90% 的被试而言间隔比集中更有效，然而在第一次学习会话之后，72% 的被试相信集中比间隔更有效。
+        attribution: Nate Kornell, Optimising Learning Using Flashcards
+        locator: Applied Cognitive Psychology 23 (2009)，摘要，第 1297 页
+        ref: 3
+    open_parts: >-
+      上述证据支持的是「间隔」与「先提取再核对」这两条机制，以及它们在语词回忆、科学短文和 GRE 式同义闪卡上的表现，而不是一个关于所有间隔重复软件、所有科目的普遍定理。[1][2][3] 原问所举的 SuperMemo 一类系统还包含特定的扩展间隔公式；Cepeda 等人明确认为，扩展间隔是否优于均匀间隔，在教育上相关的长保持间隔上仍数据不足，不能因为软件已经采用某种「通用公式」就当作已证实。[1]
+      迁移与边界条件仍然开放。Cepeda 等人的材料以语词回忆为主，并区分了配对联想与词表回忆在分析清晰度上的差异；Roediger 与 Karpicke 测的是短文意元的自由回忆；Kornell 测的是同义对的线索回忆。对数学推导、概念迁移、运动技能或理解性论述，本次没有打开相应的专项实验来给出数字。最佳 ISI 随保持间隔变化，意味着「隔得越开越好」并不成立；若间隔大到无法成功提取，益处也可能消失——Kornell 与 Cepeda 的讨论都指向这一点，但具体的失败阈值要由特定材料与测验来决定。[1][3]
+      此外，这些实验大多是年轻人、短期或中等延迟、在受控或半受控程序中完成的。把它们说成「每天使用闪卡应用程序就一定能学会任何东西」，是把证据推得过远。
+    references:
+    - id: 1
+      citation: >-
+        Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., & Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. Psychological Bulletin, 132(3), 354–380.
+      url: https://escholarship.org/content/qt3rr6q10c/qt3rr6q10c.pdf
+    - id: 2
+      citation: >-
+        Roediger, H. L., III, & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. Psychological Science, 17(3), 249–255.
+      url: https://learninglab.psych.purdue.edu/downloads/2006/2006_Roediger_Karpicke_PsychSci.pdf
+    - id: 3
+      citation: >-
+        Kornell, N. (2009). Optimising learning using flashcards: Spacing is more effective than cramming. Applied Cognitive Psychology, 23, 1297–1317.
+      url: https://web.williams.edu/Psychology/Faculty/Kornell/Publications/Kornell.2009b.pdf
+    - id: 4
+      citation: >-
+        Ebbinghaus, H. (1913). Memory: A contribution to experimental psychology (H. A. Ruger & C. E. Bussenius, Trans.). Teachers College, Columbia University. (Original work published 1885)
+      url: https://archive.org/details/memorycontributi00ebbiuoft
+    - id: 5
+      citation: >-
+        Chris S. (2012). Are spaced flashcards effective for learning? Psychology Stack Exchange.
+      url: https://psychology.stackexchange.com/questions/480/are-spaced-flashcards-effective-for-learning

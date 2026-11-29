@@ -1,0 +1,159 @@
+- id: 2026-11-22-ai-ssl
+  date: '2026-11-22'
+  category: ai
+  title_zh: 机器学习中的自监督学习是什么？
+  title_en: What is self-supervised learning in machine learning?
+  commentary: 监督要用昂贵的人工标注，无监督又常被说成「完全没有标签」。自监督学习把监督信号从输入里造出来，既改变了训练方式，也逼我们重新划分这组概念。
+  source_name: Artificial Intelligence Stack Exchange
+  source_url: https://ai.stackexchange.com/questions/10623/what-is-self-supervised-learning-in-machine-learning
+  author: nbro
+  source_type: stackexchange
+  tags:
+  - 自监督学习
+  - 表征学习
+  - 对比学习
+  - 掩码预测
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-22'
+    consensus:
+      label: 把「用输入自身构造监督信号来学习表征」视为自监督学习的核心，是近年文献中相当稳定的用法；它与依赖人工标注的监督学习对比清楚，但与「无监督学习」的边界，以及生成、对比、掩码预测等路线应如何归类，仍有多种并存的划分，并非单一形式化
+      note: >-
+        Liu 等人的综述把自监督表征学习概括为「以输入数据自身为监督」，并按训练目标分成生成、对比、以及生成-对比（对抗）三类。[1]
+        LeCun 在 Meta AI 的立场文章中，把自监督学习视为让系统从远更大规模的未标注数据中获取背景知识的路径。[2]
+        BERT 以掩码语言模型示范了「从输入中挖去一部分再预测」的预训练，[3] SimCLR 则以对比预测任务示范了另一条有影响的视觉表征路线。[4]
+        各路线在目标函数和经验表现上差异很大，分类框架本身也随作者而变。
+    summary: >-
+      自监督学习（self-supervised learning, SSL）通常指：不依赖人工标注，而是从输入数据自身构造监督信号，再用类似监督学习的目标去训练模型——尤其是为了学到可迁移到下游任务的表征。[1][4]
+      因此，它与监督学习的关键差别不在「有没有损失函数或标签」，而在标签从何而来：监督用的是人提供的类别或对齐标注；自监督的「标签」由数据的某种可恢复结构给出，例如被掩码的词、同一图像的两种增广，或需要重构的输入部分。[1][3][4]
+      与「无监督学习」的关系更为含混。许多自监督方法确实在未标注语料或图像上预训练，因而常被放在无监督名下；但它们又明确使用预测、分类或对比等有监督式目标。Liu 等人的处理是把它当作一种替代范式来综述，而不是把它等同于经典聚类意义上的无监督。[1]
+      在具体做法上，生成式路线（自回归、自编码、掩码预测等）强调恢复输入的缺失或被扰动部分，BERT 的掩码语言模型是自然语言里最有影响的例子之一；[1][3] 对比式路线则在表征空间里拉近正样本、推开负样本，SimCLR 是视觉领域一个被广泛引用的简化框架。[4]
+      Liu 等人还单列了生成-对比（对抗）一类。这些划分有助于对照目标函数，但并不是公认定税则：掩码预测既可以看成生成，也可以看成一种预测式预训练；后文出现的非对比、联合嵌入等方法，也不一定落在他们 2021 年综述的三分法里。[1][2]
+    definitions:
+    - term: 自监督学习（self-supervised learning）
+      text: Liu 等人的表述是：自监督表征学习「以输入数据自身为监督」，并服务于几乎各类下游任务。[1] 用更浅白的话说，就是让模型完成一个可以从数据里自动出题、自动给答案的任务（例如猜被遮住的词），从而先把表征学好。
+    - term: 前置任务 / 下游任务（pretext task / downstream task）
+      text: SimCLR 把一类做法写成：用与监督学习相似的目标函数，但让网络去完成前置任务，其输入和标签都来自未标注数据集。[4] 下游任务则是真正关心的应用（分类、问答等）；预训练得到的表征再被迁移或微调。
+    - term: 掩码语言模型（masked language model, MLM）
+      text: BERT 用来摆脱「只能从左到右建模」限制的预训练目标：随机遮盖输入中的部分词元，要求模型只根据上下文预测被遮盖位置的原始词。[3]
+    milestones:
+    - year: '2019'
+      name: BERT 的掩码预训练
+      explanation: Devlin 等人在 NAACL-HLT 发表 BERT，用掩码语言模型在未标注文本上预训练双向 Transformer，再以少量任务层微调到多项 NLP 任务。[3]
+    - year: '2020'
+      name: SimCLR 的对比学习框架
+      explanation: Chen、Kornblith、Norouzi 与 Hinton 提出一个不依赖特殊结构或记忆库的视觉对比学习框架，并系统考察增广、投影头与批量大小等要素。[4]
+    - year: '2021'
+      name: 对 SSL 路线的综述与立场表述
+      explanation: Liu 等人按生成、对比、生成-对比整理了当时的方法；[1] LeCun 在 Meta AI 文章中把自监督称为通向更一般智能的重要步骤。[2]
+    views:
+    - position: 自监督学习的核心是从输入自身构造监督信号，从而学习可迁移的表征；它补充的是人工标注的匮乏，而不是取消「预测」这件事
+      consensus_role: 近年综述与代表性工作中较稳定的核心定义，也是理解它与监督学习之差别的出发点
+      evidence:
+        label: 同行评议综述的概念界定，辅以作者官方立场文章
+        note: >-
+          Liu 等人为 arXiv:2006.08218v5（2021-03-20）的综述，作者单位署为清华大学计算机系等；该预印本页眉与 arXiv 摘要页记有后来发表于 IEEE TKDE 的 DOI（10.1109/TKDE.2021.3090866），但本次引用与核对依据的是已打开的 arXiv v5 全文，不是 IEEE 正式排印本。[1]
+          LeCun 的文章是 2021 年 3 月 4 日发布于 Meta AI 的立场性博文，不是同行评议论文，反映的是作者当时的研究判断。[2]
+      holders:
+      - name: Xiao Liu、Fanjin Zhang、Zhenyu Hou、Li Mian、Zhaoyu Wang、Jing Zhang、Jie Tang
+        identity: >-
+          《Self-supervised Learning: Generative or Contrastive》作者。据该文，Xiao Liu、Fanjin Zhang、Zhenyu Hou 任职于清华大学计算机科学与技术系；通讯作者 Jie Tang 为该系教授，并署清华大学信息科学与技术国家实验室，文中标明 IEEE Fellow；Li Mian 署北京理工大学；Zhaoyu Wang 署安徽大学；Jing Zhang 署中国人民大学。[1]
+      - name: Yann LeCun
+        identity: '2021 年 Meta AI 立场文章《Self-supervised learning: The dark matter of intelligence》署名作者，文末写作身份为 VP and Chief AI Scientist。[2]'
+      argument: >-
+        Liu 等人把监督深度学习的瓶颈写成对人工标注的重度依赖，并把自监督当作一种替代：先用数据自身提供的监督去学表征，再服务于下游任务。[1] 在他们归纳的特征里，一是用某种「半自动」过程从数据中取得「标签」，二是从已观察到的部分去预测数据的其他部分。[1]
+        LeCun 从另一侧强调同一逻辑：纯监督把系统训成只会做被标注过的任务，而要获得更一般的背景知识，一条有希望的路是自监督，因为它能利用数量上高几个数量级的数据。[2]
+        对原问题而言：自监督并不是「完全没有对错信号」，而是「对错信号不必由人逐条写出」。它与监督学习分享预测与损失，与许多无监督工作分享「不用人工标签」；含混往往来自把这三组词当成互斥的箱子。
+      quotes:
+      - text: >-
+          Self-supervised representation learning leverages input data itself as
+          supervision and benefits almost all types of downstream tasks.
+        text_zh: 自监督表征学习以输入数据自身为监督，并几乎能使所有类型的下游任务受益。
+        attribution: 'Xiao Liu 等，Self-supervised Learning: Generative or Contrastive'
+        locator: 摘要，arXiv:2006.08218v5，第 1 页
+        ref: 1
+      - text: >-
+          We believe that self-supervised learning (SSL) is one of the most promising
+          ways to build such background knowledge and approximate a form of common
+          sense in AI systems.
+        text_zh: 我们相信，自监督学习（SSL）是构建这类背景知识、并在人工智能系统中逼近某种常识的最有希望的途径之一。
+        attribution: 'Yann LeCun，Self-supervised learning: The dark matter of intelligence'
+        locator: 提出「背景知识 / 常识」问题之后、转入 SSL 的段落，Meta AI，2021-03-04
+        ref: 2
+    - position: 一条主要路线是生成式或预测式的：从输入的可见部分恢复被掩盖、被扰动或尚未出现的部分，BERT 的掩码语言模型是自然语言中的典范
+      consensus_role: 预训练语言模型中极有影响的做法，也被综述归入生成式自监督的重要实例
+      evidence:
+        label: 会议论文中的方法与结果报告，以及综述中的归类
+        note: >-
+          本次打开的是 NAACL-HLT 2019 正式论文（ACL Anthology PDF，页码 4171–4186）。BERT 报告的是 2018–2019 年的预训练与微调结果，并不单独负责定义「全部自监督学习」。[3]
+          Liu 等人把它放在生成式方法的讨论脉络中；这一归类是综述作者的分析框架，不是 BERT 原文的自称。[1]
+      holders:
+      - name: Jacob Devlin、Ming-Wei Chang、Kenton Lee、Kristina Toutanova
+        identity: '《BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding》（NAACL-HLT, 2019）作者，单位署为 Google AI Language。[3]'
+      argument: >-
+        BERT 的出发点是：当时许多预训练只用从左到右（或浅层拼接双向）的语言模型，这对需要两侧上下文的任务并不理想。[3] 他们采用掩码语言模型——随机遮盖输入中的一些词元，只根据上下文预测被遮盖位置的原词——从而使深层双向 Transformer 可以在未标注文本上预训练，再加一个输出层微调到多种下游任务。[3]
+        在实现上，他们随机选取约 15% 的词元位置作为预测目标，并以不同方式替换这些位置。[3] 这正是「用输入自身出题」：答案本来就在句子里，只是训练时被拿掉了。
+        需要分开的是：掩码预测是生成/重建家族中非常成功的一种，但不是自监督的唯一定义；对比学习走的是另一套目标，而且即使在语言里，从左到右的自回归预训练也与 BERT 的双向掩码不同。[1][3][4]
+      quotes:
+      - text: >-
+          BERT alleviates the previously mentioned unidirectionality constraint by
+          using a “masked language model” (MLM) pre-training objective, inspired by
+          the Cloze task (Taylor, 1953). The masked language model randomly masks
+          some of the tokens from the input, and the objective is to predict the
+          original vocabulary id of the masked word based only on its context.
+        text_zh: BERT 通过使用「掩码语言模型」（MLM）这一预训练目标来缓解前面提到的单向性限制，该目标受到完形填空任务的启发（Taylor, 1953）。掩码语言模型随机遮盖输入中的部分词元，目标是仅根据其上下文预测被遮盖词的原始词表编号。
+        attribution: Jacob Devlin 等，BERT
+        locator: 第 1 节 Introduction，NAACL-HLT 2019，第 4171–4172 页
+        ref: 3
+    - position: 另一条主要路线是对比学习：在表征空间中识别何为同一输入的不同视图，SimCLR 是一个被广泛引用的视觉框架
+      consensus_role: 视觉自监督在 2020 年前后最有影响的方法家族之一，与生成/掩码路线并列，而不是互相取代
+      evidence:
+        label: 会议论文中的方法与 ImageNet 实验，以及综述中的对照分类
+        note: >-
+          本次打开的是 arXiv:2002.05709v3（2020-07-01），题名页标明为 ICML 2020。文中 76.5% 等数字是作者在当时设定下的报告，不应被读成此后所有对比方法的固定上限。[4]
+          Liu 等人把对比学习列为与生成式并列的一类目标，并另设生成-对比（对抗）一类；三分法是该综述的整理，后续还出现了少用或不用负样本的联合嵌入方法，不在本次逐一核对范围内。[1]
+      holders:
+      - name: Ting Chen、Simon Kornblith、Mohammad Norouzi、Geoffrey Hinton
+        identity: 《A Simple Framework for Contrastive Learning of Visual Representations》（ICML / arXiv:2002.05709v3, 2020）作者，单位署为 Google Research, Brain Team；通讯作者为 Ting Chen。[4]
+      argument: >-
+        SimCLR 把许多先前的对比自监督算法简化为一个框架：对同一图像做不同增广，得到正样本对，再在一个投影后的空间里做对比预测——即在一批样本中认出哪一个是对应的另一视图。[4] 作者强调，这类判别式做法使用的目标函数与监督学习相似，但前置任务的输入和标签都来自未标注数据。[4]
+        他们系统考察了增广组合、表征与对比损失之间的非线性投影、以及更大批量与更多训练步数的作用，并报告在 ImageNet 线性评估等设定下明显改进了当时的自监督与半监督结果。[4]
+        与 BERT 对照：一条路是预测被拿掉的输入部分，另一条路是判断两个视图是否匹配。二者都在「自己给自己出题」，但损失、所需负样本、以及对输入重构的依赖都不同。这也是为什么「自监督是什么」不能只举一个算法来回答。[1][4]
+      quotes:
+      - text: >-
+          Discriminative approaches learn representations using objective functions
+          similar to those used for supervised learning, but train networks to perform
+          pretext tasks where both the inputs and labels are derived from an unlabeled
+          dataset.
+        text_zh: 判别式方法使用与监督学习相似的目标函数来学习表征，但训练网络去完成前置任务，其输入和标签都来自未标注数据集。
+        attribution: Ting Chen、Simon Kornblith、Mohammad Norouzi 与 Geoffrey Hinton，SimCLR
+        locator: 第 1 节 Introduction，arXiv:2002.05709v3，论文第 1 页
+        ref: 4
+    open_parts: >-
+      「自监督」一词在表征学习、机器人与强化学习里都出现过，用法并不完全相同；本文依据的是表征学习文献中的主流用法，不把其他领域的全部用法写成已经统一。[1]
+      生成、对比、掩码预测、对抗以及后来的非对比联合嵌入，是重叠的方法家族而不是互斥的分类学；Liu 等人 2021 年的三分法是一种有用的对照，不是此后必须遵守的标准税则。[1]
+      自监督预训练能把多少「常识」或世界知识装进模型，仍是开放问题：LeCun 把它写成一条有希望的路，同时也承认离所谓人类水平的智能还很远。[2]
+      下游效果随数据、增广、模型规模和评估协议而变，不宜把某一年度的 ImageNet 或 GLUE 数字外推成对「自监督是否已经取代监督」的判决。
+    references:
+    - id: 1
+      citation: >-
+        Liu, X., Zhang, F., Hou, Z., Mian, L., Wang, Z., Zhang, J., & Tang, J. (2021).
+        Self-supervised Learning: Generative or Contrastive. arXiv:2006.08218v5.
+        该预印本后在 IEEE Transactions on Knowledge and Data Engineering 发表（DOI: 10.1109/TKDE.2021.3090866）；本次引文按已打开的 arXiv v5 全文核对。
+      url: https://arxiv.org/abs/2006.08218
+    - id: 2
+      citation: >-
+        LeCun, Y. (2021, March 4). Self-supervised learning: The dark matter of intelligence.
+        Meta AI.
+      url: https://ai.meta.com/blog/self-supervised-learning-the-dark-matter-of-intelligence/
+    - id: 3
+      citation: >-
+        Devlin, J., Chang, M.-W., Lee, K., & Toutanova, K. (2019). BERT: Pre-training of
+        Deep Bidirectional Transformers for Language Understanding. In Proceedings of
+        NAACL-HLT 2019 (pp. 4171–4186).
+      url: https://aclanthology.org/N19-1423.pdf
+    - id: 4
+      citation: >-
+        Chen, T., Kornblith, S., Norouzi, M., & Hinton, G. (2020). A Simple Framework for
+        Contrastive Learning of Visual Representations. arXiv:2002.05709v3. 该文发表于 ICML 2020；本次引文按已打开的 arXiv v3 全文核对。
+      url: https://arxiv.org/abs/2002.05709

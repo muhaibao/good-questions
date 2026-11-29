@@ -1,0 +1,209 @@
+- id: 2026-11-22-psych-dreams
+  date: '2026-11-22'
+  category: psychology
+  title_zh: 关于解梦，当前被接受的科学是什么？
+  title_en: What is the current "accepted" science behind dream interpretation?
+  commentary: 「梦为什么会出现、内容从哪来」与「能否用一套符号词典把隐义翻译出来」，并不是同一个问题。把二者分开，才不会把历史理论误写成已经验收的科学。
+  source_name: Psychology Stack Exchange
+  source_url: https://psychology.stackexchange.com/questions/643/what-is-the-current-accepted-science-behind-dream-interpretation
+  author: Rahul
+  source_type: stackexchange
+  tags:
+  - 解梦
+  - 精神分析
+  - 激活-合成
+  - 睡眠
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-22'
+    consensus:
+      label: 当代科学大体不支持「存在一套可把梦符号稳定译成隐义的词典」；但对做梦的功能与内容来源，仍有多种互相竞争的理论，没有被普遍验收的唯一官方理论
+      note: >-
+        Freud 把解梦写成通向无意识的 via regia，并主张梦是愿望的实现；他自己也批评通俗解梦书式的密码法缺乏可靠钥匙。[1] Hobson 与 McCarley 的激活–合成假说认为，梦的动力主要来自脑干对前脑的周期性激活，前脑是在整合相对嘈杂的信号，因而无需再假定一个为审查官服务的伪装机制。[2]
+        Domhoff 在 2019 年的评估中写道：到 1990 年代，实验室内外的研究已使人对弗洛伊德梦理论的许多要点产生强烈怀疑；象征要素即使存在也似乎并不频繁，该理论很难在治疗共同体之外获得接受。[3]
+        与此同时，关于梦是否具有适应功能，Revonsuo 提出威胁模拟，另有记忆巩固与神经认知/连续性等路线；Domhoff 明确说，被他拿来比较的四种理论都受到有力批评，而且他自己的神经认知理论也尚未被其他研究者普遍采纳。[3][4][5]
+        因此，「当前被接受的科学」首先是：不要把经典精神分析式解梦当成已证实的解码术；其次是：做梦的科学仍是一个有竞争理论的领域。
+    summary: >-
+      原问题问的是解梦：在列出的多种心理学思路里，哪一种最被科学共同体视为「正确」。这里必须先分开两件事。一件是梦的科学——睡眠中为什么会出现有意识的经验、这些经验的形式与内容从何而来；另一件是解梦——能否把梦中的形象当作符号，翻译成一套稳定的隐义。[1][5]
+      Freud 的《梦的解析》是现代讨论的历史起点。他拒绝两种通俗方法：把梦当作整体比喻的「象征解梦」，以及查阅解梦书、把每个符号按固定钥匙替换的「密码法」；认为前者难以普遍陈述，后者缺少可靠的钥匙。但他坚持梦确实有意义，并发展出以自由联想通向「梦念」的方法，把显梦看成经过梦工作改造的愿望实现。[1]
+      1977 年，Hobson 与 McCarley 依据脑干与 REM 睡眠的神经生理证据提出激活–合成假说：梦的形式特征在很大程度上可以由周期性、自动的前脑激活以及感觉运动回路的阵发活动来说明；前脑是在把相对嘈杂的脑干信号合成还算连贯的意象，因而「不必再假定审查官或其麾下的信息降级过程」。[2]
+      此后的综述与理论评估并没有推出一个唯一「验收」的解梦体系。Nir 与 Tononi 指出，由于很难实验操纵特定梦内容，现代研究大多把神经活动与梦的形式（而非某一个梦的情节）联系起来。[5] Revonsuo 主张做梦的生物学功能是模拟威胁并演练回避，反对把梦仅仅看成 REM
+      生理的随机副产品。[4] Domhoff 的神经认知理论则把做梦理解为一种具身的情景模拟，并强调内容常常反映个人关切；但他自己也承认，包括该理论在内，这一领域尚未出现被理论圈外广泛采纳的定论。[3]
+      对「有没有一本可解码的象征词典」，已打开的当代文献给出的是否定或极弱的支持；对「梦内容是否系统反映担忧、记忆巩固或威胁演练」，争论仍在继续。
+    definitions:
+    - term: 显梦与梦念 / 愿望实现
+      text: 在 Freud 的理论中，醒来后记得的梦（显梦）是由潜在梦念经过改造而形成的；他在给出第一个完整解析后宣称，梦是一种有效的心理现象，实际上是愿望的实现。[1]
+    - term: 激活–合成假说（activation-synthesis hypothesis）
+      text: Hobson 与 McCarley 提出的模型：做梦睡眠由可作生理与数学描述的脑干机制周期性地激活前脑，被激活的前脑把记忆中的信息与脑干感觉运动信号加以综合，从而生成梦；其动力与弗洛伊德式的「被压抑愿望加审查」图景明显不同。[2]
+    - term: 威胁模拟理论
+      text: Revonsuo 提出的适应性假说：做梦的生物学功能是模拟威胁性事件，并演练威胁知觉与威胁回避。他并不主张每一个梦都实现这一功能，而是主张在特定的、具有生态效度的条件下，该系统会被充分激活。[4]
+    - term: 解梦与梦的科学
+      text: 前者指把梦符号转译为隐义的解释实践；后者指对梦经验的现象学、发展与神经基础的经验研究。Nir 与 Tononi 强调，现代工作往往研究所有梦共有的形式特征，而不是去预言某一个梦的具体内容。[5]
+    milestones:
+    - year: '1900'
+      name: Freud 出版《梦的解析》
+      explanation: 主张梦有意义、是愿望的实现，并区分通俗象征法、解梦书式密码法与他自己的解析方法；Brill 1913 年英译是本次核对使用的文本。[1]
+    - year: '1977'
+      name: Hobson 与 McCarley 提出激活–合成假说
+      explanation: 在 American Journal of Psychiatry 发表，依据当时的脑干与 REM 生理研究，要求对精神分析梦理论作出重要修正。[2]
+    - year: '2000'
+      name: Revonsuo 提出威胁模拟假说
+      explanation: 在 Behavioral and Brain Sciences 作为目标文章发表，把做梦放回人类祖先环境中讨论其可能的生物学功能。[4]
+    views:
+    - position: Freud 为「梦有可解析的意义」提供了最有影响的现代起点，但就连他也拒绝通俗的解梦书；其愿望实现与象征理论并不能被当成当前已被科学验收的解码术
+      consensus_role: 精神分析的历史经典，在治疗传统中仍有后继者，但在实验室取向的梦研究中受到系统性质疑
+      evidence:
+        label: 经典专著（1913 年 Brill 英译）以及后来的批评性评估
+        note: >-
+          Freud 引文按 York University「Classics in the History of Psychology」提供的 A. A. Brill 1913 年英译核对，对应 1900
+          年德文初版的第三版英译，而不是 Strachey 的标准版；个别名句（如 via regia）的措辞与后来通行英译不完全相同。[1] Domhoff 对弗洛伊德理论的否定性判断，是 2019
+          年一篇理论评估中的综述性陈述，并大量转引 Fisher 与 Greenberg、Foulkes、Loftus 等人的工作；那些被转引的实验报告本次并未一一打开，故不直接抄写其原始数据。[3]
+      holders:
+      - name: Sigmund Freud
+        identity: 《Die Traumdeutung》（1900）作者。本次按 A. A. Brill 1913 年英译 The Interpretation of Dreams 引用。[1]
+      - name: G. William Domhoff
+        identity: 加州大学圣克鲁兹分校心理学系。《The Neurocognitive Theory of Dreams at Age 20》（Dreaming, 2019）作者。[3]
+      argument: >-
+        Freud 开篇就面对一种科学上的怀疑：梦也许根本没有需要解析的意义。他的回答是区分方法。把梦当作整体比喻的象征解梦，一遇到混乱的梦就难以着手，其成功依靠巧思与直觉；把梦当作密码、按解梦书把「信」译成「烦恼」、「葬礼」译成「婚约」的做法，则完全取决于那把钥匙是否可靠，「而对此一切保证都付诸阙如」。他认为这两种通俗方法的价值「不容讨论」。[1]
+        他仍然坚持：梦确实具有意义，并且科学的解梦方法是可能的。在「梦是愿望的实现」一章，他把梦说成一种完全有效的心理现象，实际上是愿望的实现，并进一步提出显梦如何由梦念转化而来的问题。[1] 在讨论无意识的章节中，他把解梦称作通向我们心理生活中无意识成分的
+        via regia。[1]
+        需要分开的是：Freud 拒绝机械的象征词典，后来却又发展出许多「典型象征」的讨论；后者同样是一种相对稳定的转译主张。Domhoff 的评估是：到 1990 年代，实验室内外的研究已使人对弗洛伊德梦理论的许多要点——包括愿望作为每个梦的基础、梦工作的伪装、压抑以及梦作为睡眠守护者——产生强烈怀疑；自由联想作为理解梦义的方法，也被认为缺乏导向可靠理解的证据，而且在治疗情境中可能受到暗示的干扰。他并指出，潜在的象征要素似乎并不频繁，该理论很难在治疗共同体之外获得接受。[3]
+        因此，把 Freud 写成「当前被接受的解梦科学」，与已打开的当代评估并不相符；把他写成讨论的历史起点，则是恰当的。
+      quotes:
+      - text: >-
+          The worthlessness of both these popular methods of interpretation does not admit
+          of discussion. As regards the scientific treatment of the subject, the symbolic
+          method is limited in its application, and is not susceptible of a general exposition.
+          In the cipher method everything depends upon whether the key, the dream-book, is
+          reliable, and for that all guarantees are lacking.
+        text_zh: 这两种通俗解释方法的无价值，是不容讨论的。就这一主题的科学处理而言，象征方法的应用是有限的，并且无法给出一种普遍的说明。在密码法中，一切都取决于那把钥匙——解梦书——是否可靠，而对此一切保证都付诸阙如。
+        attribution: Sigmund Freud，The Interpretation of Dreams，第 2 章（A. A. Brill 1913 年英译）
+        locator: 讨论象征解梦与密码法之后、提出科学方法之前的段落（York University Classics 文本）
+        ref: 1
+      - text: >-
+          the dream is not meaningless, not absurd, does not presuppose that one part of our
+          store of ideas is dormant while another part begins to awake. It is a perfectly
+          valid psychic phenomenon, actually a wish-fulfilment
+        text_zh: 梦并不是无意义的，也不是荒谬的，并不预设我们的观念库有一部分沉睡、另一部分开始醒来。它是一种完全有效的心理现象，实际上是一种愿望的实现。
+        attribution: Sigmund Freud，The Interpretation of Dreams，第 3 章（A. A. Brill 1913 年英译）
+        locator: 「The Dream as Wish-Fulfilment」开篇在第一次完整解析之后的概括
+        ref: 1
+      - text: At any rate, the interpretation of dreams is the via regia to a knowledge of
+          the unconscious element in our psychic life.
+        text_zh: 无论如何，解梦是通向我们心理生活中那一无意识成分之认识的王家之路。
+        attribution: Sigmund Freud，The Interpretation of Dreams，第 7 章（A. A. Brill 1913 年英译）
+        locator: 在引用「Flectere si nequeo superos, Acheronta movebo」之后的句子（York University Classics 文本第 7 章后半）
+        ref: 1
+    - position: 激活–合成假说把梦主要看成前脑对脑干激活的综合，从而削弱了「先有被伪装的隐义、再有待翻译的显梦」这一解梦图景
+      consensus_role: 认知神经科学传统中最具影响的反精神分析模型之一，但其「随机、混乱」的早期表述后来也受到批评与修正
+      evidence:
+        label: 基于当时脑干与 REM 生理研究提出的理论论文
+        note: >-
+          论文发表于 American Journal of Psychiatry 134(12) (1977), pp. 1335–1348。作者依据的是当时对猫与人类 REM
+          睡眠的细胞与损伤研究，模型是假说，不是对「梦没有意义」的直接实验证明。他们也写到形式特征可能由发生器机制说明，并认为冲突性记忆仍可进入综合过程，只是不再被看成经过伪装的降级产物。[2]
+          Domhoff 后来批评该传统的某些强主张与内容发现并不总相符；本次把这一批评记为理论史事实，而不把 1977 年论文写成已被驳倒或已被确认。[3]
+      holders:
+      - name: J. Allan Hobson、Robert W. McCarley
+        identity: '文中署为哈佛医学院精神病学教师，并分别任麻省精神卫生中心神经生理实验室主任与共同主任。《The Brain as a Dream State Generator: An Activation-Synthesis Hypothesis of the Dream Process》作者。[2]'
+      argument: >-
+        Hobson 与 McCarley 开篇即指出：世纪之交以来，梦理论一直由精神分析假说主导，即做梦是一种反应性过程，用以保护意识与睡眠，使之不受在睡眠中释放的、不可接受的无意识愿望扰乱。[2]
+        他们愿意保留「心–身同构」这一弗洛伊德式前提，但认为现代神经生理证据已经允许并要求对精神分析梦理论作出重要修正。[2] 激活–合成假说把做梦睡眠看成由可建模的脑干机制所生理决定并赋形：前脑激活的周期性与自动性，意味着梦思维有一种预编程的神经基础；脑干感觉运动回路的强烈而零星的激活，可能决定梦意象的时空特征。[2]
+        在结论里，他们把梦过程的起源放在感觉运动系统，认为它几乎没有或完全没有原初的观念性、意志性或情绪性内容；这与 Freud 把「梦念」或愿望当作梦的原初刺激明显不同。[2] 前脑是在用相对嘈杂的脑干信号「把一件坏事尽量做好」，生成哪怕只是部分连贯的意象。因此，怪异形式不必被解释为防御；「不必再假定审查官，或一个为审查官服务的信息降级过程」。前脑所构建的内容可以包括带有冲突色彩的记忆，但即便如此，这一构建也被看成综合的、透明的，而不是降级的、不透明的。[2]
+        对「解梦」问题，这一模型并不等于宣称梦毫无个人痕迹，但它取消了「先有一套被故意加密的隐义、解梦者再把它译出来」这一前提。若显梦主要是综合的产物，符号词典就失去了它最强的理论位置。
+      quotes:
+      - text: >-
+          In other words, the forebrain may be making the best of a bad job in producing even
+          partially coherent dream imagery from the relatively noisy signals sent up to it
+          from the brain stem.
+        text_zh: 换言之，前脑也许是在把一件坏事尽量做好：用脑干送上来的相对嘈杂的信号，去产生哪怕只是部分连贯的梦意象。
+        attribution: J. Allan Hobson 与 Robert W. McCarley，The Brain as a Dream State Generator
+        locator: 讨论梦过程起源的段落，American Journal of Psychiatry 134(12), 1977, 第 1347 页
+        ref: 2
+      - text: >-
+          There is, therefore, no need to postulate either a censor or an information degrading
+          process working at the censor’s behest. The dream content elaborated by the forebrain
+          may include conflictually charged memories, but even this aspect of dream construction
+          is seen as synthetic and transparent rather than degradative and opaque.
+        text_zh: 因此，没有必要再假定一个审查官，或一个奉审查官之命工作的信息降级过程。前脑所构建出的梦内容可以包括带有冲突负荷的记忆，但即便梦构建的这一方面，也被看成是综合的、透明的，而不是降级的、不透明的。
+        attribution: J. Allan Hobson 与 Robert W. McCarley，The Brain as a Dream State Generator
+        locator: 关于脑干刺激如何被前脑综合的第 3 点，American Journal of Psychiatry 134(12), 1977, 第 1347 页
+        ref: 2
+    - position: 关于梦的功能与内容来源，威胁模拟、记忆巩固与神经认知/连续性等理论仍在竞争；其中任何一派目前都不应被写成唯一「官方验收」的科学，尽管它们都不同于象征词典式解梦
+      consensus_role: 当代梦科学的实际局面是理论多元，而不是已有单一被接受的解梦体系
+      evidence:
+        label: 目标文章、权威综述与二十年评估，而非一项裁决了功能问题的决定性实验
+        note: >-
+          Revonsuo 2000 年的文章是 Behavioral and Brain Sciences 的目标论文（始于第 877 页），提出可检验的命题，并声称当时证据使之看起来很可能为真；这是一种有影响的假说，不是领域投票。[4]
+          Nir 与 Tononi 2010 年的综述发表于 Trends in Cognitive Sciences，本次打开的是 PMC 全文；它讨论的是现象学与神经生理，而不是为解梦提供方法。[5]
+          Domhoff 2019 年的评估发表于 Dreaming 29(4)，明确写到被比较的四种理论都未在原理论圈外被广泛采纳，他自己的理论也尚未被其他研究者采纳。[3] 因此不能把其中任何一种写成「当前被接受的唯一科学」。
+      holders:
+      - name: Antti Revonsuo
+        identity: 2000 年文中单位为图尔库大学哲学系与认知神经科学中心，并为芬兰科学院研究员。《The reinterpretation of dreams》作者。[4]
+      - name: Yuval Nir、Giulio Tononi
+        identity: '《Dreaming and the brain: from phenomenology to neurophysiology》（Trends in Cognitive Sciences, 2010）作者。[5]'
+      - name: G. William Domhoff
+        identity: 加州大学圣克鲁兹分校心理学系；在 2019 年评估中比较了弗洛伊德、激活–合成、记忆巩固与威胁模拟等理论。[3]
+      argument: >-
+        若问的是「为什么会做梦、梦里为什么常常出现某些内容」，当代文献给出的是彼此竞争的答案，而不是一本译码手册。Revonsuo 反对把梦仅仅看成 REM 生理的随机噪声：他认为梦的形式与内容是有组织、有选择的，并假说其生物学功能是模拟威胁、演练威胁知觉与回避；在祖先环境中，任何有助于应对极端危险的行为优势都可能提高繁殖成功的机会。[4]
+        他同时把「做梦」与「REM 睡眠」分开：前者是主观经验，后者是生理分期，并且 REM 既非做梦的必要条件，也非充分条件。[4]
+        Nir 与 Tononi 的综述代表另一种研究策略：因为很难在实验中操纵或预言特定梦内容，现代工作多把神经活动回溯性地联系于梦的形式，而不是去解释某一个梦的情节；他们讨论的是睡眠中的意识经验如何与脑活动相关、梦者为何大体上与环境断开，以及做梦更接近心理意象还是知觉。[5]
+        Domhoff 把自己的神经认知理论写成：支撑做梦的神经基质是默认网络的一个子系统，做梦是一种增强了的自发思维与具身情景模拟，内容常常围绕个人关切。但他在结论中明确说，拿来比较的四种理论都还没有被原理论群体之外的研究者采纳，这通常是一个理论在十余年后难以被更大科学共同体接受的迹象；它们都受到尚未被倡导者很好回答的有力批评；而他自己的理论虽然在构件的独立复制上有所不同，也同样还没有被其他研究者采纳。[3]
+        因此，对原问题中「哪一种解梦方法最正确」的恰当回答是：科学共同体并没有验收任何一种象征译解体系；在做梦的功能与内容理论上，也还没有唯一的官方答案。把威胁模拟、记忆巩固或连续性假说当成「已经取代解梦的新词典」，只是换了一套过强的说法。
+      quotes:
+      - text: >-
+          On the basis of this evidence, I put forward the hypothesis that the biological
+          function of dreaming is to simulate threatening events, and to rehearse threat
+          perception and threat avoidance.
+        text_zh: 基于这些证据，我提出如下假说：做梦的生物学功能是模拟威胁性事件，并演练威胁知觉与威胁回避。
+        attribution: Antti Revonsuo，The reinterpretation of dreams
+        locator: 摘要中提出假说的句子，Behavioral and Brain Sciences 23, 2000, 第 877 页
+        ref: 4
+      - text: >-
+          most modern dream research tries to relate neuronal activity retrospectively to
+          dream form rather than dream content, i.e. to focus on properties of all dreams
+          rather than to investigate the neural correlates of a particular dream.
+        text_zh: 大多数现代梦研究试图把神经活动回溯性地联系于梦的形式，而不是梦的内容，也就是说，关注所有梦的属性，而不是去研究某一个特定的梦的神经对应物。
+        attribution: Yuval Nir 与 Giulio Tononi，Dreaming and the brain
+        locator: 「Contemporary dream research」一节，说明为何难以研究特定梦内容的段落
+        ref: 5
+      - text: >-
+          none of the four theories that is compared with the neurocognitive theory of dreams
+          has been adopted as yet by researchers outside the original theory group, which is
+          usually a sign after 10–15 years that the theory is not likely to be accepted by
+          the larger scientific community
+        text_zh: 与梦的神经认知理论相比较的四种理论，迄今都尚未被原理论群体之外的研究者所采纳；在 10 到 15 年之后，这通常标志着该理论不太可能被更广大的科学共同体接受。
+        attribution: G. William Domhoff，The Neurocognitive Theory of Dreams at Age 20
+        locator: Conclusion 首段，Dreaming 29(4), 2019, 第 290 页
+        ref: 3
+    open_parts: >-
+      「梦没有一本普遍的象征词典」不等于「梦内容与个人生活毫无系统关联」。连续性假说、个人关切、以及威胁或创伤对梦内容的调制，都仍是开放的经验问题；Revonsuo 的假说是否抓住了做梦被选择出来的主要功能，也仍有争议。[3][4]
+      睡眠依赖的记忆巩固是一个更宽的研究领域，它并不自动等于「每一个梦都在重放并保存白天的情节」，本次也未打开该传统的原始实验报告，故不把巩固理论写成已核清的定论。临床实践中对梦的讨论，可能仍有助于来访者整理情绪与叙事，但这是治疗中的意义建构，不能反过来证明存在一套客观正确的译码。梦内容几乎只能通过报告接近，报告与实际经验之间的关系本身仍被认真讨论。[5]
+    references:
+    - id: 1
+      citation: >-
+        Freud, S. (1900/1913). The interpretation of dreams (A. A. Brill, Trans.). Macmillan.
+        本次按 York University Classics in the History of Psychology 提供的 Brill 1913 年英译核对，不是 Strachey
+        标准版。
+      url: https://psychclassics.yorku.ca/Freud/Dreams/
+    - id: 2
+      citation: >-
+        Hobson, J. A., & McCarley, R. W. (1977). The brain as a dream state generator:
+        An activation-synthesis hypothesis of the dream process. American Journal of Psychiatry,
+        134(12), 1335–1348. 本次全文按已打开的期刊原文 PDF 核对（pp. 1335–1348）；下列网址为 PubMed 记录。
+      url: https://pubmed.ncbi.nlm.nih.gov/21570/
+    - id: 3
+      citation: >-
+        Domhoff, G. W. (2019). The neurocognitive theory of dreams at age 20: An assessment
+        and a comparison with four other theories of dreaming. Dreaming, 29(4), 265–302.
+      url: https://dreams.ucsc.edu/Library/domhoff_2019.pdf
+    - id: 4
+      citation: >-
+        Revonsuo, A. (2000). The reinterpretation of dreams: An evolutionary hypothesis of
+        the function of dreaming. Behavioral and Brain Sciences, 23(6), 877–901. 本次全文按 Internet
+        Archive 保存的期刊 PDF 核对。
+      url: https://web.archive.org/web/2020/http://behavioralhealth2000.com/wp-content/uploads/2017/04/The-reinterpretation-of-dreams-An-evolutionary-hypothesis-of-the-function-of-dreaming.pdf
+    - id: 5
+      citation: >-
+        Nir, Y., & Tononi, G. (2010). Dreaming and the brain: From phenomenology to neurophysiology.
+        Trends in Cognitive Sciences, 14(2), 88–100. 本次打开并核对的是 PMC 全文。
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2814941/

@@ -1,0 +1,176 @@
+- id: 2026-11-23-biz-replacement
+  date: '2026-11-23'
+  category: business
+  title_zh: 在没有自然消亡机制的体系里，如何保证足够的淘汰与更新？
+  title_en: How do you ensure an adequate replacement rate in systems that have no natural way to die?
+  commentary: 企业会破产，机构和制度却往往只会自我保全。把「如何配置现有结构」误当成全部问题，就会忽略结构本身的创造与毁灭——而这正是许多体系逐渐僵化却难以退出的原因。
+  source_name: Patrick Collison — Questions
+  source_url: https://patrickcollison.com/questions
+  author: Patrick Collison
+  source_type: curated
+  tags:
+  - 创造性毁灭
+  - 制度惰性
+  - 组织更新
+  - 官僚机构
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-23'
+    consensus:
+      label: 这是一道开放的制度设计问题，没有已被证明的单一操作方案；证据主要是理论和历史—组织案例，而不是受控实验
+      note: >-
+        Collison 的原题把问题规定得很清楚：破产可以处理衰败的企业，但在并不自然面临灭绝过程的体系与制度里，如何保证足够的更新率？他转述 Schumpeter 的主张——资本主义的问题不在于如何把资本配置给现有结构，而在于结构如何被创造与毁灭——并提示制度命令（institutional imperative）、Berliner 关于「看不见的脚」的评论，以及 Herbert Kaufman 的短书。[1]
+        Schumpeter 在《资本主义、社会主义与民主》第七章把「创造性毁灭」写成资本主义的本质事实，并写明：通常被想象的问题是资本主义如何管理现有结构，而真正相关的问题是它如何创造并毁灭这些结构。[2]
+        Kaufman 对美国联邦行政部门单位 1923–1973 年的清点表明：机构一旦成立，存活机会极高，但组织死亡并非未知现象。[3]
+        Buffett 在伯克希尔 1989 年股东信中描述了「制度命令」：机构会抗拒改变方向，并在制度动力学作用下走上往往被误导的路径。[4]
+        Berliner 的原文本次未能打开，因此只在 Collison 的转述层面提及，不引用其句子或页码。
+        上述文献共同说明「为什么更新困难」，但并不提供一套已被验证的、可普遍套用的替代灭绝机制。
+    summary: >-
+      Collison 问的不是企业如何新陈代谢——他写明，破产会处理衰败的企业——而是：系统和制度难免过时或变得低效，却会非常努力地活下去；在那些并不自然面临灭绝过程的体系里，怎样才能达到足够的更新率。[1]
+      他用来定位问题的第一条线索，是对 Schumpeter 的转述。打开《资本主义、社会主义与民主》第七章后，可以看到比转述更完整的表述。Schumpeter 把资本主义写成一种经济变迁的形式或方法，它不仅从来不是、而且永远不可能是静止的。[2] 他接着把从手工作坊到美国钢铁那样的组织演进，说成一种「工业突变」：它从内部不断革命化经济结构，不断毁灭旧结构、创造新结构。「创造性毁灭」的过程是关于资本主义的本质事实；每一个资本主义企业都必须生活在其中。[2] 正因为如此，他写道：通常被想象的问题是资本主义如何管理现有结构，而相关的问题是它如何创造并毁灭这些结构。[2] 对单个企业的行为，也必须放在「创造性毁灭的持久风暴」中来看，而不能假设风暴已经平息。[2]
+      一旦把目光转到公共机构和其他缺乏破产约束的组织，经验图像就不同了。Kaufman 的短书《政府组织是不朽的吗？》把标题当成一个有待经验检验的问题，而不是修辞。他考察了 400 多个联邦行政部门单位。在 1923 年样本的 175 个组织中，到 1973 年仍有 148 个（近 85%）还在运转，只有 27 个（略高于 15%）消失；其中 109 个（超过 62%）连地位都几乎未变。因此，一个 1923 年还活着的组织活到 1973 年的机会非常高。[3] 为该书作序的文字也写明：结论支持「机构一旦诞生就会存活」这一普遍印象，但同时表明组织死亡并非未知现象。[3]
+      在企业组织内部，Buffett 把自己「最意外的发现」写成一种他称为「制度命令」的看不见的力量：他原以为体面、聪明、有经验的经理人会自动做出理性决策，后来却发现，当制度命令起作用时，理性常常枯萎。他列举的机制包括：机构像受牛顿第一定律支配一样抗拒改变当前方向；项目或收购会冒出来吸尽可用资金；领导人的任何渴望都会迅速得到回报率与战略研究的支持；同业的行为会被盲目模仿。把企业推上这些往往被误导的路径的，是制度动力学，而不是恶意或愚蠢。[4]
+      把这三条线索合在一起：市场部门至少还有破产与创造性毁灭作为更新装置；许多公共机构、大型科层和类似「没有自然死亡方式」的体系，既缺乏同等强度的灭绝过程，又内生地倾向于自我保全。至于如何在这些体系里人为制造足够的更新率，已打开的文献更多是在诊断问题，而不是给出已被证明有效的通用处方。Collison 提到的 Berliner「看不见的脚」，本次未能核对原文，只能作为他本人的阅读指引保留。
+    definitions:
+    - term: 创造性毁灭（creative destruction）
+      text: Schumpeter 用来指资本主义从内部不断革命化经济结构、不断毁灭旧结构并创造新结构的过程。他称之为关于资本主义的本质事实，并认为每个资本主义企业都必须生活在这一过程之中。[2]
+    - term: 制度命令（institutional imperative）
+      text: Buffett 在 1989 年股东信中的提法：一种他起初未意识到的、在商业中具有压倒性重要性的看不见的力量。其作用包括抗拒改变方向、用项目吸尽可用资金、为领导人的渴望提供论证，以及盲目模仿同业；在它起作用时，理性常常枯萎。[4]
+    - term: 组织死亡与存活（organizational death and survival）
+      text: Kaufman 把联邦行政机构的设立、存续与终止当成可计数的经验现象。他的 1923–1973 年清点表明，样本中的机构存活率极高，但死亡仍然发生；标题中的「不朽」被他当作有待检验的问题。[3]
+    milestones:
+    - year: '1942 / 1950'
+      name: Schumpeter 提出创造性毁灭
+      explanation: 《资本主义、社会主义与民主》初版于 1942 年；本次打开并据以引用的是 1950 年第三版、Harper Torchbooks 1962 年印本的第七章「创造性毁灭的过程」。[2]
+    - year: '1976'
+      name: Kaufman 检验政府组织是否「不朽」
+      explanation: Brookings Institution 出版《Are Government Organizations Immortal?》，对美国联邦行政部门单位在 1923 与 1973 年的出生、存活与死亡做了系统清点。[3]
+    - year: '1989–1990'
+      name: Buffett 写下「制度命令」
+      explanation: 在 1989 年伯克希尔·哈撒韦股东信（信末日期为 1990 年 3 月 2 日）中，把制度命令列为自己在商业中最意外的发现之一。[4]
+    views:
+    - position: 资本主义的关键能力不在于管理既有结构，而在于不断创造并毁灭结构；对会破产的企业而言，更新率至少有一套内生装置
+      consensus_role: 创新与增长理论中极有影响的经典命题，也是 Collison 为这道题所锚定的出发点
+      evidence:
+        label: 理论与历史论述，不是受控的制度实验
+        note: >-
+          Schumpeter 的第七章是对资本主义过程的理论重述，并援引产业史与价格—工资观察来批评以静态竞争模型判断「大企业」的做法；它并不提供一套可在公共部门直接复制的操作手册，也不是随机对照试验。[2]
+          Collison 的转述与原文方向一致，但原文的表述是「如何管理（administers）现有结构」与「如何创造并毁灭它们」，而不是较窄的「如何把资本配置给现有结构」。[1][2]
+      holders:
+      - name: Joseph A. Schumpeter
+        identity: '《Capitalism, Socialism and Democracy》作者。本次引用据 1950 年第三版、Harper Torchbooks 1962 年印本第七章 The Process of Creative Destruction。[2]'
+      - name: Patrick Collison
+        identity: Stripe 联合创始人。本问题出自其个人网站上的问题清单，文中提示欢迎就这些题目提供阅读建议。[1]
+      argument: >-
+        Collison 把 Schumpeter 的要点转写成：资本主义的问题不在于如何把资本配置给现有结构，而在于结构如何被创造与毁灭。[1] 打开原文后，这一对比更加尖锐。Schumpeter 先排除了把资本主义看成静止体系的看法，强调其演化性质的首要动力并非战争、革命或人口与资本的准自动增长，而是经济结构从内部发生的革命。[2]
+        他用来命名这一革命的短语是「创造性毁灭」：开辟新市场、从手工作坊发展到美国钢铁那样的组织，都展示同一种「工业突变」——它从内部不断革命化经济结构，不断毁灭旧的、创造新的。这就是资本主义的本质事实，也是每个资本主义企业必须生活于其中的环境。[2]
+        由此得出方法论上的转换：若只在某一时点上看寡头行业里那些仿佛只为高价和限制产量而进行的招式，就是在假设风暴已经平息；企业的行为应被看成既是过去历史的结果，也是对即将变化的局面的应对——「通常被想象的问题是资本主义如何管理现有结构，而相关的问题是它如何创造并毁灭这些结构。」[2]
+        就 Collison 的问题而言，这一侧给出的是「有自然死亡方式」的那一半答案：在企业部门，破产、失败和新进入者至少构成了一种更新装置。它并不能自动推广到学校、行政机构、国际组织或任何成功地把自己隔绝于灭绝过程之外的体系。
+      quotes:
+      - text: >-
+          Schumpeter claimed that the problem of capitalism is not how capital is
+          allocated to existing structures but how structures are created and destroyed.
+          Systems and institutions inevitably get stale or become less effective but also
+          work very hard to survive. (See also: the institutional imperative, Berliner's
+          commentary on the “invisible foot”, and Herbert Kaufman's short book.)
+          Bankruptcy takes care of senescent businesses. But how do we get a sufficient
+          replacement rate in systems and institutions that aren't naturally subject to
+          extinction processes?
+        text_zh: Schumpeter 曾主张，资本主义的问题不在于如何把资本配置给现有结构，而在于结构如何被创造与毁灭。系统与制度难免过时或变得低效，却也会非常努力地存活下去。（另见：制度命令、Berliner 对「看不见的脚」的评论，以及 Herbert Kaufman 的短书。）破产会处理衰败的企业。但在那些并不自然面临灭绝过程的体系与制度里，我们如何获得足够的更新率？
+        attribution: Patrick Collison，Questions
+        locator: patrickcollison.com/questions 中题为 “How do you ensure an adequate replacement rate in systems that have no natural way to die?” 的条目正文
+        ref: 1
+      - text: >-
+          The opening up of new markets, foreign or domestic, and the organizational
+          development from the craft shop and factory to such concerns as U. S. Steel
+          illustrate the same process of industrial mutation - if I may use that biological
+          term - that incessantly revolutionizes the economic structure from within,
+          incessantly destroying the old one, incessantly creating a new one. This
+          process of Creative Destruction is the essential fact about capitalism. It is
+          what capitalism consists in and what every capitalist concern has got to live in.
+        text_zh: 开辟国内外新市场，以及从手工作坊和工厂发展到美国钢铁那样的企业，都说明了同一种工业突变过程——如果我可以使用这个生物学用语的话——它从内部不断地革命化经济结构，不断地毁灭旧结构，不断地创造新结构。这一创造性毁灭的过程，是关于资本主义的本质事实。资本主义就在于此，每一个资本主义企业都必须生活于此。
+        attribution: Joseph A. Schumpeter，Capitalism, Socialism and Democracy，Chapter VII
+        locator: 1950 年第三版，Harper Torchbooks 1962 年印本，第 82 页
+        ref: 2
+      - text: >-
+          In other words, the problem that is usually being visualized is how capitalism
+          administers existing structures, whereas the relevant problem is how it creates
+          and destroys them.
+        text_zh: 换句话说，通常被想象的问题是资本主义如何管理现有结构，而相关的问题是它如何创造并毁灭这些结构。
+        attribution: Joseph A. Schumpeter，Capitalism, Socialism and Democracy，Chapter VII
+        locator: 1950 年第三版，Harper Torchbooks 1962 年印本，第 83 页
+        ref: 2
+    - position: 缺乏灭绝压力的组织会高度倾向于存活和自我维持；内部的「制度命令」会进一步削弱转向的理性，因此足够的更新率不会自动出现
+      consensus_role: 对公共机构与大型组织惰性的经验与实务观察，说明问题为何困难，但并不等于已经找到替代方案
+      evidence:
+        label: 对联邦机构半个世纪存续的历史清点，以及一份基于商业实践的股东信论述
+        note: >-
+          Kaufman 的研究是小规模、进入「未知领域」的探索，作者自己提醒数据有多处薄弱，应谨慎使用；样本限于联邦行政部门总部及其主要下属单位，省略了派出机构，不能直接代表州与地方、非营利组织或国际机构。[3]
+          「只有约 15% 在五十年间消失」描述的是存活率，不是对「何为最优更新率」的规范答案，也不是一套改革技术。
+          Buffett 的「制度命令」出自伯克希尔股东信，是作者根据商业经验提出的概括，不是一项组织学研究；它有助于理解内部抵制，但不能单独证明某种治理安排必然有效。[4]
+          Berliner 关于「看不见的脚」的原文本次未打开，故不引用、不转述其具体句子。
+      holders:
+      - name: Herbert Kaufman
+        identity: '《Are Government Organizations Immortal?》（Brookings Institution, 1976）作者。书中著录为 Herbert Kaufman, 1922– ；书前文字称其为 Brookings 高级研究员（senior fellow）。[3]'
+      - name: Warren E. Buffett
+        identity: 伯克希尔·哈撒韦董事长。本段论述出自其 1989 年致股东信，信末署名为 Chairman of the Board，日期为 1990 年 3 月 2 日。[4]
+      argument: >-
+        如果创造性毁灭依赖某种「可以死去」的压力，那么下一步就要问：那些不容易死的组织，实际上死得有多勤？Kaufman 没有把「政府组织不朽」当成口号，而是去数。1923 年样本里的 175 个组织，到 1973 年仍有近 85% 还在，只有略高于 15% 消失；超过五分之三不仅还活着，而且地位几乎相同。[3] 序言把这一结果概括为：结论支持机构一旦诞生就会存活的普遍印象，但也说明组织死亡并非未知。[3]
+        高存活率本身不必等于失败——有些功能本就应当持续——但它确实意味着：在 Kaufman 所观察的联邦行政体系里，自然淘汰并不是主流机制。若新组织仍不断出现，而旧组织很少退出，Collison 所担心的「更新率不足」和「体系日益拥挤、老化」就会成为管理上的真实困难；Kaufman 在导言性质的文字里也提到，若旧组织很少死亡而新组织不断出现，随之而来的政治与管理困难将是惊人的。[3]
+        Buffett 则从组织内部说明，为什么转向会这么难。制度命令的第一条就是：机构会抗拒改变当前方向；此外还有用项目填满可用资金、为领导人的渴望提供论证、以及盲目模仿同业。推动这些路线的是制度动力学，不是恶意或愚蠢；他自己写明，曾因忽视其力量而付出昂贵代价，此后则试图以组织和投资选择来减弱它的影响。[4]
+        这一侧能够解释「为什么没有自然死亡方式的体系会更新不足」，却几乎没有回答「如何保证足够的更新率」。强制日落条款、定期重组、引入竞争、模拟破产或外部评审——这些常见建议并不在本次已打开的原文里得到检验，因此不能写成已经证实的方案。
+      quotes:
+      - text: >-
+          There were 175 organizations in the 1923 sample. No less than 148
+          of them (nearly 85 percent) were still going in 1973 (including 31
+          now at lower administrative levels and 8 no longer in executive departments).
+          Only 27 (a little over 15 percent) disappeared. Thus the chances that an
+          organization alive in 1923 would still be alive in 1973 were very high.
+        text_zh: 1923 年样本中有 175 个组织。其中不少于 148 个（近 85%）到 1973 年仍在运转（包括 31 个此时已处于较低行政层级、8 个已不在行政部门中）。只有 27 个（略高于 15%）消失了。因此，一个 1923 年还活着的组织活到 1973 年的机会非常高。
+        attribution: Herbert Kaufman，Are Government Organizations Immortal?
+        locator: Brookings Institution, 1976, 第 34 页，Findings and Evidence 章开篇
+        ref: 3
+      - text: >-
+          My most surprising discovery: the overwhelming importance in
+          business of an unseen force that we might call “the institutional
+          imperative.” ... I thought then that decent, intelligent, and experienced
+          managers would automatically make rational business decisions. But I
+          learned over time that isn't so. Instead, rationality frequently wilts when
+          the institutional imperative comes into play.
+        text_zh: 我最意外的发现是：商业中有一种我们可以称为「制度命令」的看不见的力量，具有压倒性的重要性。……我当时以为，体面、聪明、有经验的经理人会自动做出理性的商业决策。但随着时间推移我认识到并非如此。相反，当制度命令起作用时，理性常常会枯萎。
+        attribution: Warren E. Buffett，Berkshire Hathaway Chairman’s Letter 1989
+        locator: 1989 年致股东信中关于教训与发现的条目；信末日期为 1990 年 3 月 2 日
+        ref: 4
+      - text: >-
+          For example: (1) As if governed by Newton's First Law of
+          Motion, an institution will resist any change in its current
+          direction; (2) Just as work expands to fill available time,
+          corporate projects or acquisitions will materialize to soak up
+          available funds; (3) Any business craving of the leader, however
+          foolish, will be quickly supported by detailed rate-of-return and
+          strategic studies prepared by his troops; and (4) The behavior of
+          peer companies, whether they are expanding, acquiring, setting
+          executive compensation or whatever, will be mindlessly imitated.
+        text_zh: 例如：（1）仿佛受牛顿第一定律支配，一个机构会抗拒对其当前方向的任何改变；（2）正如工作会扩展到填满可用时间，公司的项目或收购也会冒出来，以吸尽可用资金；（3）领导人的任何商业渴望，无论多么愚蠢，都会迅速得到部下准备的详细回报率与战略研究的支持；（4）同业公司的行为——无论是扩张、收购、设定高管薪酬还是别的什么——都会被盲目模仿。
+        attribution: Warren E. Buffett，Berkshire Hathaway Chairman’s Letter 1989
+        locator: 1989 年致股东信中紧随「制度命令」定义的例举
+        ref: 4
+    open_parts: >-
+      Collison 的问题仍然是开放的。已打开的文献能够说明：创造性毁灭为何是市场部门的关键过程，以及公共机构与大型组织为何倾向于存活并抵制转向；但不能从中推出一套已被证明能够在「没有自然死亡方式」的体系里保证足够更新率的操作方案。[1][2][3][4]
+      多少的死亡或重组才算「足够」，本身没有中性标准；过高的强制淘汰可能摧毁有价值的制度记忆，过低则导致 Kaufman 所担心的那种日益拥挤与老化。
+      不同领域（行政机构、大学、国际组织、大型企业的内部部门、标准制定组织）的退出机制差异很大，Kaufman 的联邦样本不能直接外推。[3]
+      Berliner 的「看不见的脚」被 Collison 明确列为阅读线索，但本次未能打开其原书或论文，因此不能核对他究竟如何表述竞争压力与创新，也不能把它写成已核对的论点。[1]
+      若要进一步回答「如何保证」，需要具体制度史与可评估的改革案例，而不是把创造性毁灭的隐喻直接当成政策工具。
+    references:
+    - id: 1
+      citation: 'Collison, P. Questions. Retrieved 2026-11-23.'
+      url: https://patrickcollison.com/questions
+    - id: 2
+      citation: 'Schumpeter, J. A. (1950/1962). Capitalism, socialism and democracy (3rd ed., Harper Torchbooks). Chapter VII, The process of creative destruction.'
+      url: https://msuweb.montclair.edu/~lebelp/SchumpeterChapter7.pdf
+    - id: 3
+      citation: 'Kaufman, H. (1976). Are government organizations immortal? Washington, DC: The Brookings Institution.'
+      url: https://gwern.net/doc/sociology/1976-kaufman-aregovernmentorganizationsimmortal.pdf
+    - id: 4
+      citation: 'Buffett, W. E. (1990, March 2). Chairman’s letter — 1989. Berkshire Hathaway Inc.'
+      url: https://berkshirehathaway.com/letters/1989.html

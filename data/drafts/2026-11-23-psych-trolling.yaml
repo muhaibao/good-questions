@@ -1,0 +1,176 @@
+- id: 2026-11-23-psych-trolling
+  date: '2026-11-23'
+  category: psychology
+  title_zh: 网络喷子/出言挑衅（trolling）背后的心理学是什么？
+  title_en: What is the psychology behind trolling?
+  commentary: >-
+    「喷子」常被说成一小撮反社会者，或被直接归因于匿名；把人格倾向与情境诱发分开看，才能避免把所有出言挑衅都写成精神病，也不至于把责任全部推给技术。
+  source_name: Psychology Stack Exchange
+  source_url: https://psychology.stackexchange.com/questions/78/what-is-the-psychology-behind-trolling
+  author: zergylord
+  source_type: stackexchange
+  tags:
+  - 网络喷子
+  - 黑暗人格
+  - 日常施虐倾向
+  - 情境效应
+  - 在线社区
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-23'
+    consensus:
+      label: 目前没有单一、已被普遍接受的「trolling 心理学」；较扎实的研究至少分成两条相互补充的线索——稳定的人格倾向（尤其是日常施虐倾向）与可变的情境因素（心情、讨论氛围）；证据并不支持「所有喷子都是精神病患者」这样的结论
+      note: >-
+        首先，学术文献对 trolling 的定义并不统一。Hardaker 从用户讨论中提炼的工作定义，强调伪装成真诚成员、实则意图制造破坏或冲突以自娱；Cheng 等人的操作定义更宽，把谩骂、人身攻击、以及社区准则以外的行为都算进去，实验里甚至包括「无论是否出于故意」的冒犯或离题言论。[1][3]
+        Buckels、Trapnell 与 Paulhus 在两项在线问卷研究（合计 N = 1215）中发现，自陈的 trolling 享受、评论频率与「喷子」认同，与黑暗四边形（Dark Tetrad）中的施虐倾向、精神病态与马基雅维利主义正相关，其中施虐倾向的关联最稳定，且对聊天、辩论等其他活动的享受与施虐倾向无关；这是相关与自陈证据，不是临床诊断。[2]
+        Cheng、Bernstein、Danescu-Niculescu-Mizil 与 Leskovec 用模拟在线讨论的实验表明，负性心情和看到他人的挑衅帖，都会提高随后写出被编码为 troll-like 评论的概率，两者合在一起大约把基线概率加倍；对 CNN.com 大规模帖子的观察分析，也显示许多被举报的帖来自并无既往记录的用户。他们的结论是：普通人也可能在特定条件下做出类似喷子的行为。[3]
+        匿名、去抑制等机制在这些论文中被讨论或作为背景，但本次解答不以未打开的早期实验作为主要证据。
+    summary: >-
+      原问题把 trolling 理解成有人故意在同一社区里惹怒他人、多半为了取乐，并追问：研究是否支持「互联网的匿名导致更极端行为」？人们为何会从他人的愤怒中得到快感？这种行为是否为网络时代所独有？这些问题里，其实叠了定义、人格、情境和历史好几层，不宜并成一句答语。[1][2][3]
+      定义层首先就有分歧。Hardaker 认为，既有的「不礼貌」「粗鲁」等术语并不能恰当抓住 trolling：典型的喷子会把真实的捣乱意图掩藏在假装真诚的身份之后，其成败取决于是否骗过并激怒了对方。[1] Cheng 等人则采用更宽的社区规范标准，把辱骂、骚扰式攻击、以及被站点准则视为不可接受的行为都包括进来；在他们的实验编码里，冒犯、无关或意在激起愤怒的帖子——不论是否故意——都可被标为 trolling。[3]
+      因而，「谁在 troll」很大程度上取决于研究者量的是哪一种行为：一种接近有预谋的伪装挑衅，另一种更接近讨论区里各类出格或攻击性发言。后面的人格研究与情境研究，并不总是在测量同一件事。[1][3]
+      在人格线索上，Buckels 等人把网络 trolling 定义为在互联网社交情境中以欺骗、破坏或扰乱的方式行事，且看不出明显的工具性目的。他们的问卷显示，把「捉弄其他用户」选为最享受之事的人，在黑暗四边形各量表上分数更高；在更精细的连续评分中，施虐倾向与 trolling 享受及简短的网络 trolling 综合指标（GAIT）关联最强，并且这种关联不能用总体上网时间来解释。作者的解读是：网络 trolling 看来是日常施虐倾向在互联网上的一种表现。[2]
+      这条线索不能被改写成「喷子=精神病人」。黑暗四边形在这些研究里是针对普通样本的人格维度，使用的是亚临床量表；第一项研究中只有 5.6% 的人把 trolling 选为评论时最享受的活动，绝大多数人更喜欢辩论或聊天，或根本不评论。[2]
+      在情境线索上，Cheng 等人直接挑战「喷子天生如此、只是少数反社会者」的流行叙述。实验里，事先用难测验诱发负性心情，或让人先看到带有挑衅性的种子评论，都会提高随后写出 troll-like 评论的比例；在心情较好、先前评论也较温和的条件下，该比例最低（35%），在心情差且先看到挑衅帖时最高（68%）。对新闻网站讨论的观察则显示，被举报的帖并不都来自「惯犯」，心情与讨论上下文也能预测随后的出格发言。[3]
+      把两条线索合在一起，更审慎的画面是：一部分人可能更稳定地以制造混乱为乐；与此同时，心情、先前出现的攻击性言论、以及社区规范，也可以让更多平时并不会被贴上「喷子」标签的人，在当下写出类似的话。匿名也许降低了顾忌，但它既不是 Hardaker、Buckels 或 Cheng 单独证实的唯一原因，也不是所有出言挑衅的充分条件。[1][2][3]
+    definitions:
+    - term: trolling / troller（出言挑衅 / 喷子）
+      text: >-
+        词义在文献中并不统一。Hardaker 的工作定义是：troller 是计算机中介传播中的用户，表面上建构出真诚希望加入该群体的身份（包括宣称或传达假装真诚的意图），真实意图却是制造扰乱，或触发、加剧冲突，以供自己取乐。[1]
+        Cheng 等人采用更宽的用法，把骂战、恶作剧式骚扰、咒骂或人身攻击，以及若干讨论区准则所不允许的行为都算作 trolling；其大规模分析还用「被其他用户举报的帖」作为代理指标。[3]
+        Buckels 等人的工作定义强调欺骗性、破坏性或扰乱性、且没有明显工具目的的在线行为，并把它与身份通常更清楚、意图更直截的网络欺凌相区别。[2]
+    - term: 黑暗四边形与日常施虐倾向（Dark Tetrad; everyday sadism）
+      text: >-
+        Buckels 等人所考察的一组「有害」人格变量：自恋、马基雅维利主义、精神病态，再加上施虐人格。此处的精神病态与施虐倾向指的是普通样本中的亚临床特质（例如以享受伤害他人为倾向），不是对某个评论者做出精神障碍诊断。作者预期，与 trolling 文化中的「lulz」（拿别人的窘况取乐）最接近的，是日常施虐倾向。[2]
+    - term: 情境性 trolling（situational trolling）
+      text: >-
+        Cheng 等人用来与「天生的、由稳定反社会特质驱动的 trolling」相对的说法：在负性心情或已经出现挑衅言论的讨论中，普通用户也可能暂时写出类似喷子的帖子。他们在讨论中还区分了两类曾被封禁的用户——发言一向被删的人，与只在被封前不久才开始被删的人——并猜测前者可能更接近稳定倾向，后者更接近情境诱发。[3]
+    milestones:
+    - year: 2010
+      name: Hardaker 从用户讨论出发给出 trolling 的工作定义
+      explanation: >-
+        她分析一个约 1.72 亿词、来自未审核 Usenet 新闻组的异步交流语料，从用户对 troll / trolling 等词的讨论中归纳出攻击、欺骗、扰乱与成功四个相互关联的条件，并据此提出强调「伪装真诚、实则求乱以自娱」的工作定义。[1]
+    - year: 2014
+      name: Buckels、Trapnell 与 Paulhus 将 trolling 与黑暗四边形、尤其是日常施虐倾向联系起来
+      explanation: >-
+        在《Personality and Individual Differences》发表的两项在线研究中，他们用评论偏好、活动享受评分和自编的 GAIT 量表，报告 trolling 与施虐倾向、精神病态、马基雅维利主义的正相关，并认为施虐倾向的关联最强且具有活动特异性。[2]
+    - year: 2017
+      name: Cheng 等人用实验与大规模观察检验心情和讨论情境的作用
+      explanation: >-
+        在 CSCW 2017 的论文中，他们结合 Mechanical Turk 上的 2×2 实验与对 CNN.com 逾 1600 万条帖子的分析，主张 trolling 既可能来自较稳定的倾向，也可能由心情和讨论上下文在普通人中被诱发。[3]
+    views:
+    - position: trolling 在严格意义上更接近一种带有伪装的、以扰乱或冲突为目的的沟通行为，而不是任何网上的粗鲁或不同意见；但经验研究实际测量的范围往往更宽，阅读结果时必须先看定义
+      consensus_role: 语用学与礼貌研究中较有影响的概念澄清；并不排斥社会计算研究使用更宽的操作定义，但两者不能直接混用
+      evidence:
+        label: 基于单一未审核论坛语料的定性/语料分析，提供的是工作定义而非流行率或因果效应
+        note: >-
+          Hardaker 的材料来自公共、未审核的 Usenet 组 rec.equestrian，约九年、186,470 帖；检索 troll* 后排除少量误击，对余下例子按用户讨论的要点分类。这能说明该社区里人们如何识别「喷子」，但不能自动推广到当代社交媒体的全部冲突。[1]
+          她也强调：一个群体的性质将决定某人是否会被视为 troller，以及其行为对个人或社区是否有害——「一个人的积极辩论，在另一个人看来就是 troll」。[1]
+          Cheng 等人明确采用了更宽的定义，并在实验中把「无论是否故意」的冒犯或离题言论也标为 trolling，还用被举报帖作为野外代理；这提高了可编码性，却可能把发泄、讽刺、政治立场冲突与有预谋的伪装挑衅混在同一指标里。[3]
+      holders:
+      - name: Claire Hardaker
+        identity: >-
+          《Trolling in asynchronous computer-mediated communication: From user discussions to academic definitions》（Journal of Politeness Research, 2010）作者。文末简介为英国中央兰开夏大学（University of Central Lancashire）新闻、媒体与传播学院的英语语言学讲师。[1]
+      argument: >-
+        若把原问题里的 trolling 只理解成「网上说难听话」，后面的人格相关和实验效应都会被放大。Hardaker 的分析把关键放在意图结构上：喷子通常并不公开宣布「我来捣乱」，而是先扮演合格成员，把真实意图藏在假装真诚背后；成功与否，取决于别人是否上当并认真回应。[1]
+        她还区分了几种结局：意图被识破却无人上钩（受挫）、被识破并被反制（被挫败）、没被识破也没激怒别人（失败），以及骗过对方并激起真诚回应（成功）。社区若把这种行为当成游戏，有时还会出现「装作在 troll」以增强群体亲密度的 mock troll，但这与被识别后常遭排斥的典型喷子并不相同。[1]
+        这一澄清并不取消 Cheng 等人的发现，它只是要求读者在看到「35% 或 68% 的帖是 trolling」时，先问一句：这里的 trolling 包不包括无意的冒犯、离题和被举报的发泄。定义越宽，越容易得出「普通人也会 troll」；定义越窄，越接近有预谋的取乐型挑衅。[1][3]
+      quotes:
+      - text: >-
+          A troller is a CMC user who constructs the identity of sincerely wishing
+          to be part of the group in question, including professing, or conveying
+          pseudo-sincere intentions, but whose real intention(s) is/are to cause
+          disruption and/or to trigger or exacerbate conflict for the purposes of
+          their own amusement.
+        text_zh: 所谓 troller，是计算机中介传播中的用户：其建构出真诚希望成为该群体一员的身份，包括宣称或传达假装真诚的意图，但其真实意图是制造扰乱，和/或触发、加剧冲突，以供自己取乐。
+        attribution: Claire Hardaker，Trolling in asynchronous computer-mediated communication
+        locator: 第5节工作定义，Journal of Politeness Research 6(2), 2010, 第 237 页
+        ref: 1
+    - position: 在自陈问卷中，把网络 trolling 当作乐事或自我认同的人，更可能在日常施虐倾向以及部分其他「黑暗」人格维度上得分更高；这是倾向性关联，不是「喷子都是精神病」的诊断
+      consensus_role: 人格心理学中被广泛引用的实证立场之一，针对的是稳定特质与自我报告的行为偏好，而不是全部网上冲突
+      evidence:
+        label: 两项在线自陈研究，相关与回归证据较强，但无行为观察，也不能做因果断言
+        note: >-
+          研究 1 为 418 名美国 Mechanical Turk 参与者，把「捉弄其他用户」列为最享受之评论活动的占 5.6%；选择此项者在黑暗四边形各量表上高于他人，外向性较高、宜人性较低，效应量约在 d = .24–.28。[2]
+          研究 2 包括 188 名加拿大心理学本科生与 609 名美国 MTurk 参与者；在评论者子样本中，施虐倾向、精神病态与马基雅维利主义与 trolling 享受正相关（文中称皆 r > .37），自恋与 trolling 享受无显著相关；GAIT 与施虐倾向的相关尤其高（文中称 r’s > .55）。在同时进入回归时，施虐倾向对 trolling 享受与 GAIT 都保持独特贡献；控制总上网时间后模式基本不变。[2]
+          作者还报告，trolling 享受部分中介了施虐倾向与 GAIT 的关系。全部测量均为自陈，样本为学生与众包，存在社会赞许性与自我选择问题；「精神病态」在此是亚临床量表，不能读成临床精神病诊断。[2]
+      holders:
+      - name: Erin E. Buckels、Paul D. Trapnell、Delroy L. Paulhus
+        identity: >-
+          《Trolls just want to have fun》（Personality and Individual Differences, 2014）作者。通讯作者 Buckels 当时在加拿大曼尼托巴大学心理学系；Trapnell 在温尼伯大学；Paulhus 在不列颠哥伦比亚大学。[2]
+      argument: >-
+        这条研究路线要回答的，正是原问题里「为何有人会从激怒他人中得到快乐」的那一半。Buckels 等人指出，trolling 文化本身就有一个与施虐快感几乎同义的词：lulz。[2]
+        数据上，这种快乐并没有均匀地连到所有网上活动：与施虐倾向稳定相关的，是 trolling 的享受，而不是聊天或辩论的享受。作者据此认为，关系具有特异性，不能用「就是喜欢上网、喜欢发言」来解释。[2]
+        他们的讨论写道，就施虐倾向与 GAIT 的关联之强而言，甚至可以说网上喷子是日常施虐者的原型；并在调解分析后写下那句经常被转述的话：施虐者只是想找乐子，而互联网是他们的游乐场。[2]
+        即便如此，本文必须把结论限制在研究实际测量的范围内：这是匿名问卷里的自我认同与偏好，不是对真实评论的盲评，更不是流行病学调查。第一项研究里，最享受 trolling 的只是少数人。把「相关」写成「所有出言不逊者都有人格障碍」，既超出数据，也与下文的情境研究相冲突。[2][3]
+      quotes:
+      - text: >-
+          Online trolling is the practice of behaving in a deceptive, destructive,
+          or disruptive manner in a social setting on the Internet with no apparent
+          instrumental purpose.
+        text_zh: 所谓网络 trolling，是指在互联网的社交情境中，以欺骗、破坏或扰乱的方式行事，并且看不出明显的工具性目的。
+        attribution: Erin E. Buckels、Paul D. Trapnell 与 Delroy L. Paulhus，Trolls just want to have fun
+        locator: 引言首句，Personality and Individual Differences 67, 2014, 第 97 页
+        ref: 2
+      - text: >-
+          Thus cyber-trolling appears to be an Internet manifestation of everyday
+          sadism.
+        text_zh: 因此，网络 trolling 看来是日常施虐倾向在互联网上的一种表现。
+        attribution: Erin E. Buckels、Paul D. Trapnell 与 Delroy L. Paulhus，Trolls just want to have fun
+        locator: 摘要末句，Personality and Individual Differences 67, 2014, 第 97 页
+        ref: 2
+      - text: >-
+          Both trolls and sadists feel sadistic glee at the distress of others.
+          Sadists just want to have fun . . . and the Internet is their playground!
+        text_zh: 喷子与施虐者都会对他人的痛苦感到施虐式的快意。施虐者不过是想找乐子……而互联网就是他们的游乐场！
+        attribution: Erin E. Buckels、Paul D. Trapnell 与 Delroy L. Paulhus，Trolls just want to have fun
+        locator: 第4节 General discussion，Personality and Individual Differences 67, 2014, 第 101 页
+        ref: 2
+    - position: 心情和讨论情境也可以提高普通人写出类似喷子言论的可能性；因此不能把网上的攻击性发言全部归因于一小撮「天生的」反社会者
+      consensus_role: 社会计算与计算机支持的协作研究中的主要情境论立场，用来补足（而不是简单取消）人格解释
+      evidence:
+        label: 一项有随机分配的在线实验，加上对单一新闻网站讨论的大规模观察分析
+        note: >-
+          实验为 2×2 被试间设计，667 名美国 Mechanical Turk 参与者先做测验（诱发正性或负性心情），再进入模拟新闻评论区（先前帖为温和或挑衅）。被编码为 troll 的帖子比例在「心情好 + 温和上下文」时为 35%，在「心情差 + 挑衅上下文」时为 68%；混合效应逻辑回归中，负性心情使 trolling 的发生比提高 89%，先前的挑衅帖使之提高 68%。[3]
+          限制是明确的：参与者被要求至少发一帖并获得报酬；使用随机生成的化名，可能整体降低评论质量；编码标准宽于 Hardaker 的定义，包含非故意的冒犯与离题。[3]
+          观察部分分析 CNN.com 的 16,500,603 帖，其中 3.5% 被举报；在被举报的帖中，26% 出自此前在其他讨论中没有被举报记录的用户。作者还报告，被举报率随已知的人群心情日节律而起伏，且讨论开头的被举报帖与随后他人被举报的概率升高相关。这些观察能与实验方向一致，但心情在野外是用代理指标推断的，不能等同于实验操纵。[3]
+      holders:
+      - name: Justin Cheng、Michael Bernstein、Cristian Danescu-Niculescu-Mizil、Jure Leskovec
+        identity: >-
+          《Anyone Can Become a Troll: Causes of Trolling Behavior in Online Discussions》（CSCW 2017）作者。Cheng、Bernstein 与 Leskovec 当时在斯坦福大学，Danescu-Niculescu-Mizil 在康奈尔大学。[3]
+      argument: >-
+        Cheng 等人把问题写成：trolling 究竟是「天生的」少数人的行为，还是普通人在一定条件下也会做的事？他们的实验给出的答案是：至少就他们所编码的 troll-like 评论而言，负性心情和「别人已经在骂」的现场气氛，都会把这种行为推高，合在一起大约使基线概率加倍。[3]
+        若只有一小撮稳定的反社会者才会写出这类帖，如此大的条件差异很难出现。作者因此认为，相当一部分人必须是可被诱发的。CNN.com 上约四分之一被举报帖来自「没有案底」的用户，也指向同一方向。[3]
+        他们在结论里写得比较平衡：trolling 既源于先天/稳定因素，也源于情境因素；先前文献较多讨论前者，他们则聚焦后者。设计含义是：只封禁「确认的喷子」，既可能误伤只是一天心情不好的普通用户，也无法处理这种会被气氛放大的出格发言。[3]
+        与 Buckels 等人合看，更合理的表述不是二选一，而是分层：有人可能更经常、更享受地扮演制造混乱的角色；但同一社区里，坏心情和已经变味的讨论，也可以让更多人在当下加入攻击或胡搅。匿名在 Cheng 文中被当作可能降低质量与责任约束的背景因素来讨论，实验本身并没有单独操纵「有名/匿名」，因而不能把匿名写成已被该项实验证实的唯一开关。[2][3]
+      quotes:
+      - text: >-
+          These results combine to suggest that ordinary people can, under the
+          right circumstances, behave like trolls.
+        text_zh: 这些结果合在一起表明：普通人在适当的情境下，也可能表现得像喷子一样。
+        attribution: Justin Cheng、Michael Bernstein、Cristian Danescu-Niculescu-Mizil 与 Jure Leskovec，Anyone Can Become a Troll
+        locator: 摘要末句，CSCW 2017 会议论文（作者 PDF 无学报页码）
+        ref: 3
+      - text: >-
+          Trolling stems from both innate and situational factors – where prior
+          work has discussed the former, this work focuses on the latter, and
+          reveals that both mood and discussion context affect trolling behavior.
+        text_zh: trolling 既源于先天（稳定）因素，也源于情境因素——先前研究讨论了前者，本文则聚焦后者，并表明心情与讨论情境都会影响 trolling 行为。
+        attribution: Justin Cheng、Michael Bernstein、Cristian Danescu-Niculescu-Mizil 与 Jure Leskovec，Anyone Can Become a Troll
+        locator: 结论首句，CSCW 2017 会议论文（作者 PDF 无学报页码）
+        ref: 3
+    open_parts: >-
+      定义尚未统一，这直接影响流行率、人格相关和「普通人会不会 troll」的估计：窄定义下的有预谋伪装挑衅，与宽定义下的骂战、讽刺、离题或被举报发言，可能对应不同的心理机制。[1][3]
+      Buckels 等人的发现来自自陈，尚未与真实评论区中经过独立编码的行为完全对接；相关不能确定是「施虐倾向使人去 troll」，还是喜欢 troll 的人更愿意在问卷上承认某些想法，或两者循环加强。作者自己也写明，反社会倾向与过度使用技术之间的因果方向仍不清楚。[2]
+      Cheng 等人的实验证明的是短期、可诱发的 troll-like 发言，使用的是报酬任务和化名，外推到长期社区中的骚扰、霸凌或有组织的搅局，需要更多区分。他们也承认，不同策略（无指向咒骂对针对性骚扰）的严重程度不同，而区分「存心伤害」与「只是没把观点说好」，仍是未完成的工作。观察数据里的「心情」多是间接推断。[3]
+      匿名与去抑制常常被当作常识机制，但要回答原问题里「研究是否支持匿名就是主因、以及它如何使能」，还需要直接操纵身份可识别性、或比较不同平台规则的设计；本次所打开的三篇核心文献并未单独把匿名实验成唯一自变量。至于网络出现之前是否已有功能相似的历史前驱（戏弄、公开羞辱、墙报涂鸦等），这三篇也没有提供系统的历史比较，不宜在此断言。[1][2][3]
+    references:
+    - id: 1
+      citation: 'Hardaker, C. (2010). Trolling in asynchronous computer-mediated communication: From user discussions to academic definitions. Journal of Politeness Research, 6(2), 215–242. https://doi.org/10.1515/jplr.2010.011'
+      url: https://knowledge.lancashire.ac.uk/id/eprint/4980/2/Hardaker%2C%20C.%202010.%20Trolling%20in%20ACMC.pdf
+    - id: 2
+      citation: 'Buckels, E. E., Trapnell, P. D., & Paulhus, D. L. (2014). Trolls just want to have fun. Personality and Individual Differences, 67, 97–102. https://doi.org/10.1016/j.paid.2014.01.016'
+      url: https://www2.psych.ubc.ca/~dpaulhus/research/DARK_TRAITS/ARTICLES/PAID.2014.with.Buckels-Trapnell.pdf
+    - id: 3
+      citation: 'Cheng, J., Bernstein, M., Danescu-Niculescu-Mizil, C., & Leskovec, J. (2017). Anyone can become a troll: Causes of trolling behavior in online discussions. In Proceedings of the 2017 ACM Conference on Computer Supported Cooperative Work and Social Computing (CSCW ’17). ACM. https://doi.org/10.1145/2998181.2998213'
+      url: https://www.cs.cornell.edu/~cristian/pdfs/anyone_can_become_a_troll.pdf

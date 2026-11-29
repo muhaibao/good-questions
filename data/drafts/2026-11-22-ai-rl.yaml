@@ -1,0 +1,151 @@
+- id: 2026-11-22-ai-rl
+  date: '2026-11-22'
+  category: ai
+  title_zh: 无模型强化学习和基于模型的强化学习有什么区别？
+  title_en: What's the difference between model-free and model-based reinforcement learning?
+  commentary: 日常语言里的「模型」几乎可以指任何会做预测的结构，强化学习教科书却把这个词收窄为对环境如何变化的可查询描述。差在哪里，取决于你问的是哪一种「模型」。
+  source_name: Artificial Intelligence Stack Exchange
+  source_url: https://ai.stackexchange.com/questions/4456/whats-the-difference-between-model-free-and-model-based-reinforcement-learning
+  author: mynameisvinn
+  source_type: stackexchange
+  tags:
+  - 强化学习
+  - 基于模型
+  - 无模型
+  - 规划
+  answer:
+    format: scholarly
+    reviewed_at: '2026-11-22'
+    consensus:
+      label: 教科书把「是否用环境模型来规划」作为 model-based 与 model-free 的基本对照，这一用法被广泛采用；但后来的综述在「何谓模型、是否还必须学习一个全局的价值或策略」上给出了更细的划分，因此不宜把「有没有环境模型」说成已经没有争议的单一形式化
+      note: >-
+        Sutton 与 Barto 在第二版中把环境模型定义为某种能够模拟或推断环境如何行为的东西，并写明：使用模型与规划来求解的方法称为 model-based，而更简单的 model-free 方法是显式的试错学习者，几乎被看成规划的对立面。[1]
+        他们随即用 Dyna 表明，试错学习、模型学习与规划可以同时进行，因而二者不是必须二选一的实现路线。[1]
+        Moerland 等人 2023 年的综述仍以「是否拥有对动力学的可逆访问（模型）」为一条轴线，但又要求 model-based RL 同时存储全局的价值或策略；按他们的定义，仅在学得的模型上做局部规划、却不学习全局解，并不算 model-based RL。[2]
+    summary: >-
+      在强化学习里，「模型」首先不是任意一个神经网络，而是对环境如何响应的描述：给定状态与动作，它能够预测下一状态和下一奖励，或给出相应的分布，从而使智能体在真正经历之前先考虑可能的未来。[1]
+      Sutton 与 Barto 据此区分两类方法：model-based 方法使用这样的模型去做规划（planning）；model-free 方法则是显式的试错学习者，几乎被看成规划的反面。[1]
+      这一对照很有用，但教科书自己也没有把它写成互不往来的两个箱子。在第 8 章的 Dyna 架构中，真实经验既直接更新价值或策略，也用来学习模型，模型再产生模拟经验供规划使用；学习与规划共享大部分机制，差别主要在经验来自环境还是来自模型。[1]
+      后来的综述把边界画得更细。Moerland 等人把模型定义为对 MDP 动力学的可逆访问（已知或学得），并把 model-based RL 定义为「既使用模型、又学习一个全局价值或策略」的一类算法；因此 AlphaZero 虽使用已知规则作模型，仍被他们算作基于模型的强化学习，而「只在学得模型上局部规划、不存全局解」则被排除在这一定义之外。[2]
+      所以，审慎的回答是：教科书的核心差别在于决策时是否查询环境模型并做规划；但「有没有模型」这一句话，既可能忽略模型是已知还是学得，也可能与后来文献中对「何谓强化学习（是否要有全局解）」的判准不完全重合。
+    definitions:
+    - term: 环境模型（model of the environment）
+      text: Sutton 与 Barto 的说法是：它模仿环境的行为，或更一般地，允许对环境将如何行为作出推断；例如，给定一个状态和动作，模型可以预测随之而来的下一状态和下一奖励。[1] Moerland 等人把它进一步写成对 MDP 动力学的可逆访问（已知或学得），从而可以按任意次序查询状态—动作对。[2]
+    - term: 规划（planning）
+      text: 在 Sutton 与 Barto 的用法里，规划指任何通过在真正经历之前先考虑可能的未来情境来决定行动方案的方式。[1] Moerland 等人则把「规划」更窄地写成：既使用模型、又只存储局部解的一类 MDP 算法。[2]
+    - term: 无模型 / 基于模型的方法（model-free / model-based methods）
+      text: 据第二版教科书，使用模型与规划来求解强化学习问题的方法称为 model-based；不这样做、而作为显式试错学习者的更简单方法称为 model-free。[1] 这一对词针对的是是否使用环境模型，而不是网络里有没有函数逼近器。
+    - term: Dyna
+      text: Sutton 与 Barto 第 8 章给出的一种把直接强化学习、模型学习与规划放在同一循环里的架构：真实经验同时更新策略或价值并学习模型，模型再生成模拟经验用于规划更新。[1] Moerland 等人把它当作「学得模型的 model-based RL」的例子。[2]
+    milestones:
+    - year: '1990'
+      name: Dyna 与基于模型的强化学习
+      explanation: Moerland 等人将「后来被称为 model-based reinforcement learning 的领域」追溯到 Sutton 1990 年的工作，并以 Dyna 作为学得模型与全局解相结合的例子。[2] 教科书第 8 章系统讨论了这一架构。[1]
+    - year: '2018'
+      name: Sutton 与 Barto 第二版中的定义
+      explanation: '《Reinforcement Learning: An Introduction》第二版（版权页亦署 2020 年完整版）在导论中给出模型、规划、model-based 与 model-free 的对照，并在第 8 章展开。[1]'
+    - year: '2023'
+      name: Moerland 等人对定义的再澄清
+      explanation: '《Model-based Reinforcement Learning: A Survey》在《Foundations and Trends in Machine Learning》发表，系统整理规划与学习的结合，并给出与教科书不完全等同的操作定义。[2]'
+    views:
+    - position: 按教科书的用法，差别在于求解时是否使用环境模型去做规划：有模型并据此考虑未来的是 model-based，只靠与环境试错、不查询这种模型的是 model-free
+      consensus_role: 强化学习教学与算法命名中最通行的对照，但作者随即指出现代方法处在从试错到筹划的谱系上
+      evidence:
+        label: 经典教科书中的定义性陈述
+        note: >-
+          本次核对使用的是 Internet Archive 保存的官方 2020 完整 PDF（版权页署 2018、2020，Richard S. Sutton 与 Andrew G. Barto，《Reinforcement Learning: An Introduction》second edition，MIT Press）。
+          该 PDF 的原始发布页为 http://incompleteideas.net/book/RLbook2020.pdf ；本次访问时该站点 HTTP 返回 500、HTTPS 证书/404 失败，故改用 2023-12-25 的 Wayback 抓取，并核对了书名、版权与第 7、159 页附近的正文。[1]
+      holders:
+      - name: Richard S. Sutton、Andrew G. Barto
+        identity: '《Reinforcement Learning: An Introduction》第二版（MIT Press, 2018；2020 完整版）作者。[1]'
+      argument: >-
+        在第 1.3 节，作者把环境模型列为某些强化学习系统的第四个要素：它模仿环境，或更一般地允许推断环境将如何行为；模型被用于规划，也就是在实际经历之前先考虑可能的未来。[1]
+        紧接着的那句定义被后来文献反复引用：用模型与规划来求解的方法叫做 model-based，相对的是作为显式试错学习者的更简单的 model-free 方法，后者几乎被看成规划的对立面。[1]
+        需要盯住用词：这里的「模型」不是价值函数或策略网络的别称。一张 Q 表当然也在「预测」，但按他们的术语，那是价值估计，不是环境模型。把任何会预测的结构都叫做 model-based，就会把这个区分说塌。
+      quotes:
+      - text: >-
+          The fourth and final element of some reinforcement learning systems is a
+          model of the environment. This is something that mimics the behavior of the
+          environment, or more generally, that allows inferences to be made about how
+          the environment will behave. For example, given a state and action, the model
+          might predict the resultant next state and next reward. Models are used for
+          planning, by which we mean any way of deciding on a course of action by
+          considering possible future situations before they are actually experienced.
+          Methods for solving reinforcement learning problems that use models and
+          planning are called model-based methods, as opposed to simpler model-free
+          methods that are explicitly trial-and-error learners—viewed as almost the
+          opposite of planning.
+        text_zh: 某些强化学习系统的第四个、也是最后一个要素是环境模型。它模仿环境的行为，或更一般地说，允许我们推断环境将如何行为。例如，给定一个状态和动作，模型可以预测随之产生的下一状态和下一奖励。模型被用于规划，所谓规划，是指任何通过在真正经历之前先考虑可能的未来情境来决定行动方案的方式。使用模型与规划来求解强化学习问题的方法称为基于模型的方法，相对的是作为显式试错学习者的更简单的无模型方法——它们几乎被看成规划的对立面。
+        attribution: 'Richard S. Sutton 与 Andrew G. Barto，Reinforcement Learning: An Introduction，第 2 版'
+        locator: 第 1.3 节末段，第 7 页（2020 完整版 PDF）
+        ref: 1
+    - position: 基于模型与无模型可以结合在同一套算法里：智能体既用真实经验做直接学习，也学习模型并用模拟经验做规划，Dyna 是教科书中的标准例子
+      consensus_role: 教科书用来表明这一区分是关于计算中是否查询模型，而不是必须把算法拆成两个阵营
+      evidence:
+        label: 同一教科书第 8 章对 Dyna 架构的说明
+        note: 第 8 章讨论的是表格方法中的规划与学习；Dyna-Q 是具体算法。作者把规划、行动、模型学习与直接强化学习写成在概念上同时、并行发生。[1] 这一章并不裁决当代深度模型方法的一切变体。
+      holders:
+      - name: Richard S. Sutton、Andrew G. Barto
+        identity: '《Reinforcement Learning: An Introduction》第二版第 8 章「Planning and Learning with Tabular Methods」的作者。[1]'
+      argument: >-
+        若只记住「有模型就是 based、没有就是 free」，会忽略教科书花整章讨论的中间地带。在 Dyna 里，真实经验在环境与策略之间来回，既像直接强化学习那样影响策略和价值，也像由环境模型生成的模拟经验那样被用于规划更新。[1]
+        作者写明：在概念上，规划、行动、模型学习与直接强化学习在 Dyna 智能体中同时、并行发生。[1] 换言之，一个智能体可以既是试错学习者，又是规划者；「无模型」并不是「不能后来再学一个模型」，「基于模型」也不要求一开始就拥有环境的真规则。
+        这对原问题中「无模型学习者是否都能被改写成基于模型」的直觉，给出一个有分寸的回答：若所谓「改写」是指把价值函数也叫做模型，那是换了一个词；若是指另外学习一个可模拟环境的模型并用来规划，那确实是教科书承认的一条路，而且已经有 Dyna 这样的名字。
+      quotes:
+      - text: >-
+          Conceptually, planning, acting, model-learning, and direct RL occur simultaneously
+          and in parallel in Dyna agents.
+        text_zh: 在概念上，规划、行动、模型学习与直接强化学习，在 Dyna 智能体中是同时并并行发生的。
+        attribution: 'Richard S. Sutton 与 Andrew G. Barto，Reinforcement Learning: An Introduction，第 2 版'
+        locator: '第 8.2 节 Dyna: Integrated Planning, Acting, and Learning，第 163 页（2020 完整版 PDF）'
+        ref: 1
+    - position: 后来的综述保留了「模型 = 对动力学的可逆访问」这一轴线，但给 model-based RL 加上了「必须存储全局解」的条件，因而与教科书用语存在细微差别
+      consensus_role: 对当代规划—学习文献的一种有影响的整理，是作者给出的操作定义，不是已经取代教科书的公认定税则
+      evidence:
+        label: 2023 年 Foundations and Trends 长篇综述中的定义与分类表
+        note: >-
+          本次打开的是代尔夫特理工大学知识库提供的最终正式出版本：Moerland、Broekens、Plaat 与 Jonker，Foundations and Trends in Machine Learning 16(1), 1–118，2023，DOI 10.1561/2200000086。[2]
+          作者在引言中自己给出定义，并在第 3 节用表格对照规划、无模型 RL 与基于模型 RL。他们明确讨论了 AlphaZero 等不易归类的例子，说明「可逆访问」与「全局解」两条标准并不总一致。这是综述作者的约定，用来组织文献，而不是对 Sutton 与 Barto 原文的勘误。
+      holders:
+      - name: Thomas M. Moerland、Joost Broekens、Aske Plaat、Catholijn M. Jonker
+        identity: >-
+          《Model-based Reinforcement Learning: A Survey》（Foundations and Trends in Machine Learning, 2023）作者。据正式刊本，前三位署荷兰莱顿大学 LIACS；Catholijn M. Jonker 同时署代尔夫特理工大学 Interactive Intelligence 与莱顿大学 LIACS。[2]
+      argument: >-
+        Moerland 等人开篇就把 model-based RL 写成：任何既（i）使用模型（已知或学得）、又（ii）用学习去逼近全局价值或策略函数的 MDP 方法。[2] 第 3 节把模型定义为对 MDP 动力学的可逆访问，从而可以反复从同一状态向前规划；无模型方法则通常只有不可逆的访问，迈出一步就必须从下一状态继续。[2]
+        他们立刻承认，用「是否有模型」和用「解是局部还是全局」来区分规划与学习，并不总是得出同一结论：AlphaZero 既有对规则的可逆访问（像规划），又学习全局策略与价值（像学习）。因为许多研究者把它看成基于模型的强化学习，他们决定以「是否存储全局的学得解」来定义 RL，并据此把 model-based RL 写成「有模型且有全局解」。[2]
+        按这一定义，在已知模型上规划并学习全局解（他们举 AlphaZero，并认为动态规划在技术上也属于此类），与既学模型又学全局解（他们举 Dyna），都算 model-based RL；但只在学得模型上做局部规划、不学全局解，则不算。[2]
+        这并不推翻教科书的基本对照，而是提醒：后来文献有时把「基于模型的强化学习」说得比「使用模型的算法」更窄。因此，「有没有环境模型」是一条关键轴线，但不是已经没有争议的唯一形式化。
+      quotes:
+      - text: >-
+          We define model-based RL as: ‘any MDP approach that i) uses a model (known
+          or learned) and ii) uses learning to approximate a global value or policy
+          function’.
+        text_zh: 我们将基于模型的强化学习定义为：「任何既（i）使用模型（已知或学得）、又（ii）用学习去逼近全局价值或策略函数的 MDP 方法」。
+        attribution: 'Thomas M. Moerland、Joost Broekens、Aske Plaat 与 Catholijn M. Jonker，Model-based Reinforcement Learning: A Survey'
+        locator: 第 1 节 Introduction，正式刊本第 3 页
+        ref: 2
+      - text: >-
+          Model-based reinforcement learning is a class of MDP algorithms that 1) use
+          a model, and 2) store a global solution.
+        text_zh: 基于模型的强化学习是一类既（1）使用模型、又（2）存储全局解的 MDP 算法。
+        attribution: 'Thomas M. Moerland、Joost Broekens、Aske Plaat 与 Catholijn M. Jonker，Model-based Reinforcement Learning: A Survey'
+        locator: 第 3 节 Categories of Model-based Reinforcement Learning，正式刊本第 10 页
+        ref: 2
+    open_parts: >-
+      「模型」可以是环境的真实规则、学得的动力学、甚至只在与任务相关的层面上近似的价值等价模型；学得模型不准确时，规划可能帮倒忙，教科书第 8.3 节已讨论「模型出错」的情况，当代深度模型方法对此仍有大量未决问题。[1][2]
+      Moerland 等人把「只在学得模型上局部规划」排除在 model-based RL 之外，这一划界是组织综述的约定，未必被所有作者采用。[2]
+      心理学与神经科学文献还把 model-based / model-free 用来对照目标导向与习惯性行为，教科书第 14、15 章有讨论，但那是另一组经验问题，不能直接当成算法分类的判决。[1]
+      函数逼近器（例如学习 Q 值的神经网络）在监督文献里也常被叫做「模型」；若不先约定术语，讨论会错位。
+    references:
+    - id: 1
+      citation: >-
+        Sutton, R. S., & Barto, A. G. (2018). Reinforcement Learning: An Introduction (2nd ed.).
+        MIT Press. 本次核对使用 Internet Archive 保存的官方 2020 完整版 PDF（版权页署 2018、2020；原发布地址 http://incompleteideas.net/book/RLbook2020.pdf ，本次访问该地址未成功）。抓取副本为
+        https://web.archive.org/web/20231225000230/http://incompleteideas.net/book/RLbook2020.pdf
+      url: https://web.archive.org/web/20231225000230/http://incompleteideas.net/book/RLbook2020.pdf
+    - id: 2
+      citation: >-
+        Moerland, T. M., Broekens, J., Plaat, A., & Jonker, C. M. (2023). Model-based
+        Reinforcement Learning: A Survey. Foundations and Trends in Machine Learning,
+        16(1), 1–118. https://doi.org/10.1561/2200000086
+      url: https://repository.tudelft.nl/file/File_b12f45e3-58ae-468e-836c-3675d3eb9234
