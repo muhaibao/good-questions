@@ -1,0 +1,139 @@
+- id: 2026-12-01-biz-emh
+  date: '2026-12-01'
+  category: business
+  title_zh: 有效市场假说成立吗？
+  title_en: Are capital markets efficient?
+  commentary: 若价格已充分反映信息，股价的大幅波动就应能在事后由基本面来说明；若波动远大于后来的股息所能支撑的幅度，所谓「充分反映」就需要再被检验。把有效市场写成可以分类、可以检验、又必须与资产定价模型一起受检验的命题，才能看清争论究竟卡在哪里。
+  source_name: Journal of Finance — Fama (1970)
+  source_url: 'https://people.hec.edu/rosu/wp-content/uploads/sites/43/2023/09/Fama-Efficient-capital-markets-1970.pdf'
+  author: Eugene F. Fama
+  source_type: curated
+  tags:
+  - 有效市场
+  - 资产定价
+  - 泡沫
+  - 行为金融
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-01'
+    consensus:
+      label: 这是一场仍在进行的学术争论，而不是已经定论的经验问题：价格是否以及在何种意义上「充分反映」信息，必须与某个均衡定价模型一并检验；弱式与半强式检验曾被 Fama 评为大体支持有效市场模型，但超额波动等挑战始终存在，精确推断效率程度很可能仍然不可能
+      note: >-
+        本题以本次打开的 Eugene F. Fama,《Efficient Capital Markets: A Review of Theory and Empirical Work》, Journal of Finance 第 25 卷第 2 期（1970 年 5 月），第 383–417 页为起点；作者当时署名为 University of Chicago。[1] 对立的一侧，使用本次打开的 Robert J. Shiller,《Do Stock Prices Move Too Much to be Justified by Subsequent Changes in Dividends?》, American Economic Review 第 71 卷第 3 期（1981 年 6 月），第 421–436 页；作者当时署名为 University of Pennsylvania 副教授、National Bureau of Economic Research 研究助理。[2] Fama 本人 1991 年的续篇综述（当时署名为 University of Chicago Graduate School of Business）被用来核对他后来如何重述信息集分类、以及如何强调联合假说问题；它没有把辩论写成已经结束。[3] 本次未打开 Malkiel 的综述或诺贝尔奖演讲全文，故不以它们为据。
+    summary: >-
+        Fama 把有效市场定义为：价格始终「充分反映」可获得信息的市场。为了使这一表述可检验，必须更具体地说明价格是如何形成的，尤其是均衡条件能否用期望收益来陈述；而基于这一假设的检验，其结果既取决于市场是否有效，也取决于该期望收益模型是否成立。[1] 他把经验工作按信息集分成三类：弱式检验只使用历史价格；半强式检验关心价格是否有效调整到明显公开的信息（如年盈利公告、拆股等）；强式检验关心是否有投资者或群体对价格形成所需的信息拥有垄断性渠道。[1]
+        在 1970 年的综述里，Fama 的判断相当肯定：除少数例外，有效市场模型经受得住检验。他在结语中说，支持该模型的证据广泛，相矛盾的证据（在经济学中有些独特地）稀少；但对大多数投资者而言，该模型似乎是对现实的一个很好的一阶（以及二阶）近似，同时他也不希望留下「所有问题都已关闭」的印象。[1] 即便在当时，强式也被他更多当作严格基准：专科经纪人（specialists）与公司内部人被列为当时已记录到的、对信息具有垄断性渠道的两类群体。[1]
+        Shiller 1981 年的论文从另一方向提出尖锐挑战。一个常被用来解释股指波动的简单模型是：真实股价等于对未来真实股息的理性预期（或最优预测），并以相当稳定的真实贴现率折现；价格变动于是被归于关于未来股息的「新信息」。他把这一模型称为「有效市场模型」（并提醒这一名称也被用于其他模型）。他指出，事后理性价格序列 p*（按实际随后股息折现）看起来比实际价格平稳得多；而按他的方差界，真实股价年变化标准差的 95% 单侧置信区间下界，比他所测得的真实股息变动所允许的上界高出五倍以上。他认为，有效市场模型的失败如此显著，以至于很难把失败归因于数据错误、价格指数问题或税法变动。[2]
+        Fama 在 1991 年的续篇里不再用 1970 年那种「模型经受得住」的总结口吻。他仍然把效率假说写成「证券价格充分反映所有可获得信息」，但强调极端版本（信息与交易成本为零）几乎可以肯定为假；更严重的是联合假说问题：效率本身不可检验，必须与某个均衡模型、也就是资产定价模型一起检验。因此，当收益行为出现「异常」时，应把问题劈成市场无效率还是均衡模型不好，而答案往往是含糊的。[3] 他同时把原来的弱式、半强式、强式，改名为收益可预测性检验、事件研究、私人信息检验，并认为由于联合假说问题，关于效率程度的精确推断很可能仍然不可能。[3] 这场争论因此没有被本次打开的文献写成已经解决。
+    definitions:
+    - term: 有效市场（efficient market）
+      text: >-
+        Fama 1970 年的定义是：价格始终「充分反映」可获得信息的市场。他把资本市场的理想状态写成：企业可以在价格提供准确信号的前提下做生产—投资决策，投资者也可以在同一前提下选择代表企业活动所有权的证券。[1] 1991 年他仍把效率假说写成「证券价格充分反映所有可获得信息」，并区分零成本的极端版本与「价格反映信息直到依信息行动的边际收益不超过边际成本」的较弱版本。[3]
+    - term: 弱式、半强式与强式检验
+      text: >-
+        Fama 1970 年按信息集划分的三类检验。弱式检验的信息集只是历史价格；半强式检验关心价格是否有效调整到其他明显公开的信息（例如年盈利公告、拆股）；强式检验关心给定投资者或群体是否对价格形成有关的任何信息拥有垄断性渠道。文中注明，弱式与强式的区分首先由 Harry Roberts 提出。[1] 1991 年他把这三类分别改名为收益可预测性检验、事件研究、私人信息检验，并说明这是标题上的调整，而不是把 1970 年的分类作废。[3]
+    - term: 联合假说问题（joint-hypothesis problem）
+      text: >-
+        Fama 1991 年的表述是：市场效率本身不可检验，必须与某个均衡模型（资产定价模型）一起检验；我们只能在一个定义了何谓「正确地」反映信息的定价模型之下来检验信息是否被适当反映。因此，当观察到异常的收益行为时，应把它在市场无效率与均衡模型不好之间劈开，而如何劈开往往是含糊的。[3] 1970 年的文章已经指出，把均衡条件写成期望收益，会使检验结果既取决于该假设，也取决于市场是否有效。[1]
+    milestones:
+    - year: '1970'
+      name: Fama 发表《有效资本市场：理论与经验工作综述》
+      explanation: >-
+        Journal of Finance 第 25 卷第 2 期，第 383–417 页，为美国金融学会年会（1969 年 12 月）论文与会议录。作者当时署名为 University of Chicago，并注明与 Econometric Society 的联合场次。[1]
+    - year: '1981'
+      name: Shiller 发表《股价波动是否过大，以致无法由随后的股息变化来证明其合理性？》
+      explanation: >-
+        American Economic Review 第 71 卷第 3 期，第 421–436 页。作者当时署名为 University of Pennsylvania 副教授、National Bureau of Economic Research 研究助理；文中声明观点仅代表他本人。该文的工作论文本为 NBER Working Paper 456（1980 年 2 月），本次亦曾打开，但页码与引文以已排印的 AER 文本为准。[2]
+    - year: '1991'
+      name: Fama 发表《有效资本市场：II》
+      explanation: >-
+        Journal of Finance 第 46 卷第 5 期，第 1575–1617 页。作者当时署名为 University of Chicago Graduate School of Business。续篇重申联合假说问题，并调整了三类检验的名称。[3]
+    views:
+    - position: 在把均衡写成期望收益的框架下，证券价格充分反映可获得信息；按历史价格、公开信息与私人信息划分的检验，总体支持这一有效市场模型，尽管存在少数例外
+      consensus_role: 1970 年综述中的主流判断，也是此后讨论有效市场时最常被引用的出发定义与分类；1991 年续篇对「可精确证实效率程度」的口气明显更为谨慎
+      evidence:
+        label: 一篇 1970 年的文献综述，依据当时已发表的弱式、半强式与部分强式检验；不是对之后数十年异常现象的再估计
+        note: >-
+          Fama 在导论中预先给出结论：除少数例外，有效市场模型经受得住检验。[1] 在结语部分，他综述说半强式检验（拆股、盈利公告、新股与大宗二次发行等）也支持该假说；强式则最好被视为严格基准，当时已记录的例外是交易所专科经纪人与公司内部人。[1] 这些判断截止于约 1970 年的文献。他同时强调，并非所有问题都已关闭，最迫切的工作是发展并检验不确定条件下的市场均衡模型。[1]
+      holders:
+      - name: Eugene F. Fama
+        identity: 1970 年该文署名为 University of Chicago；1991 年续篇署名为 University of Chicago Graduate School of Business。[1][3]
+      argument: >-
+        Fama 首先把「充分反映」从一句定义推进到可检验的陈述：必须更具体地说明价格形成过程，而当时大多数工作只假设市场均衡条件可以（以某种方式）用期望收益来陈述。他提醒，这一假设把期望值这一数学概念抬到了「市场效率」本身并不必然蕴含的地位，因此检验结果既取决于该假设，也取决于市场是否有效。[1]
+        在这一框架下，他把证据按信息集排列。弱式检验问的是历史价格是否还能被用来构造有利可图的交易规则；半强式问价格对公开公告的调整是否迅速而无偏；强式则把「充分反映所有信息」当作衡量偏离的基准。1970 年的综述认为，前两类的支持性证据广泛，相矛盾的证据稀少；强式的已知偏离，集中在对未执行限价指令拥有信息的专科经纪人，以及往往拥有关于本公司信息的内部人。[1] 对大多数投资者而言，他仍把该模型视为对现实的很好近似。[1]
+        需要分开的是：这是 Fama 依据当时文献作出的综述判断，而不是「有效市场已被一劳永逸地证明」。他自己在同一页上拒绝留下问题全部关闭的印象，并把下一步指向更好的均衡模型。[1]
+      quotes:
+      - text: >-
+          A market in which prices always "fully reflect" available information is called "efficient."
+        text_zh: 价格始终「充分反映」可获得信息的市场，被称为「有效」市场。
+        attribution: 'Eugene F. Fama, Efficient Capital Markets: A Review of Theory and Empirical Work'
+        locator: Journal of Finance 25(2), 1970, 第 383 页
+        ref: 1
+      - text: >-
+          In short, the evidence in support of the efficient markets model is extensive, and (somewhat uniquely in economics) contradictory evidence is sparse. Nevertheless, we certainly do not want to leave the impression that all issues are closed.
+        text_zh: 简言之，支持有效市场模型的证据是广泛的，而（在经济学中有些独特地）相矛盾的证据是稀少的。尽管如此，我们当然不希望留下所有问题都已关闭的印象。
+        attribution: 'Eugene F. Fama, Efficient Capital Markets: A Review of Theory and Empirical Work'
+        locator: Journal of Finance 25(2), 1970, 第 416 页
+        ref: 1
+    - position: 若价格等于对未来股息的理性预期折现，则事后由实际随后股息构造的「理性价格」应当能够为实际价格的波动设下界限；观察中的股价波动远大于这一界限，因而很难把价格变动仅仅归因于关于未来股息的新信息
+      consensus_role: 对「价格变动由关于未来股息的新信息驱动」这一有效市场故事最著名的经验挑战之一，构成后来行为金融与超额波动文献的起点
+      evidence:
+        label: 一篇 1981 年的经验论文，使用经长期增长路径调整后的真实标普综合指数与修正的道琼斯工业平均，构造事后理性价格并检验方差界
+        note: >-
+          Shiller 使用的是常数（或相当稳定的）真实贴现率下的现值模型，并把它称为「有效市场模型」，同时声明这一名称也被用于其他模型。[2] 他给出的「五倍以上」比较，针对的是真实股价年变化标准差的 95% 单侧卡方置信区间下界，与他所测真实股息变动所允许的上界之间的关系，而不是对某一次崩盘的预测统计。[2] 他讨论了用预期真实利率变动、或用「对未实现的更大不确定性的恐惧」来挽救有效市场的办法，并认为前一种所需的利率变动非常大，后一种依赖不可观察量、在统计上无法评估。[2]
+      holders:
+      - name: Robert J. Shiller
+        identity: 该文脚注署名为 University of Pennsylvania 副教授、National Bureau of Economic Research 研究助理；并声明所表达的观点仅代表他本人，不一定代表资助机构。[2]
+      argument: >-
+        Shiller 要检验的，不是笼统的「市场是否无法战胜」，而是一个被用来讲述股指为何突然变动的具体估值模型：真实股价等于对未来真实股息的理性预期，并以相当稳定的真实贴现率折现；于是价格变动被归因于关于未来股息的新信息。[2] 若这一模型为真，事后把实际随后股息折现得到的 p* 是实际价格 p 加上事后才知道的预测误差；在有效预测下，该误差应与 p 不相关，从而实际价格的方差不应超过 p* 的方差。
+        他把经长期指数增长路径调整后的真实标普综合指数及其对应的 p* 画在一起（另附一组修正的道琼斯序列），并写道：与实际价格相比，事后理性价格序列的平稳与稳定令人瞩目。[2] 在第 434 页，他把这一印象写成方差界检验的结果：真实股价年变化标准差的 95% 单侧置信区间下界，比股息变动所允许的上界高出五倍以上；他认为，如此显著的失败很难被归为数据错误、价格指数或税法问题。[2] 这一论点直接打击的是「价格只是在反映后来被股息证实的那类信息」；它并不自动给出另一套完整的资产定价模型，也不等于证明每一次大跌都可以被事先预测。
+      quotes:
+      - text: >-
+          One is struck by the smoothness and stability of the ex post rational price series p* when compared with the actual price series.
+        text_zh: 与实际价格序列相比，事后理性价格序列 p* 的平滑与稳定令人瞩目。
+        attribution: Robert J. Shiller, Do Stock Prices Move Too Much to be Justified by Subsequent Changes in Dividends?
+        locator: American Economic Review 71(3), 1981, 第 421 页
+        ref: 2
+      - text: >-
+          The lower bound of a 95 percent one-sided χ² confidence interval for the standard deviation of annual changes in real stock prices is over five times higher than the upper bound allowed by our measure of the observed variability of real dividends. The failure of the efficient markets model is thus so dramatic that it would seem impossible to attribute the failure to such things as data errors, price index problems, or changes in tax laws.
+        text_zh: 真实股价年变化标准差的 95% 单侧卡方置信区间下界，比我们所用的真实股息观测变动性所允许的上界高出五倍以上。有效市场模型的失败因此如此显著，以至于似乎不可能把这一失败归因于数据错误、价格指数问题或税法变动之类的原因。
+        attribution: Robert J. Shiller, Do Stock Prices Move Too Much to be Justified by Subsequent Changes in Dividends?
+        locator: American Economic Review 71(3), 1981, 第 434 页
+        ref: 2
+    - position: 效率本身不可单独检验，必须与资产定价模型组成联合假说；因此，收益可预测性或波动性检验上的争议，并不能被径直写成「市场有效」或「市场无效」的定论
+      consensus_role: Fama 1991 年对自己 1970 年综述的修订性判断，也是理解为何这场争论长期无法「结案」的关键方法论观点
+      evidence:
+        label: 一篇 1991 年的选择性文献综述，表达作者对已有研究的评价，而不是一项新的统一检验
+        note: >-
+          Fama 写明全盘综述已不可能，他只讨论自己认为最有意思的工作并给出判断。[3] 关于波动性检验，他简要评论说，早期检验的一个中心假定是期望收益为常数、股价变动完全由股息冲击驱动；在已有大量证据表明期望收益随时间变化之后，他认为这类检验是显示期望收益可变的另一种有用方式，但无助于判断这种变动是否理性，并会重新撞上联合假说问题。[3] 这些是他对已有文献的解读，不是对 Shiller 1981 年具体方差界的逐项再计算。
+      holders:
+      - name: Eugene F. Fama
+        identity: 1991 年该文署名为 University of Chicago Graduate School of Business。[3]
+      argument: >-
+        1991 年的续篇把效率假说仍写成「价格充分反映所有可获得信息」，但立刻收紧了它的可检验性。零信息与交易成本的极端版本「肯定为假」；更关键的障碍是联合假说：我们只能在某个定义了何谓「正确反映」的定价模型之下，检验信息是否被适当反映。于是，异常证据出现时，问题应在市场无效率与均衡模型不好之间劈开，而如何劈开是含糊的。[3] Fama 并不认为这使经验研究变得无趣：他写道，学术界对检验所呈现的事实大体有共识，即使对他们在效率上的含义有分歧；令他失望的是，由于联合假说问题，关于效率程度的精确推断很可能仍然不可能。[3]
+        在分类上，他把弱式扩展为更一般的「收益可预测性」检验（也包括用股息率、利率等变量预测收益，以及截面上的资产定价检验与其中发现的异常），把半强式改称为事件研究，把强式改称为私人信息检验。[3] 对 Shiller 与 LeRoy–Porter 开创的波动性检验，他的立场是：它们有助于说明期望收益并非恒定，但不能单独裁决这种变动是理性地联系于经济状况，还是某种非理性波动。[3] 这一观点既没有取消 1970 年的定义与分类，也没有把 1981 年的超额波动证据一笔勾销；它说明的是，这场争论为什么不能被写成一个已经结算的「是或否」。
+      quotes:
+      - text: >-
+          Thus, market efficiency per se is not testable. It must be tested jointly with some model of equilibrium, an asset-pricing model.
+        text_zh: 因此，市场效率本身是不可检验的。它必须与某个均衡模型、也就是一种资产定价模型一起接受检验。
+        attribution: 'Eugene F. Fama, Efficient Capital Markets: II'
+        locator: Journal of Finance 46(5), 1991, 第 1575–1576 页（句子在第 1575 页末开始，在第 1576 页完成）
+        ref: 3
+      - text: >-
+          It is a disappointing fact that, because of the joint-hypothesis problem, precise inferences about the degree of market efficiency are likely to remain impossible.
+        text_zh: 一个令人失望的事实是：由于联合假说问题，关于市场效率程度的精确推断很可能仍然是不可能的。
+        attribution: 'Eugene F. Fama, Efficient Capital Markets: II'
+        locator: Journal of Finance 46(5), 1991, 第 1576 页
+        ref: 3
+    open_parts: >-
+      有效市场是否「成立」，取决于所采用的信息集、均衡模型，以及把何种波动视为可接受的贴现率或风险溢价变动。Fama 1970 年的肯定性综述截止于当时文献，不能自动延伸到此后数十年的异常与可预测性证据；Shiller 1981 年的方差界则依赖于其所用的现值模型（尤其是对贴现率的处理），而 Fama 1991 年认为早期波动性检验并不能裁决期望收益的变动是否理性。本次没有打开后来关于时变贴现率、泡沫检验、行为金融或 2013 年诺贝尔奖相关演讲的原文，故不把任何一方写成已经胜出，也不发明崩盘可预测性的统计数字。联合假说问题本身意味着：仅凭价格行为，很难把「无效率」与「定价模型不好」干净地分开。
+    references:
+    - id: 1
+      citation: 'Fama, E. F. (1970). Efficient capital markets: A review of theory and empirical work. Journal of Finance, 25(2), 383–417. 本次打开并核对的 PDF：https://people.hec.edu/rosu/wp-content/uploads/sites/43/2023/09/Fama-Efficient-capital-markets-1970.pdf'
+      url: 'https://people.hec.edu/rosu/wp-content/uploads/sites/43/2023/09/Fama-Efficient-capital-markets-1970.pdf'
+    - id: 2
+      citation: 'Shiller, R. J. (1981). Do stock prices move too much to be justified by subsequent changes in dividends? American Economic Review, 71(3), 421–436. 本次打开并核对的 PDF：https://www.aeaweb.org/aer/top20/71.3.421-436.pdf'
+      url: 'https://www.aeaweb.org/aer/top20/71.3.421-436.pdf'
+    - id: 3
+      citation: 'Fama, E. F. (1991). Efficient capital markets: II. Journal of Finance, 46(5), 1575–1617. 本次打开并核对的 PDF：https://www.bu.edu/econ/files/2011/01/Fama2.pdf'
+      url: 'https://www.bu.edu/econ/files/2011/01/Fama2.pdf'

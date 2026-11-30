@@ -1,0 +1,127 @@
+- id: 2026-12-01-ai-grounding
+  date: '2026-12-01'
+  category: ai
+  title_zh: 什么是「符号接地」问题？
+  title_en: What is the symbol grounding problem?
+  commentary: 如果符号只在符号之间转圈，意义从哪里来？Harnad 把这个问题从思想实验收成一个可讨论的表征理论问题，并给出一种自下而上的混合方案，而不是停留在口号上。
+  source_name: Physica D — Harnad (1990)
+  source_url: https://www.southampton.ac.uk/~harnad/Papers/Harnad/harnad90.sgproblem.html
+  author: Stevan Harnad
+  source_type: curated
+  tags:
+  - 符号接地
+  - 表征
+  - 符号主义
+  - 意义
+  - 联结主义
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-01'
+    consensus:
+      label: 符号接地问题本身——形式符号如何获得内在于系统的意义，而不只是借用解释者头脑里的意义——在认知科学中是被广泛承认的概念问题；Harnad 提出的混合接地方案则是一种有影响的候选解答，不是已被实验完全证实的定论
+      note: >-
+        本题以本次打开的 Stevan Harnad 1990 年论文《The Symbol Grounding Problem》为准。作者自存副本篇首著录为 Physica D 42: 335–346，署名为普林斯顿大学心理学系。[1]
+        本次打开的是作者发布的 HTML 全文，以及同一 HTML 的两份打印 PDF；未能打开带原刊页码的出版商 PDF，故引文定位用章节，不使用未核到的逐页页码。
+        文中讨论的 Searle「中文房间」只按 Harnad 本人的转述处理；本次没有打开 Searle 1980 年原文，故不从彼处摘句。文中勾勒的是一种候选方案（candidate solution），作者也写明它仍不能保证捕获主观意义。
+    summary: >-
+      「符号接地」问题问的是：一个只按任意形状来操作无意义记号的形式符号系统，怎样才能使这些记号的语义解释成为系统自身所固有的，而不是寄生在我们头脑里的意义上。[1]
+      Harnad 把这个问题比作只靠一本中文–中文词典来学习中文：定义项只是把读者从一套无意义符号带到另一套无意义符号，永远停不在「那是什么意思」上。更难的版本是把中文当作第一语言来学，这时甚至没有另一种已经接地的语言可以凭借——这更接近一个纯粹符号的心智模型实际面对的任务。[1]
+      他以 Searle 的中文房间作为第一个例证：即便系统能通过中文的图灵测验，符号操作仍可以在没有内在理解的情况下被我们解释为有意义；这种解释是外在的、寄生的，因而不能单独充当头脑中意义的模型。[1]
+      Harnad 勾勒的候选解答是一种自下而上的混合系统：初级符号必须接地于两类非符号表征——与远端对象近端感觉投射相对应的「图像性表征」，以及从感觉投射中检出类别不变特征的「范畴性表征」。范畴的名称成为初级符号；更高阶的符号串再描述范畴成员关系，并继承初级符号的接地。[1]
+      在这一方案里，联结主义被当作学习那些不变特征的一种自然机制，从而把名称与它们所代表的远端对象的感觉投射连接起来；它是符号模型的互补组件，而不是一个与之争霸的、自成一体的心智理论。作者强调：若接地方面的考虑成立，从感觉到符号其实只有一条可行路线，那就是从底下往上走。[1]
+    definitions:
+    - term: 符号接地问题（symbol grounding problem）
+      text: >-
+        Harnad 的表述是：形式符号系统的语义解释如何才能成为系统所固有的，而不只是寄生于我们头脑中的意义；只按任意形状被操作的无意义记号，又如何能在别的无意义符号之外得到接地。[1]
+    - term: 图像性表征（iconic representations）
+      text: >-
+        远端对象与事件之近端感觉投射的类似物。Harnad 强调它们是非符号的：它们忠实保存感觉投射的「形状」，其与对象的联系是因果的；它们并不比照相机里的影像更「意指」那些对象。[1]
+    - term: 范畴性表征（categorical representations）
+      text: >-
+        习得的或先天的特征检测器，用来从感觉投射中抽出能把某类对象与非成员区分开的不变特征。它们同样是非符号的；在 Harnad 的方案里，初级符号就是依据这类表征被指派给对象与事件范畴的名称。[1]
+    - term: 专用符号系统（dedicated symbol system）
+      text: >-
+        Harnad 用来称呼其混合方案中的符号层：它不再是一个自主的符号模块；初级符号通过非符号表征（以及学习不变特征的网络）与其所指对象相连，符号操作因此不仅受记号任意形状约束，也受图像与范畴不变特征那种并非任意的「形状」约束。[1]
+    milestones:
+    - year: '1980'
+      name: Searle 提出「中文房间」论证（Harnad 用作问题的第一个例证）
+      explanation: >-
+        Harnad 写到，在这一论证里，符号接地问题被称为内在意义（或意向性）的问题。本次没有打开 Searle 原文，故只按 Harnad 1990 年文本中的转述来陈述，不另作独立引证。[1]
+    - year: '1990'
+      name: Harnad 发表《符号接地问题》
+      explanation: >-
+        Physica D 第 42 卷，第 335–346 页。本次打开的作者自存 HTML 署名为 Department of Psychology, Princeton University, Princeton NJ 08544。[1]
+    views:
+    - position: 一个只按记号的任意形状来操作符号、并能被系统地赋予语义解释的形式系统，其意义仍是外在的、寄生于解释者的；因此「认知就是符号操作」不能单独成立
+      consensus_role: 该问题最常被引用的经典表述；它是一个概念论证，而不是一项实验结果
+      evidence:
+        label: 一篇 1990 年的理论论文，以思想实验界定问题
+        note: >-
+          论证依赖对「符号系统」的定义（任意的物理记号按形状被操作、可被系统解释等，Harnad 在 §1.2 中综合 Newell、Pylyshyn、Fodor 及经典计算理论来重构）以及两个思想实验：Searle 的中文房间，和「中文–中文词典旋转木马」。[1]
+          它并不提供实验室数据来证明或推翻某种具体程序已经具有内在意义。Harnad 自己把后续方案称为「候选解答」。
+      holders:
+      - name: Stevan Harnad
+        identity: >-
+          该文作者。本次打开的作者自存副本署名为普林斯顿大学心理学系（Department of Psychology, Princeton University, Princeton NJ 08544）。[1]
+      argument: >-
+        Harnad 先指出符号进路的一个严重障碍：符号可以被我们解释为有意义，但这种解释不必内在于符号系统本身，就像书页上的符号意义来自我们头脑里的意义一样。[1]
+        在他对中文房间的转述里，即便一台计算机能用中文通过图灵测验，一个只按形状操作这些符号、本人不懂中文的人，也不会因此理解中文；计算机同样不会。若符号的意义是外在的，它们就不能充当我们头脑中那些内在意义的可行模型。[1]
+        他自己的例子把问题收得更窄：只拿一本中文–中文词典学中文，会在无意义的定义项与被定义项之间无限循环。把中文当作第一语言、并且只有这本词典时，问题更接近纯粹符号的心智模型——如何才能走下「符号/符号旋转木马」，使符号意义接地于更多无意义符号之外的东西？这就是符号接地问题。[1]
+        标准的符号主义回应是「以正确方式把符号系统接到世界上」；Harnad 认为，这件事的难度几乎与认知问题本身同样大，把符号模块再外接外围设备，会严重低估把符号所指的对象、事件与事态从世界中挑出来有多难。[1]
+      quotes:
+      - text: >-
+          How can the semantic interpretation of a formal symbol system be made intrinsic to the system, rather than just parasitic on the meanings in our heads? How can the meanings of the meaningless symbol tokens, manipulated solely on the basis of their (arbitrary) shapes, be grounded in anything but other meaningless symbols?
+        text_zh: >-
+          一个形式符号系统的语义解释，如何才能成为该系统所固有的，而不只是寄生于我们头脑里的意义上？那些只按其（任意的）形状被操作的无意义符号记号，又如何能在别的无意义符号之外得到接地？
+        attribution: Stevan Harnad, The Symbol Grounding Problem
+        locator: "作者自存副本摘要。著录为 Physica D 42 (1990): 335–346。本次未打开带原刊页码的出版商 PDF。"
+        ref: 1
+      - text: >-
+          Suppose you had to learn Chinese as a first language and the only source of information you had was a Chinese/Chinese dictionary! This is more like the actual task faced by a purely symbolic model of the mind: How can you ever get off the symbol/symbol merry-go-round? How is symbol meaning to be grounded in something other than just more meaningless symbols? This is the symbol grounding problem.
+        text_zh: >-
+          设想你必须把中文当作第一语言来学，而唯一的信息来源是一本中文–中文词典！这更接近一个纯粹符号的心智模型实际面对的任务：你究竟怎样才能走下「符号/符号旋转木马」？符号的意义又如何接地于更多无意义符号之外的东西？这就是符号接地问题。
+        attribution: Stevan Harnad, The Symbol Grounding Problem
+        locator: 作者自存副本 §2.2 The Chinese/Chinese Dictionary-Go-Round
+        ref: 1
+    - position: 初级符号可以自下而上地接地于图像性与范畴性这两类非符号表征；联结主义适合担任学习范畴不变特征的机制，从而构成一种混合的、而非自主符号模块式的心智模型
+      consensus_role: 该文提出的候选解答，是后来接地讨论中最常被引用的一种构想；原文将其明确标为尚未补全机制细节的方案草图
+      evidence:
+        label: 同一篇理论论文中的方案勾勒，不是已实现的完整模型或判决性实验
+        note: >-
+          Harnad 写明：大多数组件（模拟投射、离散化、不变特征检测、联结主义、符号操作）别人也曾以不同配置提出，关键在于他给出的这种自下而上的特定组合；方案的成败取决于这一配置。[1]
+          §4 承认一个显著缺口：尚未给出范畴性表征如何形成的机制，只是把联结主义列为一种自然候选（并说也可能有其他机制）。结论还写明：即便通过形式标准与行为测试，仍不能保证模型已经捕获主观意义。[1]
+      holders:
+      - name: Stevan Harnad
+        identity: >-
+          该文作者，署名同上，普林斯顿大学心理学系。[1]
+      argument: >-
+        候选方案是一个「专用的」非符号/符号混合系统：初级符号接地于两类非符号表征，后者从近端感觉投射中挑出初级符号所指的远端对象范畴。[1]
+        图像性表征是感觉投射的类似拷贝；范畴性表征则是经过选择过滤、只保留能可靠区分成员与非成员之特征的「图标」。两者都还是感觉性的、非符号的，与对象的联系是因果的，本身并不内在地「意指」那些对象。[1]
+        要把这些名称变成可组合的符号，需要把已接地的范畴名称串成关于范畴成员关系的命题。Harnad 的例子是：若「马」和「条纹」都已在感觉上接地，则「斑马」=「马」且「条纹」这一符号串可以继承接地；原则上，一个从未见过斑马、但识别得出马和条纹的人，可以只凭这一符号表征在初次相遇时辨认出斑马。[1]
+        联结主义在此的角色是有界限的：在成对的图像与名称反馈中学习，把图像还原为能解消混淆的不变特征，从而把名称与引起感觉投射的对象连接起来。纯粹符号模型缺的是符号与所指的连接；纯粹联结模型有接地的名称网络，却还缺少完整的组合性语义。混合方案不再保留一个自主的符号层。[1]
+        因此，若接地方面的考虑成立，指望「自上而下」的符号进路与「自下而上」的感觉进路在半途相遇，在 Harnad 看来是无望地模块化的；从感觉到符号只有一条路，就是从底下往上。[1]
+      quotes:
+      - text: >-
+          What will be proposed is a hybrid nonsymbolic/symbolic system, a "dedicated" one, in which the elementary symbols are grounded in two kinds of nonsymbolic representations that pick out, from their proximal sensory projections, the distal object categories to which the elementary symbols refer.
+        text_zh: >-
+          接下来将提出的，是一个混合的非符号/符号系统，一个「专用的」系统：其中的初级符号接地于两类非符号表征，这些表征从近端感觉投射中挑出初级符号所指的远端对象范畴。
+        attribution: Stevan Harnad, The Symbol Grounding Problem
+        locator: 作者自存副本 §2.3 Connecting to the World
+        ref: 1
+      - text: >-
+          In a pure symbolic model the crucial connection between the symbols and their referents is missing; an autonomous symbol system, though amenable to a systematic semantic interpretation, is ungrounded. In a pure connectionist model, names are connected to objects through invariant patterns in their sensory projections, learned through exposure and feedback, but the crucial compositional property is missing; a network of names, though grounded, is not yet amenable to a full systematic semantic interpretation.
+        text_zh: >-
+          在纯粹符号模型里，符号与其所指之间的关键连接是缺失的；一个自主的符号系统虽然可以被系统地赋予语义解释，却是未接地的。在纯粹联结模型里，名称通过感觉投射中的不变模式——经暴露与反馈而习得——与对象相连，但关键的组合性质是缺失的；一个名称网络虽然已经接地，却还不能被赋予充分系统的语义解释。
+        attribution: Stevan Harnad, The Symbol Grounding Problem
+        locator: 作者自存副本 §4 A Complementary Role for Connectionism
+        ref: 1
+    open_parts: >-
+      Harnad 给出的是问题的经典表述和一种候选的混合架构，而不是一份已经完工的接地程序。他自己标出了关键缺口：范畴不变特征如何被学习，只是被指派给联结主义（或其他机制）去承担；他也写明，即便系统通过「是否仍是符号系统」的形式测试，以及能否辨别、识别并描述其符号所指对象与事态的行为测试，这仍不能保证模型已经捕获主观意义，而只是在行为能力足够「真人尺度」时，我们所能希望达到的最近处。[1]
+      后来关于感觉运动接地、具身认知、以及当代大型语言模型是否只是更大规模的「未接地符号操作」的争论，超出本次打开的 1990 年文本，这里不加推测。Searle 原文和其他批评、发展 Harnad 方案的后续文献，本次均未打开。
+    references:
+    - id: 1
+      citation: >-
+        Harnad, S. (1990). The symbol grounding problem. Physica D, 42, 335–346.
+        本次打开并核对全文的是作者自存 HTML：https://www.southampton.ac.uk/~harnad/Papers/Harnad/harnad90.sgproblem.html
+        （由 https://users.ecs.soton.ac.uk/harnad/Papers/Harnad/harnad90.sgproblem.html 重定向得到）。同一文本的机构打印本：https://www.cs.ox.ac.uk/activities/ieg/e-library/sources/harnad90_sgproblem.pdf 。未能打开带原刊页码的出版商 PDF。
+      url: https://www.southampton.ac.uk/~harnad/Papers/Harnad/harnad90.sgproblem.html

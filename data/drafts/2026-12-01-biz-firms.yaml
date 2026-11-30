@@ -1,0 +1,136 @@
+- id: 2026-12-01-biz-firms
+  date: '2026-12-01'
+  category: business
+  title_zh: 企业为什么存在？
+  title_en: Why do firms exist?
+  commentary: 若生产都可以交给价格机制自动协调，企业这种靠指令配置资源的组织就显得多余。科斯把「企业为什么存在」从制度直觉改写成一个可以用「使用市场的成本」与「在企业内部组织交易的成本」来权衡的问题。
+  source_name: Economica — Coase (1937)
+  source_url: 'https://faculty.washington.edu/mfan/is582/articles/Coase1937.pdf'
+  author: R. H. Coase
+  source_type: curated
+  tags:
+  - 企业
+  - 交易成本
+  - 科斯
+  - 组织
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-01'
+    consensus:
+      label: 在企业理论中，科斯 1937 年提出的问题——为何不是全部生产都由价格机制协调——以及用「使用价格机制的成本」来回答，仍是标准出发点；后来的交易成本经济学与不完全契约／产权理论是在此基础上的操作化与推进，而不是已经给出企业边界的单一经验数值
+      note: >-
+        本题以本次打开的 R. H. Coase,《The Nature of the Firm》, Economica, New Series, 第 4 卷第 16 期（1937 年 11 月），第 386–405 页为起点。[1] 后续发展仅使用本次同样打开的原文：Oliver E. Williamson 1979 年关于契约治理的论文（当时署名为 University of Pennsylvania），以及 Oliver Hart 与 John Moore 1990 年的产权论文（当时分别署名为 Massachusetts Institute of Technology 与 London School of Economics）。[2][3] Williamson 2010 年基于 2009 年诺贝尔奖演讲的修订稿，被用来标明这一研究纲领如何回扣科斯的问题，而不是用来替代 1937 年的论证。[4] 1937 年原文未刊载作者机构，故不补写任职单位。
+    summary: >-
+        经济学通常把经济体系写成由价格机制自动协调：供给对需求、生产对消费作出反应，资源随相对价格移动。科斯指出，这幅图景在企业内部并不成立。工人从部门 Y 调到部门 X，往往不是因为相对价格变了，而是因为被命令这样做。于是出现一个理论缺口：若生产可以由价格变动来调节、因而似乎可以完全没有组织，为何还会有企业这种「有意识的权力的岛屿」？[1]
+        科斯的核心答案是：使用价格机制本身是有成本的。最明显的一项，是发现相关价格是什么；此外还必须计入就每一笔市场交换谈判并缔结一份单独契约的成本。企业并不能取消契约，但可以大大减少契约：要素（或其所有者）不必再与合作的其他要素分别订立一连串契约，这一连串契约被一份契约所替代；在这份契约里，要素同意在一定报酬下、在约定限度内服从企业家的指挥。[1]
+        这并不意味着企业可以无限制扩大。科斯写道，企业会趋向于扩张，直到在企业内部组织一笔额外交易的成本，等于在公开市场上通过交换完成同一笔交易的成本，或等于在另一家企业中组织该交易的成本。[1] 因此，企业的存在与企业的边界是同一套比较的两面：当使用市场更贵时，交易被纳入企业；当内部组织成本上升到与市场（或另一家企业）相当时，扩张停止。
+        后来的研究把这一比较写得更可操作，但它们是后续发展，不能回溯成 1937 年论文已经给出的定理。Williamson 把交易按不确定性、交易频率、投资的交易专用性来刻画，并主张有效的经济组织在于让治理结构与这些属性相匹配。[2][4] Hart 与 Moore 则在不完全契约前提下，把企业等同于其所有者所控制的资产，并分析所有权如何改变激励。[3] 这些理论解释的是机制，而不是任何行业里企业规模的计量估计。
+    definitions:
+    - term: 企业（firm，科斯的用法）
+      text: >-
+        科斯把企业的显著标志写成对价格机制的取代：在企业之外，生产由价格变动引导，并通过市场上的一系列交换交易来协调；在企业之内，这些市场交易被取消，代之以企业家—协调者来指导生产。[1]
+    - term: 使用价格机制的成本
+      text: >-
+        科斯用来解释「为何建立企业是有利可图的」的核心概念。他首先指出，通过价格机制「组织」生产，最明显的成本是发现相关价格是什么；此外还有就每笔交换交易谈判并缔结单独契约的成本。1937 年论文使用的是「使用价格机制的成本」「营销成本」「契约成本」等表述，而不是后来文献中标准化的「交易成本」一词。[1]
+    - term: 企业的扩张边界
+      text: >-
+        科斯给出的比较静态条件：企业将趋向于扩张，直到在企业内部组织一笔额外交易的成本，等于在公开市场上以交换完成同一笔交易的成本，或等于在另一家企业中组织该交易的成本。[1]
+    milestones:
+    - year: '1937'
+      name: Coase 发表《企业的性质》
+      explanation: >-
+        Economica, New Series, 第 4 卷第 16 期（1937 年 11 月），第 386–405 页。作者署名为 R. H. Coase；本次打开的原文未刊载机构署名。[1]
+    - year: '1979'
+      name: Williamson 发表《交易成本经济学：契约关系的治理》
+      explanation: >-
+        Journal of Law and Economics 第 22 卷第 2 期，第 233–261 页。作者当时署名为 University of Pennsylvania。文中把不确定性、交易频率与投资的交易专用性作为刻画交易的主要维度，并讨论与之相匹配的治理结构。[2]
+    - year: '1990'
+      name: Hart 与 Moore 发表《产权与企业的性质》
+      explanation: >-
+        Journal of Political Economy 第 98 卷第 6 期，第 1119–1158 页。作者当时分别署名为 Massachusetts Institute of Technology 与 London School of Economics。该文在 Grossman 与 Hart 的基础上，用资产控制权来界定企业，并分析一体化与非一体化的差别。[3]
+    - year: '2010'
+      name: Williamson 发表基于诺贝尔奖演讲的修订稿
+      explanation: >-
+        American Economic Review 第 100 卷第 3 期，第 673–690 页，为 2009 年 12 月 8 日在斯德哥尔摩所获奖演讲的修订版。作者当时署名为 University of California, Berkeley, Haas School of Business。他回顾说，将自己引入这项研究的，正是科斯 1937 年提出的效率问题：企业何时为自己生产、何时外包。[4]
+    views:
+    - position: 企业之所以出现，是因为使用价格机制有成本；一份在限度内服从指挥的契约，可以替代市场上的一连串交换契约
+      consensus_role: 企业理论中的经典出发点，后续交易成本分析多从此处起笔
+      evidence:
+        label: 一篇 1937 年的理论文章，用当时可观察的组织例子作说明，而不是对企业边界的计量估计
+        note: >-
+          科斯明确排除了若干他以为不够重要的原因（例如人们仅仅因为喜欢被指挥或喜欢指挥别人而组成企业），然后把「使用价格机制的成本」当作主要理由。[1] 文章是概念澄清与边际比较，并不报告发现价格或谈判契约的美元成本，也未估计典型企业应有多大。
+      holders:
+      - name: R. H. Coase
+        identity: 该文作者。本次打开的 1937 年原文仅署名为 R. H. Coase，未刊载机构，故不补写任职单位。[1]
+      argument: >-
+        科斯要解释的是：在一个专业化的交换经济里，企业究竟为何会出现。价格机制若只从资源配置这一面来看，只有在取代它的那种关系本身就被欲望所需要时，才可能被取代；他把这类偏好理由视为次要。真正重要的是成本。发现相关价格是有代价的，这一代价可以被出售信息的专家降低，但不能被消除；市场上每一笔交换还要谈判并缔结单独契约，即便在产品交易所这类尽量压低契约成本的市场，成本也不会降到零。[1]
+        有了企业，契约并未消失，但数目大大减少。要素同意在一定报酬下、在约定限度内服从企业家的指挥，从而不必就合作中的每一步再订一份市场契约。科斯强调，契约的要点是只规定企业家权力的限度；在限度之内，他可以指挥其他要素。[1] 这一论点说明的是「为何不是所有生产都在市场上点对点签约」，而不是「哪一种内部管理结构最好」。
+      quotes:
+      - text: >-
+          The main reason why it is profitable to establish a firm would seem to be that there is a cost of using the price mechanism. The most obvious cost of "organising" production through the price mechanism is that of discovering what the relevant prices are.
+        text_zh: 建立企业之所以有利可图，主要理由似乎是：使用价格机制是有成本的。通过价格机制「组织」生产，最明显的成本就是发现相关价格是什么。
+        attribution: R. H. Coase, The Nature of the Firm
+        locator: Economica, New Series, 4(16), 1937, 第 390 页
+        ref: 1
+      - text: >-
+          A factor of production (or the owner thereof) does not have to make a series of contracts with the factors with whom he is co-operating within the firm, as would be necessary, of course, if this co-operation were as a direct result of the working of the price mechanism. For this series of contracts is substituted one.
+        text_zh: 一项生产要素（或其所有者）不必再与他在企业内部与之合作的那些要素分别订立一连串契约；若这种合作是价格机制直接运作的结果，这样的一连串契约当然就是必要的。这一连串契约被一份契约所替代。
+        attribution: R. H. Coase, The Nature of the Firm
+        locator: Economica, New Series, 4(16), 1937, 第 391 页
+        ref: 1
+    - position: 企业不会无限扩大：当内部再组织一笔交易的成本，上升到与公开市场交换或在另一家企业中组织该交易的成本相等时，扩张就会停止
+      consensus_role: 科斯原文中与「企业为何存在」对称的第二条命题，用来同时解释企业的存在与边界
+      evidence:
+        label: 同一理论文章中的边际比较，不是对管理成本函数的估计
+        note: >-
+          科斯讨论了内部组织成本随交易增加而上升的若干理由（例如企业家可能无法把生产要素用到最好，或生产要素面对大企业时的供给价格可能上升），并提到这些理由大体对应经济学家所说的「管理报酬递减」。[1] 这些是机制说明。文章没有给出可核对的经验临界点。
+      holders:
+      - name: R. H. Coase
+        identity: 同上。[1]
+      argument: >-
+        若使用市场有成本，一个自然的追问是：为什么不是所有交易都进入同一家大企业？科斯的回答是比较成本。企业会把追加的交易纳入内部，直到再组织一笔交易的成本，不再低于市场上完成同一笔交易的成本，也不再低于把它交给另一家企业去组织的成本。[1] 换言之，「企业为什么存在」与「企业为什么没有吞掉整个经济」是同一个权衡的两端。后来关于纵向一体化、外包与企业规模的讨论，多是在这条边际原则上增加可观察的交易维度，而不是推翻这一比较本身。
+      quotes:
+      - text: >-
+          The point has been made in the previous paragraph that a firm will tend to expand until the costs of organising an extra transaction within the firm become equal to the costs of carrying out the same transaction by means of an exchange on the open market or the costs of organising in another firm.
+        text_zh: 前一段已经指出：企业将趋向于扩张，直到在企业内部组织一笔额外交易的成本，等于通过公开市场上的交换完成同一笔交易的成本，或等于在另一家企业中组织该交易的成本。
+        attribution: R. H. Coase, The Nature of the Firm
+        locator: Economica, New Series, 4(16), 1937, 第 395 页
+        ref: 1
+    - position: 要把科斯的比较变成可操作的组织理论，需要说明交易在哪些维度上不同、以及所有权在契约不完全时如何改变激励
+      consensus_role: 1970–1990 年代对科斯问题的两条主要后续路线，应标明为后来的发展，而不是 1937 年论文已经写出的内容
+      evidence:
+        label: 两篇后续理论文章（加上一篇回顾性演讲修订稿）；它们提供分析框架，而不是本次核对过的新的企业规模估计
+        note: >-
+          Williamson 1979 年论文把不确定性、交易频率与投资的交易专用性作为刻画交易的主要维度，并主张有效组织在于让治理结构与这些属性相匹配；他同时提醒，契约世界极为复杂，这一节约框架只能抓住主要特征。[2] Hart 与 Moore 1990 年的框架处理的是：交易何时应在企业内部完成、何时通过市场完成；他们把企业等同于其所有者控制的资产，并比较一体化与非一体化在「选择性解雇」上的差别。[3] 本次没有打开后续计量检验，故不把「专用性或所有权效应有多大」写成已核对数字。
+      holders:
+      - name: Oliver E. Williamson
+        identity: 1979 年该文署名为 University of Pennsylvania；2010 年演讲修订稿署名为 University of California, Berkeley, Haas School of Business。[2][4]
+      - name: Oliver Hart
+        identity: 1990 年该文署名为 Massachusetts Institute of Technology。[3]
+      - name: John Moore
+        identity: 1990 年该文署名为 London School of Economics。[3]
+      argument: >-
+        科斯说明了「使用市场」与「在内部组织」之间存在成本比较，但 1937 年的文章并没有系统列出交易在哪些可观察维度上不同。Williamson 后来把这项工作称为给交易「维数化」：不确定性、交易发生的频率、以及投资在多大程度上是交易专用的，被写成描述交易的主要维度；治理结构则应与这些属性有辨别地匹配——例如非专用的交易可以由市场有效组织，而反复发生、伴随专用性投资并在较大不确定性下执行的交易，更需要专门的治理结构。[2] 他在 2010 年的回顾中，把这一研究纲领直接接回科斯 1937 年的问题：效率上的哪些因素决定企业为自己生产还是外包。[4]
+        Hart 与 Moore 走的是另一条、同样明确属于后来发展的路线。他们不把「指挥」本身当作无需再解释的差别，而是在契约无法写尽所有意外的前提下，把企业等同于其所有者所控制的资产：一体化与向另一所有者购买服务的关键差别，在于一体化之后一方可以有选择地解雇该企业的工人（包括另一方），而非一体化时他只能停止与「另一方、工人和资产这一整组」打交道。[3] 这一理论问的是所有权如何改变事后谈判与事前激励，因而可以讨论企业的边界，但不能被写成对科斯原文的简单重述，更不是对所有企业现象的完整经验说明。
+      quotes:
+      - text: >-
+          This paper attempts to rectify this deficiency and identifies uncertainty, frequency of exchange, and the degree to which investments are transaction-specific as the principal dimensions for describing transactions. The efficient organization of economic activity entails matching governance structures with these transactional attributes in a discriminating way.
+        text_zh: 本文试图弥补这一不足，并把不确定性、交易频率以及投资在多大程度上是交易专用的，确定为描述交易的主要维度。经济活动的有效组织，在于让治理结构与这些交易属性有辨别地相匹配。
+        attribution: 'Oliver E. Williamson, Transaction-Cost Economics: The Governance of Contractual Relations'
+        locator: Journal of Law and Economics 22(2), 1979, 第 261 页，第 VI 节「结语」
+        ref: 2
+    open_parts: >-
+      科斯的文章是定义与机制澄清，并不估计发现价格、谈判契约或内部组织的经验成本，因此不能直接回答「某一行业的企业应该有多大」。Williamson 给出了可操作的交易维度，但正如他在结语中所说，这一框架只能抓住主要特征，并且本次没有打开后来的计量检验，故不把专用性与一体化的数量关系写成已核对事实。Hart 与 Moore 的产权理论解释的是资产所有权如何影响激励，并不能自动覆盖所有以人力资本、声誉或权威关系为主的组织现象；把「指挥权」还原为「解雇权与资产控制」是否充分，本身仍是理论争论。1937 年之后的公司法、劳动契约与跨国公司文献，本次亦未打开，故不展开。
+    references:
+    - id: 1
+      citation: 'Coase, R. H. (1937). The nature of the firm. Economica, New Series, 4(16), 386–405. 本次打开并核对的 PDF：https://faculty.washington.edu/mfan/is582/articles/Coase1937.pdf'
+      url: 'https://faculty.washington.edu/mfan/is582/articles/Coase1937.pdf'
+    - id: 2
+      citation: 'Williamson, O. E. (1979). Transaction-cost economics: The governance of contractual relations. Journal of Law and Economics, 22(2), 233–261. 本次打开并核对的 PDF：https://www.edegan.com/pdfs/Williamson%20(1979)%20-%20Transaction%20Cost%20Economics.pdf'
+      url: 'https://www.edegan.com/pdfs/Williamson%20(1979)%20-%20Transaction%20Cost%20Economics.pdf'
+    - id: 3
+      citation: 'Hart, O., & Moore, J. (1990). Property rights and the nature of the firm. Journal of Political Economy, 98(6), 1119–1158. 本次打开并核对的 PDF：https://dash.harvard.edu/bitstream/handle/1/3448675/Hart_PropertyRights.pdf?sequence=1&isAllowed=y'
+      url: 'https://dash.harvard.edu/bitstream/handle/1/3448675/Hart_PropertyRights.pdf?sequence=1&isAllowed=y'
+    - id: 4
+      citation: 'Williamson, O. E. (2010). Transaction cost economics: The natural progression. American Economic Review, 100(3), 673–690. 为 2009 年 12 月 8 日诺贝尔奖演讲的修订稿。本次打开并核对的 PDF：https://web.pdx.edu/~nwallace/EHP/TCEProgression.pdf'
+      url: 'https://web.pdx.edu/~nwallace/EHP/TCEProgression.pdf'

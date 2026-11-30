@@ -1,0 +1,194 @@
+- id: 2026-12-01-phil-mary
+  date: '2026-12-01'
+  category: philosophy
+  title_zh: 从未见过颜色的人，第一次看见颜色时会学到新的东西吗？（知识论证）
+  title_en: Does Mary learn something new when she sees color? (The knowledge argument)
+  commentary: >-
+    玛丽的房间把「全部物理信息是否已经穷尽关于心灵的知识」收成一个可以逐步追问的思想实验。它与「意识的困难问题」相邻，但论证的锋芒在知识论：若她在出来之前已经知道全部物理事实，第一次看见颜色时是否仍学到新东西，直接关系到物理主义能否成立。
+  source_name: The Philosophical Quarterly — Jackson (1982)
+  source_url: https://courses.physics.illinois.edu/phys419/sp2021/Jackson1982_EpiphenomenalQualia.pdf
+  author: Frank Jackson
+  source_type: curated
+  tags:
+  - 知识论证
+  - 感受质
+  - 物理主义
+  - 玛丽的房间
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-01'
+    consensus:
+      label: >-
+        知识论证的思想实验本身已被广泛讨论，对其直观（玛丽第一次看见颜色时似乎学到了某种东西）许多参与者表示理解；但这一直观是否构成对物理主义的反驳，以及她所获得的究竟是新的事实知识还是某种能力，则没有共识；杰克逊本人后来也放弃了以该论证反驳物理主义的立场
+      note: >-
+        本题以弗兰克·杰克逊 1982 年发表于 The Philosophical Quarterly 的「Epiphenomenal Qualia」（第 32 卷第 127 期，第 127–136 页）为一手起点，文末署名为 Monash University；同文把这一论证称为 “the Knowledge argument”。[1]
+        他在 1986 年 The Journal of Philosophy 的短评「What Mary Didn't Know」（第 83 卷第 5 期，第 291–295 页）中再次陈述该论证，并澄清它并不依赖于「若未感觉过红色就逻辑上无法想象红色」这类主张，署名同样为 Monash University。[2]
+        大卫·刘易斯在「What Experience Teaches」中把「能力假说」作为对「现象信息假说」的替代，以说明何以经验是了解「那是什么样子」的最佳教师，却不必假定存在一种不可还原的非物理信息；本次打开的是一份重印本 PDF。[3]
+        杰克逊后来在题为「Mind and Illusion」的文本中写明：他一度与多数人立异，现已「capitulated」，并把有趣的问题改写成：那些看起来十分有力的、由直观出发反对物理主义的论证错在何处。[4]
+        Martine Nida-Rümelin 与 Donnchadh O Conaill 为《斯坦福哲学百科》撰写的条目「Qualia: The Knowledge Argument」（2002 年 9 月 3 日首次发布，实质性修订日期为 2024 年 3 月 1 日）综述了能力假说、相识（acquaintance）假说以及「新知识 / 旧事实」等物理主义回应；本次仅将条目用作文献地图，不把其中对其他作者的转述当成那些作者的原文来摘句。[5]
+    summary: >-
+      杰克逊在 1982 年的论文里称自己为 “qualia freak”：他认为身体感觉与某些知觉经验具有纯粹物理信息所不包括的特征。为了把这一点从「对某些人来说直观为真、对另一些人则不然」的争执，推进成尽可能多人都会接受前提的论证，他提出了「知识论证」。[1]
+      该论证的典型版本是玛丽的房间。玛丽是一位卓越的科学家，因故只能在黑白房间里通过黑白监视器研究世界；她专攻视觉神经生理学，并被假定获得了关于我们看见成熟番茄或天空时「所发生之事」的全部物理信息。当她被释放、或得到一台彩色监视器时，她是否会学到任何新东西？杰克逊认为，显而易见她会学到某种关于世界以及我们视觉经验的东西；而她先前已经拥有全部物理信息，因此物理主义为假。[1]
+      1986 年的短评把物理主义表述为一种「挑战性的」论题：实际世界不仅大体上是物理的，而且完全是物理的；若物理主义为真，则完备的物理知识就是完备的知识本身。可是玛丽被放出来时，她将学会「看见红色的东西是什么样子」，这被正确地称为学习，因此物理主义为假。[2]
+      物理主义的一种有影响的回应是刘易斯所说的「能力假说」：获得一种新经验，主要是获得记忆、想象与再识别等能力，而不是获得一种与物理信息种类不同的「现象信息」。按此看法，玛丽可以在出来时「有所得」，却不必因此证明还存在物理事实之外的事实。[3]
+      杰克逊后来改变了立场。在「Mind and Illusion」中，他写自己已转向与科学站在一起的多数一边，并试图在表征主义的经验理论下说明知识论证错在何处；这次改变是他本人写下的，不是后人的转述。[4]
+      需要把本题与已经收于本站的「意识的困难问题」区分开来：此处追问的不是一般地「何以物理过程伴随主观体验」，而是一个更窄的知识论论证——在已经知道全部物理事实的假定下，新的颜色经验是否仍提供新知识。
+    definitions:
+    - term: 物理信息与物理主义（physical information / physicalism）
+      text: >-
+        杰克逊用 “physical information” 指物理、化学、生物科学所提供的、以及随它自动而来的那类信息，包括神经系统过程的功能角色。物理主义则被他表述为：一切（正确的）信息都是物理信息。[1]
+        在 1986 年的短评里，他又把物理主义说成「实际世界完全是物理的」这一更强论题，因而完备的物理知识必须是完备的知识本身。[2]
+    - term: 感受质（qualia）
+      text: >-
+        杰克逊用来指身体感觉与某些知觉经验中、纯粹物理信息所不能包括的那些特征，例如痛的「伤痛性」、痒的「痒感」，以及尝柠檬、嗅玫瑰、看天空时的特征性经验。知识论证的结论是：这些感受质被排除在物理主义的故事之外。[1]
+    - term: 知识论证 / 玛丽的房间（the knowledge argument / Mary’s room）
+      text: >-
+        杰克逊在 1982 年论文第一节提出、并在 1986 年再次陈述的论证。其典型设定是：一位掌握全部物理信息、却从未以彩色方式看过世界的科学家，在第一次看见颜色时似乎学到了新东西；若物理主义为真，她在出来前就应已经知道一切；因此物理主义为假。[1][2]
+    - term: 能力假说（ability hypothesis）
+      text: >-
+        刘易斯提出的替代说明：所谓学会一种经验「是什么样子」，主要是获得记忆、想象与再识别等能力，而不是获得一种与物理信息相独立的现象信息。因此，经验可以是了解「那是什么样子」的最佳教师，却不必由此推出物理主义为假。[3]
+    milestones:
+    - year: '1982'
+      name: 杰克逊发表「Epiphenomenal Qualia」，提出知识论证与玛丽的房间
+      explanation: >-
+        The Philosophical Quarterly 第 32 卷第 127 期，1982 年 4 月，第 127–136 页。作者文末署名为 Monash University。论文第一节陈述知识论证，并以玛丽为例；第四节则讨论感受质的因果角色，为副现象论辩护。[1]
+    - year: '1986'
+      name: 杰克逊发表「What Mary Didn't Know」，重述并澄清知识论证
+      explanation: >-
+        The Journal of Philosophy 第 83 卷第 5 期，1986 年 5 月，第 291–295 页，栏目为 “Comments and Criticism”。署名仍为 Monash University。该文回应 Paul M. Churchland 的反驳，并强调论证关乎玛丽出来前的知识总体是否完备，而不是想象力或知识的内涵性。[2]
+    - year: '2003'
+      name: 杰克逊在「Mind and Illusion」中写明自己已放弃以知识论证反驳物理主义
+      explanation: >-
+        本次打开的是一份无期刊版权页的 A4 打字稿 PDF，文题为 “Mind and Illusion”，作者署名为 Frank Jackson；文件元数据中的创建日期为 2003 年 8 月 20 日。文中他明确说自己已经 “capitulated”，并把问题转为那些由直观出发反对物理主义的论证错在何处。[4]
+        由于该文件本身未印出期刊或文集的出版项，此处不以记忆补写出处，只依据实际打开的文本。
+    views:
+    - position: 玛丽在第一次看见颜色时学到了新东西；而她先前已有全部物理信息，因此物理主义为假
+      consensus_role: >-
+        知识论证的原初立场，由杰克逊在 1982 与 1986 年明确提出；它是当代心灵哲学中被讨论最多的反物理主义论证之一，但其结论并未成为共识
+      evidence:
+        label: 思想实验与概念论证，不是一项可在实验室中完成的经验研究
+        note: >-
+          论证的关键前提是：在「她已获得全部物理信息」这一理想化设定下，释放后她仍会学到关于视觉经验的某种东西。杰克逊自己也说，其论战力量在于「一个人可以拥有全部物理信息，却仍未拥有全部应有信息」这一中心主张难以否认。[1]
+          1986 年他进一步限定：论证并不依赖「未感觉过红色就无法想象红色」，也不依赖对知识内涵性的错误假定；要害是出来前她的知识总体是否完备。[2]
+          这一直观可以被拒绝、被重新描述，或被限制为只涉及能力而非事实；这些都是后来的争点，而不是 1982 年文本已经自行消解的点。
+      holders:
+      - name: Frank Jackson
+        identity: >-
+          「Epiphenomenal Qualia」（1982）与「What Mary Didn't Know」（1986）的作者；两文文末均署名为 Monash University。[1][2]
+      argument: >-
+        1982 年论文先用「弗雷德」这一色彩辨别力超常者作铺垫：即使我们得到关于他的全部物理与功能信息，似乎仍不知道那种「多出来的颜色」是什么样子；玛丽则把同一论点落到正常颜色经验上。[1]
+        玛丽在黑白房间里通过黑白监视器成为视觉神经生理学的专家，并被假定获得「当我们看见成熟番茄或天空、并使用『红』『蓝』等词时，所发生之事」的全部物理信息——包括哪些波长组合刺激视网膜，以及这如何经由中枢神经系统导致她说出「天空是蓝的」。[1]
+        杰克逊问：当她被释放、或得到彩色监视器时，她会不会学到任何东西？「似乎显而易见，她会学到某种关于世界以及我们对其视觉经验的东西。那么，她先前的知识就是不完备的。可她已经有了全部物理信息。因此，还有比这更多的东西，而物理主义为假。」[1]
+        同一风格的论证也可用于味觉、听觉与身体感觉：在每一情形中，感受质都被认为留在了物理主义故事之外。[1]
+        1986 年的表述把逻辑结构说得更紧：若物理主义为真，她便知道一切；若出来后她仍学会「看见红的东西是什么样子」，而这被正确地称为学习，则物理主义为假。[2]
+        需要注意：1982 年论文的标题与第四节还为「副现象的感受质」辩护，主张感受质可以是物理过程的结果、却不具有物理后果。知识论证本身攻击的是「一切信息皆为物理信息」；副现象论是杰克逊当时为感受质安排的一种形上位置，而不是知识论证每一步都已经证明的东西。
+      quotes:
+      - text: >-
+          What will happen when Mary is released from her black and white room or is given a colour television monitor? Will she learn anything or not? It seems just obvious that she will learn something about the world and our visual experience of it. But then it is inescapable that her previous knowledge was incomplete. But she had all the physical information. Ergo there is more to have than that, and Physicalism is false.
+        text_zh: >-
+          当玛丽从她的黑白房间中被释放，或得到一台彩色电视监视器时，会发生什么？她会不会学到任何东西？似乎显而易见，她会学到某种关于世界以及我们对其视觉经验的东西。那么，便不可避免地，她先前的知识是不完备的。可她已经有了全部物理信息。因此，还有比这更多的东西，而物理主义为假。
+        attribution: Frank Jackson, “Epiphenomenal Qualia”
+        locator: The Philosophical Quarterly 32 (1982)，第 130 页。本次据打开的课程 PDF 过录，并与另一份同样来源的扫描件核对过 OCR。
+        ref: 1
+      - text: >-
+          If physicalism is true, she knows all there is to know. For to suppose otherwise is to suppose that there is more to know than every physical fact, and that is just what physicalism denies.
+        text_zh: >-
+          若物理主义为真，她便知道一切应知之事。若作相反的假定，就是假定在每一个物理事实之外还有更多应知的东西，而这正是物理主义所否认的。
+        attribution: Frank Jackson, “What Mary Didn't Know”
+        locator: The Journal of Philosophy 83 (1986)，第 291 页
+        ref: 2
+      - text: >-
+          It seems, however, that Mary does not know all there is to know. For when she is let out of the black-and-white room or given a color television, she will learn what it is like to see something red, say. This is rightly described as learning-she will not say "ho, hum." Hence, physicalism is false.
+        text_zh: >-
+          然而，玛丽似乎并不知道一切应知之事。因为当她被放出黑白房间、或得到一台彩色电视时，她将会学会——比方说——看见红的东西是什么样子。这被正确地称为学习：她不会说「哦，不过如此」。因此，物理主义为假。
+        attribution: Frank Jackson, “What Mary Didn't Know”
+        locator: The Journal of Philosophy 83 (1986)，第 291 页
+        ref: 2
+    - position: 玛丽在出来时可获得新的能力（记忆、想象、再识别），但不获得一种与物理信息种类不同的现象信息，因此知识论证并不推翻物理主义
+      consensus_role: >-
+        物理主义回应中最常被点名的路线之一；它承认「有所得」的直观，但把所得重新描述为能力（know-how），而不是新的命题性或现象事实
+      evidence:
+        label: 哲学论文中的概念替代说明，不是对新的实验数据的报告
+        note: >-
+          刘易斯把「现象信息假说」视为一种非常特异的、唯物主义者必须拒绝的假设，并以「能力假说」取而代之。[3]
+          他引述 Laurence Nemirow 对「理解一种经验」的能力式说明，并补充说：新经验使你获得事后记忆与想象该经验、以及在它再次出现时加以识别的能力。[3]
+          本次打开的是一份扫描重印本，OCR 在个别词上有缺损，故只摘录可以逐字核对的短句，不把扫描不清的长段写成引语。
+          其他物理主义策略（如相识假说、现象概念策略）在 SEP 条目中有综述，但本次未打开其代表性原论文，故不作为独立观点来展开或摘句。[5]
+      holders:
+      - name: David Lewis
+        identity: >-
+          「What Experience Teaches」的作者。本次打开的重印本将此文列为 “What Experience Teaches / David Lewis”；杰克逊在「Mind and Illusion」脚注中亦将此文与 Nemirow 的相关论文并列为能力进路的文献。[3][4]
+      argument: >-
+        刘易斯并不否认「经验是了解一种新经验是什么样子的最佳教师」这一常识。他否认的是：由此可以推出，除物理信息之外还存在一种不可还原的「现象信息」，而玛丽在黑白房间里无论掌握多少物理事实都无法得到这种信息。[3]
+        他先把对方的假设说清楚：当获得一种经验时，我们得到的是与物理信息种类不同的信息，两种可能性可以在物理上完全相同却在现象上不同。[3]
+        能力假说则给出另一幅图景。学会一种经验「是什么样子」，主要是获得一组能力：事后记得那种经验、在想象中再现它、并在它再次出现时加以识别；若当时还知道其名称，也可以把名称与该经验重新对应起来。[3]
+        按此说明，玛丽走出房间时确实「有所得」——她现在能够想象红色、识别红色、回忆第一次看见红色——但这不必是她以前作为完备物理知识拥有者所遗漏的某个事实。少掉的不是世界清单上的一项，而是一种技能。
+        这一回应的争议在于：把「知道看见红色是什么样子」全部说成能力，是否说得太少；以及，即使能力增加了，是否仍有一种关于「那是什么样子」的知识不能被能力穷尽。这些反驳在后来的文献中被广泛讨论，但需要打开那些论文才能逐条核对，本次不以转述代替原文。
+      quotes:
+      - text: >-
+          There is an alternative hypothesis about what it is to learn what an experience is like: the ability hypothesis.
+        text_zh: >-
+          关于学会一种经验是什么样子，存在一种替代假说：能力假说。
+        attribution: David Lewis, “What Experience Teaches”
+        locator: 本次打开的重印本第 98 页（页码印于运行页眉处）
+        ref: 3
+      - text: >-
+          If you have a new experience, you gain abilities to remember and to imagine. After you taste Vegemite, and you learn what it's like, you can afterward remember the experience you had.
+        text_zh: >-
+          若你有了一种新经验，你便获得了记忆与想象的能力。在你尝过 Vegemite、并学会那是什么样子之后，你随后便能记起你曾有过的那种经验。
+        attribution: David Lewis, “What Experience Teaches”
+        locator: 本次打开的重印本第 99 页
+        ref: 3
+    - position: 物理主义的理由已经足够强，知识论证必定在某处出错；有待说明的是它错在何处，而不是用它来反驳物理主义
+      consensus_role: >-
+        这是论证提出者本人后来的转向，不能代表知识论证的原初立场，也不能自动代表物理主义内部的统一答案
+      evidence:
+        label: 作者本人后来的哲学论文，对早先论证作出明确改口
+        note: >-
+          在打开的「Mind and Illusion」文本中，杰克逊写明：多数当代哲学家在科学与那些直观之间选择科学；「虽然我一度与多数人立异，我已经屈服（capitulated），现在把有趣的问题看作是：那些由直观出发反对物理主义、并且显得如此有力的论证，错在何处。」[4]
+          他并说，自己已有一段时间认为物理主义的理由足够强，因而可以确信这些论证必在某处出错，问题是「某处」在哪里；该文试图为知识论证给出一个他所赞同的答案，这一答案依赖对感觉经验的表征主义说明，并主张在思考颜色经验「是什么样子」时，有一种普遍的幻觉把我们引入歧途。[4]
+          本次打开的 PDF 没有印出期刊或文集的版权页，故不补写未在文件中出现的出版项；引语只取文中可见的段落。
+      holders:
+      - name: Frank Jackson
+        identity: >-
+          「Mind and Illusion」的作者；该文明确将其早先立场称为已经放弃的 “old ways”。[4]
+          1982 与 1986 年论文中的机构署名是 Monash University；此份后来的打字稿未另印所属机构。
+      argument: >-
+        这一后来的文本首先把当代心灵哲学的张力写成：科学强烈指向某种物理主义，而某些牢固的直观则暗示，任何纯物理的心灵故事都有严重遗漏。[4]
+        杰克逊不再站在「用这些直观反驳物理主义」的一边。他要做的，是在承认物理主义的前提下，定位知识论证的失误之处。[4]
+        他仍然认真对待知识论证所依赖的认识直观——不能单从关于我们与世界的纯物理信息，演绎出事物对我们看来如何，尤其是在颜色方面——并认为玛丽的故事把「不可演绎」这一点说得鲜明。[4]
+        他先讨论一种「非常流行的」打发该论证的方式，并解释自己为何不为所动，从而提出任何令他满意的物理主义答复都应满足的约束；其余篇幅则给出他所赞同的诊断，其中关键是感觉经验的表征主义说明。[4]
+        对本题而言，最重要的文献事实是：提出知识论证的同一位作者，后来在自己的文字里放弃了用它来否定物理主义。至于他后来的表征主义诊断是否成功，本身仍是可以争论的，不能仅凭改口这一事实来判决 1982 年的论证已经「被驳倒」。
+      quotes:
+      - text: >-
+          Most contemporary philosophers given a choice between going with science and going with intuitions, go with science. Although I once dissented from the majority, I have capitulated and now see the interesting issue as being where the arguments from the intuitions against physicalism—the arguments that seem so compelling—go wrong.
+        text_zh: >-
+          多数当代哲学家若必须在追随科学与追随直观之间作选择，会选择追随科学。虽然我一度与多数人立异，我已经屈服，现在把有趣的问题看作是：那些由直观出发反对物理主义、并且显得如此有力的论证，错在何处。
+        attribution: Frank Jackson, “Mind and Illusion”
+        locator: 本次打开的打字稿首页（PDF 第 1 页正文）
+        ref: 4
+    open_parts: >-
+      即使同意玛丽「有所得」，仍未决定她所得的是新的事实、新的能力，还是用新概念去把握旧事实。能力假说、相识假说以及「新知识 / 旧事实」（包括后来常被称为现象概念策略的进路）都是为回答这一问题而提出的；本次只打开了刘易斯对能力假说的陈述，以及其他路线仅在 SEP 条目中的综述，故不假装已经逐一核对那些原论文。[3][5]
+      杰克逊本人的改口说明：知识论证的提出者并不认为该论证必须永远被当作反物理主义的证明来坚持；但这并不能自动告诉读者，1982 年论证的哪一步被他后来认为是错的，除非进入「Mind and Illusion」后半部的表征主义细节——那些细节本身仍可被质疑。
+      思想实验的理想化（「全部物理信息」「从未见过颜色」）是否合法、颜色经验的表征内容是否足以消除「还剩一点什么」的直观，也都还是开放问题。本题只处理知识论证与玛丽的房间，并不替代对「意识的困难问题」的一般讨论。
+    references:
+    - id: 1
+      citation: >-
+        Jackson, F. (1982). Epiphenomenal qualia. The Philosophical Quarterly, 32(127), 127–136. 本次打开并核对的课程 PDF：https://courses.physics.illinois.edu/phys419/sp2021/Jackson1982_EpiphenomenalQualia.pdf ；并对照 https://beisecker.faculty.unlv.edu/Courses/PHIL-352/Dave%20-%20Consciousness%20PDFs/Jackson%20-%20Epiphenomenal%20Qualia/Jackson%20-%20Epiphenomenal%20Qualia.pdf
+      url: https://courses.physics.illinois.edu/phys419/sp2021/Jackson1982_EpiphenomenalQualia.pdf
+    - id: 2
+      citation: >-
+        Jackson, F. (1986). What Mary didn't know. The Journal of Philosophy, 83(5), 291–295. 本次打开并核对的课程 PDF：https://web.ics.purdue.edu/~drkelly/JacksonWhatMaryDidntKnow1986.pdf
+      url: https://web.ics.purdue.edu/~drkelly/JacksonWhatMaryDidntKnow1986.pdf
+    - id: 3
+      citation: >-
+        Lewis, D. What Experience Teaches. 本次打开并据以摘句的是 Andrew M. Bailey 站点上的扫描重印本（可见页码约第 77 页以降，能力假说一节印于第 98–99 页）：https://www.andrewmbailey.com/dkl/What_Experience_Teaches.pdf
+      url: https://www.andrewmbailey.com/dkl/What_Experience_Teaches.pdf
+    - id: 4
+      citation: >-
+        Jackson, F. Mind and Illusion. 本次打开的是 https://www.informationphilosopher.com/solutions/philosophers/jackson/Mind_And_Illusion.pdf 所载 A4 打字稿（文件元数据创建日期为 2003 年 8 月 20 日）；该文件未印出期刊或文集的出版项，故不补写未见于文件本身的出处。
+      url: https://www.informationphilosopher.com/solutions/philosophers/jackson/Mind_And_Illusion.pdf
+    - id: 5
+      citation: >-
+        Nida-Rümelin, M., & O Conaill, D. (2024). Qualia: The knowledge argument. The Stanford Encyclopedia of Philosophy. First published 3 September 2002; substantive revision 1 March 2024.
+      url: https://plato.stanford.edu/entries/qualia-knowledge/

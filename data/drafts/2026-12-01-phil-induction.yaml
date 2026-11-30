@@ -1,0 +1,198 @@
+- id: 2026-12-01-phil-induction
+  date: '2026-12-01'
+  category: philosophy
+  title_zh: 归纳问题是什么？
+  title_en: What is the problem of induction?
+  commentary: >-
+    归纳问题问的不是「过去的经验有没有用」，而是：从已经观察到的齐一，推论到尚未观察的事例，这笔推理的正当性究竟在哪里。把休谟自己的质疑和他所谓「怀疑主义的解决」分开看，才能避免把它简化成「归纳毫无用处」。
+  source_name: David Hume, An Enquiry Concerning Human Understanding
+  source_url: https://davidhume.org/texts/e/4
+  author: David Hume
+  source_type: curated
+  tags:
+  - 归纳
+  - 休谟
+  - 知识论
+  - 因果关系
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-01'
+    consensus:
+      label: >-
+        就休谟在《人类理解研究》第四节所陈述的问题而言，文本主张相当清楚：关于事实的推论依赖因果关系，而从已有经验推广到未观察事例，既不能由关于观念关系的证明推理来保证，也不能在不循环的前提下由或然推理来证明；但他在第五节把「习惯」当作自然的解决，以及后来者是否必须另立一条不可由经验证明的「归纳原则」，则仍是持续争论的对象
+      note: >-
+        本题以 Hume Texts Online 所载《人类理解研究》（站点标为 1748、1777 年）第四节「关于知性作用的怀疑主义疑问」和第五节「这些疑问的怀疑主义的解决」为一手文本，段落号与 Selby-Bigge/Nidditch（SBN）页码由该站点印出。[1][2]
+        伯特兰·罗素在 1912 年《哲学问题》第六章把这一问题表述为：必须接受一条经验既不能证明也不能反证的「归纳原则」，否则关于未来的期望便失去正当性；本次打开的是该年 Home University Library（Henry Holt / Williams and Norgate）版本。[3]
+        Leah Henderson 为《斯坦福哲学百科》撰写的条目「The Problem of Induction」（2018 年 3 月 21 日首次发布，实质性修订日期为 2022 年 11 月 22 日）把休谟的两难当作当代讨论的标准出发点，并综述了先天综合、贝叶斯、实用主义辩护等后续方案。[4]
+        本次未打开康德、波普尔或古德曼的原著全文，故不从这些后续文献中摘句，也不把条目中的转述写成已核对的原文主张。
+    summary: >-
+      休谟把人类理性的对象分成两类：一类是几何、代数、算术所处理的「观念的关系」，其命题只需思想的运作即可确定；另一类是「事实」，其反面总是可能的，并不蕴含矛盾——「太阳明天将不升起」与「太阳明天将升起」同样可以理解。[1]
+      关于不在当下感官或记忆之中的事实，我们的推论似乎都建立在因果关系上；而对因果关系的知识又完全来自经验。[1]
+      真正的困难出现在下一步：经验本身只直接告诉我们那些已被观察的对象、在那些已被观察的时刻所具有的性质；凭什么把这一经验延伸到未来，以及延伸到「就我们所知，也许只是外表相似」的其他对象？[1]
+      「我发现这样的对象总是伴随着这样的结果」与「我预见到外表相似的其他对象将伴随相似的结果」，并不是同一命题。若说其间有推理，就必须出示那一推理；若用关于事实的或然论证去证明「未来将与过去相符合」，则是在循环，把正待证明的东西当成了前提。[1]
+      休谟并不否认经验是人生的伟大向导，也不主张我们在实践中应当停止归纳。他的问题是：心灵走出的这一步，其基础是什么。[1]
+      第五节给出的「怀疑主义的解决」是：决定我们如此推论的，不是理性，而是「习惯或习俗」。习惯使经验对我们有用，并使我们期望未来出现与过去相似的事件进程；若无习惯，我们对外在于记忆与感官的一切事实都将一无所知，行动与大部分思辨也将终止。[2]
+      罗素在重述日出与运动定律的例子之后指出：无论过去有多少事例符合一条定律，它们本身并不能证明该定律将来仍会成立；要使这类期望成为「可能」意义上的有根据，必须假定一条归纳原则，而这条原则既不能被经验证明，也不能被经验反证。[3]
+      因此，归纳问题至今仍是：我们事实上不断从已观察推广到未观察，但尚未在不预设待证原则的前提下，给出这一推广的证明。
+    definitions:
+    - term: 观念的关系与事实（relations of ideas / matters of fact）
+      text: >-
+        休谟的基本划分。前者如几何与算术命题，可仅凭思想运作而具有直觉或证明的确定性；后者的反面总是可能的，不能以矛盾为由先天地排除，例如太阳明天不升起。[1]
+    - term: 归纳问题（problem of induction）
+      text: >-
+        在休谟的表述里，核心不是否认我们会做从过去到未来的推论，而是追问：在已经有了关于因果作用的经验之后，从「过去如此」过渡到「未观察的事例也将如此」，这一步是否由推理或知性的任何程序所奠基；他的否定答案是：不能，而且用经验来证明「未来将类似过去」是循环论证。[1]
+        后来的讨论常把这一问题更一般地写成：已有观察如何能够证成关于尚未观察者的期望或普遍判断。[4]
+    - term: 习惯或习俗（custom or habit）
+      text: >-
+        休谟在第五节指认的「另一原则」：任何特定行为经重复后产生的、无需推理或知性程序推动而再发出同样行为的倾向。他说，在热与焰、重与坚实之类对象经常连合之后，单凭习惯，我们就从其一的出现期望另一；一切来自经验的推论因此是习惯的结果，而不是推理的结果。[2]
+    - term: 归纳原则（principle of induction）
+      text: >-
+        罗素在《哲学问题》第六章中的表述：若甲类事物曾与乙类事物相伴、且从未见其分离，则相伴次数越多，在新的事例中二者仍将相伴的概率越大；在同样条件下，足够多的相伴甚至可使这一概率接近确定。他主张，这条原则本身既不能由经验证明，也不能由经验反证，却为一切从已检查推到未检查的论证所预设。[3]
+    milestones:
+    - year: '1748'
+      name: 休谟发表《人类理解研究》，在第四节提出对经验推论的怀疑主义疑问
+      explanation: >-
+        Hume Texts Online 将这部著作标为 1748、1777 年，并提供与 SBN 页码对照的段落号。第四节的问题是：关于事实的证据，在超出当下感官与记忆之后，其性质是什么；第五节则把习惯当作「这些疑问的怀疑主义的解决」。[1][2]
+        本次依据的是该站点所载文本，不是某一纸本的重新校对。
+    - year: '1912'
+      name: 罗素在《哲学问题》第六章讨论归纳，并提出「归纳原则」
+      explanation: >-
+        本次打开的 Home University Library 版本由纽约 Henry Holt 与伦敦 Williams and Norgate 出版，作者署名为剑桥三一学院讲师、前研究员（Lecturer and late Fellow of Trinity College, Cambridge）；目录将第六章「On Induction」标在第 93–108 页。[3]
+    views:
+    - position: 从已有经验推论到未观察的事实，并不能由理性或知性的任何程序来奠基；用经验证明「未来将与过去相符合」是循环论证
+      consensus_role: >-
+        休谟问题的标准表述，也是后来知识论讨论归纳正当性时几乎无法绕开的出发点；它说的是证成上的缺口，而不是劝人停止使用经验
+      evidence:
+        label: 一手哲学论证，见《人类理解研究》第四节，尤其第二部分
+        note: >-
+          休谟首先把关于事实的推论归于因果关系，再把对这一关系的知识归于经验，然后追问经验本身如何能够支持对未来或其他相似对象的推论。[1]
+          他排除了证明论证（因为自然进程改变并不蕴含矛盾），又排除了或然论证（因为它已经预设「未来将与过去相符合」）。[1]
+          这是概念分析与归谬，不是一项可在实验室里判决的经验发现。他对自己问题的实践态度也写在同一节里：作为行动者他在这一点上相当满意，作为有好奇心的哲学家则要追问推论的基础。[1]
+      holders:
+      - name: David Hume
+        identity: >-
+          《人类理解研究》的作者。本次打开的是 Hume Texts Online 所载文本；该站点将这部著作标为 1748、1777 年。[1]
+      argument: >-
+        休谟要解释的，是我们如何能够对「当下感官见证与记忆记录之外」的真实存在与事实拥有证据。[1]
+        关于事实的推论似乎都建立在因果关系上：一封来信让人相信朋友在法国，荒漠中的一只表让人推断岛上曾有人；若无某种连结，推论就会完全任意。[1]
+        可是，感官只告诉我们面包的颜色、重量与质地，并不能告诉我们那些使它具有营养的「秘密力量」。尽管如此，一旦看见与昔日所食面包颜色、质地相似的物体，我们仍毫不迟疑地预期同样的营养。[1]
+        过去的经验只直接涉及那些精确的对象与那段被观察到的时间。「为什么这一经验应当被延伸到未来的时间，以及延伸到就我们所知也许只是外表相似的其他对象：这正是我要坚持的主要问题。」[1]
+        证明论证在此行不通，因为「自然的进程可能改变」是可以清晰构想的，并不蕴含矛盾。[1]
+        若转而求助于关于事实的或然论证，则会循环：一切实验推论都已经假定未来将与过去相符合，「因此，企图用关于存在的或然论证来证明这最后一项假定，显然是在兜圈子，把正待讨论的那一点当成了已知」。[1]
+        即便过去事物的进程一直非常规则，单凭这一点、若无某种新的论证或推论，也并不能证明将来仍将如此。[1]
+        休谟强调，他并不是要一个疯子去否定经验的权威；他要问的是，何种人性原则把这一权威赋予经验。[1]
+      quotes:
+      - text: >-
+          These two propositions are far from being the same, I have found that such an object has always been attended with such an effect, and I foresee, that other objects, which are, in appearance, similar, will be attended with similar effects. I shall allow, if you please, that the one proposition may justly be inferred from the other: I know in fact, that it always is inferred. But if you insist, that the inference is made by a chain of reasoning, I desire you to produce that reasoning.
+        text_zh: >-
+          这两个命题远不是同一个：我发现这样的对象总是伴随着这样的结果；以及，我预见到，外表相似的其他对象将伴随相似的结果。我可以承认，若你愿意，前一命题可以正当地由后一命题推出：我事实上也知道，它总是被如此推出。但若你坚持这一推论是由一串推理作出的，我请你出示那一推理。
+        attribution: David Hume, An Enquiry concerning Human Understanding, Section IV
+        locator: E 4.16, SBN 32–34（Hume Texts Online）
+        ref: 1
+      - text: >-
+          We have said, that all arguments concerning existence are founded on the relation of cause and effect; that our knowledge of that relation is derived entirely from experience; and that all our experimental conclusions proceed upon the supposition, that the future will be conformable to the past. To endeavour, therefore, the proof of this last supposition by probable arguments, or arguments regarding existence, must be evidently going in a circle, and taking that for granted, which is the very point in question.
+        text_zh: >-
+          我们说过，一切关于存在的论证都建立在因果关系上；我们对这一关系的知识完全来自经验；而一切实验推论都假定未来将与过去相符合。因此，企图用或然论证、亦即关于存在的论证来证明这最后一项假定，显然是在兜圈子，把正待讨论的那一点当成了已知。
+        attribution: David Hume, An Enquiry concerning Human Understanding, Section IV
+        locator: E 4.19, SBN 35–36（Hume Texts Online）
+        ref: 1
+      - text: >-
+          As an agent, I am quite satisfied in the point; but as a philosopher, who has some share of curiosity, I will not say scepticism, I want to learn the foundation of this inference.
+        text_zh: >-
+          作为行动者，我在这一点上相当满意；但作为多少有些好奇心的哲学家——我还不愿说是怀疑主义——我想知道这一推论的基础。
+        attribution: David Hume, An Enquiry concerning Human Understanding, Section IV
+        locator: E 4.21, SBN 36–38（Hume Texts Online）
+        ref: 1
+    - position: 决定我们从经验作出推论的，不是理性，而是习惯或习俗；这是休谟所谓「怀疑主义的解决」，不是劝人放弃归纳
+      consensus_role: >-
+        休谟本人在第五节给出的心理—自然主义说明，用来解释何以在理性无法提供那一步的情况下，常识生活中的推论仍然继续进行
+      evidence:
+        label: 一手哲学论证，见《人类理解研究》第五节
+        note: >-
+          休谟明确说：即使我们得出结论，经验推论中有一步不受任何论证或知性程序支持，这些推论也不会因此被摧毁，「自然将永远维护她的权利，并终将压倒任何抽象推理」。[2]
+          「习惯」在此被当作可指认的人性原则，而不是对习惯本身再给出最终原因；他承认我们也许无法再往下追问这一倾向的原因。[2]
+          这一「解决」解释的是推论何以发生、何以对生存必要，并不回头提供一种他在第四节要求而未能找到的、非循环的理性证明。
+      holders:
+      - name: David Hume
+        identity: >-
+          同上，第五节「Sceptical Solution of these Doubts」的作者。[2]
+      argument: >-
+        第五节开头先限制怀疑的范围：这种哲学把研究限于日常生活，并不因此摧毁日常生活中的推论。[2]
+        若心灵不是被论证推动去走出「从经验到未观察」那一步，它必定被某种分量相当的其他原则所推动；只要人性不变，这一原则就会保持其影响。[2]
+        休谟随后指认：这个原则就是习惯或习俗。对象经常连合之后，我们会立即从其一的出现推断另一的存在，却并不因此获得关于其「秘密力量」的观念，也不是被推理迫使去作此推断；我们只是发现自己被决定去作此推断。[2]
+        习惯说明了何以一千个事例可以引出一个事例所不能引出的推论——理性不会因为事例增多而改变其从单一圆形推出的结论，经验推论却显然如此。[2]
+        「习惯于是是人类生活的伟大向导。」没有它，我们便不知道如何使手段适应目的；行动与思辨的主要部分将立刻终止。[2]
+        信念本身被说成是：当记忆或感官中有一对象、且该对象与另一对象有习惯性的连合时，心灵不可抗拒地被带到对后者的期望；这类运作是自然本能，推理既不能产生，也不能阻止。[2]
+        把习惯称为「解决」，是因为它指出了推论实际所依赖的人性原则；它并不取消第四节已经论证的那一点：这一原则不是理性的证明。
+      quotes:
+      - text: >-
+          This principle is Custom or Habit. For wherever the repetition of any particular act or operation produces a propensity to renew the same act or operation, without being impelled by any reasoning or process of the understanding; we always say, that this propensity is the effect of Custom.
+        text_zh: >-
+          这一原则就是习俗或习惯。因为无论在何处，只要某一特定行为或运作的重复产生了一种倾向，去重新发出同一行为或运作，并且不受任何推理或知性程序的推动，我们总是说，这一倾向是习惯的结果。
+        attribution: David Hume, An Enquiry concerning Human Understanding, Section V
+        locator: E 5.5, SBN 43（Hume Texts Online）
+        ref: 2
+      - text: >-
+          Custom, then, is the great guide of human life. It is that principle alone, which renders our experience useful to us, and makes us expect, for the future, a similar train of events with those which have appeared in the past. Without the influence of custom, we should be entirely ignorant of every matter of fact, beyond what is immediately present to the memory and senses.
+        text_zh: >-
+          习惯于是是人类生活的伟大向导。唯有这一原则使我们的经验对我们有用，并使我们期望未来出现与过去已经出现者相似的事件进程。若无习惯的影响，对于记忆与感官当下呈现之外的一切事实，我们将完全无知。
+        attribution: David Hume, An Enquiry concerning Human Understanding, Section V
+        locator: E 5.6, SBN 44–45（Hume Texts Online）
+        ref: 2
+    - position: 必须承认一条经验既不能证明也不能反证的归纳原则，否则关于未来以及未观察事物的期望便没有依据
+      consensus_role: >-
+        二十世纪初把休谟问题改写成「或然性原则」的一种有影响的表述：不是否认归纳的日常权威，而是主张其正当性依赖于一条不能再由经验来证明的原则
+      evidence:
+        label: 1912 年出版的哲学导论专章，而非一篇新的形式化概率论文
+        note: >-
+          罗素把日出、运动定律、面包是否有营养等期望都还原为同一个问题：过去对一条定律的多少次应验，是否为它将来仍将应验提供证据。[3]
+          他承认，单凭「二者常在一起、从未分开」并不能证明下一次必然如此；所能希望的只是概率，且概率相对于给定的资料。[3]
+          「归纳原则」本身「至少不能被诉诸经验所反证」，但「同样也不能被诉诸经验所证明」，因为一切从已检查论证到未检查的经验论证都已经假定了它。[3]
+          本次打开的是 1912 年 Home University Library 版本与一份对照用的公开 HTML 转录；未打开他后来在概率哲学上的专门著作，故不把那些后来的修正写成本章已有的结论。
+      holders:
+      - name: Bertrand Russell
+        identity: >-
+          《哲学问题》作者。本次打开的 1912 年 Home University Library 扉页署名为 Bertrand Russell, M.A., F.R.S.，Lecturer and late Fellow of Trinity College, Cambridge。[3]
+      argument: >-
+        罗素从我们如何能把知识延伸到私有经验之外开始：若不知道某类事物的存在可以是另一类事物存在的标记，我们便无法谈论物质、他人、个人记忆开始之前的过去，或未来。[3]
+        以太阳明天将升起为例：诉诸它过去每天升起，或诉诸运动定律，都把疑问推向同一点——这些定律本身何以被期望在明天仍然有效。[3]
+        「真正的问题是：一条定律在过去得到应验的事例无论有多少，是否为它将来仍将应验提供证据？如果不是，那么我们就显然没有任何根据去期望太阳明天升起，去期望下一餐的面包不会毒死我们，或去期望那些支配日常生活、几乎未被意识到的其他期望。」[3]
+        他接着陈述归纳原则的两个部分：相伴次数增加则新事例中仍相伴的概率增加；在同样条件下，足够多次数可使这一概率无限接近确定。同一结构也适用于「甲总是与乙相伴」这样的普遍定律，只是普遍定律的概率低于单一个案。[3]
+        经验或许可以就「已被检查的事例」而确认该原则，但关于未被检查的事例，唯有该原则本身能使从已检查到未检查的推论得到辩护。因此，「我们要么以其内在证据为根据接受归纳原则，要么放弃对我们关于未来之期望的一切辩护。」[3]
+        与休谟相同的是，罗素也认为这里没有非循环的经验证明；与第五节「习惯」进路不同的是，他要求为这些期望保留一种认识上的正当性，因而把一条原则当作必须接受（或连同日常期望一起放弃）的东西。
+      quotes:
+      - text: >-
+          But the real question is: Do any number of cases of a law being fulfilled in the past afford evidence that it will be fulfilled in the future? If not, it becomes plain that we have no ground whatever for expecting the sun to rise to-morrow, or for expecting the bread we shall eat at our next meal not to poison us, or for any of the other scarcely conscious expectations that control our daily lives.
+        text_zh: >-
+          但真正的问题是：一条定律在过去得到应验的事例无论有多少，是否为它将来仍将应验提供证据？如果不是，那么我们就显然没有任何根据去期望太阳明天升起，去期望下一餐我们将食用的面包不会毒死我们，或去期望那些支配日常生活、几乎未被意识到的其他期望。
+        attribution: Bertrand Russell, The Problems of Philosophy, Chapter VI, “On Induction”
+        locator: 1912 年 Home University Library 版，第 96 页
+        ref: 3
+      - text: >-
+          Thus we must either accept the inductive principle on the ground of its intrinsic evidence, or forgo all justification of our expectations about the future.
+        text_zh: >-
+          因此，我们要么以其内在证据为根据接受归纳原则，要么放弃对我们关于未来之期望的一切辩护。
+        attribution: Bertrand Russell, The Problems of Philosophy, Chapter VI, “On Induction”
+        locator: 1912 年 Home University Library 版，第 106–107 页
+        ref: 3
+    open_parts: >-
+      休谟表明了循环的位置，并给出了一种关于推论如何实际发生的习惯说明；罗素则把「习惯」换成一条需要被承认的归纳原则。两者都尚未提供——按其自身标准也无法提供——一种不预设待证原则的经验证明。
+      此后的文献还讨论过以先天综合原则、实用主义辩护、语言分析消解、贝叶斯条件化、波普尔式的否证主义，以及古德曼所谓「新归纳之谜」等路线来回应或改写这一问题。Henderson 的综述条目勾勒了这些方向，但本次并未打开康德、波普尔或古德曼的原著来逐一核对，故不把那些方案的细节或原文写成已核实的主张。
+      即使接受「我们事实上无法不归纳」，仍可继续追问：日常与科学中的归纳规则有无高下之分、概率陈述的意义是什么、以及「习惯」是否算一种哲学上的解决。这些问题在已打开的第四节、第五节与罗素第六章之后，仍然开放。
+    references:
+    - id: 1
+      citation: >-
+        Hume, D. (1748/1777). An Enquiry concerning Human Understanding, Section IV, “Sceptical Doubts concerning the Operations of the Understanding.” Hume Texts Online (paragraph numbers E 4.1–4.23; SBN 25–39).
+      url: https://davidhume.org/texts/e/4
+    - id: 2
+      citation: >-
+        Hume, D. (1748/1777). An Enquiry concerning Human Understanding, Section V, “Sceptical Solution of these Doubts.” Hume Texts Online (paragraph numbers E 5.1–5.22; SBN 40–55).
+      url: https://davidhume.org/texts/e/5
+    - id: 3
+      citation: >-
+        Russell, B. (1912). The Problems of Philosophy, Chapter VI, “On Induction.” New York: Henry Holt and Company; London: Williams and Norgate (Home University Library of Modern Knowledge), pp. 93–108. 本次并打开对照用的公开 HTML：https://www.ditext.com/russell/rus6.html
+      url: https://archive.org/details/problemsofphilo00russuoft
+    - id: 4
+      citation: >-
+        Henderson, L. (2022). The problem of induction. The Stanford Encyclopedia of Philosophy. First published 21 March 2018; substantive revision 22 November 2022.
+      url: https://plato.stanford.edu/entries/induction-problem/

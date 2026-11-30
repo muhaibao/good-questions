@@ -1,0 +1,171 @@
+- id: 2026-12-01-psych-marshmallow
+  date: '2026-12-01'
+  category: psychology
+  title_zh: 棉花糖实验真正说明了什么？
+  title_en: What does the marshmallow test actually show?
+  commentary: >-
+    棉花糖实验的名气，来自「幼儿在实验室里能等多久」与十余年后学业、社会能力之间的关联；后来的大样本概念性重复则追问，这段关联有多少能在控制家庭背景与早期能力之后仍然成立。把原初主张和后来的混杂因素之争放到一起看，才能判断它到底说明了什么。
+  source_name: Science — Mischel, Shoda & Rodriguez (1989)
+  source_url: https://bingschool.stanford.edu/sites/bingschool/files/1989_mischeletal.pdf
+  author: Walter Mischel, Yuichi Shoda, Monica L. Rodriguez
+  source_type: curated
+  tags:
+  - 延迟满足
+  - 棉花糖实验
+  - 自我控制
+  - 可重复性
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-01'
+    consensus:
+      label: >-
+        在特定实验室条件下，学前儿童的自我施加延迟与后来的能力指标可以出现显著关联，这一点在原研究程序的随访中被报告过；但关联的强度、普遍性，以及在控制家庭背景与早期认知能力之后还剩多少，则已是实质性的争论，不能把它说成「已被推翻」，也不能说成「已完全重复」
+      note: >-
+        本题以 Walter Mischel、Yuichi Shoda 与 Monica L. Rodriguez 1989 年 5 月 26 日发表于 Science 第 244 卷（第 933–938 页）的综述性论文「Delay of Gratification in Children」为一手起点。该文报告：在某些学前延迟情境中，等待更久的四岁儿童后来被父母描述为更有能力，并且在「奖励被暴露、未提供策略」的条件下，延迟秒数与大学入学的 SAT 分数显著相关（SAT 样本为 35 名儿童）。[1]
+        同一篇文章已经提醒：SAT 样本很小，需要在其他人群与不同年龄上做重复。[1]
+        Tyler W. Watts、Greg J. Duncan 与 Haonan Quan 2018 年在 Psychological Science 第 29 卷第 7 期发表的「Revisiting the Marshmallow Test」是一次概念性重复：他们使用 NICHD 早期儿童保育与青少年发展研究（SECCYD）中更大、更多样的样本，并加入家庭背景、早期认知能力与家庭环境控制。[2]
+        本次未打开 Shoda、Mischel 与 Peake 1990 年的原论文全文（1989 年文中以 “in preparation” 引用；2018 年文将其作为著名随访来比较），故 1990 年论文中的样本细节只在 2018 年作者所转述的范围内提及，不另作未核对的摘句。[1][2]
+    summary: >-
+      「棉花糖实验」并不是一次孤立的测验，而是 Mischel 及其合作者长期研究「自我施加的延迟满足」的一套实验室程序。典型做法是：先让儿童理解权变——若等到实验者回来（该综述提到，程序中等待常在约 15 分钟结束），可以得到更偏好的奖励（例如两颗棉花糖对一颗）；然后儿童独自留下，研究者不引人注意地记录其等待时间。[1]
+      1989 年的 Science 论文回顾了这一程序中的个别差异、注意与认知策略实验，以及跨越十余年的随访。其核心主张是：早在学前阶段就已出现持久的自我控制差异；在某些实验室情境中等待更久的四岁儿童，后来成为在认知与社会方面更有能力的青少年，学业表现更高，也能更好地应对挫折与压力。[1]
+      该文报告的一项随访指出：在奖励被暴露且未提供策略的条件下，35 名儿童的学前延迟秒数与 SAT 语文、数学分数显著相关，相关分别为 0.42 与 0.57；线性回归斜率分别为 0.10 与 0.13（标准误 0.04 与 0.03）。当奖励被遮挡时，个别差异并不能可靠地预测父母评定或 SAT。[1]
+      作者同时写明：尽管这些关联相对可观，大部分方差仍未得到解释；SAT 样本很小，比较时必须格外谨慎，并需要在其他人群与不同年龄上重复。[1]
+      2018 年，Watts、Duncan 与 Quan 用 NICHD SECCYD 数据做了概念性重复。他们把分析重点放在母亲在孩子满月时尚未完成大学学业的儿童（n = 552，文中称约为 Shoda 等人 1990 年样本的十倍），在 54 个月时施测一种有 7 分钟上限的延迟任务，并考察一年级与 15 岁的成就与行为结果。[2]
+      在这一较低社会经济地位的子样本中，等待时间与 15 岁成就的无控制关联为 β = 0.24（SE = 0.04，p < .001）；加入更早的背景控制后降至 β = 0.08（SE = 0.03，p = .016）；再加入 54 个月时的共时控制后，关联不再显著（β = 0.05，SE = 0.03，p = .140）。行为问题综合指标即使在无控制时也几乎看不到关系。大部分与 15 岁成就有关的变异，来自能否等待至少约 20 秒，而不是在更长等待上的线性递增。[2]
+      因此，原研究说明的是：在特定条件与特定样本中，早期延迟可以预测后来的某些结果；2018 年的概念性重复说明的是：在更大、更多样、并加入混杂因素控制的样本里，这一关联变弱、更像阈值，且难以延伸到行为结果。两者需要一起读，而不能互相吞并。
+    definitions:
+    - term: 自我施加的延迟满足（self-imposed delay of gratification）
+      text: >-
+        1989 年论文所分析的那种未来取向的自我控制：自愿推迟立即可以得到的满足，以便坚持指向稍后、但更被看重的结果的行为。在实验室里，它被操作化为儿童在理解「等待则可得到更偏好奖励、中止则只得到较小奖励」之后，独自留下所坚持的时间。[1]
+    - term: 棉花糖测验（marshmallow test）
+      text: >-
+        后来对上述自我施加等待任务的通行称呼。1989 年文本举例提到「一块棉花糖对两块」「两块小饼干对五根椒盐脆饼干」这类奖品对比；2018 年的概念性重复则按儿童自己的偏好提供可食用奖品（如棉花糖、M&M’s、动物饼干），并明确把这一任务称为 “marshmallow test”。[1][2]
+        两次程序并不完全相同：1989 年回顾的原程序等待上限约为 15 分钟（有的研究为 15 至 20 分钟），2018 年任务的上限为 7 分钟。[1][2]
+    - term: 概念性重复（conceptual replication）
+      text: >-
+        Watts 等人对自己工作的定位：不是在同一所斯坦福学前机构、用完全同一程序去复制原始相关，而是在一个更大、更多样的样本中，考察经过修改的延迟任务与后来结果之间的关联，并加入原研究的双变量相关所未能调整的混杂因素。[2]
+    milestones:
+    - year: '1989'
+      name: Mischel、Shoda 与 Rodriguez 在 Science 综述延迟满足研究并报告长期随访
+      explanation: >-
+        Science 第 244 卷，1989 年 5 月 26 日，第 933–938 页。文首作者行为 Walter Mischel、Yuichi Shoda、Monica L. Rodriguez；通讯地址印为哥伦比亚大学心理学系，纽约，NY 10027。[1]
+        文中把儿童样本称为 Stanford preschoolers / Stanford preschool children，并提到斯坦福社群中的中产儿童。该文已包含后来常被引用的 SAT 相关（35 名儿童；语文 0.42，数学 0.57），并呼吁重复。[1]
+    - year: '2018'
+      name: Watts、Duncan 与 Quan 发表对棉花糖测验的概念性重复
+      explanation: >-
+        Psychological Science 第 29 卷第 7 期。作者署名为：Tyler W. Watts，纽约大学 Steinhardt School of Culture, Education, and Human Development；Greg J. Duncan 与 Haonan Quan，加州大学欧文分校教育学院。通讯作者为 Watts。收稿日期 2017 年 8 月 15 日，修订接受 2018 年 1 月 21 日；DOI 10.1177/0956797618761661。[2]
+    views:
+    - position: 在某些学前实验室情境中，更长的延迟满足预示着十余年后更高的认知、社会能力以及更高的 SAT 分数
+      consensus_role: >-
+        使棉花糖实验广为人知的原初纵向主张；其报告来自斯坦福学前样本中的特定实验条件，作者本人已指出样本与解释上的限制
+      evidence:
+        label: 同一研究程序中的长期随访，其中 SAT 分析基于 35 名儿童
+        note: >-
+          1989 年论文是对一整个研究计划的综述，既包括操纵注意与认知表征的实验，也包括随访。关于长期结果，它报告：等待更久的四岁儿童，十多年后被父母描述为学业与社会能力更强、更能应对挫折、更能抗拒诱惑；在奖励暴露、未提供策略的条件下，延迟秒数与 SAT 语文、定量分数显著相关（n = 35；相关 0.42 与 0.57）。[1]
+          当奖励被遮挡时，延迟的个别差异并不能可靠预测这些后来的指标。[1]
+          作者明确写道：因果环节与中介机制「必然仍是推测性的」；即便相关相对可观，「大部分方差仍未得到解释」；「SAT 样本之小，要求在这些比较中格外谨慎，并凸显了在其他人群与不同年龄上做重复的必要」。[1]
+          儿童来自斯坦福学前机构／斯坦福社群，不能自动外推到其他社会经济背景。
+      holders:
+      - name: Walter Mischel
+        identity: >-
+          1989 年 Science 论文的第一作者。该页印有通讯地址：Department of Psychology, Columbia University, New York, NY 10027。[1]
+      - name: Yuichi Shoda
+        identity: >-
+          同一篇 Science 论文的共同作者。本次打开的文本未另印其当时所属机构。[1]
+      - name: Monica L. Rodriguez
+        identity: >-
+          同一篇 Science 论文的共同作者，文首作者行印为 Monica L. Rodriguez。本次打开的文本未另印其当时所属机构。[1]
+      argument: >-
+        1989 年论文把问题放在一个更大的发展问题里：个体如何能够为了较远的目标而推迟即时满足。作者反对只用「意志力」或「自我力量」来贴标签，并强调同一个人在不同情境中的自我控制也可以不同。[1]
+        测量上，他们区分「选择更延迟、更有价值的结果」与「在等待过程中真正执行这一选择」。棉花糖式程序针对的是后一种执行。[1]
+        实验部分表明：注意如何指向奖励，会强烈影响等待时间。学前儿童在没有奖励被暴露时平均等待超过 11 分钟，而在等待期间任何奖励被暴露时平均等待不足 6 分钟；这一结果与研究者原先「注意奖励会促进延迟」的预期相反。[1]
+        随后的实验进一步表明，若提示儿童去想「有趣的」事情，则无论奖励是否暴露，他们都可以等待 10 分钟以上；文中图 1 所依据的，是 52 名斯坦福学前儿童在不同思维提示与奖励暴露／遮挡条件下的平均等待时间。[1]
+        另一项面对暴露奖励的实验（48 名斯坦福学前儿童）则显示：把想法聚焦于奖励的抽象性质时，平均等待超过 13 分钟；若把同一类抽象想法指向并非奖励的对照物，平均等待不足 5 分钟。文中并称，关于奖励本身的「热」意念使延迟变得困难，而把这类唤起性意念指向对照物时平均等待最长（几乎 17 分钟）。[1]
+        随访部分则主张：并非所有实验室变式都同样「具有诊断性」。长期关联主要出现在需要儿童自己调动策略、因而更具挫折性的条件中——尤其是奖励摆在面前、又没有被提示使用策略的时候。[1]
+        在这些条件下，学前等待不仅与后来的父母评定有关，也与 SAT 有关；而且文中称，即使在统计上控制 SAT 之后，等待更久的学前儿童后来仍被父母评为更能应对一些社会与个人问题，表明这段关联并不完全等于学校相关能力。[1]
+        把这些结果读成「一个四岁孩子等多久就决定一生」，超出了该文实际声称的范围。该文声称的是：在特定诊断性条件与这一样本中，存在跨越十年以上、幅度可观但远非完全的预测关系，并且需要重复。
+      quotes:
+      - text: >-
+          Those 4-year-old children who delayed gratification longer in certain laboratory situations developed into more cognitively and socially competent adolescents, achieving higher scholastic performance and coping better with frustration and stress.
+        text_zh: >-
+          那些在某些实验室情境中延迟满足更久的四岁儿童，后来成为在认知与社会方面更有能力的青少年，取得更高的学业成绩，也能更好地应对挫折与压力。
+        attribution: Walter Mischel, Yuichi Shoda, and Monica L. Rodriguez, “Delay of Gratification in Children”
+        locator: Science 244 (26 May 1989)，第 933 页，文首提要段
+        ref: 1
+      - text: >-
+          Beyond parental ratings, in the same conditions SAT scores were available for 35 children, and both their verbal and quantitative SAT scores were significantly related to seconds of preschool delay time. The linear regression slope predicting SAT verbal scores from seconds of preschool delay time was 0.10 with a standard error of 0.04; for predicting SAT quantitative scores, the slope was 0.13 with a standard error of 0.03. The correlations were 0.42 for SAT verbal scores and 0.57 for SAT quantitative scores.
+        text_zh: >-
+          在父母评定之外，在同样的条件下，35 名儿童的 SAT 分数可得，其语文与定量 SAT 分数都与学前延迟的秒数显著相关。以学前延迟秒数预测 SAT 语文分数的线性回归斜率为 0.10，标准误 0.04；预测 SAT 定量分数的斜率为 0.13，标准误 0.03。相关在 SAT 语文上为 0.42，在 SAT 定量上为 0.57。
+        attribution: Walter Mischel, Yuichi Shoda, and Monica L. Rodriguez, “Delay of Gratification in Children”
+        locator: Science 244 (26 May 1989)，第 936 页
+        ref: 1
+      - text: >-
+          The small size of the SAT sample dictates special caution in these comparisons and underlines the need for replications, especially with other populations and at different ages.
+        text_zh: >-
+          SAT 样本之小，要求在这些比较中格外谨慎，并凸显了重复的必要，尤其是在其他人群与不同年龄上。
+        attribution: Walter Mischel, Yuichi Shoda, and Monica L. Rodriguez, “Delay of Gratification in Children”
+        locator: Science 244 (26 May 1989)，第 936 页
+        ref: 1
+    - position: 在更大、更多样的样本中，早期延迟与后来成就的关联弱于原研究；在控制家庭背景、早期认知能力与家庭环境后进一步大幅减弱，且对行为结果几乎没有预测力
+      consensus_role: >-
+        对原初纵向主张最重要的一次概念性重复与混杂因素检验；它没有否定「可以出现关联」，但严重限制了把双变量相关直接读成一种可干预的、强而广泛的早期能力效应
+      evidence:
+        label: 基于 NICHD SECCYD 的纵向概念性重复，焦点子样本 n = 552
+        note: >-
+          参与者在美国 10 个地点出生时被招募，地理上多样但并非全国代表。分析使用 54 个月时的延迟任务，以及一年级与 15 岁的结果。[2]
+          焦点是母亲未完成大学的儿童（n = 552）；母亲已获得学位的儿童另有 n = 366。延迟任务上限为 7 分钟，低于原程序的 15–20 分钟；较低 SES 子样本中 45% 的儿童等到上限，23% 等待不足 20 秒。[2]
+          无控制时，54 个月等待分钟数与一年级成就的关联为 0.28（SE = 0.04，p < .001），与 15 岁成就的关联为 β = 0.24（SE = 0.04，p < .001）。作者称这明显低于 Shoda 等人报告的 SAT 数学 .57 与语文 .42 相关（与 1989 年已刊出的 SAT 相关一致）。加入 54 个月之前的控制后，15 岁成就关联降至 β = 0.08；再加入 54 个月共时控制后不再显著。[2]
+          行为综合指标即使无控制也无显著关系。分类分析表明，与 15 岁成就有关的差异主要来自能否等到至少 20 秒。[2]
+          程序改动（尤其是 7 分钟上限）与样本构成是解释差异时必须保留的限制，作者对此有说明，不能把结果简单写成「原实验被证伪」。
+      holders:
+      - name: Tyler W. Watts
+        identity: >-
+          2018 年论文第一作者与通讯作者，署名为纽约大学 Steinhardt School of Culture, Education, and Human Development（文中通讯地址为 627 Broadway, 8th Floor, New York, NY 10003）。[2]
+      - name: Greg J. Duncan
+        identity: >-
+          2018 年论文共同作者，署名为加州大学欧文分校教育学院（School of Education, University of California, Irvine）。[2]
+      - name: Haonan Quan
+        identity: >-
+          2018 年论文共同作者，署名为加州大学欧文分校教育学院。[2]
+      argument: >-
+        Watts 等人认为，Mischel 与 Shoda 的纵向研究仍是「早期延迟满足之长期相关」的奠基性考察，但有几项限制需要进一步检验：斯坦福校园学前样本的选择性限制了普遍性；原报告的双变量相关可能受到家庭背景与早期能力等混杂因素影响；若要把这类发现延伸为干预依据，就需要更审慎的估计。[2]
+        他们因此做概念性重复：换用更大、更多样的 SECCYD 样本，重点分析母亲未完成大学的儿童——这一子样本在若干人口学指标上更接近全国代表性的幼儿园队列，尽管西班牙裔儿童仍偏低，数据仍不是全国代表。[2]
+        在无控制模型中，等待时间与后来的成就仍有中等、显著的正向关联，但幅度约为原研究 SAT 相关的一半。加入早期家庭与儿童特征控制后，系数大约再降一半到三分之二；加入 54 个月时的认知与行为共时控制后，15 岁成就关联不再显著。[2]
+        更细的分类结果显示，关键分界似乎在大约 20 秒：相对于等待不足 20 秒的儿童，等到更久的各组在 15 岁成就上的系数较为接近，并不表现为「每多等一分钟就稳定增加一大截」。[2]
+        与原随访几乎同样强调后来行为不同，他们在母亲报告的内化与外化行为综合指标上，即使不加控制，也几乎看不到关系；这一点令他们感到惊讶。[2]
+        这些结果并不等于说等待时间毫无信息，也不等于说自我控制作为更宽的构念不重要。它们说明：把棉花糖等待时间当作一种强而干净的、可直接延伸到干预的「非认知」早期技能，原研究的双变量相关并不足以支撑那样的读法。
+      quotes:
+      - text: >-
+          Concentrating on children whose mothers had not completed college, we found that an additional minute waited at age 4 predicted a gain of approximately one tenth of a standard deviation in achievement at age 15. But this bivariate correlation was only half the size of those reported in the original studies and was reduced by two thirds in the presence of controls for family background, early cognitive ability, and the home environment.
+        text_zh: >-
+          将分析集中于母亲尚未完成大学学业的儿童，我们发现：四岁时每多等待一分钟，大约预测 15 岁成就增加十分之一个标准差。但这一双变量相关只有原研究报告的一半大小，并且在加入家庭背景、早期认知能力与家庭环境的控制后减弱了三分之二。
+        attribution: Tyler W. Watts, Greg J. Duncan, and Haonan Quan, “Revisiting the Marshmallow Test”
+        locator: Psychological Science 29 (2018)，摘要
+        ref: 2
+      - text: >-
+          The age-15 achievement correlation in the absence of other controls was of moderate size and statistically significant, β = 0.24, SE = 0.04, p < .001; but fell substantially when controls for earlier characteristics were added, β = 0.08, SE = 0.03, p = .016; and became nonsignificant when 54-months controls were added, β = 0.05, SE = 0.03, p = .140.
+        text_zh: >-
+          在不加其他控制时，与 15 岁成就的相关幅度中等且统计显著，β = 0.24，SE = 0.04，p < .001；但在加入更早特征的控制后大幅下降，β = 0.08，SE = 0.03，p = .016；当加入 54 个月时的控制后则不再显著，β = 0.05，SE = 0.03，p = .140。
+        attribution: Tyler W. Watts, Greg J. Duncan, and Haonan Quan, “Revisiting the Marshmallow Test”
+        locator: 正文 “Results for children of nondegreed mothers” 一节（本次打开的 eScholarship PDF 中该段讨论 Table 4 第 4–6 列）
+        ref: 2
+      - text: >-
+          In our focal case of age-15 achievement, the return for delaying gratification appeared to be driven by differences between children who managed to wait at least 20 s and those who did not.
+        text_zh: >-
+          在我们作为焦点的 15 岁成就这一情形中，延迟满足的回报似乎是由「能够等待至少 20 秒的儿童」与「未能做到的儿童」之间的差异所驱动的。
+        attribution: Tyler W. Watts, Greg J. Duncan, and Haonan Quan, “Revisiting the Marshmallow Test”
+        locator: 同上节，紧接行为结果的讨论之后
+        ref: 2
+    open_parts: >-
+      两篇已打开的论文都没有把问题收束成单一判决。1989 年的作者已经要求在其他人群中重复，并承认机制仍是推测；2018 年的概念性重复则显示，关联在控制之后变弱，且对行为指标很弱，但程序（等待上限、奖品与指导语）与样本都与原研究不完全相同，因此不能把系数差异全部写到「原结果为假」账上。
+      尚未在本次打开的文献中核对的，包括 Shoda、Mischel 与 Peake 1990 年论文的完整样本与条件表，以及此后针对信任、可靠性、执行功能中介等方向的实验修改。这些研究可能进一步改变对「测验到底测到了什么」的理解，但不能在未打开原文的情况下写入具体数字。
+      仍开放的问题包括：20 秒阈值是任务上限与测量方式造成的，还是反映了一种实质的能力分界；家庭与早期认知控制所吸收的，是「假相关」还是延迟满足的部分形成途径；以及，针对狭义等待策略的干预，是否应被期望产生原双变量相关所暗示的那种长期效果。
+    references:
+    - id: 1
+      citation: >-
+        Mischel, W., Shoda, Y., & Rodriguez, M. L. (1989). Delay of gratification in children. Science, 244, 933–938. 本次打开并核对的 PDF：https://bingschool.stanford.edu/sites/bingschool/files/1989_mischeletal.pdf
+      url: https://bingschool.stanford.edu/sites/bingschool/files/1989_mischeletal.pdf
+    - id: 2
+      citation: >-
+        Watts, T. W., Duncan, G. J., & Quan, H. (2018). Revisiting the marshmallow test: A conceptual replication investigating links between early delay of gratification and later outcomes. Psychological Science, 29(7). https://doi.org/10.1177/0956797618761661  本次打开并核对的 PDF：https://escholarship.org/content/qt9k92888p/qt9k92888p.pdf
+      url: https://escholarship.org/content/qt9k92888p/qt9k92888p.pdf

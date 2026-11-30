@@ -1,0 +1,148 @@
+- id: 2026-12-01-psych-loss
+  date: '2026-12-01'
+  category: psychology
+  title_zh: 为什么损失往往比同等收益更令人在意？
+  title_en: Why do losses loom larger than gains?
+  commentary: 若人们对得失的感受只取决于最终财富，损失与同等规模的收益就应对称地进入评价。把「损失更令人在意」写成价值函数在参照点两侧不对称，才能把这一日常直觉接上可检验的选择理论，并分清它最初是在风险决策里提出的，后来才被推广到无风险选择。
+  source_name: Econometrica — Kahneman & Tversky (1979)
+  source_url: 'https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Kahneman_Tversky_1979_Prospect_theory.pdf'
+  author: Daniel Kahneman and Amos Tversky
+  source_type: curated
+  tags:
+  - 损失厌恶
+  - 前景理论
+  - 决策
+  - 行为经济学
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-01'
+    consensus:
+      label: 在描述性决策理论中，「损失比同等收益影响更大」是前景理论价值函数的核心定性特征之一，并已被推广到无风险选择；它被广泛用作解释框架，但 1979 年论文并未给出单一的普遍系数，后来文献中常被引用的 2.25 只是 1992 年一篇论文对其实验数据、在特定参数形式下的中位数估计
+      note: >-
+        本题以本次打开的 Daniel Kahneman 与 Amos Tversky（此为 1979 年文中的署名顺序）,《Prospect Theory: An Analysis of Decision under Risk》, Econometrica 第 47 卷第 2 期（1979 年 3 月），第 263–291 页为起点。[1] 该文讨论的是风险下的决策（带陈述概率的简单前景），原文使用「损失比收益更令人在意」（losses loom larger than gains）以及「损失的价值函数比收益更陡」等表述，本次检索未见其使用「loss aversion」这一后来才标准化的术语。无风险选择中的损失厌恶，使用本次打开的 Amos Tversky 与 Daniel Kahneman,《Loss Aversion in Riskless Choice: A Reference-Dependent Model》, Quarterly Journal of Economics 第 106 卷第 4 期（1991 年 11 月），第 1039–1061 页。[2] 系数 2.25 仅来自本次打开的 Tversky 与 Kahneman,《Advances in Prospect Theory: Cumulative Representation of Uncertainty》, Journal of Risk and Uncertainty 第 5 卷（1992），第 297–323 页，对累积前景理论参数的中位数估计；两位作者当时分别署名为 Stanford University Department of Psychology 与 University of California at Berkeley Department of Psychology。[3] 1979 年与 1991 年原文均未刊载机构署名，故不补写这两篇的任职单位。本次没有打开后来关于该系数大小、可复制性或文化差异的元分析，故不把 2.25 写成普遍定律。
+    summary: >-
+        期望效用理论通常把风险决策写成对最终财富或最终状态的效用加权。Kahneman 与 Tversky 1979 年提出前景理论，作为风险决策的描述性替代：价值被赋予收益与损失，而不是最终资产；概率则被决策权重所取代。价值函数通常在收益上为凹、在损失上为凸，并且一般来说对损失比对于收益更陡。[1] 他们把这第三点写成福利变动态度上的一个显著特征：损失比收益更令人在意；失去一笔钱所带来的痛楚，看起来大于得到同一笔钱所带来的愉快。对称的公平赌博因此对多数人没有吸引力，由此可以推出损失一侧的价值函数更陡。[1]
+        这一不对称是相对于参照点而言的。在编辑阶段，人们通常把结果知觉为收益与损失，而不是财富或福利的最终状态；收益与损失相对于某个中性参照点来定义，该参照点通常对应于当前的资产状况，但其位置也可以被问题的表述和决策者的预期所改变。[1] 他们总结的价值函数有三条性质：(i) 定义在对参照点的偏离上；(ii) 一般在收益上为凹，通常在损失上为凸；(iii) 对损失比对于收益更陡。这样的函数呈 S 形，并且在参照点处最陡。[1]
+        需要分清论域。1979 年的理论是为带货币结果和陈述概率的简单前景而发展的，也就是风险下的选择；他们提到，关于价值函数形状的假设曾依据无风险情境中对收益与损失的反应，然后提议从风险选择中导出的价值函数具有同样特征。[1] 把「损失厌恶」这一术语明确用于无风险的消费者选择，是 Tversky 与 Kahneman 1991 年的工作：其核心假定是，损失与不利因素对偏好的影响大于收益与有利因素；他们把参照依赖、损失厌恶与敏感性递减三条性质，从风险决策推广到无风险选择，并用来说明禀赋效应、现状偏见等现象。[2]
+        至于「损失大约比收益更令人在意多少」，1979 年的论文只给出定性的陡峭性，没有报告一个普遍系数。1992 年的累积前景理论论文，为了给其实验数据一个简约描述，在设定参数形式后对每位被试分别估计；价值函数的中位数指数在收益与损失上都是 0.88，损失厌恶参数 λ 的中位数是 2.25。[3] 作者同时提醒，采用特定参数形式会把对理论的一般检验与对该形式的检验混在一起，因而他们把重点放在定性性质而非拟合优度上。[3] 这一 2.25 因此是该文、该实验、该设定下的中位数估计，而不是已经核对过的普遍倍数。
+    definitions:
+    - term: 前景理论（prospect theory）
+      text: >-
+        Kahneman 与 Tversky 1979 年提出的、作为期望效用理论之描述性替代的风险决策模型。它区分编辑与评价两个阶段；评价时，价值被赋予收益与损失而非最终资产，概率被决策权重所取代。该文讨论的是带货币结果和陈述概率的简单前景。[1]
+    - term: 参照点（reference point）
+      text: >-
+        用来把结果编码为收益或损失的中性点。1979 年的论文写明：人们通常把结果知觉为收益与损失，它们相对于某个中性参照点来定义；该参照点通常对应于当前资产状况，此时收益与损失就与实际收付的数额一致，但其位置也可以被问题的表述和决策者的预期所影响。[1]
+    - term: 价值函数（value function）
+      text: >-
+        前景理论中定义在对参照点之偏离上的函数。Kahneman 与 Tversky 提出它通常在参照点之上（收益）为凹，在参照点之下（损失）为凸，并且对损失比对于收益更陡，从而呈在参照点处最陡的 S 形。[1]
+    - term: 损失厌恶（loss aversion）
+      text: >-
+        Tversky 与 Kahneman 1991 年给出的明确表述是：函数在负域比在正域更陡；损失比相应的收益更令人在意。他们把这一性质与参照依赖、敏感性递减一并，从风险决策延伸到无风险选择。[2] 1979 年的论文已经用「损失比收益更令人在意」和「损失的价值函数更陡」来陈述同一定性特征，但本次打开的 1979 年文本中未见「loss aversion」这一术语。[1]
+    milestones:
+    - year: '1979'
+      name: Kahneman 与 Tversky 发表《前景理论：风险下的决策分析》
+      explanation: >-
+        Econometrica 第 47 卷第 2 期，第 263–291 页。署名顺序为 Daniel Kahneman and Amos Tversky。论文提出前景理论，并把价值函数写成对损失比对于收益更陡；讨论域是风险下的选择。本次打开的原文未刊载作者机构。[1]
+    - year: '1991'
+      name: Tversky 与 Kahneman 发表《无风险选择中的损失厌恶：一个参照依赖模型》
+      explanation: >-
+        Quarterly Journal of Economics 第 106 卷第 4 期，第 1039–1061 页。署名顺序改为 Amos Tversky and Daniel Kahneman。该文把损失厌恶明确用于无风险的消费者选择，并讨论现状偏见等含义。本次打开的原文未刊载作者机构。[2]
+    - year: '1992'
+      name: Tversky 与 Kahneman 发表《前景理论的进展：不确定性的累积表征》
+      explanation: >-
+        Journal of Risk and Uncertainty 第 5 卷，第 297–323 页。提出累积前景理论，并把损失厌恶参数 λ 在其实验数据上的中位数估计为 2.25。作者当时分别署名为 Stanford University, Department of Psychology 与 University of California at Berkeley, Department of Psychology。[3]
+    views:
+    - position: 在风险决策中，人们评价的是相对于参照点的收益与损失，而不是最终资产；价值函数呈 S 形，并且对损失比对收益更陡，因而损失比同等收益更令人在意
+      consensus_role: 前景理论的核心描述性命题，也是「损失更令人在意」这一提法的原文出处；它首先是对风险前景的理论，而不是对所有无风险交易的直接定律
+      evidence:
+        label: 一篇 1979 年的理论与实验论文，主要依据学生对假想选择问题的回答，并以少量在斯德哥尔摩大学与密歇根大学重复的模式作为对照
+        note: >-
+          作者写明，这些演示基于学生与大学教师对假想选择问题的回答，并以以色列镑计值；部分问题也曾交给斯德哥尔摩大学与密歇根大学的学生和教师，模式与以色列被试基本相同。[1] 他们承认，依赖假想选择会引发关于方法效度与结果可推广性的明显疑问，同时认为当时用来检验效用理论的其他方法也有严重缺点。[1] 关于「损失更令人在意」，文中引用了 Galanter 与 Pliner 的量表研究，并主要用对称公平赌博不受欢迎来推导价值函数在损失一侧更陡；这是定性论证，不是对某一普遍倍数的估计。[1]
+      holders:
+      - name: Daniel Kahneman
+        identity: 1979 年该文第一作者。本次打开的原文未刊载机构署名，故不补写任职单位。[1]
+      - name: Amos Tversky
+        identity: 1979 年该文第二作者。本次打开的原文未刊载机构署名，故不补写任职单位。[1]
+      argument: >-
+        若效用定义在最终资产上，并且对钱是凹的，人们应当表现为风险规避；但 Kahneman 与 Tversky 表明，风险态度随问题是「确定的收益」还是「确定的损失」而改变，而且人们通常忽略各前景所共有的成分。他们于是把评价对象从最终状态改写成对参照点的偏离。[1] 参照点通常是当前资产，但编辑方式可以改变何者为得、何者为失。
+        在此坐标里，价值函数有三个被他们明确列出的性质：定义在偏离上、收益上凹而损失上凸、对损失更陡。[1] 第三点直接对应本题的提法。他们观察到，失去一笔钱的痛楚看起来大于得到同一笔钱的愉快，而且形式为（x, 0.50; −x, 0.50）的对称公平赌博对多数人明显没有吸引力；在他们的评价方程下，这蕴含 v(x) < −v(−x)，并且在导数存在时，损失一侧比收益一侧更陡。[1]
+        必须保持论域：这些命题是为风险前景写出的描述性理论。作者自己也区分了无风险情境中对收益与损失的反应，与从风险选择中导出的价值函数；前者是形状假设的来源之一，后者才是 1979 年模型直接处理的对象。[1] 把同一不对称写成无风险选择中的「损失厌恶」，是后来的工作。
+      quotes:
+      - text: >-
+          The value function is normally concave for gains, commonly convex for losses, and is generally steeper for losses than for gains.
+        text_zh: 价值函数通常在收益上为凹，通常在损失上为凸，并且一般来说对损失比对于收益更陡。
+        attribution: 'Daniel Kahneman and Amos Tversky, Prospect Theory: An Analysis of Decision under Risk'
+        locator: Econometrica 47(2), 1979, 第 263 页，摘要
+        ref: 1
+      - text: >-
+          A salient characteristic of attitudes to changes in welfare is that losses loom larger than gains. The aggravation that one experiences in losing a sum of money appears to be greater than the pleasure associated with gaining the same amount [17].
+        text_zh: 对福利变动之态度的一个显著特征是：损失比收益更令人在意。一个人因失去一笔钱所感到的痛楚，看起来大于因得到同一笔钱所感到的愉快。
+        attribution: 'Daniel Kahneman and Amos Tversky, Prospect Theory: An Analysis of Decision under Risk'
+        locator: Econometrica 47(2), 1979, 第 279 页
+        ref: 1
+      - text: >-
+          In summary, we have proposed that the value function is (i) defined on deviations from the reference point; (ii) generally concave for gains and commonly convex for losses; (iii) steeper for losses than for gains.
+        text_zh: 总之，我们提出价值函数是：(i) 定义在对参照点的偏离上；(ii) 一般在收益上为凹，通常在损失上为凸；(iii) 对损失比对于收益更陡。
+        attribution: 'Daniel Kahneman and Amos Tversky, Prospect Theory: An Analysis of Decision under Risk'
+        locator: Econometrica 47(2), 1979, 第 279 页
+        ref: 1
+    - position: 同一不对称也出现在无风险选择中：损失与不利因素对偏好的影响大于收益与有利因素，从而可以解释现状偏见等与初始赋予有关的现象
+      consensus_role: 把 1979 年在风险决策中表述的陡峭性，明确命名为损失厌恶并推广到无风险消费者选择的主要文本
+      evidence:
+        label: 一篇 1991 年的理论文章，回顾并重新分析既有实验演示（如杯子与现状实验），而不是一次新的大规模估计
+        note: >-
+          作者开篇即把标准模型写成：偏好不依赖于当前资产，无差异曲线可以不参照当前持有来绘制；他们主张存在大量证据表明初始赋予的确重要，即使在没有交易成本或收入效应时，交换比率也可因何者为得、何者为失而不同。[2] 文中对杯子、现状偏见等例子的讨论，是对既有实验的理论重构。本次不以文中转述的具体中位数美元数字为独立新估计，因为那些原始实验报告本身未作为独立文本打开。
+      holders:
+      - name: Amos Tversky
+        identity: 1991 年该文第一作者。本次打开的原文未刊载机构署名，故不补写任职单位。[2]
+      - name: Daniel Kahneman
+        identity: 1991 年该文第二作者。本次打开的原文未刊载机构署名，故不补写任职单位。[2]
+      argument: >-
+        1991 年的论文首先把 1979 年价值函数的三条性质重新命名并条理化：参照依赖（价值的载体是相对于参照点定义的收益与损失）、损失厌恶（函数在负域比正域更陡，损失比相应收益更令人在意）、敏感性递减（收益与损失的边际效用都随其大小下降）。他们写明，本文把这三条性质应用到无风险选择的分析上，从而扩展他们先前对不确定条件下选择的处理。[2]
+        在无风险域里，损失厌恶不再只表现为「对称赌博不受欢迎」，而表现为：同一属性上的差异，当被评价为损失时，一般比被评价为收益时有更大的影响。[2] 由此可以直接推出对现状的偏向：卖方把放弃已持有的物品看成损失，选择者把得到同一物品看成收益，双方对同一差异的加权因而不同。作者强调，这一分析针对的是无风险的消费者选择，不能被混同为 1979 年风险前景实验的简单重复；但它表明，「损失更令人在意」并不只是赌博态度里的现象。
+      quotes:
+      - text: >-
+          The central assumption of the theory is that losses and disadvantages have greater impact on preferences than gains and advantages.
+        text_zh: 该理论的核心假定是：损失与不利因素对偏好的影响，大于收益与有利因素。
+        attribution: 'Amos Tversky and Daniel Kahneman, Loss Aversion in Riskless Choice: A Reference-Dependent Model'
+        locator: Quarterly Journal of Economics 106(4), 1991, 第 1039 页
+        ref: 2
+      - text: >-
+          Loss aversion: the function is steeper in the negative than in the positive domain; losses loom larger than corresponding gains.
+        text_zh: 损失厌恶：函数在负域比在正域更陡；损失比相应的收益更令人在意。
+        attribution: 'Amos Tversky and Daniel Kahneman, Loss Aversion in Riskless Choice: A Reference-Dependent Model'
+        locator: Quarterly Journal of Economics 106(4), 1991, 第 1039 页
+        ref: 2
+    - position: 「大约 2 倍」并不是 1979 年论文给出的普遍定律；在 1992 年累积前景理论的一篇实验估计中，损失厌恶参数 λ 的中位数为 2.25，且这一数字依赖于所选参数形式与该样本
+      consensus_role: 后来文献中最常被引用的数量化表述之一，必须按其原文精确归到 1992 年的估计，而不能写成 1979 年的发现
+      evidence:
+        label: 同一作者 1992 年论文中、对累积前景理论参数所作的非线性回归；中位数来自该实验的被试，不是跨研究的元分析
+        note: >-
+          作者写明，估计一个像累积前景理论这样的复杂选择模型是成问题的：若不约束相关函数，每位被试的参数过多；若假定一种参数形式（例如幂效用），又会把对理论的一般检验与对该形式的检验混在一起。因此他们把重点放在数据的定性性质上；给出参数只是为了对该组数据作简约描述。他们用非线性回归分别估计每位被试在方程（5）与（6）中的参数。[3] 据此，价值函数的中位数指数在收益与损失上都是 0.88，λ 的中位数是 2.25，γ 与 δ 的中位数分别是 0.61 与 0.69。[3] 本次没有打开后来质疑该系数大小、稳定性或文化差异的研究，故不把 2.25 外推为普遍倍数。
+      holders:
+      - name: Amos Tversky
+        identity: 1992 年该文署名为 Stanford University, Department of Psychology。[3]
+      - name: Daniel Kahneman
+        identity: 1992 年该文署名为 University of California at Berkeley, Department of Psychology。[3]
+      argument: >-
+        若问「损失比收益更令人在意多少」，1979 年的文本只提供定性判断和由对称赌博推出的不等式，并没有给出一个叫作 λ 的普遍系数。数量化出现在 1992 年的累积前景理论中。该文把前景理论改写成对累积（而非可分）决策权重的表述，并再次调用敏感性递减与损失厌恶来解释价值函数与权重函数的特征弯曲。[3]
+        在报告实验时，作者先指出，若采用特定参数形式，对理论的检验会与对该形式的检验缠在一起；尽管如此，为了简约描述数据，他们仍估计了这些参数。写在第 311–312 页的结果是：价值函数中位数指数为 0.88（收益与损失相同），「中位数 λ 为 2.25，表明存在显著的损失厌恶」，γ 与 δ 的中位数分别为 0.61 与 0.69。[3] 因此，2.25 应当被引用为「Tversky 与 Kahneman 1992 年对其被试、在方程（5）（6）的参数形式下得到的 λ 中位数」，而不是「前景理论证明损失总是 2.25 倍令人在意」。后来是否有更低或更高、更稳定或不稳定的估计，需要打开那些后续研究才能判断。
+      quotes:
+      - text: >-
+          The median exponent of the value function was 0.88 for both gains and losses, in accord with diminishing sensitivity. The median λ was 2.25, indicating pronounced loss aversion, and the median values of γ and δ, respectively, were 0.61 and 0.69, in agreement with equations (3) and (4) above.
+        text_zh: 价值函数的中位数指数在收益与损失上都是 0.88，这与敏感性递减相一致。中位数 λ 为 2.25，表明存在显著的损失厌恶；γ 与 δ 的中位数分别为 0.61 与 0.69，与上文方程（3）和（4）相一致。
+        attribution: 'Amos Tversky and Daniel Kahneman, Advances in Prospect Theory: Cumulative Representation of Uncertainty'
+        locator: Journal of Risk and Uncertainty 5, 1992, 第 311–312 页（该句在第 311 页末开始，隔过第 312 页的表 6 后完成）
+        ref: 3
+    open_parts: >-
+      1979 年的论证主要依赖假想选择，作者自己提出了方法效度与可推广性的疑问；后来用真实支付做的检验，本次没有打开，故不评估其改变了多少结论。1991 年把损失厌恶推广到无风险选择，但其引用的若干实验的原始报告并未作为独立文本打开。1992 年的 λ = 2.25 是特定参数形式、特定样本上的中位数，作者已提醒这种估计会与参数形式缠在一起。关于该系数的大小是否被高估、是否随文化和程序变化、以及损失厌恶是否应被看成稳定的个人特质，后续出现过复制、元分析与批评，但本次没有打开这些文献，因此只把争论的存在标出，而不引用其具体数字或结论。前景理论也并未声称能解释所有违背期望效用的现象；决策权重、框架效应与参照点如何被确定，都仍是开放问题。
+    references:
+    - id: 1
+      citation: 'Kahneman, D., & Tversky, A. (1979). Prospect theory: An analysis of decision under risk. Econometrica, 47(2), 263–291. 本次打开并核对的 PDF：https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Kahneman_Tversky_1979_Prospect_theory.pdf'
+      url: 'https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Kahneman_Tversky_1979_Prospect_theory.pdf'
+    - id: 2
+      citation: 'Tversky, A., & Kahneman, D. (1991). Loss aversion in riskless choice: A reference-dependent model. Quarterly Journal of Economics, 106(4), 1039–1061. 本次打开并核对的 PDF：https://bear.warrington.ufl.edu/brenner/mar7588/Papers/tversky-kahneman-qje1991.pdf'
+      url: 'https://bear.warrington.ufl.edu/brenner/mar7588/Papers/tversky-kahneman-qje1991.pdf'
+    - id: 3
+      citation: 'Tversky, A., & Kahneman, D. (1992). Advances in prospect theory: Cumulative representation of uncertainty. Journal of Risk and Uncertainty, 5, 297–323. 本次打开并核对的 PDF：https://psych.fullerton.edu/mbirnbaum/teaching/psych466/articles/Tversky_Kahneman_JRU_92.pdf'
+      url: 'https://psych.fullerton.edu/mbirnbaum/teaching/psych466/articles/Tversky_Kahneman_JRU_92.pdf'

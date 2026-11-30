@@ -16885,3 +16885,1516 @@
       citation: >-
         Piotr Migdal. (2012, January 22). Perception of time as a function of age. Psychology Stack Exchange.
       url: https://psychology.stackexchange.com/questions/129/perception-of-time-as-a-function-of-age
+
+- id: 2026-12-01-ai-grounding
+  date: '2026-12-01'
+  category: ai
+  title_zh: 什么是「符号接地」问题？
+  title_en: What is the symbol grounding problem?
+  commentary: 如果符号只在符号之间转圈，意义从哪里来？Harnad 把这个问题从思想实验收成一个可讨论的表征理论问题，并给出一种自下而上的混合方案，而不是停留在口号上。
+  source_name: Physica D — Harnad (1990)
+  source_url: https://www.southampton.ac.uk/~harnad/Papers/Harnad/harnad90.sgproblem.html
+  author: Stevan Harnad
+  source_type: curated
+  tags:
+  - 符号接地
+  - 表征
+  - 符号主义
+  - 意义
+  - 联结主义
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-01'
+    consensus:
+      label: 符号接地问题本身——形式符号如何获得内在于系统的意义，而不只是借用解释者头脑里的意义——在认知科学中是被广泛承认的概念问题；Harnad 提出的混合接地方案则是一种有影响的候选解答，不是已被实验完全证实的定论
+      note: >-
+        本题以本次打开的 Stevan Harnad 1990 年论文《The Symbol Grounding Problem》为准。作者自存副本篇首著录为 Physica D 42: 335–346，署名为普林斯顿大学心理学系。[1]
+        本次打开的是作者发布的 HTML 全文，以及同一 HTML 的两份打印 PDF；未能打开带原刊页码的出版商 PDF，故引文定位用章节，不使用未核到的逐页页码。
+        文中讨论的 Searle「中文房间」只按 Harnad 本人的转述处理；本次没有打开 Searle 1980 年原文，故不从彼处摘句。文中勾勒的是一种候选方案（candidate solution），作者也写明它仍不能保证捕获主观意义。
+    summary: >-
+      「符号接地」问题问的是：一个只按任意形状来操作无意义记号的形式符号系统，怎样才能使这些记号的语义解释成为系统自身所固有的，而不是寄生在我们头脑里的意义上。[1]
+      Harnad 把这个问题比作只靠一本中文–中文词典来学习中文：定义项只是把读者从一套无意义符号带到另一套无意义符号，永远停不在「那是什么意思」上。更难的版本是把中文当作第一语言来学，这时甚至没有另一种已经接地的语言可以凭借——这更接近一个纯粹符号的心智模型实际面对的任务。[1]
+      他以 Searle 的中文房间作为第一个例证：即便系统能通过中文的图灵测验，符号操作仍可以在没有内在理解的情况下被我们解释为有意义；这种解释是外在的、寄生的，因而不能单独充当头脑中意义的模型。[1]
+      Harnad 勾勒的候选解答是一种自下而上的混合系统：初级符号必须接地于两类非符号表征——与远端对象近端感觉投射相对应的「图像性表征」，以及从感觉投射中检出类别不变特征的「范畴性表征」。范畴的名称成为初级符号；更高阶的符号串再描述范畴成员关系，并继承初级符号的接地。[1]
+      在这一方案里，联结主义被当作学习那些不变特征的一种自然机制，从而把名称与它们所代表的远端对象的感觉投射连接起来；它是符号模型的互补组件，而不是一个与之争霸的、自成一体的心智理论。作者强调：若接地方面的考虑成立，从感觉到符号其实只有一条可行路线，那就是从底下往上走。[1]
+    definitions:
+    - term: 符号接地问题（symbol grounding problem）
+      text: >-
+        Harnad 的表述是：形式符号系统的语义解释如何才能成为系统所固有的，而不只是寄生于我们头脑中的意义；只按任意形状被操作的无意义记号，又如何能在别的无意义符号之外得到接地。[1]
+    - term: 图像性表征（iconic representations）
+      text: >-
+        远端对象与事件之近端感觉投射的类似物。Harnad 强调它们是非符号的：它们忠实保存感觉投射的「形状」，其与对象的联系是因果的；它们并不比照相机里的影像更「意指」那些对象。[1]
+    - term: 范畴性表征（categorical representations）
+      text: >-
+        习得的或先天的特征检测器，用来从感觉投射中抽出能把某类对象与非成员区分开的不变特征。它们同样是非符号的；在 Harnad 的方案里，初级符号就是依据这类表征被指派给对象与事件范畴的名称。[1]
+    - term: 专用符号系统（dedicated symbol system）
+      text: >-
+        Harnad 用来称呼其混合方案中的符号层：它不再是一个自主的符号模块；初级符号通过非符号表征（以及学习不变特征的网络）与其所指对象相连，符号操作因此不仅受记号任意形状约束，也受图像与范畴不变特征那种并非任意的「形状」约束。[1]
+    milestones:
+    - year: '1980'
+      name: Searle 提出「中文房间」论证（Harnad 用作问题的第一个例证）
+      explanation: >-
+        Harnad 写到，在这一论证里，符号接地问题被称为内在意义（或意向性）的问题。本次没有打开 Searle 原文，故只按 Harnad 1990 年文本中的转述来陈述，不另作独立引证。[1]
+    - year: '1990'
+      name: Harnad 发表《符号接地问题》
+      explanation: >-
+        Physica D 第 42 卷，第 335–346 页。本次打开的作者自存 HTML 署名为 Department of Psychology, Princeton University, Princeton NJ 08544。[1]
+    views:
+    - position: 一个只按记号的任意形状来操作符号、并能被系统地赋予语义解释的形式系统，其意义仍是外在的、寄生于解释者的；因此「认知就是符号操作」不能单独成立
+      consensus_role: 该问题最常被引用的经典表述；它是一个概念论证，而不是一项实验结果
+      evidence:
+        label: 一篇 1990 年的理论论文，以思想实验界定问题
+        note: >-
+          论证依赖对「符号系统」的定义（任意的物理记号按形状被操作、可被系统解释等，Harnad 在 §1.2 中综合 Newell、Pylyshyn、Fodor 及经典计算理论来重构）以及两个思想实验：Searle 的中文房间，和「中文–中文词典旋转木马」。[1]
+          它并不提供实验室数据来证明或推翻某种具体程序已经具有内在意义。Harnad 自己把后续方案称为「候选解答」。
+      holders:
+      - name: Stevan Harnad
+        identity: >-
+          该文作者。本次打开的作者自存副本署名为普林斯顿大学心理学系（Department of Psychology, Princeton University, Princeton NJ 08544）。[1]
+      argument: >-
+        Harnad 先指出符号进路的一个严重障碍：符号可以被我们解释为有意义，但这种解释不必内在于符号系统本身，就像书页上的符号意义来自我们头脑里的意义一样。[1]
+        在他对中文房间的转述里，即便一台计算机能用中文通过图灵测验，一个只按形状操作这些符号、本人不懂中文的人，也不会因此理解中文；计算机同样不会。若符号的意义是外在的，它们就不能充当我们头脑中那些内在意义的可行模型。[1]
+        他自己的例子把问题收得更窄：只拿一本中文–中文词典学中文，会在无意义的定义项与被定义项之间无限循环。把中文当作第一语言、并且只有这本词典时，问题更接近纯粹符号的心智模型——如何才能走下「符号/符号旋转木马」，使符号意义接地于更多无意义符号之外的东西？这就是符号接地问题。[1]
+        标准的符号主义回应是「以正确方式把符号系统接到世界上」；Harnad 认为，这件事的难度几乎与认知问题本身同样大，把符号模块再外接外围设备，会严重低估把符号所指的对象、事件与事态从世界中挑出来有多难。[1]
+      quotes:
+      - text: >-
+          How can the semantic interpretation of a formal symbol system be made intrinsic to the system, rather than just parasitic on the meanings in our heads? How can the meanings of the meaningless symbol tokens, manipulated solely on the basis of their (arbitrary) shapes, be grounded in anything but other meaningless symbols?
+        text_zh: >-
+          一个形式符号系统的语义解释，如何才能成为该系统所固有的，而不只是寄生于我们头脑里的意义上？那些只按其（任意的）形状被操作的无意义符号记号，又如何能在别的无意义符号之外得到接地？
+        attribution: Stevan Harnad, The Symbol Grounding Problem
+        locator: "作者自存副本摘要。著录为 Physica D 42 (1990): 335–346。本次未打开带原刊页码的出版商 PDF。"
+        ref: 1
+      - text: >-
+          Suppose you had to learn Chinese as a first language and the only source of information you had was a Chinese/Chinese dictionary! This is more like the actual task faced by a purely symbolic model of the mind: How can you ever get off the symbol/symbol merry-go-round? How is symbol meaning to be grounded in something other than just more meaningless symbols? This is the symbol grounding problem.
+        text_zh: >-
+          设想你必须把中文当作第一语言来学，而唯一的信息来源是一本中文–中文词典！这更接近一个纯粹符号的心智模型实际面对的任务：你究竟怎样才能走下「符号/符号旋转木马」？符号的意义又如何接地于更多无意义符号之外的东西？这就是符号接地问题。
+        attribution: Stevan Harnad, The Symbol Grounding Problem
+        locator: 作者自存副本 §2.2 The Chinese/Chinese Dictionary-Go-Round
+        ref: 1
+    - position: 初级符号可以自下而上地接地于图像性与范畴性这两类非符号表征；联结主义适合担任学习范畴不变特征的机制，从而构成一种混合的、而非自主符号模块式的心智模型
+      consensus_role: 该文提出的候选解答，是后来接地讨论中最常被引用的一种构想；原文将其明确标为尚未补全机制细节的方案草图
+      evidence:
+        label: 同一篇理论论文中的方案勾勒，不是已实现的完整模型或判决性实验
+        note: >-
+          Harnad 写明：大多数组件（模拟投射、离散化、不变特征检测、联结主义、符号操作）别人也曾以不同配置提出，关键在于他给出的这种自下而上的特定组合；方案的成败取决于这一配置。[1]
+          §4 承认一个显著缺口：尚未给出范畴性表征如何形成的机制，只是把联结主义列为一种自然候选（并说也可能有其他机制）。结论还写明：即便通过形式标准与行为测试，仍不能保证模型已经捕获主观意义。[1]
+      holders:
+      - name: Stevan Harnad
+        identity: >-
+          该文作者，署名同上，普林斯顿大学心理学系。[1]
+      argument: >-
+        候选方案是一个「专用的」非符号/符号混合系统：初级符号接地于两类非符号表征，后者从近端感觉投射中挑出初级符号所指的远端对象范畴。[1]
+        图像性表征是感觉投射的类似拷贝；范畴性表征则是经过选择过滤、只保留能可靠区分成员与非成员之特征的「图标」。两者都还是感觉性的、非符号的，与对象的联系是因果的，本身并不内在地「意指」那些对象。[1]
+        要把这些名称变成可组合的符号，需要把已接地的范畴名称串成关于范畴成员关系的命题。Harnad 的例子是：若「马」和「条纹」都已在感觉上接地，则「斑马」=「马」且「条纹」这一符号串可以继承接地；原则上，一个从未见过斑马、但识别得出马和条纹的人，可以只凭这一符号表征在初次相遇时辨认出斑马。[1]
+        联结主义在此的角色是有界限的：在成对的图像与名称反馈中学习，把图像还原为能解消混淆的不变特征，从而把名称与引起感觉投射的对象连接起来。纯粹符号模型缺的是符号与所指的连接；纯粹联结模型有接地的名称网络，却还缺少完整的组合性语义。混合方案不再保留一个自主的符号层。[1]
+        因此，若接地方面的考虑成立，指望「自上而下」的符号进路与「自下而上」的感觉进路在半途相遇，在 Harnad 看来是无望地模块化的；从感觉到符号只有一条路，就是从底下往上。[1]
+      quotes:
+      - text: >-
+          What will be proposed is a hybrid nonsymbolic/symbolic system, a "dedicated" one, in which the elementary symbols are grounded in two kinds of nonsymbolic representations that pick out, from their proximal sensory projections, the distal object categories to which the elementary symbols refer.
+        text_zh: >-
+          接下来将提出的，是一个混合的非符号/符号系统，一个「专用的」系统：其中的初级符号接地于两类非符号表征，这些表征从近端感觉投射中挑出初级符号所指的远端对象范畴。
+        attribution: Stevan Harnad, The Symbol Grounding Problem
+        locator: 作者自存副本 §2.3 Connecting to the World
+        ref: 1
+      - text: >-
+          In a pure symbolic model the crucial connection between the symbols and their referents is missing; an autonomous symbol system, though amenable to a systematic semantic interpretation, is ungrounded. In a pure connectionist model, names are connected to objects through invariant patterns in their sensory projections, learned through exposure and feedback, but the crucial compositional property is missing; a network of names, though grounded, is not yet amenable to a full systematic semantic interpretation.
+        text_zh: >-
+          在纯粹符号模型里，符号与其所指之间的关键连接是缺失的；一个自主的符号系统虽然可以被系统地赋予语义解释，却是未接地的。在纯粹联结模型里，名称通过感觉投射中的不变模式——经暴露与反馈而习得——与对象相连，但关键的组合性质是缺失的；一个名称网络虽然已经接地，却还不能被赋予充分系统的语义解释。
+        attribution: Stevan Harnad, The Symbol Grounding Problem
+        locator: 作者自存副本 §4 A Complementary Role for Connectionism
+        ref: 1
+    open_parts: >-
+      Harnad 给出的是问题的经典表述和一种候选的混合架构，而不是一份已经完工的接地程序。他自己标出了关键缺口：范畴不变特征如何被学习，只是被指派给联结主义（或其他机制）去承担；他也写明，即便系统通过「是否仍是符号系统」的形式测试，以及能否辨别、识别并描述其符号所指对象与事态的行为测试，这仍不能保证模型已经捕获主观意义，而只是在行为能力足够「真人尺度」时，我们所能希望达到的最近处。[1]
+      后来关于感觉运动接地、具身认知、以及当代大型语言模型是否只是更大规模的「未接地符号操作」的争论，超出本次打开的 1990 年文本，这里不加推测。Searle 原文和其他批评、发展 Harnad 方案的后续文献，本次均未打开。
+    references:
+    - id: 1
+      citation: >-
+        Harnad, S. (1990). The symbol grounding problem. Physica D, 42, 335–346.
+        本次打开并核对全文的是作者自存 HTML：https://www.southampton.ac.uk/~harnad/Papers/Harnad/harnad90.sgproblem.html
+        （由 https://users.ecs.soton.ac.uk/harnad/Papers/Harnad/harnad90.sgproblem.html 重定向得到）。同一文本的机构打印本：https://www.cs.ox.ac.uk/activities/ieg/e-library/sources/harnad90_sgproblem.pdf 。未能打开带原刊页码的出版商 PDF。
+      url: https://www.southampton.ac.uk/~harnad/Papers/Harnad/harnad90.sgproblem.html
+
+- id: 2026-12-01-ai-hallucination
+  date: '2026-12-01'
+  category: ai
+  title_zh: 为什么大语言模型会「产生幻觉」？
+  title_en: Why do large language models hallucinate?
+  commentary: 大语言模型为什么会流畅而自信地写出假话，既是使用上的安全问题，也是训练目标与评价方式是否对齐的问题。把已经记录下来的分类与成因，和仍属理论分析的机制分开，比只说「模型会胡编」更有用。
+  source_name: ACM Computing Surveys — Ji et al. (2023)
+  source_url: https://arxiv.org/abs/2202.03629
+  author: Ziwei Ji, Nayeon Lee, Rita Frieske, Tiezheng Yu, Dan Su, Yan Xu, Etsuko Ishii, Yejin Bang, Delong Chen, Wenliang Dai, Ho Shu Chan, Andrea Madotto, and Pascale Fung
+  source_type: curated
+  tags:
+  - 幻觉
+  - 大语言模型
+  - 自然语言生成
+  - 事实性
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-01'
+    consensus:
+      label: 生成式模型会产出流畅却不忠实或不正确的文本，是文献中已被广泛记录的现象；其分类和多种经验成因有较强共识，但「为何在现代大语言模型中仍然持续出现」仍有互相补充的机制解释，其中一部分是综述归纳，一部分是尚未经同行评审的理论分析
+      note: >-
+        本题的主导文献是 Ziwei Ji 等人的综述《Survey of Hallucination in Natural Language Generation》。本次打开并据以摘句的是 arXiv:2202.03629v7（2024 年 7 月 14 日），文中注明第 13 节关于大语言模型的讨论在 2024 年 1 月更新。[1]
+        Crossref 记录显示，较早的期刊版本发表于 ACM Computing Surveys 第 55 卷第 12 期，2023 年 3 月 3 日上线，页码 1–38，DOI 10.1145/3571730；本次未能打开 ACM 正式 PDF。v7 页眉仍是占位的「Vol. 1, No. 1…February 2022」，且作者名单比 Crossref 中的期刊作者多出 Delong Chen、Wenliang Dai、Ho Shu Chan 三人，故引文定位用 arXiv v7 的页码，不用未打开的 CSUR 页码。[1]
+        关于预训练的统计压力与主流评测奖励「猜测」的分析，来自本次打开的 2025 年 9 月 4 日预印本 Kalai、Nachum、Vempala 与 Zhang，《Why Language Models Hallucinate》（arXiv:2509.04664v1）。该文署名为 OpenAI 与 Georgia Tech，同时也有 OpenAI 网站转载的 PDF；本次未找到期刊发表记录，故按预印本/机构技术文本引用，不称为已同行评审论文。[2]
+    summary: >-
+      在自然语言生成（NLG）文献里，「幻觉」通常指模型生成的内容荒唐，或不忠实于所提供的源内容。[1]
+      Ji 等人沿用既有分类，把幻觉分成两类：内在幻觉是输出与源内容相矛盾；外在幻觉是输出既不能被源内容支持、也不能被它否定。他们特别指出，外在幻觉不必总是错误的——它可能来自事实正确的外部信息，从而提高信息量——但多数文献仍对外在幻觉保持审慎，因为它不可核验，从事实安全角度看风险更高。[1]
+      该综述把成因分成两边。一边是数据：源与参照（目标）之间的分歧，可能来自大规模启发式配对接数据，也可能来自某些任务本身就允许、甚至鼓励源中未出现的内容（例如开放域对话）。另一边是训练与推断：即便数据分歧很小，不完备的表征学习、解码时对输入的错误对准、为增加多样性而引入的采样随机性、训练与推断条件不一致造成的暴露偏差，以及预训练得到的参数知识压过当前输入，都仍可能带来幻觉。[1]
+      就大语言模型而言，第 13 节强调：模型高度流畅，幻觉更难识别，也更可能造成危害；同时，LLM 较少像早期任务模型那样紧扣源输入，而更多依赖内部参数知识，因此幻觉更偏向外在类型。作者还区分幻觉与事实性：把训练数据一律当作「事实」只是一种方便的简化，因为训练语料本身可以包含不实或互相矛盾的信息。[1]
+      Kalai 等人则从训练流程给出另一种分析。他们主张：即便训练数据没有错误，预训练所优化的统计目标仍会带来生成错误；若正确陈述与错误陈述无法被区分，幻觉会由自然的统计压力产生。幻觉在后训练之后仍然存在，则是因为多数评测按对/错计分，承认不确定或回答「我不知道」得不到分，猜测反而提高分数。[2]
+      因此，目前可以较有把握地说：幻觉是被多次观察到的现象，并且有一批被文献讨论的数据与建模成因；关于「评测激励是否是持续幻觉的主因」，则是一篇 2025 年预印本中的论证，需要与综述中的经验分类一并阅读，而不能写成已经在所有模型上被测量完毕的定律。
+    definitions:
+    - term: 幻觉（hallucination，在 NLG 中）
+      text: >-
+        Ji 等人采用的、他们认为最具包容性也最标准的界定是：生成的内容荒唐，或不忠实于所提供的源内容。不同下游任务对「源」是什么、对幻觉的容忍度，仍有差别。[1]
+    - term: 内在幻觉与外在幻觉（intrinsic / extrinsic hallucination）
+      text: >-
+        内在幻觉指生成结果与源内容相矛盾；外在幻觉指生成结果既不能被源支持、也不能被源否定。Kalai 等人沿用这一分类，并把内在幻觉说成与用户提示相矛盾，外在幻觉说成与训练数据或外部现实相矛盾。[1][2]
+    - term: 忠实性与事实性（faithfulness / factuality）
+      text: >-
+        在 Ji 等人采用的区分里，忠实性指与所给源保持一致和诚实，是「幻觉」的反义；事实性指以世界知识为「事实」来衡量是否属实。二者因此不必重合：一段对源忠实的文字不必符合世界知识，一段符合世界知识的外在添加也不必对源忠实。[1]
+    milestones:
+    - year: '2023'
+      name: Ji 等人的幻觉综述在 ACM Computing Surveys 发表
+      explanation: >-
+        Crossref 记录：ACM Computing Surveys 第 55 卷第 12 期，2023 年 3 月 3 日上线，页码 1–38，DOI 10.1145/3571730。本次打开并据以写作的是 2024 年 7 月 14 日的 arXiv v7，作者均署名为香港科技大学人工智能研究中心（CAiRE），Clear Water Bay, Hong Kong；文中注明大语言模型一节在 2024 年 1 月更新。[1]
+    - year: '2025'
+      name: Kalai、Nachum、Vempala 与 Zhang 发布《为什么语言模型会产生幻觉》预印本
+      explanation: >-
+        arXiv:2509.04664v1，日期 2025 年 9 月 4 日。作者署名依次为 OpenAI、OpenAI、Georgia Tech、OpenAI。Santosh S. Vempala 的脚注写明部分得到 NSF award CCF-2106444 与 Simons Investigator award 支持。本次未将其当作已发表的期刊论文。[2]
+    views:
+    - position: 幻觉应首先被理解为对源的不忠实或内容荒唐，并区分为与源相矛盾的内在幻觉、以及源既不能支持也不能否定的外在幻觉；幻觉与「是否符合世界知识」不是同一件事
+      consensus_role: 综述所归纳的通行定义与分类，被后来的分析文章继续引用；个别任务（尤其是机器翻译、生成式问答）对定义仍有出入
+      evidence:
+        label: 一篇覆盖多种 NLG 任务的综述归纳，分类来自先前文献而非该文的新实验
+        note: >-
+          定义部分明确写到，分类是沿用先前工作；生成式问答在综述撰写时「尚无标准定义或分类」，机器翻译文献内部的分类也不统一。[1]
+          外在幻觉「不必总是错误」是综述作出的限定，不能把所有外在幻觉都写成假话。第 13 节进一步提醒：把训练数据当作「事实」的代理，并不总是成立。[1]
+      holders:
+      - name: Ziwei Ji, Nayeon Lee, Rita Frieske, Tiezheng Yu, Dan Su, Yan Xu, Etsuko Ishii, Yejin Bang, Delong Chen, Wenliang Dai, Ho Shu Chan, Andrea Madotto, and Pascale Fung
+        identity: >-
+          arXiv:2202.03629v7 的作者。通讯地址块把他们一并署名为香港科技大学人工智能研究中心（CAiRE），Clear Water Bay, Hong Kong。Pascale Fung 的邮箱在该块中列为 pascale@ece.ust.hk。[1]
+      argument: >-
+        综述从心理学借来「幻觉」这个词，是因为生成文本常常流畅自然，乍看像是有根据的，却难以核验，这与「看起来真实的不实知觉」有相似处。在 NLP 中，他们采用的标准说法仍是：生成内容荒唐，或不忠实于源内容。[1]
+        内在与外在的划分，依据的是输出与源的关系，而不是先问它在世界上是否为真。摘要任务里把「2019 年获批」写成「2021 年获批」，是与源矛盾的内在幻觉；把源中未提及的「中国已开始新冠疫苗临床试验」写进摘要，则是外在幻觉——既不能从源证实，也不能从源证伪。[1]
+        这一区分的用处在于，它把「模型有没有守住给定材料」和「模型有没有说对世界」分开。综述特意指出，外在添加有时可以是事实正确的背景知识，但因其不可核验，多数文献仍把它视为风险。[1]
+        到了大语言模型，源不再主要是一段输入文本，而往往包括模型自己的参数知识，幻觉因而更偏向外在类型；若训练语料本身有错，把「幻觉程度」直接等同于「是否理解世界」，就会把问题简化过度。[1]
+      quotes:
+      - text: >-
+          Within the context of NLP, the above definition of hallucination, the generated content that is nonsensical or unfaithful to the provided source content, is the most inclusive and standard.
+        text_zh: >-
+          在 NLP 的语境中，上述对幻觉的定义——生成的内容荒唐，或不忠实于所提供的源内容——是最具包容性、也最标准的。
+        attribution: Ziwei Ji et al., Survey of Hallucination in Natural Language Generation
+        locator: arXiv:2202.03629v7，第 4 页，§2 Definitions
+        ref: 1
+      - text: >-
+          Notably, the extrinsic hallucination is not always erroneous because it could be from factually correct external information. Such factual hallucination can be helpful because it recalls additional background knowledge to improve the informativeness of the generated text. However, in most of the literature, extrinsic hallucination is still treated with caution because its unverifiable aspect of this additional information increases the risk from a factual safety perspective.
+        text_zh: >-
+          需要注意的是，外在幻觉并不总是错误的，因为它可能来自事实正确的外部信息。这类符合事实的幻觉有时是有帮助的，因为它唤起额外的背景知识，提高生成文本的信息量。但在多数文献中，外在幻觉仍被审慎对待，因为这类额外信息不可核验的一面，会从事实安全的角度增加风险。
+        attribution: Ziwei Ji et al., Survey of Hallucination in Natural Language Generation
+        locator: arXiv:2202.03629v7，第 4 页，§2.1 Categorization
+        ref: 1
+    - position: 幻觉既来自训练数据中源与参照的分歧，也来自表征学习、解码策略、暴露偏差和参数知识压过输入等建模与推断选择；即便数据几乎没有分歧，后一类因素仍可能造成幻觉
+      consensus_role: 综述归纳出的主要成因框架，被当作后续缓解方法分类的依据；其中个别机制（例如某种解码策略与幻觉的正相关）来自所引用的先前研究，而不是该综述自己的新测量
+      evidence:
+        label: 对已有经验研究的综述整理，而不是一项统一实验
+        note: >-
+          「即使数据几乎没有分歧，幻觉仍会出现」是综述转述 Parikh 等人的观察；解码策略与幻觉的正相关转述 Dziri 等人；参数知识压过输入转述 Longpre 等人。本次没有逐一打开这些被引论文来复核其数据或效应量，故不把具体比例写成已独立核对的数字。[1]
+          综述在第 9 页提到，有先前工作报告：用 ROUGE、BLEU、METEOR 等传统指标评价的当时摘要系统中，生成摘要有 25% 含幻觉内容。该数字出自被引文献，本次未打开原文，正文不以它作为已核结论。
+      holders:
+      - name: Ziwei Ji et al.
+        identity: >-
+          同上，香港科技大学 CAiRE。[1]
+      argument: >-
+        数据一侧，核心机制是源与参照文本分道扬镳。大规模启发式地把真实句子或表格配对成「源–目标」时，目标里可能出现源无法支持的信息；预先训练语料若未过滤重复，也可能让模型偏向复述被记住的短语。有些任务在性质上就不要求源与目标在事实上对齐，例如开放域对话为了多样性和可聊性，可以给出源中没有的主观或相关事实，而这会带来难以避免的外在幻觉。[1]
+        建模一侧，编码器若学到训练数据中错误的相关，就可能生成偏离输入的文本；解码器可能对准输入的错误部分，把相似实体的事实混在一起。综述转述的一项观察是：像 top-k 采样这种提高多样性的解码策略，与幻觉增加呈正相关——作者推测，这是因为故意从若干高概率词中引入「随机性」，提高了意外、因而也可能不忠实的生成。[1]
+        即便解码策略不变，教师强制的最大似然训练让模型在训练时以真值前缀为条件，推断时却以自己已生成的前缀为条件，这种暴露偏差会在序列变长时使错误累积。此外，在大规模语料上预训练所形成的参数知识虽有助于下游任务，也可能让模型优先调用参数中的知识，而不是当前输入，从而在输出里多出源中没有的内容。[1]
+        这些成因说明：幻觉不必等到「大语言模型」出现才存在，它已经在摘要、对话、数据到文本、翻译等任务中被分别讨论。LLM 改变的是规模、流畅度和「源」的范围，而不是把问题从零发明出来。[1]
+      quotes:
+      - text: >-
+          When a model is trained on data with source-reference(target) divergence, the model can be encouraged to generate text that is not necessarily grounded and not faithful to the provided source.
+        text_zh: >-
+          当模型在源与参照（目标）存在分歧的数据上训练时，它可能被鼓励去生成并不必然接地、也不忠实于所给源的文本。
+        attribution: Ziwei Ji et al., Survey of Hallucination in Natural Language Generation
+        locator: arXiv:2202.03629v7，第 5 页，§3.1 Hallucination from Data
+        ref: 1
+      - text: >-
+          However, Parikh et al. show that hallucination problem still occurs even when there is very little divergence in dataset. This is because there is another contributor of hallucinations – training and modeling choices of neural models.
+        text_zh: >-
+          然而，Parikh 等人表明，即便数据中的分歧非常小，幻觉问题仍然会出现。这是因为还存在另一类成因——神经模型的训练与建模选择。
+        attribution: Ziwei Ji et al., Survey of Hallucination in Natural Language Generation
+        locator: arXiv:2202.03629v7，第 8 页，§3.2 Hallucination from Training and Inference。文中「Parikh et al.」指向该综述的参考文献。
+        ref: 1
+    - position: 幻觉不必被看成神秘现象：预训练的统计目标会在无法区分对错陈述时产生错误；幻觉在后训练后仍然存在，则是因为多数主流评测用对/错计分，奖励在不确定时猜测，而惩罚承认不确定
+      consensus_role: 2025 年预印本提出的机制与政策论证，尚不是已发表的同行评审共识；它补充而非取代综述中的经验分类
+      evidence:
+        label: 一篇结合学习理论归约与对流行基准计分方式的评议的预印本
+        note: >-
+          关于预训练，作者给出生成错误率与「是否有效」（Is-It-Valid）二分类错误率之间的不等式关系，并讨论任意事实、多项选择等 stylized 设定。文中「若 20% 的生日事实在预训练数据中只出现一次，则可以预期基座模型在至少 20% 的生日事实上出现幻觉」是一个条件性的数值例子，用来说明他们的下界，而不是对某个真实语料的实测比例。[2]
+          关于后训练，关键论证是社会–技术性的：他们对若干流行基准做了是否采用二元计分、是否给「我不知道」计分的元评测（文中 Table 2），并主张修改主流基准的计分，而不是只另做一套幻觉评测。本次把这些主张按预印本陈述，不写成已经改变了行业评测实践的事实。[2]
+      holders:
+      - name: Adam Tauman Kalai, Ofir Nachum, Santosh S. Vempala, and Edwin Zhang
+        identity: >-
+          该预印本作者，篇首署名依次为 OpenAI、OpenAI、Georgia Tech、OpenAI。Vempala 的脚注写明部分得到 NSF award CCF-2106444 与 Simons Investigator award 支持，邮箱 vempala@gatech.edu；Kalai 的邮箱为 adam@kal.ai。[2]
+      argument: >-
+        Kalai 等人把幻觉看作语言模型错误中一类特别重要的情况：听起来可信、却是假的陈述，并且常常带着过度自信。他们强调，分析并不依赖「下一个词预测」或 Transformer 的具体性质，而只看现代训练的两个阶段：预训练与后训练。[2]
+        在预训练阶段，即便假设语料没有错误，被最小化的统计目标仍会导致模型产生错误——这一点并不平凡，因为「永远回答我不知道」或「只背诵无错语料」的模型可以做到零错误。他们把生成有效输出，归约为更简单的是/否问题「这是不是一个有效输出」，从而把生成错误与二分类错误连在一起：若有效与无效无法被区分，统计压力会把错误带进生成。[2]
+        后训练本常被用来降低幻觉，但作者认为，持续存在的是过度自信的幻觉，而不是漏答或表达不确定。类比是学生在考试中猜测或唬弄：在答对得 1 分、留空或「我不知道」得 0 分的规则下，不确定时猜测能提高期望分数。多数语言模型基准也使用准确率或通过率这类二元指标，模型于是一直处在「应试」模式。用他们的话说，多数评测并没有对齐。[2]
+        因此，他们主张的缓解不是再添一份「完美的幻觉评测」，而是改写已经支配排行榜的主流计分，使适当表达不确定不再被惩罚。这是对评测制度的建议，而不是一项已经完成的经验证明。[2]
+      quotes:
+      - text: >-
+          We argue that language models hallucinate because the training and evaluation procedures reward guessing over acknowledging uncertainty, and we analyze the statistical causes of hallucinations in the modern training pipeline. Hallucinations need not be mysterious—they originate simply as errors in binary classification. If incorrect statements cannot be distinguished from facts, then hallucinations in pretrained language models will arise through natural statistical pressures.
+        text_zh: >-
+          我们主张，语言模型会产生幻觉，是因为训练与评价程序奖励猜测，而不是承认不确定；并且我们分析现代训练流程中幻觉的统计成因。幻觉不必被看成神秘现象——它们不过源出于二分类中的错误。如果错误陈述无法与事实区分开来，那么预训练语言模型中的幻觉就会经由自然的统计压力而产生。
+        attribution: Adam Tauman Kalai, Ofir Nachum, Santosh S. Vempala, and Edwin Zhang, Why Language Models Hallucinate
+        locator: arXiv:2509.04664v1，第 1 页，摘要
+        ref: 2
+      - text: >-
+          Put simply, most evaluations are not aligned.
+        text_zh: 简单地说，多数评测并没有对齐。
+        attribution: Adam Tauman Kalai, Ofir Nachum, Santosh S. Vempala, and Edwin Zhang, Why Language Models Hallucinate
+        locator: arXiv:2509.04664v1，第 4 页，§1.2 Why hallucinations survive post-training
+        ref: 2
+      - text: >-
+          We observe that existing primary evaluations overwhelmingly penalize uncertainty, and thus the root problem is the abundance of evaluations that are not aligned.
+        text_zh: >-
+          我们观察到，现有的主要评测压倒性地惩罚不确定，因此根子上的问题是大量评测并未对齐。
+        attribution: Adam Tauman Kalai, Ofir Nachum, Santosh S. Vempala, and Edwin Zhang, Why Language Models Hallucinate
+        locator: arXiv:2509.04664v1，第 4 页，§1.2
+        ref: 2
+    open_parts: >-
+      综述已经把多种任务中的幻觉现象、指标和缓解思路整理成可用的地图，但任务之间的定义并不完全统一，生成式问答在该综述撰写时仍处于较早阶段；把训练数据当作「事实」的代理，也被作者自己写成并不总是成立。[1]
+      大语言模型一节是 2024 年 1 月补写的，所评述的是当时可见的检测、基准与缓解工作，不能外推为对此后模型的全面测量。Kalai 等人的统计下界和「改写主流基准计分」的建议，来自 2025 年预印本：它解释的是一种机制可能性与激励结构，而不是已经在所有部署模型上估出的幻觉率。文中的生日、字母计数等例子是作者为说明问题而做的个案演示，不能当成普遍发生率。[2]
+      因此，仍然开放的是：在真实语料与对撞的多种成因中，数据噪声、参数知识、解码随机性和评测激励各自贡献多大；何种计分改动能在不损害其他能力的前提下降低自信的假话；以及「幻觉」与「事实性错误」在开放域生成中应如何操作化，才不把无法核验的有用补充与有害假话混为一谈。
+    references:
+    - id: 1
+      citation: >-
+        Ji, Z., Lee, N., Frieske, R., Yu, T., Su, D., Xu, Y., Ishii, E., Bang, Y., Chen, D., Dai, W., Chan, H. S., Madotto, A., & Fung, P. (2023). Survey of hallucination in natural language generation. ACM Computing Surveys, 55(12), 1–38. https://doi.org/10.1145/3571730
+        期刊卷期与页码据本次打开的 Crossref 记录（https://api.crossref.org/works/10.1145/3571730）。本次打开并据以摘句的是 arXiv:2202.03629v7（2024-07-14），其中第 13 节注明于 2024 年 1 月更新：https://arxiv.org/abs/2202.03629 与 https://arxiv.org/pdf/2202.03629 。未能打开 ACM 正式 PDF。
+      url: https://arxiv.org/pdf/2202.03629
+    - id: 2
+      citation: >-
+        Kalai, A. T., Nachum, O., Vempala, S. S., & Zhang, E. (2025). Why language models hallucinate. arXiv:2509.04664v1. https://arxiv.org/abs/2509.04664
+        本次打开的 PDF：https://arxiv.org/pdf/2509.04664 ；OpenAI 网站转载的同一文本：https://cdn.openai.com/pdf/d04913be-3f6f-4d2b-b283-ff432ef4aaa5/why-language-models-hallucinate.pdf 。按预印本引用，不是已发表的期刊论文。
+      url: https://arxiv.org/pdf/2509.04664
+
+- id: 2026-12-01-biz-firms
+  date: '2026-12-01'
+  category: business
+  title_zh: 企业为什么存在？
+  title_en: Why do firms exist?
+  commentary: 若生产都可以交给价格机制自动协调，企业这种靠指令配置资源的组织就显得多余。科斯把「企业为什么存在」从制度直觉改写成一个可以用「使用市场的成本」与「在企业内部组织交易的成本」来权衡的问题。
+  source_name: Economica — Coase (1937)
+  source_url: 'https://faculty.washington.edu/mfan/is582/articles/Coase1937.pdf'
+  author: R. H. Coase
+  source_type: curated
+  tags:
+  - 企业
+  - 交易成本
+  - 科斯
+  - 组织
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-01'
+    consensus:
+      label: 在企业理论中，科斯 1937 年提出的问题——为何不是全部生产都由价格机制协调——以及用「使用价格机制的成本」来回答，仍是标准出发点；后来的交易成本经济学与不完全契约／产权理论是在此基础上的操作化与推进，而不是已经给出企业边界的单一经验数值
+      note: >-
+        本题以本次打开的 R. H. Coase,《The Nature of the Firm》, Economica, New Series, 第 4 卷第 16 期（1937 年 11 月），第 386–405 页为起点。[1] 后续发展仅使用本次同样打开的原文：Oliver E. Williamson 1979 年关于契约治理的论文（当时署名为 University of Pennsylvania），以及 Oliver Hart 与 John Moore 1990 年的产权论文（当时分别署名为 Massachusetts Institute of Technology 与 London School of Economics）。[2][3] Williamson 2010 年基于 2009 年诺贝尔奖演讲的修订稿，被用来标明这一研究纲领如何回扣科斯的问题，而不是用来替代 1937 年的论证。[4] 1937 年原文未刊载作者机构，故不补写任职单位。
+    summary: >-
+        经济学通常把经济体系写成由价格机制自动协调：供给对需求、生产对消费作出反应，资源随相对价格移动。科斯指出，这幅图景在企业内部并不成立。工人从部门 Y 调到部门 X，往往不是因为相对价格变了，而是因为被命令这样做。于是出现一个理论缺口：若生产可以由价格变动来调节、因而似乎可以完全没有组织，为何还会有企业这种「有意识的权力的岛屿」？[1]
+        科斯的核心答案是：使用价格机制本身是有成本的。最明显的一项，是发现相关价格是什么；此外还必须计入就每一笔市场交换谈判并缔结一份单独契约的成本。企业并不能取消契约，但可以大大减少契约：要素（或其所有者）不必再与合作的其他要素分别订立一连串契约，这一连串契约被一份契约所替代；在这份契约里，要素同意在一定报酬下、在约定限度内服从企业家的指挥。[1]
+        这并不意味着企业可以无限制扩大。科斯写道，企业会趋向于扩张，直到在企业内部组织一笔额外交易的成本，等于在公开市场上通过交换完成同一笔交易的成本，或等于在另一家企业中组织该交易的成本。[1] 因此，企业的存在与企业的边界是同一套比较的两面：当使用市场更贵时，交易被纳入企业；当内部组织成本上升到与市场（或另一家企业）相当时，扩张停止。
+        后来的研究把这一比较写得更可操作，但它们是后续发展，不能回溯成 1937 年论文已经给出的定理。Williamson 把交易按不确定性、交易频率、投资的交易专用性来刻画，并主张有效的经济组织在于让治理结构与这些属性相匹配。[2][4] Hart 与 Moore 则在不完全契约前提下，把企业等同于其所有者所控制的资产，并分析所有权如何改变激励。[3] 这些理论解释的是机制，而不是任何行业里企业规模的计量估计。
+    definitions:
+    - term: 企业（firm，科斯的用法）
+      text: >-
+        科斯把企业的显著标志写成对价格机制的取代：在企业之外，生产由价格变动引导，并通过市场上的一系列交换交易来协调；在企业之内，这些市场交易被取消，代之以企业家—协调者来指导生产。[1]
+    - term: 使用价格机制的成本
+      text: >-
+        科斯用来解释「为何建立企业是有利可图的」的核心概念。他首先指出，通过价格机制「组织」生产，最明显的成本是发现相关价格是什么；此外还有就每笔交换交易谈判并缔结单独契约的成本。1937 年论文使用的是「使用价格机制的成本」「营销成本」「契约成本」等表述，而不是后来文献中标准化的「交易成本」一词。[1]
+    - term: 企业的扩张边界
+      text: >-
+        科斯给出的比较静态条件：企业将趋向于扩张，直到在企业内部组织一笔额外交易的成本，等于在公开市场上以交换完成同一笔交易的成本，或等于在另一家企业中组织该交易的成本。[1]
+    milestones:
+    - year: '1937'
+      name: Coase 发表《企业的性质》
+      explanation: >-
+        Economica, New Series, 第 4 卷第 16 期（1937 年 11 月），第 386–405 页。作者署名为 R. H. Coase；本次打开的原文未刊载机构署名。[1]
+    - year: '1979'
+      name: Williamson 发表《交易成本经济学：契约关系的治理》
+      explanation: >-
+        Journal of Law and Economics 第 22 卷第 2 期，第 233–261 页。作者当时署名为 University of Pennsylvania。文中把不确定性、交易频率与投资的交易专用性作为刻画交易的主要维度，并讨论与之相匹配的治理结构。[2]
+    - year: '1990'
+      name: Hart 与 Moore 发表《产权与企业的性质》
+      explanation: >-
+        Journal of Political Economy 第 98 卷第 6 期，第 1119–1158 页。作者当时分别署名为 Massachusetts Institute of Technology 与 London School of Economics。该文在 Grossman 与 Hart 的基础上，用资产控制权来界定企业，并分析一体化与非一体化的差别。[3]
+    - year: '2010'
+      name: Williamson 发表基于诺贝尔奖演讲的修订稿
+      explanation: >-
+        American Economic Review 第 100 卷第 3 期，第 673–690 页，为 2009 年 12 月 8 日在斯德哥尔摩所获奖演讲的修订版。作者当时署名为 University of California, Berkeley, Haas School of Business。他回顾说，将自己引入这项研究的，正是科斯 1937 年提出的效率问题：企业何时为自己生产、何时外包。[4]
+    views:
+    - position: 企业之所以出现，是因为使用价格机制有成本；一份在限度内服从指挥的契约，可以替代市场上的一连串交换契约
+      consensus_role: 企业理论中的经典出发点，后续交易成本分析多从此处起笔
+      evidence:
+        label: 一篇 1937 年的理论文章，用当时可观察的组织例子作说明，而不是对企业边界的计量估计
+        note: >-
+          科斯明确排除了若干他以为不够重要的原因（例如人们仅仅因为喜欢被指挥或喜欢指挥别人而组成企业），然后把「使用价格机制的成本」当作主要理由。[1] 文章是概念澄清与边际比较，并不报告发现价格或谈判契约的美元成本，也未估计典型企业应有多大。
+      holders:
+      - name: R. H. Coase
+        identity: 该文作者。本次打开的 1937 年原文仅署名为 R. H. Coase，未刊载机构，故不补写任职单位。[1]
+      argument: >-
+        科斯要解释的是：在一个专业化的交换经济里，企业究竟为何会出现。价格机制若只从资源配置这一面来看，只有在取代它的那种关系本身就被欲望所需要时，才可能被取代；他把这类偏好理由视为次要。真正重要的是成本。发现相关价格是有代价的，这一代价可以被出售信息的专家降低，但不能被消除；市场上每一笔交换还要谈判并缔结单独契约，即便在产品交易所这类尽量压低契约成本的市场，成本也不会降到零。[1]
+        有了企业，契约并未消失，但数目大大减少。要素同意在一定报酬下、在约定限度内服从企业家的指挥，从而不必就合作中的每一步再订一份市场契约。科斯强调，契约的要点是只规定企业家权力的限度；在限度之内，他可以指挥其他要素。[1] 这一论点说明的是「为何不是所有生产都在市场上点对点签约」，而不是「哪一种内部管理结构最好」。
+      quotes:
+      - text: >-
+          The main reason why it is profitable to establish a firm would seem to be that there is a cost of using the price mechanism. The most obvious cost of "organising" production through the price mechanism is that of discovering what the relevant prices are.
+        text_zh: 建立企业之所以有利可图，主要理由似乎是：使用价格机制是有成本的。通过价格机制「组织」生产，最明显的成本就是发现相关价格是什么。
+        attribution: R. H. Coase, The Nature of the Firm
+        locator: Economica, New Series, 4(16), 1937, 第 390 页
+        ref: 1
+      - text: >-
+          A factor of production (or the owner thereof) does not have to make a series of contracts with the factors with whom he is co-operating within the firm, as would be necessary, of course, if this co-operation were as a direct result of the working of the price mechanism. For this series of contracts is substituted one.
+        text_zh: 一项生产要素（或其所有者）不必再与他在企业内部与之合作的那些要素分别订立一连串契约；若这种合作是价格机制直接运作的结果，这样的一连串契约当然就是必要的。这一连串契约被一份契约所替代。
+        attribution: R. H. Coase, The Nature of the Firm
+        locator: Economica, New Series, 4(16), 1937, 第 391 页
+        ref: 1
+    - position: 企业不会无限扩大：当内部再组织一笔交易的成本，上升到与公开市场交换或在另一家企业中组织该交易的成本相等时，扩张就会停止
+      consensus_role: 科斯原文中与「企业为何存在」对称的第二条命题，用来同时解释企业的存在与边界
+      evidence:
+        label: 同一理论文章中的边际比较，不是对管理成本函数的估计
+        note: >-
+          科斯讨论了内部组织成本随交易增加而上升的若干理由（例如企业家可能无法把生产要素用到最好，或生产要素面对大企业时的供给价格可能上升），并提到这些理由大体对应经济学家所说的「管理报酬递减」。[1] 这些是机制说明。文章没有给出可核对的经验临界点。
+      holders:
+      - name: R. H. Coase
+        identity: 同上。[1]
+      argument: >-
+        若使用市场有成本，一个自然的追问是：为什么不是所有交易都进入同一家大企业？科斯的回答是比较成本。企业会把追加的交易纳入内部，直到再组织一笔交易的成本，不再低于市场上完成同一笔交易的成本，也不再低于把它交给另一家企业去组织的成本。[1] 换言之，「企业为什么存在」与「企业为什么没有吞掉整个经济」是同一个权衡的两端。后来关于纵向一体化、外包与企业规模的讨论，多是在这条边际原则上增加可观察的交易维度，而不是推翻这一比较本身。
+      quotes:
+      - text: >-
+          The point has been made in the previous paragraph that a firm will tend to expand until the costs of organising an extra transaction within the firm become equal to the costs of carrying out the same transaction by means of an exchange on the open market or the costs of organising in another firm.
+        text_zh: 前一段已经指出：企业将趋向于扩张，直到在企业内部组织一笔额外交易的成本，等于通过公开市场上的交换完成同一笔交易的成本，或等于在另一家企业中组织该交易的成本。
+        attribution: R. H. Coase, The Nature of the Firm
+        locator: Economica, New Series, 4(16), 1937, 第 395 页
+        ref: 1
+    - position: 要把科斯的比较变成可操作的组织理论，需要说明交易在哪些维度上不同、以及所有权在契约不完全时如何改变激励
+      consensus_role: 1970–1990 年代对科斯问题的两条主要后续路线，应标明为后来的发展，而不是 1937 年论文已经写出的内容
+      evidence:
+        label: 两篇后续理论文章（加上一篇回顾性演讲修订稿）；它们提供分析框架，而不是本次核对过的新的企业规模估计
+        note: >-
+          Williamson 1979 年论文把不确定性、交易频率与投资的交易专用性作为刻画交易的主要维度，并主张有效组织在于让治理结构与这些属性相匹配；他同时提醒，契约世界极为复杂，这一节约框架只能抓住主要特征。[2] Hart 与 Moore 1990 年的框架处理的是：交易何时应在企业内部完成、何时通过市场完成；他们把企业等同于其所有者控制的资产，并比较一体化与非一体化在「选择性解雇」上的差别。[3] 本次没有打开后续计量检验，故不把「专用性或所有权效应有多大」写成已核对数字。
+      holders:
+      - name: Oliver E. Williamson
+        identity: 1979 年该文署名为 University of Pennsylvania；2010 年演讲修订稿署名为 University of California, Berkeley, Haas School of Business。[2][4]
+      - name: Oliver Hart
+        identity: 1990 年该文署名为 Massachusetts Institute of Technology。[3]
+      - name: John Moore
+        identity: 1990 年该文署名为 London School of Economics。[3]
+      argument: >-
+        科斯说明了「使用市场」与「在内部组织」之间存在成本比较，但 1937 年的文章并没有系统列出交易在哪些可观察维度上不同。Williamson 后来把这项工作称为给交易「维数化」：不确定性、交易发生的频率、以及投资在多大程度上是交易专用的，被写成描述交易的主要维度；治理结构则应与这些属性有辨别地匹配——例如非专用的交易可以由市场有效组织，而反复发生、伴随专用性投资并在较大不确定性下执行的交易，更需要专门的治理结构。[2] 他在 2010 年的回顾中，把这一研究纲领直接接回科斯 1937 年的问题：效率上的哪些因素决定企业为自己生产还是外包。[4]
+        Hart 与 Moore 走的是另一条、同样明确属于后来发展的路线。他们不把「指挥」本身当作无需再解释的差别，而是在契约无法写尽所有意外的前提下，把企业等同于其所有者所控制的资产：一体化与向另一所有者购买服务的关键差别，在于一体化之后一方可以有选择地解雇该企业的工人（包括另一方），而非一体化时他只能停止与「另一方、工人和资产这一整组」打交道。[3] 这一理论问的是所有权如何改变事后谈判与事前激励，因而可以讨论企业的边界，但不能被写成对科斯原文的简单重述，更不是对所有企业现象的完整经验说明。
+      quotes:
+      - text: >-
+          This paper attempts to rectify this deficiency and identifies uncertainty, frequency of exchange, and the degree to which investments are transaction-specific as the principal dimensions for describing transactions. The efficient organization of economic activity entails matching governance structures with these transactional attributes in a discriminating way.
+        text_zh: 本文试图弥补这一不足，并把不确定性、交易频率以及投资在多大程度上是交易专用的，确定为描述交易的主要维度。经济活动的有效组织，在于让治理结构与这些交易属性有辨别地相匹配。
+        attribution: 'Oliver E. Williamson, Transaction-Cost Economics: The Governance of Contractual Relations'
+        locator: Journal of Law and Economics 22(2), 1979, 第 261 页，第 VI 节「结语」
+        ref: 2
+    open_parts: >-
+      科斯的文章是定义与机制澄清，并不估计发现价格、谈判契约或内部组织的经验成本，因此不能直接回答「某一行业的企业应该有多大」。Williamson 给出了可操作的交易维度，但正如他在结语中所说，这一框架只能抓住主要特征，并且本次没有打开后来的计量检验，故不把专用性与一体化的数量关系写成已核对事实。Hart 与 Moore 的产权理论解释的是资产所有权如何影响激励，并不能自动覆盖所有以人力资本、声誉或权威关系为主的组织现象；把「指挥权」还原为「解雇权与资产控制」是否充分，本身仍是理论争论。1937 年之后的公司法、劳动契约与跨国公司文献，本次亦未打开，故不展开。
+    references:
+    - id: 1
+      citation: 'Coase, R. H. (1937). The nature of the firm. Economica, New Series, 4(16), 386–405. 本次打开并核对的 PDF：https://faculty.washington.edu/mfan/is582/articles/Coase1937.pdf'
+      url: 'https://faculty.washington.edu/mfan/is582/articles/Coase1937.pdf'
+    - id: 2
+      citation: 'Williamson, O. E. (1979). Transaction-cost economics: The governance of contractual relations. Journal of Law and Economics, 22(2), 233–261. 本次打开并核对的 PDF：https://www.edegan.com/pdfs/Williamson%20(1979)%20-%20Transaction%20Cost%20Economics.pdf'
+      url: 'https://www.edegan.com/pdfs/Williamson%20(1979)%20-%20Transaction%20Cost%20Economics.pdf'
+    - id: 3
+      citation: 'Hart, O., & Moore, J. (1990). Property rights and the nature of the firm. Journal of Political Economy, 98(6), 1119–1158. 本次打开并核对的 PDF：https://dash.harvard.edu/bitstream/handle/1/3448675/Hart_PropertyRights.pdf?sequence=1&isAllowed=y'
+      url: 'https://dash.harvard.edu/bitstream/handle/1/3448675/Hart_PropertyRights.pdf?sequence=1&isAllowed=y'
+    - id: 4
+      citation: 'Williamson, O. E. (2010). Transaction cost economics: The natural progression. American Economic Review, 100(3), 673–690. 为 2009 年 12 月 8 日诺贝尔奖演讲的修订稿。本次打开并核对的 PDF：https://web.pdx.edu/~nwallace/EHP/TCEProgression.pdf'
+      url: 'https://web.pdx.edu/~nwallace/EHP/TCEProgression.pdf'
+
+- id: 2026-12-01-biz-emh
+  date: '2026-12-01'
+  category: business
+  title_zh: 有效市场假说成立吗？
+  title_en: Are capital markets efficient?
+  commentary: 若价格已充分反映信息，股价的大幅波动就应能在事后由基本面来说明；若波动远大于后来的股息所能支撑的幅度，所谓「充分反映」就需要再被检验。把有效市场写成可以分类、可以检验、又必须与资产定价模型一起受检验的命题，才能看清争论究竟卡在哪里。
+  source_name: Journal of Finance — Fama (1970)
+  source_url: 'https://people.hec.edu/rosu/wp-content/uploads/sites/43/2023/09/Fama-Efficient-capital-markets-1970.pdf'
+  author: Eugene F. Fama
+  source_type: curated
+  tags:
+  - 有效市场
+  - 资产定价
+  - 泡沫
+  - 行为金融
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-01'
+    consensus:
+      label: 这是一场仍在进行的学术争论，而不是已经定论的经验问题：价格是否以及在何种意义上「充分反映」信息，必须与某个均衡定价模型一并检验；弱式与半强式检验曾被 Fama 评为大体支持有效市场模型，但超额波动等挑战始终存在，精确推断效率程度很可能仍然不可能
+      note: >-
+        本题以本次打开的 Eugene F. Fama,《Efficient Capital Markets: A Review of Theory and Empirical Work》, Journal of Finance 第 25 卷第 2 期（1970 年 5 月），第 383–417 页为起点；作者当时署名为 University of Chicago。[1] 对立的一侧，使用本次打开的 Robert J. Shiller,《Do Stock Prices Move Too Much to be Justified by Subsequent Changes in Dividends?》, American Economic Review 第 71 卷第 3 期（1981 年 6 月），第 421–436 页；作者当时署名为 University of Pennsylvania 副教授、National Bureau of Economic Research 研究助理。[2] Fama 本人 1991 年的续篇综述（当时署名为 University of Chicago Graduate School of Business）被用来核对他后来如何重述信息集分类、以及如何强调联合假说问题；它没有把辩论写成已经结束。[3] 本次未打开 Malkiel 的综述或诺贝尔奖演讲全文，故不以它们为据。
+    summary: >-
+        Fama 把有效市场定义为：价格始终「充分反映」可获得信息的市场。为了使这一表述可检验，必须更具体地说明价格是如何形成的，尤其是均衡条件能否用期望收益来陈述；而基于这一假设的检验，其结果既取决于市场是否有效，也取决于该期望收益模型是否成立。[1] 他把经验工作按信息集分成三类：弱式检验只使用历史价格；半强式检验关心价格是否有效调整到明显公开的信息（如年盈利公告、拆股等）；强式检验关心是否有投资者或群体对价格形成所需的信息拥有垄断性渠道。[1]
+        在 1970 年的综述里，Fama 的判断相当肯定：除少数例外，有效市场模型经受得住检验。他在结语中说，支持该模型的证据广泛，相矛盾的证据（在经济学中有些独特地）稀少；但对大多数投资者而言，该模型似乎是对现实的一个很好的一阶（以及二阶）近似，同时他也不希望留下「所有问题都已关闭」的印象。[1] 即便在当时，强式也被他更多当作严格基准：专科经纪人（specialists）与公司内部人被列为当时已记录到的、对信息具有垄断性渠道的两类群体。[1]
+        Shiller 1981 年的论文从另一方向提出尖锐挑战。一个常被用来解释股指波动的简单模型是：真实股价等于对未来真实股息的理性预期（或最优预测），并以相当稳定的真实贴现率折现；价格变动于是被归于关于未来股息的「新信息」。他把这一模型称为「有效市场模型」（并提醒这一名称也被用于其他模型）。他指出，事后理性价格序列 p*（按实际随后股息折现）看起来比实际价格平稳得多；而按他的方差界，真实股价年变化标准差的 95% 单侧置信区间下界，比他所测得的真实股息变动所允许的上界高出五倍以上。他认为，有效市场模型的失败如此显著，以至于很难把失败归因于数据错误、价格指数问题或税法变动。[2]
+        Fama 在 1991 年的续篇里不再用 1970 年那种「模型经受得住」的总结口吻。他仍然把效率假说写成「证券价格充分反映所有可获得信息」，但强调极端版本（信息与交易成本为零）几乎可以肯定为假；更严重的是联合假说问题：效率本身不可检验，必须与某个均衡模型、也就是资产定价模型一起检验。因此，当收益行为出现「异常」时，应把问题劈成市场无效率还是均衡模型不好，而答案往往是含糊的。[3] 他同时把原来的弱式、半强式、强式，改名为收益可预测性检验、事件研究、私人信息检验，并认为由于联合假说问题，关于效率程度的精确推断很可能仍然不可能。[3] 这场争论因此没有被本次打开的文献写成已经解决。
+    definitions:
+    - term: 有效市场（efficient market）
+      text: >-
+        Fama 1970 年的定义是：价格始终「充分反映」可获得信息的市场。他把资本市场的理想状态写成：企业可以在价格提供准确信号的前提下做生产—投资决策，投资者也可以在同一前提下选择代表企业活动所有权的证券。[1] 1991 年他仍把效率假说写成「证券价格充分反映所有可获得信息」，并区分零成本的极端版本与「价格反映信息直到依信息行动的边际收益不超过边际成本」的较弱版本。[3]
+    - term: 弱式、半强式与强式检验
+      text: >-
+        Fama 1970 年按信息集划分的三类检验。弱式检验的信息集只是历史价格；半强式检验关心价格是否有效调整到其他明显公开的信息（例如年盈利公告、拆股）；强式检验关心给定投资者或群体是否对价格形成有关的任何信息拥有垄断性渠道。文中注明，弱式与强式的区分首先由 Harry Roberts 提出。[1] 1991 年他把这三类分别改名为收益可预测性检验、事件研究、私人信息检验，并说明这是标题上的调整，而不是把 1970 年的分类作废。[3]
+    - term: 联合假说问题（joint-hypothesis problem）
+      text: >-
+        Fama 1991 年的表述是：市场效率本身不可检验，必须与某个均衡模型（资产定价模型）一起检验；我们只能在一个定义了何谓「正确地」反映信息的定价模型之下来检验信息是否被适当反映。因此，当观察到异常的收益行为时，应把它在市场无效率与均衡模型不好之间劈开，而如何劈开往往是含糊的。[3] 1970 年的文章已经指出，把均衡条件写成期望收益，会使检验结果既取决于该假设，也取决于市场是否有效。[1]
+    milestones:
+    - year: '1970'
+      name: Fama 发表《有效资本市场：理论与经验工作综述》
+      explanation: >-
+        Journal of Finance 第 25 卷第 2 期，第 383–417 页，为美国金融学会年会（1969 年 12 月）论文与会议录。作者当时署名为 University of Chicago，并注明与 Econometric Society 的联合场次。[1]
+    - year: '1981'
+      name: Shiller 发表《股价波动是否过大，以致无法由随后的股息变化来证明其合理性？》
+      explanation: >-
+        American Economic Review 第 71 卷第 3 期，第 421–436 页。作者当时署名为 University of Pennsylvania 副教授、National Bureau of Economic Research 研究助理；文中声明观点仅代表他本人。该文的工作论文本为 NBER Working Paper 456（1980 年 2 月），本次亦曾打开，但页码与引文以已排印的 AER 文本为准。[2]
+    - year: '1991'
+      name: Fama 发表《有效资本市场：II》
+      explanation: >-
+        Journal of Finance 第 46 卷第 5 期，第 1575–1617 页。作者当时署名为 University of Chicago Graduate School of Business。续篇重申联合假说问题，并调整了三类检验的名称。[3]
+    views:
+    - position: 在把均衡写成期望收益的框架下，证券价格充分反映可获得信息；按历史价格、公开信息与私人信息划分的检验，总体支持这一有效市场模型，尽管存在少数例外
+      consensus_role: 1970 年综述中的主流判断，也是此后讨论有效市场时最常被引用的出发定义与分类；1991 年续篇对「可精确证实效率程度」的口气明显更为谨慎
+      evidence:
+        label: 一篇 1970 年的文献综述，依据当时已发表的弱式、半强式与部分强式检验；不是对之后数十年异常现象的再估计
+        note: >-
+          Fama 在导论中预先给出结论：除少数例外，有效市场模型经受得住检验。[1] 在结语部分，他综述说半强式检验（拆股、盈利公告、新股与大宗二次发行等）也支持该假说；强式则最好被视为严格基准，当时已记录的例外是交易所专科经纪人与公司内部人。[1] 这些判断截止于约 1970 年的文献。他同时强调，并非所有问题都已关闭，最迫切的工作是发展并检验不确定条件下的市场均衡模型。[1]
+      holders:
+      - name: Eugene F. Fama
+        identity: 1970 年该文署名为 University of Chicago；1991 年续篇署名为 University of Chicago Graduate School of Business。[1][3]
+      argument: >-
+        Fama 首先把「充分反映」从一句定义推进到可检验的陈述：必须更具体地说明价格形成过程，而当时大多数工作只假设市场均衡条件可以（以某种方式）用期望收益来陈述。他提醒，这一假设把期望值这一数学概念抬到了「市场效率」本身并不必然蕴含的地位，因此检验结果既取决于该假设，也取决于市场是否有效。[1]
+        在这一框架下，他把证据按信息集排列。弱式检验问的是历史价格是否还能被用来构造有利可图的交易规则；半强式问价格对公开公告的调整是否迅速而无偏；强式则把「充分反映所有信息」当作衡量偏离的基准。1970 年的综述认为，前两类的支持性证据广泛，相矛盾的证据稀少；强式的已知偏离，集中在对未执行限价指令拥有信息的专科经纪人，以及往往拥有关于本公司信息的内部人。[1] 对大多数投资者而言，他仍把该模型视为对现实的很好近似。[1]
+        需要分开的是：这是 Fama 依据当时文献作出的综述判断，而不是「有效市场已被一劳永逸地证明」。他自己在同一页上拒绝留下问题全部关闭的印象，并把下一步指向更好的均衡模型。[1]
+      quotes:
+      - text: >-
+          A market in which prices always "fully reflect" available information is called "efficient."
+        text_zh: 价格始终「充分反映」可获得信息的市场，被称为「有效」市场。
+        attribution: 'Eugene F. Fama, Efficient Capital Markets: A Review of Theory and Empirical Work'
+        locator: Journal of Finance 25(2), 1970, 第 383 页
+        ref: 1
+      - text: >-
+          In short, the evidence in support of the efficient markets model is extensive, and (somewhat uniquely in economics) contradictory evidence is sparse. Nevertheless, we certainly do not want to leave the impression that all issues are closed.
+        text_zh: 简言之，支持有效市场模型的证据是广泛的，而（在经济学中有些独特地）相矛盾的证据是稀少的。尽管如此，我们当然不希望留下所有问题都已关闭的印象。
+        attribution: 'Eugene F. Fama, Efficient Capital Markets: A Review of Theory and Empirical Work'
+        locator: Journal of Finance 25(2), 1970, 第 416 页
+        ref: 1
+    - position: 若价格等于对未来股息的理性预期折现，则事后由实际随后股息构造的「理性价格」应当能够为实际价格的波动设下界限；观察中的股价波动远大于这一界限，因而很难把价格变动仅仅归因于关于未来股息的新信息
+      consensus_role: 对「价格变动由关于未来股息的新信息驱动」这一有效市场故事最著名的经验挑战之一，构成后来行为金融与超额波动文献的起点
+      evidence:
+        label: 一篇 1981 年的经验论文，使用经长期增长路径调整后的真实标普综合指数与修正的道琼斯工业平均，构造事后理性价格并检验方差界
+        note: >-
+          Shiller 使用的是常数（或相当稳定的）真实贴现率下的现值模型，并把它称为「有效市场模型」，同时声明这一名称也被用于其他模型。[2] 他给出的「五倍以上」比较，针对的是真实股价年变化标准差的 95% 单侧卡方置信区间下界，与他所测真实股息变动所允许的上界之间的关系，而不是对某一次崩盘的预测统计。[2] 他讨论了用预期真实利率变动、或用「对未实现的更大不确定性的恐惧」来挽救有效市场的办法，并认为前一种所需的利率变动非常大，后一种依赖不可观察量、在统计上无法评估。[2]
+      holders:
+      - name: Robert J. Shiller
+        identity: 该文脚注署名为 University of Pennsylvania 副教授、National Bureau of Economic Research 研究助理；并声明所表达的观点仅代表他本人，不一定代表资助机构。[2]
+      argument: >-
+        Shiller 要检验的，不是笼统的「市场是否无法战胜」，而是一个被用来讲述股指为何突然变动的具体估值模型：真实股价等于对未来真实股息的理性预期，并以相当稳定的真实贴现率折现；于是价格变动被归因于关于未来股息的新信息。[2] 若这一模型为真，事后把实际随后股息折现得到的 p* 是实际价格 p 加上事后才知道的预测误差；在有效预测下，该误差应与 p 不相关，从而实际价格的方差不应超过 p* 的方差。
+        他把经长期指数增长路径调整后的真实标普综合指数及其对应的 p* 画在一起（另附一组修正的道琼斯序列），并写道：与实际价格相比，事后理性价格序列的平稳与稳定令人瞩目。[2] 在第 434 页，他把这一印象写成方差界检验的结果：真实股价年变化标准差的 95% 单侧置信区间下界，比股息变动所允许的上界高出五倍以上；他认为，如此显著的失败很难被归为数据错误、价格指数或税法问题。[2] 这一论点直接打击的是「价格只是在反映后来被股息证实的那类信息」；它并不自动给出另一套完整的资产定价模型，也不等于证明每一次大跌都可以被事先预测。
+      quotes:
+      - text: >-
+          One is struck by the smoothness and stability of the ex post rational price series p* when compared with the actual price series.
+        text_zh: 与实际价格序列相比，事后理性价格序列 p* 的平滑与稳定令人瞩目。
+        attribution: Robert J. Shiller, Do Stock Prices Move Too Much to be Justified by Subsequent Changes in Dividends?
+        locator: American Economic Review 71(3), 1981, 第 421 页
+        ref: 2
+      - text: >-
+          The lower bound of a 95 percent one-sided χ² confidence interval for the standard deviation of annual changes in real stock prices is over five times higher than the upper bound allowed by our measure of the observed variability of real dividends. The failure of the efficient markets model is thus so dramatic that it would seem impossible to attribute the failure to such things as data errors, price index problems, or changes in tax laws.
+        text_zh: 真实股价年变化标准差的 95% 单侧卡方置信区间下界，比我们所用的真实股息观测变动性所允许的上界高出五倍以上。有效市场模型的失败因此如此显著，以至于似乎不可能把这一失败归因于数据错误、价格指数问题或税法变动之类的原因。
+        attribution: Robert J. Shiller, Do Stock Prices Move Too Much to be Justified by Subsequent Changes in Dividends?
+        locator: American Economic Review 71(3), 1981, 第 434 页
+        ref: 2
+    - position: 效率本身不可单独检验，必须与资产定价模型组成联合假说；因此，收益可预测性或波动性检验上的争议，并不能被径直写成「市场有效」或「市场无效」的定论
+      consensus_role: Fama 1991 年对自己 1970 年综述的修订性判断，也是理解为何这场争论长期无法「结案」的关键方法论观点
+      evidence:
+        label: 一篇 1991 年的选择性文献综述，表达作者对已有研究的评价，而不是一项新的统一检验
+        note: >-
+          Fama 写明全盘综述已不可能，他只讨论自己认为最有意思的工作并给出判断。[3] 关于波动性检验，他简要评论说，早期检验的一个中心假定是期望收益为常数、股价变动完全由股息冲击驱动；在已有大量证据表明期望收益随时间变化之后，他认为这类检验是显示期望收益可变的另一种有用方式，但无助于判断这种变动是否理性，并会重新撞上联合假说问题。[3] 这些是他对已有文献的解读，不是对 Shiller 1981 年具体方差界的逐项再计算。
+      holders:
+      - name: Eugene F. Fama
+        identity: 1991 年该文署名为 University of Chicago Graduate School of Business。[3]
+      argument: >-
+        1991 年的续篇把效率假说仍写成「价格充分反映所有可获得信息」，但立刻收紧了它的可检验性。零信息与交易成本的极端版本「肯定为假」；更关键的障碍是联合假说：我们只能在某个定义了何谓「正确反映」的定价模型之下，检验信息是否被适当反映。于是，异常证据出现时，问题应在市场无效率与均衡模型不好之间劈开，而如何劈开是含糊的。[3] Fama 并不认为这使经验研究变得无趣：他写道，学术界对检验所呈现的事实大体有共识，即使对他们在效率上的含义有分歧；令他失望的是，由于联合假说问题，关于效率程度的精确推断很可能仍然不可能。[3]
+        在分类上，他把弱式扩展为更一般的「收益可预测性」检验（也包括用股息率、利率等变量预测收益，以及截面上的资产定价检验与其中发现的异常），把半强式改称为事件研究，把强式改称为私人信息检验。[3] 对 Shiller 与 LeRoy–Porter 开创的波动性检验，他的立场是：它们有助于说明期望收益并非恒定，但不能单独裁决这种变动是理性地联系于经济状况，还是某种非理性波动。[3] 这一观点既没有取消 1970 年的定义与分类，也没有把 1981 年的超额波动证据一笔勾销；它说明的是，这场争论为什么不能被写成一个已经结算的「是或否」。
+      quotes:
+      - text: >-
+          Thus, market efficiency per se is not testable. It must be tested jointly with some model of equilibrium, an asset-pricing model.
+        text_zh: 因此，市场效率本身是不可检验的。它必须与某个均衡模型、也就是一种资产定价模型一起接受检验。
+        attribution: 'Eugene F. Fama, Efficient Capital Markets: II'
+        locator: Journal of Finance 46(5), 1991, 第 1575–1576 页（句子在第 1575 页末开始，在第 1576 页完成）
+        ref: 3
+      - text: >-
+          It is a disappointing fact that, because of the joint-hypothesis problem, precise inferences about the degree of market efficiency are likely to remain impossible.
+        text_zh: 一个令人失望的事实是：由于联合假说问题，关于市场效率程度的精确推断很可能仍然是不可能的。
+        attribution: 'Eugene F. Fama, Efficient Capital Markets: II'
+        locator: Journal of Finance 46(5), 1991, 第 1576 页
+        ref: 3
+    open_parts: >-
+      有效市场是否「成立」，取决于所采用的信息集、均衡模型，以及把何种波动视为可接受的贴现率或风险溢价变动。Fama 1970 年的肯定性综述截止于当时文献，不能自动延伸到此后数十年的异常与可预测性证据；Shiller 1981 年的方差界则依赖于其所用的现值模型（尤其是对贴现率的处理），而 Fama 1991 年认为早期波动性检验并不能裁决期望收益的变动是否理性。本次没有打开后来关于时变贴现率、泡沫检验、行为金融或 2013 年诺贝尔奖相关演讲的原文，故不把任何一方写成已经胜出，也不发明崩盘可预测性的统计数字。联合假说问题本身意味着：仅凭价格行为，很难把「无效率」与「定价模型不好」干净地分开。
+    references:
+    - id: 1
+      citation: 'Fama, E. F. (1970). Efficient capital markets: A review of theory and empirical work. Journal of Finance, 25(2), 383–417. 本次打开并核对的 PDF：https://people.hec.edu/rosu/wp-content/uploads/sites/43/2023/09/Fama-Efficient-capital-markets-1970.pdf'
+      url: 'https://people.hec.edu/rosu/wp-content/uploads/sites/43/2023/09/Fama-Efficient-capital-markets-1970.pdf'
+    - id: 2
+      citation: 'Shiller, R. J. (1981). Do stock prices move too much to be justified by subsequent changes in dividends? American Economic Review, 71(3), 421–436. 本次打开并核对的 PDF：https://www.aeaweb.org/aer/top20/71.3.421-436.pdf'
+      url: 'https://www.aeaweb.org/aer/top20/71.3.421-436.pdf'
+    - id: 3
+      citation: 'Fama, E. F. (1991). Efficient capital markets: II. Journal of Finance, 46(5), 1575–1617. 本次打开并核对的 PDF：https://www.bu.edu/econ/files/2011/01/Fama2.pdf'
+      url: 'https://www.bu.edu/econ/files/2011/01/Fama2.pdf'
+
+- id: 2026-12-01-sci-dark-matter
+  date: '2026-12-01'
+  category: science
+  title_zh: 暗物质是什么？
+  title_en: What is dark matter?
+  commentary: 暗物质首先是一组观测到的引力异常，然后才是粒子候选或改写引力的理论。分清「缺了质量」的证据和「它是什么」的未解，才能避免把工作假说说成已经完成的发现。
+  source_name: Reviews of Modern Physics — Bertone & Hooper (2018)
+  source_url: https://arxiv.org/abs/1605.04909
+  author: Gianfranco Bertone and Dan Hooper
+  source_type: curated
+  tags:
+  - 暗物质
+  - 宇宙学
+  - 星系自转
+  - 粒子物理
+  - MOND
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-01'
+    consensus:
+      label: 多种尺度上的引力观测，使暗物质成为现代宇宙学标准图景中的核心成分，这一点在物理与天文学共同体中有很强共识；它的微观身份——是何种（或哪些）粒子，或是否需要修改引力——仍未确定
+      note: >-
+        本题的主导文献是 Gianfranco Bertone 与 Dan Hooper 的历史综述《A History of Dark Matter》。本次打开的是 arXiv:1605.04909v2（2016 年 5 月 24/26 日），88 页预印本，报告号 FERMILAB-PUB-16-157-A；作者署名为阿姆斯特丹大学 GRAPPA，以及费米实验室粒子天体物理中心与芝加哥大学天文与天体物理系。[1]
+        该预印本的 arXiv 页面标注后来发表于 Rev. Mod. Phys. 90, 045002 (2018)，DOI 10.1103/RevModPhys.90.045002。本次未打开 2018 年正式期刊 PDF，故页码与引文均按 2016 年 v2 预印本，不使用未核到的 RMP 页码。[1]
+        星系团动力学与旋臂自转的原论文，本次打开了 Zwicky 1937 年关于星云及星云团质量的 ApJ 论文，以及 Rubin 与 Ford 1970 年关于仙女座星系自转的 ApJ 论文。[2][3]
+        修改牛顿动力学（MOND）的原初表述，本次打开了 Milgrom 1983 年 ApJ 论文。[4]
+        NASA 科学网站的暗物质说明页作为官方科普性二次说明打开，其中 5%、27%、68% 的宇宙组成数字未在本次从 Planck 原论文复核，只作为该页的表述引用。[5]
+        2016 年综述之后的直接探测新结果，本次没有打开相应实验论文，故不写成已核对的发现或排除声明。
+    summary: >-
+      「暗物质」在现代宇宙学中，首先指的是：要用额外的、不发光（或不以电磁方式与光作用）的质量，来解释从星系团到星系自转、再到宇宙结构形成与微波背景中看到的引力效应。[1]
+      这一概念的近代观测起点，常被追溯到 1930 年代的星系团。Zwicky 在 1937 年把经典力学中的位力定理用于后发座星系团，得到其成员星云平均质量的一个下限，约为 4.5×10^10 太阳质量；与平均光度相比，质量–光度换算因子约为 500，远高于当时对本星系恒星系统所采用的约 3。他强调这只应视为量级正确的最低估计。[2]
+      星系尺度上，关键证据是远离中心处近似「平」的自转曲线，使人推断外围有大量额外质量。[1] Rubin 与 Ford 在 1970 年用图像管光谱仪测量了 M31 中 67 个 H II 区，在 3 到 24 kpc 范围内得到自转曲线，并给出盘质量模型：在 4 kpc 以外，总质量大约线性增加到 14 kpc，其后增速变慢；到 24 kpc 的总质量为 (1.85±0.1)×10^11 太阳质量。[3] Bertone 与 Hooper 把这篇 1970 年的光学工作评为质量上的推进，并把它放在 1970 年代无线电与光学观测共同确立平缓自转曲线的更宽背景下，而不是把它单独写成「发现暗物质」的唯一论文。[1]
+      到 1980 年代，宇宙学、数值模拟与粒子物理的汇合，使大多数科学共同体接受了暗物质由非重子粒子构成的想法，并推动了直接与间接搜寻。[1] 同一篇综述根据当时对微波背景与其他实验的援引写到：与总物质密度相比，宇宙中不到 20% 的物质是重子的。[1] 作为官方二次说明，NASA 科普页把宇宙组成表述为可见物质约 5%、暗物质约 27%、暗能量约 68%，并写明「暗物质究竟是什么」仍是科学家近一百年来试图解决的问题。[5]
+      替代方案中，最主要的是 Milgrom 在 1983 年提出的修改牛顿动力学（MOND）：在极低加速度下改变动力学关系，从而不必在星系中假定大量隐藏质量。[4] Bertone 与 Hooper 综述其在许多旋臂自转与 Tully–Fisher 关系上的成功，以及它在星系团——尤其是子弹星系团的弱引力透镜与 X 射线气体分离——和某些宇宙学观测量上的困难；他们也写明，争论在 2006 年之后并未结束。[1]
+    definitions:
+    - term: 暗物质（dark matter，在现代宇宙学中）
+      text: >-
+        用来解释多种天体物理与宇宙学观测中质量–光度不符及引力效应的一种（或一类）成分：它参与引力，但不以电磁辐射的方式被直接看到。NASA 的说明页强调它占据空间、具有质量，却似乎不与电磁波段发生相互作用。[1][5]
+        需要区分：1937 年 Zwicky 文中的 “dark matter” 仍包括冷星、宏观与微观固体和气体等可能存在于星云中的不发光物质，与后来「非重子新粒子」的用法并不等同。[2][1]
+    - term: 自转曲线（rotation curve）
+      text: >-
+        星系中恒星与气体的圆周速度随到银心距离的变化。在一些合理简化下，可由它推断质量分布。历史上，在很大半径上近似平坦的自转曲线，最有力地使共同体相信星系外围存在大量暗物质。[1]
+    - term: 修改牛顿动力学（MOND）
+      text: >-
+        Milgrom 提出的替代「隐藏质量假说」的方案：在加速度远小于一个加速度常数 a0 的极限下，粒子加速度满足近似关系 a²/a0 ~ MG/r²，从而在不必假定可观隐藏质量的情况下再现星系中的运动。[4]
+        Bertone 与 Hooper 转述其后来常用的等价说法是：在很低加速度下，引力不再服从 F = ma，而按 F = ma²/a0 变化，其中 a0 ∼ 1.2×10^{-10} m/s²。[1]
+    milestones:
+    - year: '1937'
+      name: Zwicky 用位力定理估计后发座星系团成员的平均质量下限
+      explanation: >-
+        Astrophysical Journal 第 86 卷，1937 年 10 月第 3 期，第 217–246 页。文末署名为 California Institute of Technology, Pasadena, California，日期 June 1937。作者在摘要中把对 Coma cluster 的应用，称为成员星云平均质量的一个最小值 4.5×10^10 太阳质量。[2]
+        Bertone 与 Hooper 另述其 1933 年德文论文中的结论，并给出英译；本次未打开 1933 年原文，故不从彼处直接摘句。[1]
+    - year: '1970'
+      name: Rubin 与 Ford 发表仙女座星系（M31）的光学自转曲线
+      explanation: >-
+        Astrophysical Journal 第 159 卷，1970 年 2 月，第 379 页起。作者署名为 Carnegie Institution of Washington 的 Department of Terrestrial Magnetism，以及 Lowell Observatory 与 Kitt Peak National Observatory；他们当时是 Lowell 与 Kitt Peak 的访问天文学家。收稿日期 1969 年 7 月 7 日，修订 1969 年 8 月 21 日。[3]
+    - year: '1983'
+      name: Milgrom 提出作为隐藏质量假说之替代的修改牛顿动力学
+      explanation: >-
+        Astrophysical Journal 第 270 卷，第 365–370 页，1983 年 7 月 15 日。作者署名为以色列 Rehovot 的 Weizmann Institute of Science 物理系，以及 Institute for Advanced Study。收稿日期 1982 年 2 月 4 日，接受 1982 年 12 月 28 日。[4]
+    - year: '2016–2018'
+      name: Bertone 与 Hooper 发表暗物质通史综述
+      explanation: >-
+        本次打开 arXiv:1605.04909v2（2016 年 5 月）。arXiv 页面标注随后发表于 Reviews of Modern Physics 90, 045002 (2018)。作者署名为 GRAPPA, University of Amsterdam，以及 Fermi National Accelerator Laboratory 的 Center for Particle Astrophysics 与 The University of Chicago 的 Department of Astronomy and Astrophysics。[1]
+    views:
+    - position: 星系团的速度弥散和星系的自转曲线表明，发光物质不足以说明观测到的引力；外围和星系团中存在着大量额外质量
+      consensus_role: 现代暗物质问题最主要的观测起点；1970 年代以后，平缓自转曲线与多尺度质量不符成为共同体内的主流判断
+      evidence:
+        label: 经典观测论文，加上一篇历史综述对 1970 年代更宽背景的整理
+        note: >-
+          Zwicky 自己写明，由位力定理得到的质量只应视为量级正确，且每一步不等式都倾向于压低最终质量；他并讨论了星系团是否处于力学定态等前提。[2]
+          Rubin 与 Ford 1970 年的曲线延伸到 24 kpc，质量在 14 kpc 之后增加变慢，文中没有把结果表述为「已经发现粒子暗物质」。Bertone 与 Hooper 认为，使共同体相信外围有大量暗物质的，主要是很大半径上近似平坦的自转曲线，而 1970 年这篇是光学数据质量上的一步，需与同期 21 厘米观测和随后几年的工作放在一起看。[1][3]
+          综述还转述 Ken Freeman 1970 年对 M33 与 NGC 300 的讨论，视为或许是星系中质量不符的第一次有把握的主张；本次未打开 Freeman 原文，故只按综述的转述提及，不从其原文摘句。[1]
+      holders:
+      - name: F. Zwicky
+        identity: >-
+          1937 年该文作者。文末署名为 California Institute of Technology, Pasadena, California，日期 June 1937。[2]
+      - name: Vera C. Rubin and W. Kent Ford, Jr.
+        identity: >-
+          1970 年该文作者，署名为 Department of Terrestrial Magnetism, Carnegie Institution of Washington，以及 Lowell Observatory 与 Kitt Peak National Observatory；脚注标明他们是 1966–1968 年 Lowell、1967–1968 年 Kitt Peak 的访问天文学家。[3]
+      - name: Gianfranco Bertone and Dan Hooper
+        identity: >-
+          历史综述作者。预印本署名为 GRAPPA, University of Amsterdam（Bertone）；Fermi National Accelerator Laboratory 的 Center for Particle Astrophysics，以及 The University of Chicago 的 Department of Astronomy and Astrophysics（Hooper）。[1]
+      argument: >-
+        Zwicky 指出，仅靠星云的光度或内部自转来定质量是不可靠的。他把位力定理用于后发座星系团：团的半径约 2×10^6 光年，团内约有一千个星云；由视线速度得到平均质量下限 4.5×10^10 太阳质量。与平均光度相当于约 8.5×10^7 个太阳相比，质量–光度换算因子约为 500，而对本星系 Kapteyn 恒星系统这一因子约是 3。这一巨大差异，是他要求「对问题作进一步分析」的理由。[2]
+        需要同时看到，他在讨论由光度定质量时所说的 dark matter，仍包括冷星、固体和气体等可能藏在星云里的不发光物质，还不是后来的非重子粒子语言。[2]
+        在星系尺度，Rubin 与 Ford 为 M31 建立了从核区到 24 kpc 的盘质量模型：核区有质量约 (6±1)×10^9 太阳质量的致密、快速自转核；在 4 kpc 以外，总质量大约线性增加到 14 kpc，其后变慢；到 24 kpc 总质量为 (1.85±0.1)×10^11 太阳质量，其中一半在 9 kpc 以内。光学自转与 21 厘米观测大致相符，最大自转速度为 270±10 km s^{-1}。他们并写到，M31 的自转曲线在大半径处下降得比当时对本银河系所采用的曲线更慢。[3]
+        Bertone 与 Hooper 把这些工作放进一条更长的线索：从 1910–1930 年代对仙女座自转的早期光谱，到 1970 年代无线电与光学数据共同显出平缓的外围自转。他们也记录：关于自转曲线在确立暗物质存在上的相对重要性，后来科学家的看法并不完全一致，但赞成存在暗物质的共识仍在这一时期形成。[1]
+      quotes:
+      - text: >-
+          The Coma cluster contains about one thousand nebulae. The average mass of one of these nebulae is therefore
+          M̄ > 9 × 10^{43} gr = 4.5 × 10^{10} M_⊙.
+          Inasmuch as we have introduced at every step of our argument inequalities which tend to depress the final value of the mass ℳ, the foregoing value (36) should be considered as the lowest estimate for the average mass of nebulae in the Coma cluster. This result is somewhat unexpected, in view of the fact that the luminosity of an average nebula is equal to that of about 8.5 × 10^7 suns. According to (36), the conversion factor γ from luminosity to mass for nebulae in the Coma cluster would be of the order
+          γ = 500,
+          as compared with about γ' = 3 for the local Kapteyn stellar system.
+        text_zh: >-
+          后发座星系团大约包含一千个星云。因此，其中一个星云的平均质量为 M̄ > 9×10^{43} 克 = 4.5×10^{10} 太阳质量。由于我们在论证的每一步都引入了倾向于压低质量最终值的不等式，上述（36）式的数值应被视为后发座星系团中星云平均质量的最低估计。这一结果有些出人意料，因为一个平均星云的光度大约等于 8.5×10^7 个太阳。按照（36）式，该团中星云从光度到质量的换算因子 γ 大约是 500，而对本星系 Kapteyn 恒星系统，这一因子约是 3。
+        attribution: F. Zwicky, On the Masses of Nebulae and of Clusters of Nebulae
+        locator: Astrophysical Journal 86 (1937)，第 232 页，式 (36)–(37) 及前后正文。引文据 NASA ADS 提供的扫描件核对。
+        ref: 2
+      - text: >-
+          Beyond R = 4 kpc the total mass of the galaxy increases approximately linearly to R = 14 kpc, and more slowly thereafter. The total mass to R = 24 kpc is M = (1.85 ± 0.1) × 10^{11} M_⊙; one-half of it is located in the disk interior to R = 9 kpc.
+        text_zh: >-
+          在 R = 4 kpc 以外，该星系的总质量大约线性增加到 R = 14 kpc，其后增速变慢。到 R = 24 kpc 的总质量为 M = (1.85±0.1)×10^{11} 太阳质量；其中一半位于 R = 9 kpc 以内的盘中。
+        attribution: Vera C. Rubin and W. Kent Ford, Jr., Rotation of the Andromeda Nebula from a Spectroscopic Survey of Emission Regions
+        locator: Astrophysical Journal 159 (1970)，第 379 页，摘要。引文据 NASA ADS 提供的扫描件核对。
+        ref: 3
+      - text: >-
+          Historically, it was the observation of approximately “flat” rotation curves at very large galactocentric distances that did the most to convince the scientific community that large amounts of dark matter is present in the outer regions of galaxies.
+        text_zh: >-
+          历史上，正是在很大银心距离上观测到近似「平坦」的自转曲线，最有力地使科学共同体相信：星系的外围区域存在着大量暗物质。
+        attribution: Gianfranco Bertone and Dan Hooper, A History of Dark Matter
+        locator: arXiv:1605.04909v2，预印本第 18 页，§IV Galactic Rotation Curves
+        ref: 1
+    - position: 在标准宇宙学图景中，大部分暗物质不是普通的重子物质，而是一种（或多种）尚未被实验室认出的非重子粒子；其具体种类仍属候选，而非已完成的鉴定
+      consensus_role: 1980 年代以后成为主流工作假说，并构成 ΛCDM 一类标准模型的核心假设；粒子身份本身没有定论
+      evidence:
+        label: 历史综述对宇宙学、结构和搜寻实验的综合，以及一份官方科普页的当代表述
+        note: >-
+          Bertone 与 Hooper 写到，1960–1970 年代宇宙学成为科学、1980 年代数值模拟兴起、以及粒子物理与宇宙学的汇合，使大多数科学共同体接受了暗物质由非重子粒子构成的想法；同一综述的第 IX 章讨论到 2010 年代中期仍在进行的直接与间接探测，并未报告已经确认的粒子发现。[1]
+          文中所引 Planck 的 Ω_b h² = 0.02225 ± 0.00016，以及「不到 20% 的物质是重子的」这一比较，是综述对当时公布结果的转述；本次未打开 Planck 原论文，故不把这些数字写成由我们直接从数据文件算出的结果。[1]
+          NASA 说明页给出的 5%、27%、68% 是把暗能量也包括在内的宇宙组成科普数字，同样不是本次从原论文复核的测量。[5]
+          中微子、超对称中性微子、轴子、WIMP 以及原初黑洞等，都是综述中讨论过的候选或历史路径，而不是已被确认的答案。本次不编造任何候选质量或探测声称。
+      holders:
+      - name: Gianfranco Bertone and Dan Hooper
+        identity: >-
+          同上，阿姆斯特丹大学 GRAPPA，以及费米实验室与芝加哥大学。[1]
+      argument: >-
+        仅有「质量比光多」还不能决定额外质量是暗星、气体、行星，还是新的粒子。综述用专门章节讨论重子暗物质：微引力透镜和宇宙重子预算表明，到 1990 年代末，重子暗物质并不是宇宙暗物质的主要部分；一个仍然留下的漏洞是核合成之前形成、且质量落在微透镜巡天敏感范围之外的原初黑洞。[1]
+        在宇宙学一侧，微波背景角功率谱奇偶峰的高度比主要取决于重子密度。综述转述：在把这一约束与总物质密度比较后，人们不得不得出结论——宇宙中不到 20% 的物质是重子的。[1]
+        由此出现的工作假说是：暗物质由一种或多种新的粒子种类构成。综述回顾了中微子、超对称、轴子和 WIMP 范式等理论路径，以及从核反冲直接探测到湮灭或衰变间接探测的实验史。这些章节描述的是候选与搜寻，而不是已经完成的鉴定；作者在前言里把第 IX 章明确写成「许多想法与技术至今仍在进行」。[1]
+        因此，说「暗物质存在」在标准宇宙学内部，首先是说非重子的额外物质在多种观测上被需要；说「暗物质是某一种已经发现的粒子」，则超出了本次打开的文献所支持的范围。[1][5]
+      quotes:
+      - text: >-
+          Finally, we discuss how the emergence of cosmology as a science in the 1960s and 1970s, the advent on numerical simulations in the 1980s, and the convergence between particle physics and cosmology, led most of the scientific community to accept the idea that dark matter was made of non-baryonic particles (Chapter VIII), and prompted the development of new ideas and techniques to search for dark matter candidates, many of which are still being pursued today (Chapter IX).
+        text_zh: >-
+          最后，我们讨论：1960 年代与 1970 年代宇宙学作为一门科学的兴起、1980 年代数值模拟的出现，以及粒子物理与宇宙学的汇合，如何使大多数科学共同体接受了暗物质由非重子粒子构成的想法（第 VIII 章），并推动了搜寻暗物质候选者的新想法与新技术的发展，其中许多至今仍在进行（第 IX 章）。
+        attribution: Gianfranco Bertone and Dan Hooper, A History of Dark Matter
+        locator: arXiv:1605.04909v2，预印本第 5 页，§I Preface。原文 “the advent on numerical simulations” 按原文抄录。
+        ref: 1
+      - text: >-
+          When this is compared to the total matter density as inferred by these and other experiments, one is forced to the conclusion that less than 20% of the matter in the Universe is baryonic.
+        text_zh: >-
+          当把这一点与这些及其他实验推断出的总物质密度相比较时，人们不得不得出结论：宇宙中不到 20% 的物质是重子的。
+        attribution: Gianfranco Bertone and Dan Hooper, A History of Dark Matter
+        locator: arXiv:1605.04909v2，预印本第 48 页，§VI.B The Universe’s Baryon Budget。该段所引具体 Planck / WMAP 数值是综述的转述，本次未打开那些实验论文。
+        ref: 1
+      - text: >-
+          But what exactly is dark matter? That's a question that scientists have been trying to solve for almost 100 years.
+        text_zh: 但暗物质究竟是什么？这是科学家近一百年来一直试图解决的问题。
+        attribution: NASA Science, Dark Matter（官方说明页）
+        locator: 页面章节 “What is Dark Matter?”。本次打开 https://science.nasa.gov/dark-matter/ 。这是官方科普说明，不是同行评审测量论文。
+        ref: 5
+    - position: 观测到的星系动力学也可以不必诉诸大量隐藏质量，而解释为低加速度下牛顿动力学（或引力）需要修改；这一替代方案在许多旋臂星系上表现良好，但在星系团和部分宇宙学观测上面临严重困难
+      consensus_role: 暗物质之外最有影响的替代进路；在旋臂自转方面仍有支持者，但在星系团与精确宇宙学上未被共同体普遍接受为可以完全取代暗物质的理论
+      evidence:
+        label: MOND 的原创论文，以及一篇历史综述对其成功与失败的评估
+        note: >-
+          Milgrom 把方案明确写成对「隐藏质量假说」的可能替代，并写明该假说当时尚未遇到致命反驳；成功「可能被解释为」需要改惯性定律，或只是更有限地改引力。[4]
+          综述指出，Milgrom 最初的形式并不守恒动量、角动量或能量，也尚未嵌入与广义相对论相容的理论；后来的 TeVeS 等框架增加了场、参数与自由函数。关于子弹星系团，综述依据的是 Clowe 等人 2006 年的工作；本次未打开该文，只按综述的转述与评价来写，不从其原文摘句。[1]
+          综述的判断是：子弹星系团和其他日益精确的宇宙学测量，已很难与所有已被提出的 MOND 版本调和，但 TeVeS 是否能以某种形式与这些观测相容，在 2016 年预印本撰写时仍不清楚。[1]
+      holders:
+      - name: M. Milgrom
+        identity: >-
+          1983 年该文作者，署名为 Department of Physics, The Weizmann Institute of Science, Rehovot, Israel，以及 The Institute for Advanced Study。文末通讯地址为 Weizmann Institute of Science, Rehovot 76100, Israel。[4]
+      - name: Gianfranco Bertone and Dan Hooper
+        identity: >-
+          历史综述作者，署名同上。[1]
+      argument: >-
+        Milgrom 的出发点是：星系及星系系统中的动力学质量，都依赖形如 V² = MG/r 的位力关系；如果牛顿第二定律或引力在银河尺度的参数范围内不再成立，这些质量就可能被严重高估。他假定，在很小的加速度下，距离质量 M 为 r 的粒子近似满足 a²/a0 ~ MG/r²，从而无需假定可观的隐藏质量，就能再现观测，并得到星系的若干特征。[4]
+        Bertone 与 Hooper 补充说，这一想法是在 Weizmann Institute 以及他在普林斯顿高等研究院休假期间发展的；在其最初形式里，还并不清楚 MOND 只是改引力，还是更一般地修正牛顿第二定律。[1]
+        综述承认，MOND 能够说明许多旋臂与椭圆星系的动力学，也对低表面亮度星系作出过后来被观测支持的预言，并且在假定星系有共同质光比时，给出与 Tully–Fisher 关系相符的 L ∝ V_rot⁴。[1]
+        在星系团尺度，情况不同：MOND 减少了对额外质量的需要，但仍需要可观的暗物质。2006 年对子弹星系团的观测——恒星与星系的分布与作为主要重子质量的热 X 射线气体在空间上分开，而弱引力透镜重建的质量并不追随重子——被综述称为一度改变了暗物质与 MOND 的辩论；作者转述的结论是，必须有另一种引力势源（例如暗物质所提供的）在该系统中占主导。他们接着写到，许多人以为这会结束 MOND，但此后并非如此；要把矢量场或额外自由度调教得「在团尺度或早期宇宙中表现得像暗物质」，又多少违背了 MOND 原先的精神，而且当时仍难以彻底排除。[1]
+        因此，MOND 应被当作一种认真的、在星系动力学上有成绩的替代纲领来陈述，而不是当作已经取代暗物质、或已经被一劳永逸证伪的理论。[1][4]
+      quotes:
+      - text: >-
+          I consider the possibility that there is not, in fact, much hidden mass in galaxies and galaxy systems. If a certain modified version of the Newtonian dynamics is used to describe the motion of bodies in a gravitational field (of a galaxy, say), the observational results are reproduced with no need to assume hidden mass in appreciable quantities.
+        text_zh: >-
+          我考虑这样一种可能性：星系和星系系统中其实并没有很多隐藏质量。若用某种经过修改的牛顿动力学来描述物体在引力场（比如说，一个星系的引力场）中的运动，就可以在不必假定有可观隐藏质量的情况下，再现观测结果。
+        attribution: M. Milgrom, A Modification of the Newtonian Dynamics as a Possible Alternative to the Hidden Mass Hypothesis
+        locator: Astrophysical Journal 270 (1983)，第 365 页，摘要。引文据 NASA ADS 提供的扫描件核对。
+        ref: 4
+      - text: >-
+          A comparison of the weak lensing and X-ray maps of the bullet cluster clearly reveals that the mass in this system does not trace the distribution of baryons (see Fig. 7). Another source of gravitational potential, such as that provided by dark matter, must instead dominate the mass of this system.
+        text_zh: >-
+          把子弹星系团的弱引力透镜图与 X 射线图相比较，可以清楚地看出：该系统中的质量并不追随重子的分布（见图 7）。相反，必须有另一种引力势源——例如暗物质所提供的那种——在该系统的质量中占主导。
+        attribution: Gianfranco Bertone and Dan Hooper, A History of Dark Matter（转述 Clowe 等人 2006 年对子弹星系团的观测；本次未打开该文）
+        locator: arXiv:1605.04909v2，预印本第 53–54 页，§VII.B Observational Successes and Failures
+        ref: 1
+      - text: >-
+          Taken together, the bullet cluster and other increasingly precise cosmological measurements have been difficult to reconcile with all proposed versions of MOND, and it remains unclear whether TeVeS, in some form, might be compatible with these observations.
+        text_zh: >-
+          合在一起看，子弹星系团以及其他日益精确的宇宙学测量，已经很难与所有已被提出的 MOND 版本相调和；TeVeS 是否能以某种形式与这些观测相容，也仍然不清楚。
+        attribution: Gianfranco Bertone and Dan Hooper, A History of Dark Matter
+        locator: arXiv:1605.04909v2，预印本第 54 页，§VII.B
+        ref: 1
+    open_parts: >-
+      观测上的质量不符，从星系团、星系自转到宇宙重子预算与结构形成，已经构成很强的多线索论证；但「额外引力效应的载体是什么」仍然开放。粒子候选（WIMP、轴子、惰性中微子等）与原初黑洞都还是候选；直接与间接探测在 2016 年综述撰写时仍在进行，本次也未打开其后的实验长文来宣布发现或最终排除。[1]
+      MOND 及其相对论推广在星系尺度上的成功，与它在星系团和某些宇宙学观测量上的困难，构成真正的理论竞争，而不是已经结束的判决。综述自己写到，在他们为撰写该文进行的访谈中，不同科学家对自转曲线在确立暗物质上的相对重要性意见并不一致。[1]
+      本次打开的主要历史综述是 2016 年预印本；2018 年正式 RMP 文本若有修订，这里没有核对。NASA 说明页可以表明「微观身份未定」这一判断在官方科普中仍然成立，但它不是对任何特定候选者的实验结论。[5]
+    references:
+    - id: 1
+      citation: >-
+        Bertone, G., & Hooper, D. (2018). History of dark matter. Reviews of Modern Physics, 90, 045002. https://doi.org/10.1103/RevModPhys.90.045002
+        期刊书目据本次打开的 arXiv 摘要页 journal-ref。本次打开并据以摘句的是 arXiv:1605.04909v2（2016-05-24/26），FERMILAB-PUB-16-157-A：https://arxiv.org/abs/1605.04909 与 https://arxiv.org/pdf/1605.04909 。未能打开 RMP 正式 PDF，页码为预印本页码。
+      url: https://arxiv.org/pdf/1605.04909
+    - id: 2
+      citation: >-
+        Zwicky, F. (1937). On the masses of nebulae and of clusters of nebulae. The Astrophysical Journal, 86(3), 217–246.
+        本次打开的 NASA ADS 扫描 PDF：https://articles.adsabs.harvard.edu/pdf/1937ApJ....86..217Z
+      url: https://articles.adsabs.harvard.edu/pdf/1937ApJ....86..217Z
+    - id: 3
+      citation: >-
+        Rubin, V. C., & Ford, W. K., Jr. (1970). Rotation of the Andromeda Nebula from a spectroscopic survey of emission regions. The Astrophysical Journal, 159, 379–403.
+        本次打开的 NASA ADS 扫描 PDF：https://articles.adsabs.harvard.edu/pdf/1970ApJ...159..379R
+      url: https://articles.adsabs.harvard.edu/pdf/1970ApJ...159..379R
+    - id: 4
+      citation: >-
+        Milgrom, M. (1983). A modification of the Newtonian dynamics as a possible alternative to the hidden mass hypothesis. The Astrophysical Journal, 270, 365–370.
+        本次打开的 NASA ADS 扫描 PDF：https://articles.adsabs.harvard.edu/pdf/1983ApJ...270..365M
+      url: https://articles.adsabs.harvard.edu/pdf/1983ApJ...270..365M
+    - id: 5
+      citation: >-
+        NASA Science. Dark matter. Official explainer page, opened 2026-12-01. https://science.nasa.gov/dark-matter/
+        作为官方科普二次说明引用，不是同行评审测量论文。
+      url: https://science.nasa.gov/dark-matter/
+
+- id: 2026-12-01-phil-induction
+  date: '2026-12-01'
+  category: philosophy
+  title_zh: 归纳问题是什么？
+  title_en: What is the problem of induction?
+  commentary: >-
+    归纳问题问的不是「过去的经验有没有用」，而是：从已经观察到的齐一，推论到尚未观察的事例，这笔推理的正当性究竟在哪里。把休谟自己的质疑和他所谓「怀疑主义的解决」分开看，才能避免把它简化成「归纳毫无用处」。
+  source_name: David Hume, An Enquiry Concerning Human Understanding
+  source_url: https://davidhume.org/texts/e/4
+  author: David Hume
+  source_type: curated
+  tags:
+  - 归纳
+  - 休谟
+  - 知识论
+  - 因果关系
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-01'
+    consensus:
+      label: >-
+        就休谟在《人类理解研究》第四节所陈述的问题而言，文本主张相当清楚：关于事实的推论依赖因果关系，而从已有经验推广到未观察事例，既不能由关于观念关系的证明推理来保证，也不能在不循环的前提下由或然推理来证明；但他在第五节把「习惯」当作自然的解决，以及后来者是否必须另立一条不可由经验证明的「归纳原则」，则仍是持续争论的对象
+      note: >-
+        本题以 Hume Texts Online 所载《人类理解研究》（站点标为 1748、1777 年）第四节「关于知性作用的怀疑主义疑问」和第五节「这些疑问的怀疑主义的解决」为一手文本，段落号与 Selby-Bigge/Nidditch（SBN）页码由该站点印出。[1][2]
+        伯特兰·罗素在 1912 年《哲学问题》第六章把这一问题表述为：必须接受一条经验既不能证明也不能反证的「归纳原则」，否则关于未来的期望便失去正当性；本次打开的是该年 Home University Library（Henry Holt / Williams and Norgate）版本。[3]
+        Leah Henderson 为《斯坦福哲学百科》撰写的条目「The Problem of Induction」（2018 年 3 月 21 日首次发布，实质性修订日期为 2022 年 11 月 22 日）把休谟的两难当作当代讨论的标准出发点，并综述了先天综合、贝叶斯、实用主义辩护等后续方案。[4]
+        本次未打开康德、波普尔或古德曼的原著全文，故不从这些后续文献中摘句，也不把条目中的转述写成已核对的原文主张。
+    summary: >-
+      休谟把人类理性的对象分成两类：一类是几何、代数、算术所处理的「观念的关系」，其命题只需思想的运作即可确定；另一类是「事实」，其反面总是可能的，并不蕴含矛盾——「太阳明天将不升起」与「太阳明天将升起」同样可以理解。[1]
+      关于不在当下感官或记忆之中的事实，我们的推论似乎都建立在因果关系上；而对因果关系的知识又完全来自经验。[1]
+      真正的困难出现在下一步：经验本身只直接告诉我们那些已被观察的对象、在那些已被观察的时刻所具有的性质；凭什么把这一经验延伸到未来，以及延伸到「就我们所知，也许只是外表相似」的其他对象？[1]
+      「我发现这样的对象总是伴随着这样的结果」与「我预见到外表相似的其他对象将伴随相似的结果」，并不是同一命题。若说其间有推理，就必须出示那一推理；若用关于事实的或然论证去证明「未来将与过去相符合」，则是在循环，把正待证明的东西当成了前提。[1]
+      休谟并不否认经验是人生的伟大向导，也不主张我们在实践中应当停止归纳。他的问题是：心灵走出的这一步，其基础是什么。[1]
+      第五节给出的「怀疑主义的解决」是：决定我们如此推论的，不是理性，而是「习惯或习俗」。习惯使经验对我们有用，并使我们期望未来出现与过去相似的事件进程；若无习惯，我们对外在于记忆与感官的一切事实都将一无所知，行动与大部分思辨也将终止。[2]
+      罗素在重述日出与运动定律的例子之后指出：无论过去有多少事例符合一条定律，它们本身并不能证明该定律将来仍会成立；要使这类期望成为「可能」意义上的有根据，必须假定一条归纳原则，而这条原则既不能被经验证明，也不能被经验反证。[3]
+      因此，归纳问题至今仍是：我们事实上不断从已观察推广到未观察，但尚未在不预设待证原则的前提下，给出这一推广的证明。
+    definitions:
+    - term: 观念的关系与事实（relations of ideas / matters of fact）
+      text: >-
+        休谟的基本划分。前者如几何与算术命题，可仅凭思想运作而具有直觉或证明的确定性；后者的反面总是可能的，不能以矛盾为由先天地排除，例如太阳明天不升起。[1]
+    - term: 归纳问题（problem of induction）
+      text: >-
+        在休谟的表述里，核心不是否认我们会做从过去到未来的推论，而是追问：在已经有了关于因果作用的经验之后，从「过去如此」过渡到「未观察的事例也将如此」，这一步是否由推理或知性的任何程序所奠基；他的否定答案是：不能，而且用经验来证明「未来将类似过去」是循环论证。[1]
+        后来的讨论常把这一问题更一般地写成：已有观察如何能够证成关于尚未观察者的期望或普遍判断。[4]
+    - term: 习惯或习俗（custom or habit）
+      text: >-
+        休谟在第五节指认的「另一原则」：任何特定行为经重复后产生的、无需推理或知性程序推动而再发出同样行为的倾向。他说，在热与焰、重与坚实之类对象经常连合之后，单凭习惯，我们就从其一的出现期望另一；一切来自经验的推论因此是习惯的结果，而不是推理的结果。[2]
+    - term: 归纳原则（principle of induction）
+      text: >-
+        罗素在《哲学问题》第六章中的表述：若甲类事物曾与乙类事物相伴、且从未见其分离，则相伴次数越多，在新的事例中二者仍将相伴的概率越大；在同样条件下，足够多的相伴甚至可使这一概率接近确定。他主张，这条原则本身既不能由经验证明，也不能由经验反证，却为一切从已检查推到未检查的论证所预设。[3]
+    milestones:
+    - year: '1748'
+      name: 休谟发表《人类理解研究》，在第四节提出对经验推论的怀疑主义疑问
+      explanation: >-
+        Hume Texts Online 将这部著作标为 1748、1777 年，并提供与 SBN 页码对照的段落号。第四节的问题是：关于事实的证据，在超出当下感官与记忆之后，其性质是什么；第五节则把习惯当作「这些疑问的怀疑主义的解决」。[1][2]
+        本次依据的是该站点所载文本，不是某一纸本的重新校对。
+    - year: '1912'
+      name: 罗素在《哲学问题》第六章讨论归纳，并提出「归纳原则」
+      explanation: >-
+        本次打开的 Home University Library 版本由纽约 Henry Holt 与伦敦 Williams and Norgate 出版，作者署名为剑桥三一学院讲师、前研究员（Lecturer and late Fellow of Trinity College, Cambridge）；目录将第六章「On Induction」标在第 93–108 页。[3]
+    views:
+    - position: 从已有经验推论到未观察的事实，并不能由理性或知性的任何程序来奠基；用经验证明「未来将与过去相符合」是循环论证
+      consensus_role: >-
+        休谟问题的标准表述，也是后来知识论讨论归纳正当性时几乎无法绕开的出发点；它说的是证成上的缺口，而不是劝人停止使用经验
+      evidence:
+        label: 一手哲学论证，见《人类理解研究》第四节，尤其第二部分
+        note: >-
+          休谟首先把关于事实的推论归于因果关系，再把对这一关系的知识归于经验，然后追问经验本身如何能够支持对未来或其他相似对象的推论。[1]
+          他排除了证明论证（因为自然进程改变并不蕴含矛盾），又排除了或然论证（因为它已经预设「未来将与过去相符合」）。[1]
+          这是概念分析与归谬，不是一项可在实验室里判决的经验发现。他对自己问题的实践态度也写在同一节里：作为行动者他在这一点上相当满意，作为有好奇心的哲学家则要追问推论的基础。[1]
+      holders:
+      - name: David Hume
+        identity: >-
+          《人类理解研究》的作者。本次打开的是 Hume Texts Online 所载文本；该站点将这部著作标为 1748、1777 年。[1]
+      argument: >-
+        休谟要解释的，是我们如何能够对「当下感官见证与记忆记录之外」的真实存在与事实拥有证据。[1]
+        关于事实的推论似乎都建立在因果关系上：一封来信让人相信朋友在法国，荒漠中的一只表让人推断岛上曾有人；若无某种连结，推论就会完全任意。[1]
+        可是，感官只告诉我们面包的颜色、重量与质地，并不能告诉我们那些使它具有营养的「秘密力量」。尽管如此，一旦看见与昔日所食面包颜色、质地相似的物体，我们仍毫不迟疑地预期同样的营养。[1]
+        过去的经验只直接涉及那些精确的对象与那段被观察到的时间。「为什么这一经验应当被延伸到未来的时间，以及延伸到就我们所知也许只是外表相似的其他对象：这正是我要坚持的主要问题。」[1]
+        证明论证在此行不通，因为「自然的进程可能改变」是可以清晰构想的，并不蕴含矛盾。[1]
+        若转而求助于关于事实的或然论证，则会循环：一切实验推论都已经假定未来将与过去相符合，「因此，企图用关于存在的或然论证来证明这最后一项假定，显然是在兜圈子，把正待讨论的那一点当成了已知」。[1]
+        即便过去事物的进程一直非常规则，单凭这一点、若无某种新的论证或推论，也并不能证明将来仍将如此。[1]
+        休谟强调，他并不是要一个疯子去否定经验的权威；他要问的是，何种人性原则把这一权威赋予经验。[1]
+      quotes:
+      - text: >-
+          These two propositions are far from being the same, I have found that such an object has always been attended with such an effect, and I foresee, that other objects, which are, in appearance, similar, will be attended with similar effects. I shall allow, if you please, that the one proposition may justly be inferred from the other: I know in fact, that it always is inferred. But if you insist, that the inference is made by a chain of reasoning, I desire you to produce that reasoning.
+        text_zh: >-
+          这两个命题远不是同一个：我发现这样的对象总是伴随着这样的结果；以及，我预见到，外表相似的其他对象将伴随相似的结果。我可以承认，若你愿意，前一命题可以正当地由后一命题推出：我事实上也知道，它总是被如此推出。但若你坚持这一推论是由一串推理作出的，我请你出示那一推理。
+        attribution: David Hume, An Enquiry concerning Human Understanding, Section IV
+        locator: E 4.16, SBN 32–34（Hume Texts Online）
+        ref: 1
+      - text: >-
+          We have said, that all arguments concerning existence are founded on the relation of cause and effect; that our knowledge of that relation is derived entirely from experience; and that all our experimental conclusions proceed upon the supposition, that the future will be conformable to the past. To endeavour, therefore, the proof of this last supposition by probable arguments, or arguments regarding existence, must be evidently going in a circle, and taking that for granted, which is the very point in question.
+        text_zh: >-
+          我们说过，一切关于存在的论证都建立在因果关系上；我们对这一关系的知识完全来自经验；而一切实验推论都假定未来将与过去相符合。因此，企图用或然论证、亦即关于存在的论证来证明这最后一项假定，显然是在兜圈子，把正待讨论的那一点当成了已知。
+        attribution: David Hume, An Enquiry concerning Human Understanding, Section IV
+        locator: E 4.19, SBN 35–36（Hume Texts Online）
+        ref: 1
+      - text: >-
+          As an agent, I am quite satisfied in the point; but as a philosopher, who has some share of curiosity, I will not say scepticism, I want to learn the foundation of this inference.
+        text_zh: >-
+          作为行动者，我在这一点上相当满意；但作为多少有些好奇心的哲学家——我还不愿说是怀疑主义——我想知道这一推论的基础。
+        attribution: David Hume, An Enquiry concerning Human Understanding, Section IV
+        locator: E 4.21, SBN 36–38（Hume Texts Online）
+        ref: 1
+    - position: 决定我们从经验作出推论的，不是理性，而是习惯或习俗；这是休谟所谓「怀疑主义的解决」，不是劝人放弃归纳
+      consensus_role: >-
+        休谟本人在第五节给出的心理—自然主义说明，用来解释何以在理性无法提供那一步的情况下，常识生活中的推论仍然继续进行
+      evidence:
+        label: 一手哲学论证，见《人类理解研究》第五节
+        note: >-
+          休谟明确说：即使我们得出结论，经验推论中有一步不受任何论证或知性程序支持，这些推论也不会因此被摧毁，「自然将永远维护她的权利，并终将压倒任何抽象推理」。[2]
+          「习惯」在此被当作可指认的人性原则，而不是对习惯本身再给出最终原因；他承认我们也许无法再往下追问这一倾向的原因。[2]
+          这一「解决」解释的是推论何以发生、何以对生存必要，并不回头提供一种他在第四节要求而未能找到的、非循环的理性证明。
+      holders:
+      - name: David Hume
+        identity: >-
+          同上，第五节「Sceptical Solution of these Doubts」的作者。[2]
+      argument: >-
+        第五节开头先限制怀疑的范围：这种哲学把研究限于日常生活，并不因此摧毁日常生活中的推论。[2]
+        若心灵不是被论证推动去走出「从经验到未观察」那一步，它必定被某种分量相当的其他原则所推动；只要人性不变，这一原则就会保持其影响。[2]
+        休谟随后指认：这个原则就是习惯或习俗。对象经常连合之后，我们会立即从其一的出现推断另一的存在，却并不因此获得关于其「秘密力量」的观念，也不是被推理迫使去作此推断；我们只是发现自己被决定去作此推断。[2]
+        习惯说明了何以一千个事例可以引出一个事例所不能引出的推论——理性不会因为事例增多而改变其从单一圆形推出的结论，经验推论却显然如此。[2]
+        「习惯于是是人类生活的伟大向导。」没有它，我们便不知道如何使手段适应目的；行动与思辨的主要部分将立刻终止。[2]
+        信念本身被说成是：当记忆或感官中有一对象、且该对象与另一对象有习惯性的连合时，心灵不可抗拒地被带到对后者的期望；这类运作是自然本能，推理既不能产生，也不能阻止。[2]
+        把习惯称为「解决」，是因为它指出了推论实际所依赖的人性原则；它并不取消第四节已经论证的那一点：这一原则不是理性的证明。
+      quotes:
+      - text: >-
+          This principle is Custom or Habit. For wherever the repetition of any particular act or operation produces a propensity to renew the same act or operation, without being impelled by any reasoning or process of the understanding; we always say, that this propensity is the effect of Custom.
+        text_zh: >-
+          这一原则就是习俗或习惯。因为无论在何处，只要某一特定行为或运作的重复产生了一种倾向，去重新发出同一行为或运作，并且不受任何推理或知性程序的推动，我们总是说，这一倾向是习惯的结果。
+        attribution: David Hume, An Enquiry concerning Human Understanding, Section V
+        locator: E 5.5, SBN 43（Hume Texts Online）
+        ref: 2
+      - text: >-
+          Custom, then, is the great guide of human life. It is that principle alone, which renders our experience useful to us, and makes us expect, for the future, a similar train of events with those which have appeared in the past. Without the influence of custom, we should be entirely ignorant of every matter of fact, beyond what is immediately present to the memory and senses.
+        text_zh: >-
+          习惯于是是人类生活的伟大向导。唯有这一原则使我们的经验对我们有用，并使我们期望未来出现与过去已经出现者相似的事件进程。若无习惯的影响，对于记忆与感官当下呈现之外的一切事实，我们将完全无知。
+        attribution: David Hume, An Enquiry concerning Human Understanding, Section V
+        locator: E 5.6, SBN 44–45（Hume Texts Online）
+        ref: 2
+    - position: 必须承认一条经验既不能证明也不能反证的归纳原则，否则关于未来以及未观察事物的期望便没有依据
+      consensus_role: >-
+        二十世纪初把休谟问题改写成「或然性原则」的一种有影响的表述：不是否认归纳的日常权威，而是主张其正当性依赖于一条不能再由经验来证明的原则
+      evidence:
+        label: 1912 年出版的哲学导论专章，而非一篇新的形式化概率论文
+        note: >-
+          罗素把日出、运动定律、面包是否有营养等期望都还原为同一个问题：过去对一条定律的多少次应验，是否为它将来仍将应验提供证据。[3]
+          他承认，单凭「二者常在一起、从未分开」并不能证明下一次必然如此；所能希望的只是概率，且概率相对于给定的资料。[3]
+          「归纳原则」本身「至少不能被诉诸经验所反证」，但「同样也不能被诉诸经验所证明」，因为一切从已检查论证到未检查的经验论证都已经假定了它。[3]
+          本次打开的是 1912 年 Home University Library 版本与一份对照用的公开 HTML 转录；未打开他后来在概率哲学上的专门著作，故不把那些后来的修正写成本章已有的结论。
+      holders:
+      - name: Bertrand Russell
+        identity: >-
+          《哲学问题》作者。本次打开的 1912 年 Home University Library 扉页署名为 Bertrand Russell, M.A., F.R.S.，Lecturer and late Fellow of Trinity College, Cambridge。[3]
+      argument: >-
+        罗素从我们如何能把知识延伸到私有经验之外开始：若不知道某类事物的存在可以是另一类事物存在的标记，我们便无法谈论物质、他人、个人记忆开始之前的过去，或未来。[3]
+        以太阳明天将升起为例：诉诸它过去每天升起，或诉诸运动定律，都把疑问推向同一点——这些定律本身何以被期望在明天仍然有效。[3]
+        「真正的问题是：一条定律在过去得到应验的事例无论有多少，是否为它将来仍将应验提供证据？如果不是，那么我们就显然没有任何根据去期望太阳明天升起，去期望下一餐的面包不会毒死我们，或去期望那些支配日常生活、几乎未被意识到的其他期望。」[3]
+        他接着陈述归纳原则的两个部分：相伴次数增加则新事例中仍相伴的概率增加；在同样条件下，足够多次数可使这一概率无限接近确定。同一结构也适用于「甲总是与乙相伴」这样的普遍定律，只是普遍定律的概率低于单一个案。[3]
+        经验或许可以就「已被检查的事例」而确认该原则，但关于未被检查的事例，唯有该原则本身能使从已检查到未检查的推论得到辩护。因此，「我们要么以其内在证据为根据接受归纳原则，要么放弃对我们关于未来之期望的一切辩护。」[3]
+        与休谟相同的是，罗素也认为这里没有非循环的经验证明；与第五节「习惯」进路不同的是，他要求为这些期望保留一种认识上的正当性，因而把一条原则当作必须接受（或连同日常期望一起放弃）的东西。
+      quotes:
+      - text: >-
+          But the real question is: Do any number of cases of a law being fulfilled in the past afford evidence that it will be fulfilled in the future? If not, it becomes plain that we have no ground whatever for expecting the sun to rise to-morrow, or for expecting the bread we shall eat at our next meal not to poison us, or for any of the other scarcely conscious expectations that control our daily lives.
+        text_zh: >-
+          但真正的问题是：一条定律在过去得到应验的事例无论有多少，是否为它将来仍将应验提供证据？如果不是，那么我们就显然没有任何根据去期望太阳明天升起，去期望下一餐我们将食用的面包不会毒死我们，或去期望那些支配日常生活、几乎未被意识到的其他期望。
+        attribution: Bertrand Russell, The Problems of Philosophy, Chapter VI, “On Induction”
+        locator: 1912 年 Home University Library 版，第 96 页
+        ref: 3
+      - text: >-
+          Thus we must either accept the inductive principle on the ground of its intrinsic evidence, or forgo all justification of our expectations about the future.
+        text_zh: >-
+          因此，我们要么以其内在证据为根据接受归纳原则，要么放弃对我们关于未来之期望的一切辩护。
+        attribution: Bertrand Russell, The Problems of Philosophy, Chapter VI, “On Induction”
+        locator: 1912 年 Home University Library 版，第 106–107 页
+        ref: 3
+    open_parts: >-
+      休谟表明了循环的位置，并给出了一种关于推论如何实际发生的习惯说明；罗素则把「习惯」换成一条需要被承认的归纳原则。两者都尚未提供——按其自身标准也无法提供——一种不预设待证原则的经验证明。
+      此后的文献还讨论过以先天综合原则、实用主义辩护、语言分析消解、贝叶斯条件化、波普尔式的否证主义，以及古德曼所谓「新归纳之谜」等路线来回应或改写这一问题。Henderson 的综述条目勾勒了这些方向，但本次并未打开康德、波普尔或古德曼的原著来逐一核对，故不把那些方案的细节或原文写成已核实的主张。
+      即使接受「我们事实上无法不归纳」，仍可继续追问：日常与科学中的归纳规则有无高下之分、概率陈述的意义是什么、以及「习惯」是否算一种哲学上的解决。这些问题在已打开的第四节、第五节与罗素第六章之后，仍然开放。
+    references:
+    - id: 1
+      citation: >-
+        Hume, D. (1748/1777). An Enquiry concerning Human Understanding, Section IV, “Sceptical Doubts concerning the Operations of the Understanding.” Hume Texts Online (paragraph numbers E 4.1–4.23; SBN 25–39).
+      url: https://davidhume.org/texts/e/4
+    - id: 2
+      citation: >-
+        Hume, D. (1748/1777). An Enquiry concerning Human Understanding, Section V, “Sceptical Solution of these Doubts.” Hume Texts Online (paragraph numbers E 5.1–5.22; SBN 40–55).
+      url: https://davidhume.org/texts/e/5
+    - id: 3
+      citation: >-
+        Russell, B. (1912). The Problems of Philosophy, Chapter VI, “On Induction.” New York: Henry Holt and Company; London: Williams and Norgate (Home University Library of Modern Knowledge), pp. 93–108. 本次并打开对照用的公开 HTML：https://www.ditext.com/russell/rus6.html
+      url: https://archive.org/details/problemsofphilo00russuoft
+    - id: 4
+      citation: >-
+        Henderson, L. (2022). The problem of induction. The Stanford Encyclopedia of Philosophy. First published 21 March 2018; substantive revision 22 November 2022.
+      url: https://plato.stanford.edu/entries/induction-problem/
+
+- id: 2026-12-01-phil-mary
+  date: '2026-12-01'
+  category: philosophy
+  title_zh: 从未见过颜色的人，第一次看见颜色时会学到新的东西吗？（知识论证）
+  title_en: Does Mary learn something new when she sees color? (The knowledge argument)
+  commentary: >-
+    玛丽的房间把「全部物理信息是否已经穷尽关于心灵的知识」收成一个可以逐步追问的思想实验。它与「意识的困难问题」相邻，但论证的锋芒在知识论：若她在出来之前已经知道全部物理事实，第一次看见颜色时是否仍学到新东西，直接关系到物理主义能否成立。
+  source_name: The Philosophical Quarterly — Jackson (1982)
+  source_url: https://courses.physics.illinois.edu/phys419/sp2021/Jackson1982_EpiphenomenalQualia.pdf
+  author: Frank Jackson
+  source_type: curated
+  tags:
+  - 知识论证
+  - 感受质
+  - 物理主义
+  - 玛丽的房间
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-01'
+    consensus:
+      label: >-
+        知识论证的思想实验本身已被广泛讨论，对其直观（玛丽第一次看见颜色时似乎学到了某种东西）许多参与者表示理解；但这一直观是否构成对物理主义的反驳，以及她所获得的究竟是新的事实知识还是某种能力，则没有共识；杰克逊本人后来也放弃了以该论证反驳物理主义的立场
+      note: >-
+        本题以弗兰克·杰克逊 1982 年发表于 The Philosophical Quarterly 的「Epiphenomenal Qualia」（第 32 卷第 127 期，第 127–136 页）为一手起点，文末署名为 Monash University；同文把这一论证称为 “the Knowledge argument”。[1]
+        他在 1986 年 The Journal of Philosophy 的短评「What Mary Didn't Know」（第 83 卷第 5 期，第 291–295 页）中再次陈述该论证，并澄清它并不依赖于「若未感觉过红色就逻辑上无法想象红色」这类主张，署名同样为 Monash University。[2]
+        大卫·刘易斯在「What Experience Teaches」中把「能力假说」作为对「现象信息假说」的替代，以说明何以经验是了解「那是什么样子」的最佳教师，却不必假定存在一种不可还原的非物理信息；本次打开的是一份重印本 PDF。[3]
+        杰克逊后来在题为「Mind and Illusion」的文本中写明：他一度与多数人立异，现已「capitulated」，并把有趣的问题改写成：那些看起来十分有力的、由直观出发反对物理主义的论证错在何处。[4]
+        Martine Nida-Rümelin 与 Donnchadh O Conaill 为《斯坦福哲学百科》撰写的条目「Qualia: The Knowledge Argument」（2002 年 9 月 3 日首次发布，实质性修订日期为 2024 年 3 月 1 日）综述了能力假说、相识（acquaintance）假说以及「新知识 / 旧事实」等物理主义回应；本次仅将条目用作文献地图，不把其中对其他作者的转述当成那些作者的原文来摘句。[5]
+    summary: >-
+      杰克逊在 1982 年的论文里称自己为 “qualia freak”：他认为身体感觉与某些知觉经验具有纯粹物理信息所不包括的特征。为了把这一点从「对某些人来说直观为真、对另一些人则不然」的争执，推进成尽可能多人都会接受前提的论证，他提出了「知识论证」。[1]
+      该论证的典型版本是玛丽的房间。玛丽是一位卓越的科学家，因故只能在黑白房间里通过黑白监视器研究世界；她专攻视觉神经生理学，并被假定获得了关于我们看见成熟番茄或天空时「所发生之事」的全部物理信息。当她被释放、或得到一台彩色监视器时，她是否会学到任何新东西？杰克逊认为，显而易见她会学到某种关于世界以及我们视觉经验的东西；而她先前已经拥有全部物理信息，因此物理主义为假。[1]
+      1986 年的短评把物理主义表述为一种「挑战性的」论题：实际世界不仅大体上是物理的，而且完全是物理的；若物理主义为真，则完备的物理知识就是完备的知识本身。可是玛丽被放出来时，她将学会「看见红色的东西是什么样子」，这被正确地称为学习，因此物理主义为假。[2]
+      物理主义的一种有影响的回应是刘易斯所说的「能力假说」：获得一种新经验，主要是获得记忆、想象与再识别等能力，而不是获得一种与物理信息种类不同的「现象信息」。按此看法，玛丽可以在出来时「有所得」，却不必因此证明还存在物理事实之外的事实。[3]
+      杰克逊后来改变了立场。在「Mind and Illusion」中，他写自己已转向与科学站在一起的多数一边，并试图在表征主义的经验理论下说明知识论证错在何处；这次改变是他本人写下的，不是后人的转述。[4]
+      需要把本题与已经收于本站的「意识的困难问题」区分开来：此处追问的不是一般地「何以物理过程伴随主观体验」，而是一个更窄的知识论论证——在已经知道全部物理事实的假定下，新的颜色经验是否仍提供新知识。
+    definitions:
+    - term: 物理信息与物理主义（physical information / physicalism）
+      text: >-
+        杰克逊用 “physical information” 指物理、化学、生物科学所提供的、以及随它自动而来的那类信息，包括神经系统过程的功能角色。物理主义则被他表述为：一切（正确的）信息都是物理信息。[1]
+        在 1986 年的短评里，他又把物理主义说成「实际世界完全是物理的」这一更强论题，因而完备的物理知识必须是完备的知识本身。[2]
+    - term: 感受质（qualia）
+      text: >-
+        杰克逊用来指身体感觉与某些知觉经验中、纯粹物理信息所不能包括的那些特征，例如痛的「伤痛性」、痒的「痒感」，以及尝柠檬、嗅玫瑰、看天空时的特征性经验。知识论证的结论是：这些感受质被排除在物理主义的故事之外。[1]
+    - term: 知识论证 / 玛丽的房间（the knowledge argument / Mary’s room）
+      text: >-
+        杰克逊在 1982 年论文第一节提出、并在 1986 年再次陈述的论证。其典型设定是：一位掌握全部物理信息、却从未以彩色方式看过世界的科学家，在第一次看见颜色时似乎学到了新东西；若物理主义为真，她在出来前就应已经知道一切；因此物理主义为假。[1][2]
+    - term: 能力假说（ability hypothesis）
+      text: >-
+        刘易斯提出的替代说明：所谓学会一种经验「是什么样子」，主要是获得记忆、想象与再识别等能力，而不是获得一种与物理信息相独立的现象信息。因此，经验可以是了解「那是什么样子」的最佳教师，却不必由此推出物理主义为假。[3]
+    milestones:
+    - year: '1982'
+      name: 杰克逊发表「Epiphenomenal Qualia」，提出知识论证与玛丽的房间
+      explanation: >-
+        The Philosophical Quarterly 第 32 卷第 127 期，1982 年 4 月，第 127–136 页。作者文末署名为 Monash University。论文第一节陈述知识论证，并以玛丽为例；第四节则讨论感受质的因果角色，为副现象论辩护。[1]
+    - year: '1986'
+      name: 杰克逊发表「What Mary Didn't Know」，重述并澄清知识论证
+      explanation: >-
+        The Journal of Philosophy 第 83 卷第 5 期，1986 年 5 月，第 291–295 页，栏目为 “Comments and Criticism”。署名仍为 Monash University。该文回应 Paul M. Churchland 的反驳，并强调论证关乎玛丽出来前的知识总体是否完备，而不是想象力或知识的内涵性。[2]
+    - year: '2003'
+      name: 杰克逊在「Mind and Illusion」中写明自己已放弃以知识论证反驳物理主义
+      explanation: >-
+        本次打开的是一份无期刊版权页的 A4 打字稿 PDF，文题为 “Mind and Illusion”，作者署名为 Frank Jackson；文件元数据中的创建日期为 2003 年 8 月 20 日。文中他明确说自己已经 “capitulated”，并把问题转为那些由直观出发反对物理主义的论证错在何处。[4]
+        由于该文件本身未印出期刊或文集的出版项，此处不以记忆补写出处，只依据实际打开的文本。
+    views:
+    - position: 玛丽在第一次看见颜色时学到了新东西；而她先前已有全部物理信息，因此物理主义为假
+      consensus_role: >-
+        知识论证的原初立场，由杰克逊在 1982 与 1986 年明确提出；它是当代心灵哲学中被讨论最多的反物理主义论证之一，但其结论并未成为共识
+      evidence:
+        label: 思想实验与概念论证，不是一项可在实验室中完成的经验研究
+        note: >-
+          论证的关键前提是：在「她已获得全部物理信息」这一理想化设定下，释放后她仍会学到关于视觉经验的某种东西。杰克逊自己也说，其论战力量在于「一个人可以拥有全部物理信息，却仍未拥有全部应有信息」这一中心主张难以否认。[1]
+          1986 年他进一步限定：论证并不依赖「未感觉过红色就无法想象红色」，也不依赖对知识内涵性的错误假定；要害是出来前她的知识总体是否完备。[2]
+          这一直观可以被拒绝、被重新描述，或被限制为只涉及能力而非事实；这些都是后来的争点，而不是 1982 年文本已经自行消解的点。
+      holders:
+      - name: Frank Jackson
+        identity: >-
+          「Epiphenomenal Qualia」（1982）与「What Mary Didn't Know」（1986）的作者；两文文末均署名为 Monash University。[1][2]
+      argument: >-
+        1982 年论文先用「弗雷德」这一色彩辨别力超常者作铺垫：即使我们得到关于他的全部物理与功能信息，似乎仍不知道那种「多出来的颜色」是什么样子；玛丽则把同一论点落到正常颜色经验上。[1]
+        玛丽在黑白房间里通过黑白监视器成为视觉神经生理学的专家，并被假定获得「当我们看见成熟番茄或天空、并使用『红』『蓝』等词时，所发生之事」的全部物理信息——包括哪些波长组合刺激视网膜，以及这如何经由中枢神经系统导致她说出「天空是蓝的」。[1]
+        杰克逊问：当她被释放、或得到彩色监视器时，她会不会学到任何东西？「似乎显而易见，她会学到某种关于世界以及我们对其视觉经验的东西。那么，她先前的知识就是不完备的。可她已经有了全部物理信息。因此，还有比这更多的东西，而物理主义为假。」[1]
+        同一风格的论证也可用于味觉、听觉与身体感觉：在每一情形中，感受质都被认为留在了物理主义故事之外。[1]
+        1986 年的表述把逻辑结构说得更紧：若物理主义为真，她便知道一切；若出来后她仍学会「看见红的东西是什么样子」，而这被正确地称为学习，则物理主义为假。[2]
+        需要注意：1982 年论文的标题与第四节还为「副现象的感受质」辩护，主张感受质可以是物理过程的结果、却不具有物理后果。知识论证本身攻击的是「一切信息皆为物理信息」；副现象论是杰克逊当时为感受质安排的一种形上位置，而不是知识论证每一步都已经证明的东西。
+      quotes:
+      - text: >-
+          What will happen when Mary is released from her black and white room or is given a colour television monitor? Will she learn anything or not? It seems just obvious that she will learn something about the world and our visual experience of it. But then it is inescapable that her previous knowledge was incomplete. But she had all the physical information. Ergo there is more to have than that, and Physicalism is false.
+        text_zh: >-
+          当玛丽从她的黑白房间中被释放，或得到一台彩色电视监视器时，会发生什么？她会不会学到任何东西？似乎显而易见，她会学到某种关于世界以及我们对其视觉经验的东西。那么，便不可避免地，她先前的知识是不完备的。可她已经有了全部物理信息。因此，还有比这更多的东西，而物理主义为假。
+        attribution: Frank Jackson, “Epiphenomenal Qualia”
+        locator: The Philosophical Quarterly 32 (1982)，第 130 页。本次据打开的课程 PDF 过录，并与另一份同样来源的扫描件核对过 OCR。
+        ref: 1
+      - text: >-
+          If physicalism is true, she knows all there is to know. For to suppose otherwise is to suppose that there is more to know than every physical fact, and that is just what physicalism denies.
+        text_zh: >-
+          若物理主义为真，她便知道一切应知之事。若作相反的假定，就是假定在每一个物理事实之外还有更多应知的东西，而这正是物理主义所否认的。
+        attribution: Frank Jackson, “What Mary Didn't Know”
+        locator: The Journal of Philosophy 83 (1986)，第 291 页
+        ref: 2
+      - text: >-
+          It seems, however, that Mary does not know all there is to know. For when she is let out of the black-and-white room or given a color television, she will learn what it is like to see something red, say. This is rightly described as learning-she will not say "ho, hum." Hence, physicalism is false.
+        text_zh: >-
+          然而，玛丽似乎并不知道一切应知之事。因为当她被放出黑白房间、或得到一台彩色电视时，她将会学会——比方说——看见红的东西是什么样子。这被正确地称为学习：她不会说「哦，不过如此」。因此，物理主义为假。
+        attribution: Frank Jackson, “What Mary Didn't Know”
+        locator: The Journal of Philosophy 83 (1986)，第 291 页
+        ref: 2
+    - position: 玛丽在出来时可获得新的能力（记忆、想象、再识别），但不获得一种与物理信息种类不同的现象信息，因此知识论证并不推翻物理主义
+      consensus_role: >-
+        物理主义回应中最常被点名的路线之一；它承认「有所得」的直观，但把所得重新描述为能力（know-how），而不是新的命题性或现象事实
+      evidence:
+        label: 哲学论文中的概念替代说明，不是对新的实验数据的报告
+        note: >-
+          刘易斯把「现象信息假说」视为一种非常特异的、唯物主义者必须拒绝的假设，并以「能力假说」取而代之。[3]
+          他引述 Laurence Nemirow 对「理解一种经验」的能力式说明，并补充说：新经验使你获得事后记忆与想象该经验、以及在它再次出现时加以识别的能力。[3]
+          本次打开的是一份扫描重印本，OCR 在个别词上有缺损，故只摘录可以逐字核对的短句，不把扫描不清的长段写成引语。
+          其他物理主义策略（如相识假说、现象概念策略）在 SEP 条目中有综述，但本次未打开其代表性原论文，故不作为独立观点来展开或摘句。[5]
+      holders:
+      - name: David Lewis
+        identity: >-
+          「What Experience Teaches」的作者。本次打开的重印本将此文列为 “What Experience Teaches / David Lewis”；杰克逊在「Mind and Illusion」脚注中亦将此文与 Nemirow 的相关论文并列为能力进路的文献。[3][4]
+      argument: >-
+        刘易斯并不否认「经验是了解一种新经验是什么样子的最佳教师」这一常识。他否认的是：由此可以推出，除物理信息之外还存在一种不可还原的「现象信息」，而玛丽在黑白房间里无论掌握多少物理事实都无法得到这种信息。[3]
+        他先把对方的假设说清楚：当获得一种经验时，我们得到的是与物理信息种类不同的信息，两种可能性可以在物理上完全相同却在现象上不同。[3]
+        能力假说则给出另一幅图景。学会一种经验「是什么样子」，主要是获得一组能力：事后记得那种经验、在想象中再现它、并在它再次出现时加以识别；若当时还知道其名称，也可以把名称与该经验重新对应起来。[3]
+        按此说明，玛丽走出房间时确实「有所得」——她现在能够想象红色、识别红色、回忆第一次看见红色——但这不必是她以前作为完备物理知识拥有者所遗漏的某个事实。少掉的不是世界清单上的一项，而是一种技能。
+        这一回应的争议在于：把「知道看见红色是什么样子」全部说成能力，是否说得太少；以及，即使能力增加了，是否仍有一种关于「那是什么样子」的知识不能被能力穷尽。这些反驳在后来的文献中被广泛讨论，但需要打开那些论文才能逐条核对，本次不以转述代替原文。
+      quotes:
+      - text: >-
+          There is an alternative hypothesis about what it is to learn what an experience is like: the ability hypothesis.
+        text_zh: >-
+          关于学会一种经验是什么样子，存在一种替代假说：能力假说。
+        attribution: David Lewis, “What Experience Teaches”
+        locator: 本次打开的重印本第 98 页（页码印于运行页眉处）
+        ref: 3
+      - text: >-
+          If you have a new experience, you gain abilities to remember and to imagine. After you taste Vegemite, and you learn what it's like, you can afterward remember the experience you had.
+        text_zh: >-
+          若你有了一种新经验，你便获得了记忆与想象的能力。在你尝过 Vegemite、并学会那是什么样子之后，你随后便能记起你曾有过的那种经验。
+        attribution: David Lewis, “What Experience Teaches”
+        locator: 本次打开的重印本第 99 页
+        ref: 3
+    - position: 物理主义的理由已经足够强，知识论证必定在某处出错；有待说明的是它错在何处，而不是用它来反驳物理主义
+      consensus_role: >-
+        这是论证提出者本人后来的转向，不能代表知识论证的原初立场，也不能自动代表物理主义内部的统一答案
+      evidence:
+        label: 作者本人后来的哲学论文，对早先论证作出明确改口
+        note: >-
+          在打开的「Mind and Illusion」文本中，杰克逊写明：多数当代哲学家在科学与那些直观之间选择科学；「虽然我一度与多数人立异，我已经屈服（capitulated），现在把有趣的问题看作是：那些由直观出发反对物理主义、并且显得如此有力的论证，错在何处。」[4]
+          他并说，自己已有一段时间认为物理主义的理由足够强，因而可以确信这些论证必在某处出错，问题是「某处」在哪里；该文试图为知识论证给出一个他所赞同的答案，这一答案依赖对感觉经验的表征主义说明，并主张在思考颜色经验「是什么样子」时，有一种普遍的幻觉把我们引入歧途。[4]
+          本次打开的 PDF 没有印出期刊或文集的版权页，故不补写未在文件中出现的出版项；引语只取文中可见的段落。
+      holders:
+      - name: Frank Jackson
+        identity: >-
+          「Mind and Illusion」的作者；该文明确将其早先立场称为已经放弃的 “old ways”。[4]
+          1982 与 1986 年论文中的机构署名是 Monash University；此份后来的打字稿未另印所属机构。
+      argument: >-
+        这一后来的文本首先把当代心灵哲学的张力写成：科学强烈指向某种物理主义，而某些牢固的直观则暗示，任何纯物理的心灵故事都有严重遗漏。[4]
+        杰克逊不再站在「用这些直观反驳物理主义」的一边。他要做的，是在承认物理主义的前提下，定位知识论证的失误之处。[4]
+        他仍然认真对待知识论证所依赖的认识直观——不能单从关于我们与世界的纯物理信息，演绎出事物对我们看来如何，尤其是在颜色方面——并认为玛丽的故事把「不可演绎」这一点说得鲜明。[4]
+        他先讨论一种「非常流行的」打发该论证的方式，并解释自己为何不为所动，从而提出任何令他满意的物理主义答复都应满足的约束；其余篇幅则给出他所赞同的诊断，其中关键是感觉经验的表征主义说明。[4]
+        对本题而言，最重要的文献事实是：提出知识论证的同一位作者，后来在自己的文字里放弃了用它来否定物理主义。至于他后来的表征主义诊断是否成功，本身仍是可以争论的，不能仅凭改口这一事实来判决 1982 年的论证已经「被驳倒」。
+      quotes:
+      - text: >-
+          Most contemporary philosophers given a choice between going with science and going with intuitions, go with science. Although I once dissented from the majority, I have capitulated and now see the interesting issue as being where the arguments from the intuitions against physicalism—the arguments that seem so compelling—go wrong.
+        text_zh: >-
+          多数当代哲学家若必须在追随科学与追随直观之间作选择，会选择追随科学。虽然我一度与多数人立异，我已经屈服，现在把有趣的问题看作是：那些由直观出发反对物理主义、并且显得如此有力的论证，错在何处。
+        attribution: Frank Jackson, “Mind and Illusion”
+        locator: 本次打开的打字稿首页（PDF 第 1 页正文）
+        ref: 4
+    open_parts: >-
+      即使同意玛丽「有所得」，仍未决定她所得的是新的事实、新的能力，还是用新概念去把握旧事实。能力假说、相识假说以及「新知识 / 旧事实」（包括后来常被称为现象概念策略的进路）都是为回答这一问题而提出的；本次只打开了刘易斯对能力假说的陈述，以及其他路线仅在 SEP 条目中的综述，故不假装已经逐一核对那些原论文。[3][5]
+      杰克逊本人的改口说明：知识论证的提出者并不认为该论证必须永远被当作反物理主义的证明来坚持；但这并不能自动告诉读者，1982 年论证的哪一步被他后来认为是错的，除非进入「Mind and Illusion」后半部的表征主义细节——那些细节本身仍可被质疑。
+      思想实验的理想化（「全部物理信息」「从未见过颜色」）是否合法、颜色经验的表征内容是否足以消除「还剩一点什么」的直观，也都还是开放问题。本题只处理知识论证与玛丽的房间，并不替代对「意识的困难问题」的一般讨论。
+    references:
+    - id: 1
+      citation: >-
+        Jackson, F. (1982). Epiphenomenal qualia. The Philosophical Quarterly, 32(127), 127–136. 本次打开并核对的课程 PDF：https://courses.physics.illinois.edu/phys419/sp2021/Jackson1982_EpiphenomenalQualia.pdf ；并对照 https://beisecker.faculty.unlv.edu/Courses/PHIL-352/Dave%20-%20Consciousness%20PDFs/Jackson%20-%20Epiphenomenal%20Qualia/Jackson%20-%20Epiphenomenal%20Qualia.pdf
+      url: https://courses.physics.illinois.edu/phys419/sp2021/Jackson1982_EpiphenomenalQualia.pdf
+    - id: 2
+      citation: >-
+        Jackson, F. (1986). What Mary didn't know. The Journal of Philosophy, 83(5), 291–295. 本次打开并核对的课程 PDF：https://web.ics.purdue.edu/~drkelly/JacksonWhatMaryDidntKnow1986.pdf
+      url: https://web.ics.purdue.edu/~drkelly/JacksonWhatMaryDidntKnow1986.pdf
+    - id: 3
+      citation: >-
+        Lewis, D. What Experience Teaches. 本次打开并据以摘句的是 Andrew M. Bailey 站点上的扫描重印本（可见页码约第 77 页以降，能力假说一节印于第 98–99 页）：https://www.andrewmbailey.com/dkl/What_Experience_Teaches.pdf
+      url: https://www.andrewmbailey.com/dkl/What_Experience_Teaches.pdf
+    - id: 4
+      citation: >-
+        Jackson, F. Mind and Illusion. 本次打开的是 https://www.informationphilosopher.com/solutions/philosophers/jackson/Mind_And_Illusion.pdf 所载 A4 打字稿（文件元数据创建日期为 2003 年 8 月 20 日）；该文件未印出期刊或文集的出版项，故不补写未见于文件本身的出处。
+      url: https://www.informationphilosopher.com/solutions/philosophers/jackson/Mind_And_Illusion.pdf
+    - id: 5
+      citation: >-
+        Nida-Rümelin, M., & O Conaill, D. (2024). Qualia: The knowledge argument. The Stanford Encyclopedia of Philosophy. First published 3 September 2002; substantive revision 1 March 2024.
+      url: https://plato.stanford.edu/entries/qualia-knowledge/
+
+- id: 2026-12-01-psych-loss
+  date: '2026-12-01'
+  category: psychology
+  title_zh: 为什么损失往往比同等收益更令人在意？
+  title_en: Why do losses loom larger than gains?
+  commentary: 若人们对得失的感受只取决于最终财富，损失与同等规模的收益就应对称地进入评价。把「损失更令人在意」写成价值函数在参照点两侧不对称，才能把这一日常直觉接上可检验的选择理论，并分清它最初是在风险决策里提出的，后来才被推广到无风险选择。
+  source_name: Econometrica — Kahneman & Tversky (1979)
+  source_url: 'https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Kahneman_Tversky_1979_Prospect_theory.pdf'
+  author: Daniel Kahneman and Amos Tversky
+  source_type: curated
+  tags:
+  - 损失厌恶
+  - 前景理论
+  - 决策
+  - 行为经济学
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-01'
+    consensus:
+      label: 在描述性决策理论中，「损失比同等收益影响更大」是前景理论价值函数的核心定性特征之一，并已被推广到无风险选择；它被广泛用作解释框架，但 1979 年论文并未给出单一的普遍系数，后来文献中常被引用的 2.25 只是 1992 年一篇论文对其实验数据、在特定参数形式下的中位数估计
+      note: >-
+        本题以本次打开的 Daniel Kahneman 与 Amos Tversky（此为 1979 年文中的署名顺序）,《Prospect Theory: An Analysis of Decision under Risk》, Econometrica 第 47 卷第 2 期（1979 年 3 月），第 263–291 页为起点。[1] 该文讨论的是风险下的决策（带陈述概率的简单前景），原文使用「损失比收益更令人在意」（losses loom larger than gains）以及「损失的价值函数比收益更陡」等表述，本次检索未见其使用「loss aversion」这一后来才标准化的术语。无风险选择中的损失厌恶，使用本次打开的 Amos Tversky 与 Daniel Kahneman,《Loss Aversion in Riskless Choice: A Reference-Dependent Model》, Quarterly Journal of Economics 第 106 卷第 4 期（1991 年 11 月），第 1039–1061 页。[2] 系数 2.25 仅来自本次打开的 Tversky 与 Kahneman,《Advances in Prospect Theory: Cumulative Representation of Uncertainty》, Journal of Risk and Uncertainty 第 5 卷（1992），第 297–323 页，对累积前景理论参数的中位数估计；两位作者当时分别署名为 Stanford University Department of Psychology 与 University of California at Berkeley Department of Psychology。[3] 1979 年与 1991 年原文均未刊载机构署名，故不补写这两篇的任职单位。本次没有打开后来关于该系数大小、可复制性或文化差异的元分析，故不把 2.25 写成普遍定律。
+    summary: >-
+        期望效用理论通常把风险决策写成对最终财富或最终状态的效用加权。Kahneman 与 Tversky 1979 年提出前景理论，作为风险决策的描述性替代：价值被赋予收益与损失，而不是最终资产；概率则被决策权重所取代。价值函数通常在收益上为凹、在损失上为凸，并且一般来说对损失比对于收益更陡。[1] 他们把这第三点写成福利变动态度上的一个显著特征：损失比收益更令人在意；失去一笔钱所带来的痛楚，看起来大于得到同一笔钱所带来的愉快。对称的公平赌博因此对多数人没有吸引力，由此可以推出损失一侧的价值函数更陡。[1]
+        这一不对称是相对于参照点而言的。在编辑阶段，人们通常把结果知觉为收益与损失，而不是财富或福利的最终状态；收益与损失相对于某个中性参照点来定义，该参照点通常对应于当前的资产状况，但其位置也可以被问题的表述和决策者的预期所改变。[1] 他们总结的价值函数有三条性质：(i) 定义在对参照点的偏离上；(ii) 一般在收益上为凹，通常在损失上为凸；(iii) 对损失比对于收益更陡。这样的函数呈 S 形，并且在参照点处最陡。[1]
+        需要分清论域。1979 年的理论是为带货币结果和陈述概率的简单前景而发展的，也就是风险下的选择；他们提到，关于价值函数形状的假设曾依据无风险情境中对收益与损失的反应，然后提议从风险选择中导出的价值函数具有同样特征。[1] 把「损失厌恶」这一术语明确用于无风险的消费者选择，是 Tversky 与 Kahneman 1991 年的工作：其核心假定是，损失与不利因素对偏好的影响大于收益与有利因素；他们把参照依赖、损失厌恶与敏感性递减三条性质，从风险决策推广到无风险选择，并用来说明禀赋效应、现状偏见等现象。[2]
+        至于「损失大约比收益更令人在意多少」，1979 年的论文只给出定性的陡峭性，没有报告一个普遍系数。1992 年的累积前景理论论文，为了给其实验数据一个简约描述，在设定参数形式后对每位被试分别估计；价值函数的中位数指数在收益与损失上都是 0.88，损失厌恶参数 λ 的中位数是 2.25。[3] 作者同时提醒，采用特定参数形式会把对理论的一般检验与对该形式的检验混在一起，因而他们把重点放在定性性质而非拟合优度上。[3] 这一 2.25 因此是该文、该实验、该设定下的中位数估计，而不是已经核对过的普遍倍数。
+    definitions:
+    - term: 前景理论（prospect theory）
+      text: >-
+        Kahneman 与 Tversky 1979 年提出的、作为期望效用理论之描述性替代的风险决策模型。它区分编辑与评价两个阶段；评价时，价值被赋予收益与损失而非最终资产，概率被决策权重所取代。该文讨论的是带货币结果和陈述概率的简单前景。[1]
+    - term: 参照点（reference point）
+      text: >-
+        用来把结果编码为收益或损失的中性点。1979 年的论文写明：人们通常把结果知觉为收益与损失，它们相对于某个中性参照点来定义；该参照点通常对应于当前资产状况，此时收益与损失就与实际收付的数额一致，但其位置也可以被问题的表述和决策者的预期所影响。[1]
+    - term: 价值函数（value function）
+      text: >-
+        前景理论中定义在对参照点之偏离上的函数。Kahneman 与 Tversky 提出它通常在参照点之上（收益）为凹，在参照点之下（损失）为凸，并且对损失比对于收益更陡，从而呈在参照点处最陡的 S 形。[1]
+    - term: 损失厌恶（loss aversion）
+      text: >-
+        Tversky 与 Kahneman 1991 年给出的明确表述是：函数在负域比在正域更陡；损失比相应的收益更令人在意。他们把这一性质与参照依赖、敏感性递减一并，从风险决策延伸到无风险选择。[2] 1979 年的论文已经用「损失比收益更令人在意」和「损失的价值函数更陡」来陈述同一定性特征，但本次打开的 1979 年文本中未见「loss aversion」这一术语。[1]
+    milestones:
+    - year: '1979'
+      name: Kahneman 与 Tversky 发表《前景理论：风险下的决策分析》
+      explanation: >-
+        Econometrica 第 47 卷第 2 期，第 263–291 页。署名顺序为 Daniel Kahneman and Amos Tversky。论文提出前景理论，并把价值函数写成对损失比对于收益更陡；讨论域是风险下的选择。本次打开的原文未刊载作者机构。[1]
+    - year: '1991'
+      name: Tversky 与 Kahneman 发表《无风险选择中的损失厌恶：一个参照依赖模型》
+      explanation: >-
+        Quarterly Journal of Economics 第 106 卷第 4 期，第 1039–1061 页。署名顺序改为 Amos Tversky and Daniel Kahneman。该文把损失厌恶明确用于无风险的消费者选择，并讨论现状偏见等含义。本次打开的原文未刊载作者机构。[2]
+    - year: '1992'
+      name: Tversky 与 Kahneman 发表《前景理论的进展：不确定性的累积表征》
+      explanation: >-
+        Journal of Risk and Uncertainty 第 5 卷，第 297–323 页。提出累积前景理论，并把损失厌恶参数 λ 在其实验数据上的中位数估计为 2.25。作者当时分别署名为 Stanford University, Department of Psychology 与 University of California at Berkeley, Department of Psychology。[3]
+    views:
+    - position: 在风险决策中，人们评价的是相对于参照点的收益与损失，而不是最终资产；价值函数呈 S 形，并且对损失比对收益更陡，因而损失比同等收益更令人在意
+      consensus_role: 前景理论的核心描述性命题，也是「损失更令人在意」这一提法的原文出处；它首先是对风险前景的理论，而不是对所有无风险交易的直接定律
+      evidence:
+        label: 一篇 1979 年的理论与实验论文，主要依据学生对假想选择问题的回答，并以少量在斯德哥尔摩大学与密歇根大学重复的模式作为对照
+        note: >-
+          作者写明，这些演示基于学生与大学教师对假想选择问题的回答，并以以色列镑计值；部分问题也曾交给斯德哥尔摩大学与密歇根大学的学生和教师，模式与以色列被试基本相同。[1] 他们承认，依赖假想选择会引发关于方法效度与结果可推广性的明显疑问，同时认为当时用来检验效用理论的其他方法也有严重缺点。[1] 关于「损失更令人在意」，文中引用了 Galanter 与 Pliner 的量表研究，并主要用对称公平赌博不受欢迎来推导价值函数在损失一侧更陡；这是定性论证，不是对某一普遍倍数的估计。[1]
+      holders:
+      - name: Daniel Kahneman
+        identity: 1979 年该文第一作者。本次打开的原文未刊载机构署名，故不补写任职单位。[1]
+      - name: Amos Tversky
+        identity: 1979 年该文第二作者。本次打开的原文未刊载机构署名，故不补写任职单位。[1]
+      argument: >-
+        若效用定义在最终资产上，并且对钱是凹的，人们应当表现为风险规避；但 Kahneman 与 Tversky 表明，风险态度随问题是「确定的收益」还是「确定的损失」而改变，而且人们通常忽略各前景所共有的成分。他们于是把评价对象从最终状态改写成对参照点的偏离。[1] 参照点通常是当前资产，但编辑方式可以改变何者为得、何者为失。
+        在此坐标里，价值函数有三个被他们明确列出的性质：定义在偏离上、收益上凹而损失上凸、对损失更陡。[1] 第三点直接对应本题的提法。他们观察到，失去一笔钱的痛楚看起来大于得到同一笔钱的愉快，而且形式为（x, 0.50; −x, 0.50）的对称公平赌博对多数人明显没有吸引力；在他们的评价方程下，这蕴含 v(x) < −v(−x)，并且在导数存在时，损失一侧比收益一侧更陡。[1]
+        必须保持论域：这些命题是为风险前景写出的描述性理论。作者自己也区分了无风险情境中对收益与损失的反应，与从风险选择中导出的价值函数；前者是形状假设的来源之一，后者才是 1979 年模型直接处理的对象。[1] 把同一不对称写成无风险选择中的「损失厌恶」，是后来的工作。
+      quotes:
+      - text: >-
+          The value function is normally concave for gains, commonly convex for losses, and is generally steeper for losses than for gains.
+        text_zh: 价值函数通常在收益上为凹，通常在损失上为凸，并且一般来说对损失比对于收益更陡。
+        attribution: 'Daniel Kahneman and Amos Tversky, Prospect Theory: An Analysis of Decision under Risk'
+        locator: Econometrica 47(2), 1979, 第 263 页，摘要
+        ref: 1
+      - text: >-
+          A salient characteristic of attitudes to changes in welfare is that losses loom larger than gains. The aggravation that one experiences in losing a sum of money appears to be greater than the pleasure associated with gaining the same amount [17].
+        text_zh: 对福利变动之态度的一个显著特征是：损失比收益更令人在意。一个人因失去一笔钱所感到的痛楚，看起来大于因得到同一笔钱所感到的愉快。
+        attribution: 'Daniel Kahneman and Amos Tversky, Prospect Theory: An Analysis of Decision under Risk'
+        locator: Econometrica 47(2), 1979, 第 279 页
+        ref: 1
+      - text: >-
+          In summary, we have proposed that the value function is (i) defined on deviations from the reference point; (ii) generally concave for gains and commonly convex for losses; (iii) steeper for losses than for gains.
+        text_zh: 总之，我们提出价值函数是：(i) 定义在对参照点的偏离上；(ii) 一般在收益上为凹，通常在损失上为凸；(iii) 对损失比对于收益更陡。
+        attribution: 'Daniel Kahneman and Amos Tversky, Prospect Theory: An Analysis of Decision under Risk'
+        locator: Econometrica 47(2), 1979, 第 279 页
+        ref: 1
+    - position: 同一不对称也出现在无风险选择中：损失与不利因素对偏好的影响大于收益与有利因素，从而可以解释现状偏见等与初始赋予有关的现象
+      consensus_role: 把 1979 年在风险决策中表述的陡峭性，明确命名为损失厌恶并推广到无风险消费者选择的主要文本
+      evidence:
+        label: 一篇 1991 年的理论文章，回顾并重新分析既有实验演示（如杯子与现状实验），而不是一次新的大规模估计
+        note: >-
+          作者开篇即把标准模型写成：偏好不依赖于当前资产，无差异曲线可以不参照当前持有来绘制；他们主张存在大量证据表明初始赋予的确重要，即使在没有交易成本或收入效应时，交换比率也可因何者为得、何者为失而不同。[2] 文中对杯子、现状偏见等例子的讨论，是对既有实验的理论重构。本次不以文中转述的具体中位数美元数字为独立新估计，因为那些原始实验报告本身未作为独立文本打开。
+      holders:
+      - name: Amos Tversky
+        identity: 1991 年该文第一作者。本次打开的原文未刊载机构署名，故不补写任职单位。[2]
+      - name: Daniel Kahneman
+        identity: 1991 年该文第二作者。本次打开的原文未刊载机构署名，故不补写任职单位。[2]
+      argument: >-
+        1991 年的论文首先把 1979 年价值函数的三条性质重新命名并条理化：参照依赖（价值的载体是相对于参照点定义的收益与损失）、损失厌恶（函数在负域比正域更陡，损失比相应收益更令人在意）、敏感性递减（收益与损失的边际效用都随其大小下降）。他们写明，本文把这三条性质应用到无风险选择的分析上，从而扩展他们先前对不确定条件下选择的处理。[2]
+        在无风险域里，损失厌恶不再只表现为「对称赌博不受欢迎」，而表现为：同一属性上的差异，当被评价为损失时，一般比被评价为收益时有更大的影响。[2] 由此可以直接推出对现状的偏向：卖方把放弃已持有的物品看成损失，选择者把得到同一物品看成收益，双方对同一差异的加权因而不同。作者强调，这一分析针对的是无风险的消费者选择，不能被混同为 1979 年风险前景实验的简单重复；但它表明，「损失更令人在意」并不只是赌博态度里的现象。
+      quotes:
+      - text: >-
+          The central assumption of the theory is that losses and disadvantages have greater impact on preferences than gains and advantages.
+        text_zh: 该理论的核心假定是：损失与不利因素对偏好的影响，大于收益与有利因素。
+        attribution: 'Amos Tversky and Daniel Kahneman, Loss Aversion in Riskless Choice: A Reference-Dependent Model'
+        locator: Quarterly Journal of Economics 106(4), 1991, 第 1039 页
+        ref: 2
+      - text: >-
+          Loss aversion: the function is steeper in the negative than in the positive domain; losses loom larger than corresponding gains.
+        text_zh: 损失厌恶：函数在负域比在正域更陡；损失比相应的收益更令人在意。
+        attribution: 'Amos Tversky and Daniel Kahneman, Loss Aversion in Riskless Choice: A Reference-Dependent Model'
+        locator: Quarterly Journal of Economics 106(4), 1991, 第 1039 页
+        ref: 2
+    - position: 「大约 2 倍」并不是 1979 年论文给出的普遍定律；在 1992 年累积前景理论的一篇实验估计中，损失厌恶参数 λ 的中位数为 2.25，且这一数字依赖于所选参数形式与该样本
+      consensus_role: 后来文献中最常被引用的数量化表述之一，必须按其原文精确归到 1992 年的估计，而不能写成 1979 年的发现
+      evidence:
+        label: 同一作者 1992 年论文中、对累积前景理论参数所作的非线性回归；中位数来自该实验的被试，不是跨研究的元分析
+        note: >-
+          作者写明，估计一个像累积前景理论这样的复杂选择模型是成问题的：若不约束相关函数，每位被试的参数过多；若假定一种参数形式（例如幂效用），又会把对理论的一般检验与对该形式的检验混在一起。因此他们把重点放在数据的定性性质上；给出参数只是为了对该组数据作简约描述。他们用非线性回归分别估计每位被试在方程（5）与（6）中的参数。[3] 据此，价值函数的中位数指数在收益与损失上都是 0.88，λ 的中位数是 2.25，γ 与 δ 的中位数分别是 0.61 与 0.69。[3] 本次没有打开后来质疑该系数大小、稳定性或文化差异的研究，故不把 2.25 外推为普遍倍数。
+      holders:
+      - name: Amos Tversky
+        identity: 1992 年该文署名为 Stanford University, Department of Psychology。[3]
+      - name: Daniel Kahneman
+        identity: 1992 年该文署名为 University of California at Berkeley, Department of Psychology。[3]
+      argument: >-
+        若问「损失比收益更令人在意多少」，1979 年的文本只提供定性判断和由对称赌博推出的不等式，并没有给出一个叫作 λ 的普遍系数。数量化出现在 1992 年的累积前景理论中。该文把前景理论改写成对累积（而非可分）决策权重的表述，并再次调用敏感性递减与损失厌恶来解释价值函数与权重函数的特征弯曲。[3]
+        在报告实验时，作者先指出，若采用特定参数形式，对理论的检验会与对该形式的检验缠在一起；尽管如此，为了简约描述数据，他们仍估计了这些参数。写在第 311–312 页的结果是：价值函数中位数指数为 0.88（收益与损失相同），「中位数 λ 为 2.25，表明存在显著的损失厌恶」，γ 与 δ 的中位数分别为 0.61 与 0.69。[3] 因此，2.25 应当被引用为「Tversky 与 Kahneman 1992 年对其被试、在方程（5）（6）的参数形式下得到的 λ 中位数」，而不是「前景理论证明损失总是 2.25 倍令人在意」。后来是否有更低或更高、更稳定或不稳定的估计，需要打开那些后续研究才能判断。
+      quotes:
+      - text: >-
+          The median exponent of the value function was 0.88 for both gains and losses, in accord with diminishing sensitivity. The median λ was 2.25, indicating pronounced loss aversion, and the median values of γ and δ, respectively, were 0.61 and 0.69, in agreement with equations (3) and (4) above.
+        text_zh: 价值函数的中位数指数在收益与损失上都是 0.88，这与敏感性递减相一致。中位数 λ 为 2.25，表明存在显著的损失厌恶；γ 与 δ 的中位数分别为 0.61 与 0.69，与上文方程（3）和（4）相一致。
+        attribution: 'Amos Tversky and Daniel Kahneman, Advances in Prospect Theory: Cumulative Representation of Uncertainty'
+        locator: Journal of Risk and Uncertainty 5, 1992, 第 311–312 页（该句在第 311 页末开始，隔过第 312 页的表 6 后完成）
+        ref: 3
+    open_parts: >-
+      1979 年的论证主要依赖假想选择，作者自己提出了方法效度与可推广性的疑问；后来用真实支付做的检验，本次没有打开，故不评估其改变了多少结论。1991 年把损失厌恶推广到无风险选择，但其引用的若干实验的原始报告并未作为独立文本打开。1992 年的 λ = 2.25 是特定参数形式、特定样本上的中位数，作者已提醒这种估计会与参数形式缠在一起。关于该系数的大小是否被高估、是否随文化和程序变化、以及损失厌恶是否应被看成稳定的个人特质，后续出现过复制、元分析与批评，但本次没有打开这些文献，因此只把争论的存在标出，而不引用其具体数字或结论。前景理论也并未声称能解释所有违背期望效用的现象；决策权重、框架效应与参照点如何被确定，都仍是开放问题。
+    references:
+    - id: 1
+      citation: 'Kahneman, D., & Tversky, A. (1979). Prospect theory: An analysis of decision under risk. Econometrica, 47(2), 263–291. 本次打开并核对的 PDF：https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Kahneman_Tversky_1979_Prospect_theory.pdf'
+      url: 'https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Kahneman_Tversky_1979_Prospect_theory.pdf'
+    - id: 2
+      citation: 'Tversky, A., & Kahneman, D. (1991). Loss aversion in riskless choice: A reference-dependent model. Quarterly Journal of Economics, 106(4), 1039–1061. 本次打开并核对的 PDF：https://bear.warrington.ufl.edu/brenner/mar7588/Papers/tversky-kahneman-qje1991.pdf'
+      url: 'https://bear.warrington.ufl.edu/brenner/mar7588/Papers/tversky-kahneman-qje1991.pdf'
+    - id: 3
+      citation: 'Tversky, A., & Kahneman, D. (1992). Advances in prospect theory: Cumulative representation of uncertainty. Journal of Risk and Uncertainty, 5, 297–323. 本次打开并核对的 PDF：https://psych.fullerton.edu/mbirnbaum/teaching/psych466/articles/Tversky_Kahneman_JRU_92.pdf'
+      url: 'https://psych.fullerton.edu/mbirnbaum/teaching/psych466/articles/Tversky_Kahneman_JRU_92.pdf'
+
+- id: 2026-12-01-psych-marshmallow
+  date: '2026-12-01'
+  category: psychology
+  title_zh: 棉花糖实验真正说明了什么？
+  title_en: What does the marshmallow test actually show?
+  commentary: >-
+    棉花糖实验的名气，来自「幼儿在实验室里能等多久」与十余年后学业、社会能力之间的关联；后来的大样本概念性重复则追问，这段关联有多少能在控制家庭背景与早期能力之后仍然成立。把原初主张和后来的混杂因素之争放到一起看，才能判断它到底说明了什么。
+  source_name: Science — Mischel, Shoda & Rodriguez (1989)
+  source_url: https://bingschool.stanford.edu/sites/bingschool/files/1989_mischeletal.pdf
+  author: Walter Mischel, Yuichi Shoda, Monica L. Rodriguez
+  source_type: curated
+  tags:
+  - 延迟满足
+  - 棉花糖实验
+  - 自我控制
+  - 可重复性
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-01'
+    consensus:
+      label: >-
+        在特定实验室条件下，学前儿童的自我施加延迟与后来的能力指标可以出现显著关联，这一点在原研究程序的随访中被报告过；但关联的强度、普遍性，以及在控制家庭背景与早期认知能力之后还剩多少，则已是实质性的争论，不能把它说成「已被推翻」，也不能说成「已完全重复」
+      note: >-
+        本题以 Walter Mischel、Yuichi Shoda 与 Monica L. Rodriguez 1989 年 5 月 26 日发表于 Science 第 244 卷（第 933–938 页）的综述性论文「Delay of Gratification in Children」为一手起点。该文报告：在某些学前延迟情境中，等待更久的四岁儿童后来被父母描述为更有能力，并且在「奖励被暴露、未提供策略」的条件下，延迟秒数与大学入学的 SAT 分数显著相关（SAT 样本为 35 名儿童）。[1]
+        同一篇文章已经提醒：SAT 样本很小，需要在其他人群与不同年龄上做重复。[1]
+        Tyler W. Watts、Greg J. Duncan 与 Haonan Quan 2018 年在 Psychological Science 第 29 卷第 7 期发表的「Revisiting the Marshmallow Test」是一次概念性重复：他们使用 NICHD 早期儿童保育与青少年发展研究（SECCYD）中更大、更多样的样本，并加入家庭背景、早期认知能力与家庭环境控制。[2]
+        本次未打开 Shoda、Mischel 与 Peake 1990 年的原论文全文（1989 年文中以 “in preparation” 引用；2018 年文将其作为著名随访来比较），故 1990 年论文中的样本细节只在 2018 年作者所转述的范围内提及，不另作未核对的摘句。[1][2]
+    summary: >-
+      「棉花糖实验」并不是一次孤立的测验，而是 Mischel 及其合作者长期研究「自我施加的延迟满足」的一套实验室程序。典型做法是：先让儿童理解权变——若等到实验者回来（该综述提到，程序中等待常在约 15 分钟结束），可以得到更偏好的奖励（例如两颗棉花糖对一颗）；然后儿童独自留下，研究者不引人注意地记录其等待时间。[1]
+      1989 年的 Science 论文回顾了这一程序中的个别差异、注意与认知策略实验，以及跨越十余年的随访。其核心主张是：早在学前阶段就已出现持久的自我控制差异；在某些实验室情境中等待更久的四岁儿童，后来成为在认知与社会方面更有能力的青少年，学业表现更高，也能更好地应对挫折与压力。[1]
+      该文报告的一项随访指出：在奖励被暴露且未提供策略的条件下，35 名儿童的学前延迟秒数与 SAT 语文、数学分数显著相关，相关分别为 0.42 与 0.57；线性回归斜率分别为 0.10 与 0.13（标准误 0.04 与 0.03）。当奖励被遮挡时，个别差异并不能可靠地预测父母评定或 SAT。[1]
+      作者同时写明：尽管这些关联相对可观，大部分方差仍未得到解释；SAT 样本很小，比较时必须格外谨慎，并需要在其他人群与不同年龄上重复。[1]
+      2018 年，Watts、Duncan 与 Quan 用 NICHD SECCYD 数据做了概念性重复。他们把分析重点放在母亲在孩子满月时尚未完成大学学业的儿童（n = 552，文中称约为 Shoda 等人 1990 年样本的十倍），在 54 个月时施测一种有 7 分钟上限的延迟任务，并考察一年级与 15 岁的成就与行为结果。[2]
+      在这一较低社会经济地位的子样本中，等待时间与 15 岁成就的无控制关联为 β = 0.24（SE = 0.04，p < .001）；加入更早的背景控制后降至 β = 0.08（SE = 0.03，p = .016）；再加入 54 个月时的共时控制后，关联不再显著（β = 0.05，SE = 0.03，p = .140）。行为问题综合指标即使在无控制时也几乎看不到关系。大部分与 15 岁成就有关的变异，来自能否等待至少约 20 秒，而不是在更长等待上的线性递增。[2]
+      因此，原研究说明的是：在特定条件与特定样本中，早期延迟可以预测后来的某些结果；2018 年的概念性重复说明的是：在更大、更多样、并加入混杂因素控制的样本里，这一关联变弱、更像阈值，且难以延伸到行为结果。两者需要一起读，而不能互相吞并。
+    definitions:
+    - term: 自我施加的延迟满足（self-imposed delay of gratification）
+      text: >-
+        1989 年论文所分析的那种未来取向的自我控制：自愿推迟立即可以得到的满足，以便坚持指向稍后、但更被看重的结果的行为。在实验室里，它被操作化为儿童在理解「等待则可得到更偏好奖励、中止则只得到较小奖励」之后，独自留下所坚持的时间。[1]
+    - term: 棉花糖测验（marshmallow test）
+      text: >-
+        后来对上述自我施加等待任务的通行称呼。1989 年文本举例提到「一块棉花糖对两块」「两块小饼干对五根椒盐脆饼干」这类奖品对比；2018 年的概念性重复则按儿童自己的偏好提供可食用奖品（如棉花糖、M&M’s、动物饼干），并明确把这一任务称为 “marshmallow test”。[1][2]
+        两次程序并不完全相同：1989 年回顾的原程序等待上限约为 15 分钟（有的研究为 15 至 20 分钟），2018 年任务的上限为 7 分钟。[1][2]
+    - term: 概念性重复（conceptual replication）
+      text: >-
+        Watts 等人对自己工作的定位：不是在同一所斯坦福学前机构、用完全同一程序去复制原始相关，而是在一个更大、更多样的样本中，考察经过修改的延迟任务与后来结果之间的关联，并加入原研究的双变量相关所未能调整的混杂因素。[2]
+    milestones:
+    - year: '1989'
+      name: Mischel、Shoda 与 Rodriguez 在 Science 综述延迟满足研究并报告长期随访
+      explanation: >-
+        Science 第 244 卷，1989 年 5 月 26 日，第 933–938 页。文首作者行为 Walter Mischel、Yuichi Shoda、Monica L. Rodriguez；通讯地址印为哥伦比亚大学心理学系，纽约，NY 10027。[1]
+        文中把儿童样本称为 Stanford preschoolers / Stanford preschool children，并提到斯坦福社群中的中产儿童。该文已包含后来常被引用的 SAT 相关（35 名儿童；语文 0.42，数学 0.57），并呼吁重复。[1]
+    - year: '2018'
+      name: Watts、Duncan 与 Quan 发表对棉花糖测验的概念性重复
+      explanation: >-
+        Psychological Science 第 29 卷第 7 期。作者署名为：Tyler W. Watts，纽约大学 Steinhardt School of Culture, Education, and Human Development；Greg J. Duncan 与 Haonan Quan，加州大学欧文分校教育学院。通讯作者为 Watts。收稿日期 2017 年 8 月 15 日，修订接受 2018 年 1 月 21 日；DOI 10.1177/0956797618761661。[2]
+    views:
+    - position: 在某些学前实验室情境中，更长的延迟满足预示着十余年后更高的认知、社会能力以及更高的 SAT 分数
+      consensus_role: >-
+        使棉花糖实验广为人知的原初纵向主张；其报告来自斯坦福学前样本中的特定实验条件，作者本人已指出样本与解释上的限制
+      evidence:
+        label: 同一研究程序中的长期随访，其中 SAT 分析基于 35 名儿童
+        note: >-
+          1989 年论文是对一整个研究计划的综述，既包括操纵注意与认知表征的实验，也包括随访。关于长期结果，它报告：等待更久的四岁儿童，十多年后被父母描述为学业与社会能力更强、更能应对挫折、更能抗拒诱惑；在奖励暴露、未提供策略的条件下，延迟秒数与 SAT 语文、定量分数显著相关（n = 35；相关 0.42 与 0.57）。[1]
+          当奖励被遮挡时，延迟的个别差异并不能可靠预测这些后来的指标。[1]
+          作者明确写道：因果环节与中介机制「必然仍是推测性的」；即便相关相对可观，「大部分方差仍未得到解释」；「SAT 样本之小，要求在这些比较中格外谨慎，并凸显了在其他人群与不同年龄上做重复的必要」。[1]
+          儿童来自斯坦福学前机构／斯坦福社群，不能自动外推到其他社会经济背景。
+      holders:
+      - name: Walter Mischel
+        identity: >-
+          1989 年 Science 论文的第一作者。该页印有通讯地址：Department of Psychology, Columbia University, New York, NY 10027。[1]
+      - name: Yuichi Shoda
+        identity: >-
+          同一篇 Science 论文的共同作者。本次打开的文本未另印其当时所属机构。[1]
+      - name: Monica L. Rodriguez
+        identity: >-
+          同一篇 Science 论文的共同作者，文首作者行印为 Monica L. Rodriguez。本次打开的文本未另印其当时所属机构。[1]
+      argument: >-
+        1989 年论文把问题放在一个更大的发展问题里：个体如何能够为了较远的目标而推迟即时满足。作者反对只用「意志力」或「自我力量」来贴标签，并强调同一个人在不同情境中的自我控制也可以不同。[1]
+        测量上，他们区分「选择更延迟、更有价值的结果」与「在等待过程中真正执行这一选择」。棉花糖式程序针对的是后一种执行。[1]
+        实验部分表明：注意如何指向奖励，会强烈影响等待时间。学前儿童在没有奖励被暴露时平均等待超过 11 分钟，而在等待期间任何奖励被暴露时平均等待不足 6 分钟；这一结果与研究者原先「注意奖励会促进延迟」的预期相反。[1]
+        随后的实验进一步表明，若提示儿童去想「有趣的」事情，则无论奖励是否暴露，他们都可以等待 10 分钟以上；文中图 1 所依据的，是 52 名斯坦福学前儿童在不同思维提示与奖励暴露／遮挡条件下的平均等待时间。[1]
+        另一项面对暴露奖励的实验（48 名斯坦福学前儿童）则显示：把想法聚焦于奖励的抽象性质时，平均等待超过 13 分钟；若把同一类抽象想法指向并非奖励的对照物，平均等待不足 5 分钟。文中并称，关于奖励本身的「热」意念使延迟变得困难，而把这类唤起性意念指向对照物时平均等待最长（几乎 17 分钟）。[1]
+        随访部分则主张：并非所有实验室变式都同样「具有诊断性」。长期关联主要出现在需要儿童自己调动策略、因而更具挫折性的条件中——尤其是奖励摆在面前、又没有被提示使用策略的时候。[1]
+        在这些条件下，学前等待不仅与后来的父母评定有关，也与 SAT 有关；而且文中称，即使在统计上控制 SAT 之后，等待更久的学前儿童后来仍被父母评为更能应对一些社会与个人问题，表明这段关联并不完全等于学校相关能力。[1]
+        把这些结果读成「一个四岁孩子等多久就决定一生」，超出了该文实际声称的范围。该文声称的是：在特定诊断性条件与这一样本中，存在跨越十年以上、幅度可观但远非完全的预测关系，并且需要重复。
+      quotes:
+      - text: >-
+          Those 4-year-old children who delayed gratification longer in certain laboratory situations developed into more cognitively and socially competent adolescents, achieving higher scholastic performance and coping better with frustration and stress.
+        text_zh: >-
+          那些在某些实验室情境中延迟满足更久的四岁儿童，后来成为在认知与社会方面更有能力的青少年，取得更高的学业成绩，也能更好地应对挫折与压力。
+        attribution: Walter Mischel, Yuichi Shoda, and Monica L. Rodriguez, “Delay of Gratification in Children”
+        locator: Science 244 (26 May 1989)，第 933 页，文首提要段
+        ref: 1
+      - text: >-
+          Beyond parental ratings, in the same conditions SAT scores were available for 35 children, and both their verbal and quantitative SAT scores were significantly related to seconds of preschool delay time. The linear regression slope predicting SAT verbal scores from seconds of preschool delay time was 0.10 with a standard error of 0.04; for predicting SAT quantitative scores, the slope was 0.13 with a standard error of 0.03. The correlations were 0.42 for SAT verbal scores and 0.57 for SAT quantitative scores.
+        text_zh: >-
+          在父母评定之外，在同样的条件下，35 名儿童的 SAT 分数可得，其语文与定量 SAT 分数都与学前延迟的秒数显著相关。以学前延迟秒数预测 SAT 语文分数的线性回归斜率为 0.10，标准误 0.04；预测 SAT 定量分数的斜率为 0.13，标准误 0.03。相关在 SAT 语文上为 0.42，在 SAT 定量上为 0.57。
+        attribution: Walter Mischel, Yuichi Shoda, and Monica L. Rodriguez, “Delay of Gratification in Children”
+        locator: Science 244 (26 May 1989)，第 936 页
+        ref: 1
+      - text: >-
+          The small size of the SAT sample dictates special caution in these comparisons and underlines the need for replications, especially with other populations and at different ages.
+        text_zh: >-
+          SAT 样本之小，要求在这些比较中格外谨慎，并凸显了重复的必要，尤其是在其他人群与不同年龄上。
+        attribution: Walter Mischel, Yuichi Shoda, and Monica L. Rodriguez, “Delay of Gratification in Children”
+        locator: Science 244 (26 May 1989)，第 936 页
+        ref: 1
+    - position: 在更大、更多样的样本中，早期延迟与后来成就的关联弱于原研究；在控制家庭背景、早期认知能力与家庭环境后进一步大幅减弱，且对行为结果几乎没有预测力
+      consensus_role: >-
+        对原初纵向主张最重要的一次概念性重复与混杂因素检验；它没有否定「可以出现关联」，但严重限制了把双变量相关直接读成一种可干预的、强而广泛的早期能力效应
+      evidence:
+        label: 基于 NICHD SECCYD 的纵向概念性重复，焦点子样本 n = 552
+        note: >-
+          参与者在美国 10 个地点出生时被招募，地理上多样但并非全国代表。分析使用 54 个月时的延迟任务，以及一年级与 15 岁的结果。[2]
+          焦点是母亲未完成大学的儿童（n = 552）；母亲已获得学位的儿童另有 n = 366。延迟任务上限为 7 分钟，低于原程序的 15–20 分钟；较低 SES 子样本中 45% 的儿童等到上限，23% 等待不足 20 秒。[2]
+          无控制时，54 个月等待分钟数与一年级成就的关联为 0.28（SE = 0.04，p < .001），与 15 岁成就的关联为 β = 0.24（SE = 0.04，p < .001）。作者称这明显低于 Shoda 等人报告的 SAT 数学 .57 与语文 .42 相关（与 1989 年已刊出的 SAT 相关一致）。加入 54 个月之前的控制后，15 岁成就关联降至 β = 0.08；再加入 54 个月共时控制后不再显著。[2]
+          行为综合指标即使无控制也无显著关系。分类分析表明，与 15 岁成就有关的差异主要来自能否等到至少 20 秒。[2]
+          程序改动（尤其是 7 分钟上限）与样本构成是解释差异时必须保留的限制，作者对此有说明，不能把结果简单写成「原实验被证伪」。
+      holders:
+      - name: Tyler W. Watts
+        identity: >-
+          2018 年论文第一作者与通讯作者，署名为纽约大学 Steinhardt School of Culture, Education, and Human Development（文中通讯地址为 627 Broadway, 8th Floor, New York, NY 10003）。[2]
+      - name: Greg J. Duncan
+        identity: >-
+          2018 年论文共同作者，署名为加州大学欧文分校教育学院（School of Education, University of California, Irvine）。[2]
+      - name: Haonan Quan
+        identity: >-
+          2018 年论文共同作者，署名为加州大学欧文分校教育学院。[2]
+      argument: >-
+        Watts 等人认为，Mischel 与 Shoda 的纵向研究仍是「早期延迟满足之长期相关」的奠基性考察，但有几项限制需要进一步检验：斯坦福校园学前样本的选择性限制了普遍性；原报告的双变量相关可能受到家庭背景与早期能力等混杂因素影响；若要把这类发现延伸为干预依据，就需要更审慎的估计。[2]
+        他们因此做概念性重复：换用更大、更多样的 SECCYD 样本，重点分析母亲未完成大学的儿童——这一子样本在若干人口学指标上更接近全国代表性的幼儿园队列，尽管西班牙裔儿童仍偏低，数据仍不是全国代表。[2]
+        在无控制模型中，等待时间与后来的成就仍有中等、显著的正向关联，但幅度约为原研究 SAT 相关的一半。加入早期家庭与儿童特征控制后，系数大约再降一半到三分之二；加入 54 个月时的认知与行为共时控制后，15 岁成就关联不再显著。[2]
+        更细的分类结果显示，关键分界似乎在大约 20 秒：相对于等待不足 20 秒的儿童，等到更久的各组在 15 岁成就上的系数较为接近，并不表现为「每多等一分钟就稳定增加一大截」。[2]
+        与原随访几乎同样强调后来行为不同，他们在母亲报告的内化与外化行为综合指标上，即使不加控制，也几乎看不到关系；这一点令他们感到惊讶。[2]
+        这些结果并不等于说等待时间毫无信息，也不等于说自我控制作为更宽的构念不重要。它们说明：把棉花糖等待时间当作一种强而干净的、可直接延伸到干预的「非认知」早期技能，原研究的双变量相关并不足以支撑那样的读法。
+      quotes:
+      - text: >-
+          Concentrating on children whose mothers had not completed college, we found that an additional minute waited at age 4 predicted a gain of approximately one tenth of a standard deviation in achievement at age 15. But this bivariate correlation was only half the size of those reported in the original studies and was reduced by two thirds in the presence of controls for family background, early cognitive ability, and the home environment.
+        text_zh: >-
+          将分析集中于母亲尚未完成大学学业的儿童，我们发现：四岁时每多等待一分钟，大约预测 15 岁成就增加十分之一个标准差。但这一双变量相关只有原研究报告的一半大小，并且在加入家庭背景、早期认知能力与家庭环境的控制后减弱了三分之二。
+        attribution: Tyler W. Watts, Greg J. Duncan, and Haonan Quan, “Revisiting the Marshmallow Test”
+        locator: Psychological Science 29 (2018)，摘要
+        ref: 2
+      - text: >-
+          The age-15 achievement correlation in the absence of other controls was of moderate size and statistically significant, β = 0.24, SE = 0.04, p < .001; but fell substantially when controls for earlier characteristics were added, β = 0.08, SE = 0.03, p = .016; and became nonsignificant when 54-months controls were added, β = 0.05, SE = 0.03, p = .140.
+        text_zh: >-
+          在不加其他控制时，与 15 岁成就的相关幅度中等且统计显著，β = 0.24，SE = 0.04，p < .001；但在加入更早特征的控制后大幅下降，β = 0.08，SE = 0.03，p = .016；当加入 54 个月时的控制后则不再显著，β = 0.05，SE = 0.03，p = .140。
+        attribution: Tyler W. Watts, Greg J. Duncan, and Haonan Quan, “Revisiting the Marshmallow Test”
+        locator: 正文 “Results for children of nondegreed mothers” 一节（本次打开的 eScholarship PDF 中该段讨论 Table 4 第 4–6 列）
+        ref: 2
+      - text: >-
+          In our focal case of age-15 achievement, the return for delaying gratification appeared to be driven by differences between children who managed to wait at least 20 s and those who did not.
+        text_zh: >-
+          在我们作为焦点的 15 岁成就这一情形中，延迟满足的回报似乎是由「能够等待至少 20 秒的儿童」与「未能做到的儿童」之间的差异所驱动的。
+        attribution: Tyler W. Watts, Greg J. Duncan, and Haonan Quan, “Revisiting the Marshmallow Test”
+        locator: 同上节，紧接行为结果的讨论之后
+        ref: 2
+    open_parts: >-
+      两篇已打开的论文都没有把问题收束成单一判决。1989 年的作者已经要求在其他人群中重复，并承认机制仍是推测；2018 年的概念性重复则显示，关联在控制之后变弱，且对行为指标很弱，但程序（等待上限、奖品与指导语）与样本都与原研究不完全相同，因此不能把系数差异全部写到「原结果为假」账上。
+      尚未在本次打开的文献中核对的，包括 Shoda、Mischel 与 Peake 1990 年论文的完整样本与条件表，以及此后针对信任、可靠性、执行功能中介等方向的实验修改。这些研究可能进一步改变对「测验到底测到了什么」的理解，但不能在未打开原文的情况下写入具体数字。
+      仍开放的问题包括：20 秒阈值是任务上限与测量方式造成的，还是反映了一种实质的能力分界；家庭与早期认知控制所吸收的，是「假相关」还是延迟满足的部分形成途径；以及，针对狭义等待策略的干预，是否应被期望产生原双变量相关所暗示的那种长期效果。
+    references:
+    - id: 1
+      citation: >-
+        Mischel, W., Shoda, Y., & Rodriguez, M. L. (1989). Delay of gratification in children. Science, 244, 933–938. 本次打开并核对的 PDF：https://bingschool.stanford.edu/sites/bingschool/files/1989_mischeletal.pdf
+      url: https://bingschool.stanford.edu/sites/bingschool/files/1989_mischeletal.pdf
+    - id: 2
+      citation: >-
+        Watts, T. W., Duncan, G. J., & Quan, H. (2018). Revisiting the marshmallow test: A conceptual replication investigating links between early delay of gratification and later outcomes. Psychological Science, 29(7). https://doi.org/10.1177/0956797618761661  本次打开并核对的 PDF：https://escholarship.org/content/qt9k92888p/qt9k92888p.pdf
+      url: https://escholarship.org/content/qt9k92888p/qt9k92888p.pdf

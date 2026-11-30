@@ -1,0 +1,165 @@
+- id: 2026-12-01-ai-hallucination
+  date: '2026-12-01'
+  category: ai
+  title_zh: 为什么大语言模型会「产生幻觉」？
+  title_en: Why do large language models hallucinate?
+  commentary: 大语言模型为什么会流畅而自信地写出假话，既是使用上的安全问题，也是训练目标与评价方式是否对齐的问题。把已经记录下来的分类与成因，和仍属理论分析的机制分开，比只说「模型会胡编」更有用。
+  source_name: ACM Computing Surveys — Ji et al. (2023)
+  source_url: https://arxiv.org/abs/2202.03629
+  author: Ziwei Ji, Nayeon Lee, Rita Frieske, Tiezheng Yu, Dan Su, Yan Xu, Etsuko Ishii, Yejin Bang, Delong Chen, Wenliang Dai, Ho Shu Chan, Andrea Madotto, and Pascale Fung
+  source_type: curated
+  tags:
+  - 幻觉
+  - 大语言模型
+  - 自然语言生成
+  - 事实性
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-01'
+    consensus:
+      label: 生成式模型会产出流畅却不忠实或不正确的文本，是文献中已被广泛记录的现象；其分类和多种经验成因有较强共识，但「为何在现代大语言模型中仍然持续出现」仍有互相补充的机制解释，其中一部分是综述归纳，一部分是尚未经同行评审的理论分析
+      note: >-
+        本题的主导文献是 Ziwei Ji 等人的综述《Survey of Hallucination in Natural Language Generation》。本次打开并据以摘句的是 arXiv:2202.03629v7（2024 年 7 月 14 日），文中注明第 13 节关于大语言模型的讨论在 2024 年 1 月更新。[1]
+        Crossref 记录显示，较早的期刊版本发表于 ACM Computing Surveys 第 55 卷第 12 期，2023 年 3 月 3 日上线，页码 1–38，DOI 10.1145/3571730；本次未能打开 ACM 正式 PDF。v7 页眉仍是占位的「Vol. 1, No. 1…February 2022」，且作者名单比 Crossref 中的期刊作者多出 Delong Chen、Wenliang Dai、Ho Shu Chan 三人，故引文定位用 arXiv v7 的页码，不用未打开的 CSUR 页码。[1]
+        关于预训练的统计压力与主流评测奖励「猜测」的分析，来自本次打开的 2025 年 9 月 4 日预印本 Kalai、Nachum、Vempala 与 Zhang，《Why Language Models Hallucinate》（arXiv:2509.04664v1）。该文署名为 OpenAI 与 Georgia Tech，同时也有 OpenAI 网站转载的 PDF；本次未找到期刊发表记录，故按预印本/机构技术文本引用，不称为已同行评审论文。[2]
+    summary: >-
+      在自然语言生成（NLG）文献里，「幻觉」通常指模型生成的内容荒唐，或不忠实于所提供的源内容。[1]
+      Ji 等人沿用既有分类，把幻觉分成两类：内在幻觉是输出与源内容相矛盾；外在幻觉是输出既不能被源内容支持、也不能被它否定。他们特别指出，外在幻觉不必总是错误的——它可能来自事实正确的外部信息，从而提高信息量——但多数文献仍对外在幻觉保持审慎，因为它不可核验，从事实安全角度看风险更高。[1]
+      该综述把成因分成两边。一边是数据：源与参照（目标）之间的分歧，可能来自大规模启发式配对接数据，也可能来自某些任务本身就允许、甚至鼓励源中未出现的内容（例如开放域对话）。另一边是训练与推断：即便数据分歧很小，不完备的表征学习、解码时对输入的错误对准、为增加多样性而引入的采样随机性、训练与推断条件不一致造成的暴露偏差，以及预训练得到的参数知识压过当前输入，都仍可能带来幻觉。[1]
+      就大语言模型而言，第 13 节强调：模型高度流畅，幻觉更难识别，也更可能造成危害；同时，LLM 较少像早期任务模型那样紧扣源输入，而更多依赖内部参数知识，因此幻觉更偏向外在类型。作者还区分幻觉与事实性：把训练数据一律当作「事实」只是一种方便的简化，因为训练语料本身可以包含不实或互相矛盾的信息。[1]
+      Kalai 等人则从训练流程给出另一种分析。他们主张：即便训练数据没有错误，预训练所优化的统计目标仍会带来生成错误；若正确陈述与错误陈述无法被区分，幻觉会由自然的统计压力产生。幻觉在后训练之后仍然存在，则是因为多数评测按对/错计分，承认不确定或回答「我不知道」得不到分，猜测反而提高分数。[2]
+      因此，目前可以较有把握地说：幻觉是被多次观察到的现象，并且有一批被文献讨论的数据与建模成因；关于「评测激励是否是持续幻觉的主因」，则是一篇 2025 年预印本中的论证，需要与综述中的经验分类一并阅读，而不能写成已经在所有模型上被测量完毕的定律。
+    definitions:
+    - term: 幻觉（hallucination，在 NLG 中）
+      text: >-
+        Ji 等人采用的、他们认为最具包容性也最标准的界定是：生成的内容荒唐，或不忠实于所提供的源内容。不同下游任务对「源」是什么、对幻觉的容忍度，仍有差别。[1]
+    - term: 内在幻觉与外在幻觉（intrinsic / extrinsic hallucination）
+      text: >-
+        内在幻觉指生成结果与源内容相矛盾；外在幻觉指生成结果既不能被源支持、也不能被源否定。Kalai 等人沿用这一分类，并把内在幻觉说成与用户提示相矛盾，外在幻觉说成与训练数据或外部现实相矛盾。[1][2]
+    - term: 忠实性与事实性（faithfulness / factuality）
+      text: >-
+        在 Ji 等人采用的区分里，忠实性指与所给源保持一致和诚实，是「幻觉」的反义；事实性指以世界知识为「事实」来衡量是否属实。二者因此不必重合：一段对源忠实的文字不必符合世界知识，一段符合世界知识的外在添加也不必对源忠实。[1]
+    milestones:
+    - year: '2023'
+      name: Ji 等人的幻觉综述在 ACM Computing Surveys 发表
+      explanation: >-
+        Crossref 记录：ACM Computing Surveys 第 55 卷第 12 期，2023 年 3 月 3 日上线，页码 1–38，DOI 10.1145/3571730。本次打开并据以写作的是 2024 年 7 月 14 日的 arXiv v7，作者均署名为香港科技大学人工智能研究中心（CAiRE），Clear Water Bay, Hong Kong；文中注明大语言模型一节在 2024 年 1 月更新。[1]
+    - year: '2025'
+      name: Kalai、Nachum、Vempala 与 Zhang 发布《为什么语言模型会产生幻觉》预印本
+      explanation: >-
+        arXiv:2509.04664v1，日期 2025 年 9 月 4 日。作者署名依次为 OpenAI、OpenAI、Georgia Tech、OpenAI。Santosh S. Vempala 的脚注写明部分得到 NSF award CCF-2106444 与 Simons Investigator award 支持。本次未将其当作已发表的期刊论文。[2]
+    views:
+    - position: 幻觉应首先被理解为对源的不忠实或内容荒唐，并区分为与源相矛盾的内在幻觉、以及源既不能支持也不能否定的外在幻觉；幻觉与「是否符合世界知识」不是同一件事
+      consensus_role: 综述所归纳的通行定义与分类，被后来的分析文章继续引用；个别任务（尤其是机器翻译、生成式问答）对定义仍有出入
+      evidence:
+        label: 一篇覆盖多种 NLG 任务的综述归纳，分类来自先前文献而非该文的新实验
+        note: >-
+          定义部分明确写到，分类是沿用先前工作；生成式问答在综述撰写时「尚无标准定义或分类」，机器翻译文献内部的分类也不统一。[1]
+          外在幻觉「不必总是错误」是综述作出的限定，不能把所有外在幻觉都写成假话。第 13 节进一步提醒：把训练数据当作「事实」的代理，并不总是成立。[1]
+      holders:
+      - name: Ziwei Ji, Nayeon Lee, Rita Frieske, Tiezheng Yu, Dan Su, Yan Xu, Etsuko Ishii, Yejin Bang, Delong Chen, Wenliang Dai, Ho Shu Chan, Andrea Madotto, and Pascale Fung
+        identity: >-
+          arXiv:2202.03629v7 的作者。通讯地址块把他们一并署名为香港科技大学人工智能研究中心（CAiRE），Clear Water Bay, Hong Kong。Pascale Fung 的邮箱在该块中列为 pascale@ece.ust.hk。[1]
+      argument: >-
+        综述从心理学借来「幻觉」这个词，是因为生成文本常常流畅自然，乍看像是有根据的，却难以核验，这与「看起来真实的不实知觉」有相似处。在 NLP 中，他们采用的标准说法仍是：生成内容荒唐，或不忠实于源内容。[1]
+        内在与外在的划分，依据的是输出与源的关系，而不是先问它在世界上是否为真。摘要任务里把「2019 年获批」写成「2021 年获批」，是与源矛盾的内在幻觉；把源中未提及的「中国已开始新冠疫苗临床试验」写进摘要，则是外在幻觉——既不能从源证实，也不能从源证伪。[1]
+        这一区分的用处在于，它把「模型有没有守住给定材料」和「模型有没有说对世界」分开。综述特意指出，外在添加有时可以是事实正确的背景知识，但因其不可核验，多数文献仍把它视为风险。[1]
+        到了大语言模型，源不再主要是一段输入文本，而往往包括模型自己的参数知识，幻觉因而更偏向外在类型；若训练语料本身有错，把「幻觉程度」直接等同于「是否理解世界」，就会把问题简化过度。[1]
+      quotes:
+      - text: >-
+          Within the context of NLP, the above definition of hallucination, the generated content that is nonsensical or unfaithful to the provided source content, is the most inclusive and standard.
+        text_zh: >-
+          在 NLP 的语境中，上述对幻觉的定义——生成的内容荒唐，或不忠实于所提供的源内容——是最具包容性、也最标准的。
+        attribution: Ziwei Ji et al., Survey of Hallucination in Natural Language Generation
+        locator: arXiv:2202.03629v7，第 4 页，§2 Definitions
+        ref: 1
+      - text: >-
+          Notably, the extrinsic hallucination is not always erroneous because it could be from factually correct external information. Such factual hallucination can be helpful because it recalls additional background knowledge to improve the informativeness of the generated text. However, in most of the literature, extrinsic hallucination is still treated with caution because its unverifiable aspect of this additional information increases the risk from a factual safety perspective.
+        text_zh: >-
+          需要注意的是，外在幻觉并不总是错误的，因为它可能来自事实正确的外部信息。这类符合事实的幻觉有时是有帮助的，因为它唤起额外的背景知识，提高生成文本的信息量。但在多数文献中，外在幻觉仍被审慎对待，因为这类额外信息不可核验的一面，会从事实安全的角度增加风险。
+        attribution: Ziwei Ji et al., Survey of Hallucination in Natural Language Generation
+        locator: arXiv:2202.03629v7，第 4 页，§2.1 Categorization
+        ref: 1
+    - position: 幻觉既来自训练数据中源与参照的分歧，也来自表征学习、解码策略、暴露偏差和参数知识压过输入等建模与推断选择；即便数据几乎没有分歧，后一类因素仍可能造成幻觉
+      consensus_role: 综述归纳出的主要成因框架，被当作后续缓解方法分类的依据；其中个别机制（例如某种解码策略与幻觉的正相关）来自所引用的先前研究，而不是该综述自己的新测量
+      evidence:
+        label: 对已有经验研究的综述整理，而不是一项统一实验
+        note: >-
+          「即使数据几乎没有分歧，幻觉仍会出现」是综述转述 Parikh 等人的观察；解码策略与幻觉的正相关转述 Dziri 等人；参数知识压过输入转述 Longpre 等人。本次没有逐一打开这些被引论文来复核其数据或效应量，故不把具体比例写成已独立核对的数字。[1]
+          综述在第 9 页提到，有先前工作报告：用 ROUGE、BLEU、METEOR 等传统指标评价的当时摘要系统中，生成摘要有 25% 含幻觉内容。该数字出自被引文献，本次未打开原文，正文不以它作为已核结论。
+      holders:
+      - name: Ziwei Ji et al.
+        identity: >-
+          同上，香港科技大学 CAiRE。[1]
+      argument: >-
+        数据一侧，核心机制是源与参照文本分道扬镳。大规模启发式地把真实句子或表格配对成「源–目标」时，目标里可能出现源无法支持的信息；预先训练语料若未过滤重复，也可能让模型偏向复述被记住的短语。有些任务在性质上就不要求源与目标在事实上对齐，例如开放域对话为了多样性和可聊性，可以给出源中没有的主观或相关事实，而这会带来难以避免的外在幻觉。[1]
+        建模一侧，编码器若学到训练数据中错误的相关，就可能生成偏离输入的文本；解码器可能对准输入的错误部分，把相似实体的事实混在一起。综述转述的一项观察是：像 top-k 采样这种提高多样性的解码策略，与幻觉增加呈正相关——作者推测，这是因为故意从若干高概率词中引入「随机性」，提高了意外、因而也可能不忠实的生成。[1]
+        即便解码策略不变，教师强制的最大似然训练让模型在训练时以真值前缀为条件，推断时却以自己已生成的前缀为条件，这种暴露偏差会在序列变长时使错误累积。此外，在大规模语料上预训练所形成的参数知识虽有助于下游任务，也可能让模型优先调用参数中的知识，而不是当前输入，从而在输出里多出源中没有的内容。[1]
+        这些成因说明：幻觉不必等到「大语言模型」出现才存在，它已经在摘要、对话、数据到文本、翻译等任务中被分别讨论。LLM 改变的是规模、流畅度和「源」的范围，而不是把问题从零发明出来。[1]
+      quotes:
+      - text: >-
+          When a model is trained on data with source-reference(target) divergence, the model can be encouraged to generate text that is not necessarily grounded and not faithful to the provided source.
+        text_zh: >-
+          当模型在源与参照（目标）存在分歧的数据上训练时，它可能被鼓励去生成并不必然接地、也不忠实于所给源的文本。
+        attribution: Ziwei Ji et al., Survey of Hallucination in Natural Language Generation
+        locator: arXiv:2202.03629v7，第 5 页，§3.1 Hallucination from Data
+        ref: 1
+      - text: >-
+          However, Parikh et al. show that hallucination problem still occurs even when there is very little divergence in dataset. This is because there is another contributor of hallucinations – training and modeling choices of neural models.
+        text_zh: >-
+          然而，Parikh 等人表明，即便数据中的分歧非常小，幻觉问题仍然会出现。这是因为还存在另一类成因——神经模型的训练与建模选择。
+        attribution: Ziwei Ji et al., Survey of Hallucination in Natural Language Generation
+        locator: arXiv:2202.03629v7，第 8 页，§3.2 Hallucination from Training and Inference。文中「Parikh et al.」指向该综述的参考文献。
+        ref: 1
+    - position: 幻觉不必被看成神秘现象：预训练的统计目标会在无法区分对错陈述时产生错误；幻觉在后训练后仍然存在，则是因为多数主流评测用对/错计分，奖励在不确定时猜测，而惩罚承认不确定
+      consensus_role: 2025 年预印本提出的机制与政策论证，尚不是已发表的同行评审共识；它补充而非取代综述中的经验分类
+      evidence:
+        label: 一篇结合学习理论归约与对流行基准计分方式的评议的预印本
+        note: >-
+          关于预训练，作者给出生成错误率与「是否有效」（Is-It-Valid）二分类错误率之间的不等式关系，并讨论任意事实、多项选择等 stylized 设定。文中「若 20% 的生日事实在预训练数据中只出现一次，则可以预期基座模型在至少 20% 的生日事实上出现幻觉」是一个条件性的数值例子，用来说明他们的下界，而不是对某个真实语料的实测比例。[2]
+          关于后训练，关键论证是社会–技术性的：他们对若干流行基准做了是否采用二元计分、是否给「我不知道」计分的元评测（文中 Table 2），并主张修改主流基准的计分，而不是只另做一套幻觉评测。本次把这些主张按预印本陈述，不写成已经改变了行业评测实践的事实。[2]
+      holders:
+      - name: Adam Tauman Kalai, Ofir Nachum, Santosh S. Vempala, and Edwin Zhang
+        identity: >-
+          该预印本作者，篇首署名依次为 OpenAI、OpenAI、Georgia Tech、OpenAI。Vempala 的脚注写明部分得到 NSF award CCF-2106444 与 Simons Investigator award 支持，邮箱 vempala@gatech.edu；Kalai 的邮箱为 adam@kal.ai。[2]
+      argument: >-
+        Kalai 等人把幻觉看作语言模型错误中一类特别重要的情况：听起来可信、却是假的陈述，并且常常带着过度自信。他们强调，分析并不依赖「下一个词预测」或 Transformer 的具体性质，而只看现代训练的两个阶段：预训练与后训练。[2]
+        在预训练阶段，即便假设语料没有错误，被最小化的统计目标仍会导致模型产生错误——这一点并不平凡，因为「永远回答我不知道」或「只背诵无错语料」的模型可以做到零错误。他们把生成有效输出，归约为更简单的是/否问题「这是不是一个有效输出」，从而把生成错误与二分类错误连在一起：若有效与无效无法被区分，统计压力会把错误带进生成。[2]
+        后训练本常被用来降低幻觉，但作者认为，持续存在的是过度自信的幻觉，而不是漏答或表达不确定。类比是学生在考试中猜测或唬弄：在答对得 1 分、留空或「我不知道」得 0 分的规则下，不确定时猜测能提高期望分数。多数语言模型基准也使用准确率或通过率这类二元指标，模型于是一直处在「应试」模式。用他们的话说，多数评测并没有对齐。[2]
+        因此，他们主张的缓解不是再添一份「完美的幻觉评测」，而是改写已经支配排行榜的主流计分，使适当表达不确定不再被惩罚。这是对评测制度的建议，而不是一项已经完成的经验证明。[2]
+      quotes:
+      - text: >-
+          We argue that language models hallucinate because the training and evaluation procedures reward guessing over acknowledging uncertainty, and we analyze the statistical causes of hallucinations in the modern training pipeline. Hallucinations need not be mysterious—they originate simply as errors in binary classification. If incorrect statements cannot be distinguished from facts, then hallucinations in pretrained language models will arise through natural statistical pressures.
+        text_zh: >-
+          我们主张，语言模型会产生幻觉，是因为训练与评价程序奖励猜测，而不是承认不确定；并且我们分析现代训练流程中幻觉的统计成因。幻觉不必被看成神秘现象——它们不过源出于二分类中的错误。如果错误陈述无法与事实区分开来，那么预训练语言模型中的幻觉就会经由自然的统计压力而产生。
+        attribution: Adam Tauman Kalai, Ofir Nachum, Santosh S. Vempala, and Edwin Zhang, Why Language Models Hallucinate
+        locator: arXiv:2509.04664v1，第 1 页，摘要
+        ref: 2
+      - text: >-
+          Put simply, most evaluations are not aligned.
+        text_zh: 简单地说，多数评测并没有对齐。
+        attribution: Adam Tauman Kalai, Ofir Nachum, Santosh S. Vempala, and Edwin Zhang, Why Language Models Hallucinate
+        locator: arXiv:2509.04664v1，第 4 页，§1.2 Why hallucinations survive post-training
+        ref: 2
+      - text: >-
+          We observe that existing primary evaluations overwhelmingly penalize uncertainty, and thus the root problem is the abundance of evaluations that are not aligned.
+        text_zh: >-
+          我们观察到，现有的主要评测压倒性地惩罚不确定，因此根子上的问题是大量评测并未对齐。
+        attribution: Adam Tauman Kalai, Ofir Nachum, Santosh S. Vempala, and Edwin Zhang, Why Language Models Hallucinate
+        locator: arXiv:2509.04664v1，第 4 页，§1.2
+        ref: 2
+    open_parts: >-
+      综述已经把多种任务中的幻觉现象、指标和缓解思路整理成可用的地图，但任务之间的定义并不完全统一，生成式问答在该综述撰写时仍处于较早阶段；把训练数据当作「事实」的代理，也被作者自己写成并不总是成立。[1]
+      大语言模型一节是 2024 年 1 月补写的，所评述的是当时可见的检测、基准与缓解工作，不能外推为对此后模型的全面测量。Kalai 等人的统计下界和「改写主流基准计分」的建议，来自 2025 年预印本：它解释的是一种机制可能性与激励结构，而不是已经在所有部署模型上估出的幻觉率。文中的生日、字母计数等例子是作者为说明问题而做的个案演示，不能当成普遍发生率。[2]
+      因此，仍然开放的是：在真实语料与对撞的多种成因中，数据噪声、参数知识、解码随机性和评测激励各自贡献多大；何种计分改动能在不损害其他能力的前提下降低自信的假话；以及「幻觉」与「事实性错误」在开放域生成中应如何操作化，才不把无法核验的有用补充与有害假话混为一谈。
+    references:
+    - id: 1
+      citation: >-
+        Ji, Z., Lee, N., Frieske, R., Yu, T., Su, D., Xu, Y., Ishii, E., Bang, Y., Chen, D., Dai, W., Chan, H. S., Madotto, A., & Fung, P. (2023). Survey of hallucination in natural language generation. ACM Computing Surveys, 55(12), 1–38. https://doi.org/10.1145/3571730
+        期刊卷期与页码据本次打开的 Crossref 记录（https://api.crossref.org/works/10.1145/3571730）。本次打开并据以摘句的是 arXiv:2202.03629v7（2024-07-14），其中第 13 节注明于 2024 年 1 月更新：https://arxiv.org/abs/2202.03629 与 https://arxiv.org/pdf/2202.03629 。未能打开 ACM 正式 PDF。
+      url: https://arxiv.org/pdf/2202.03629
+    - id: 2
+      citation: >-
+        Kalai, A. T., Nachum, O., Vempala, S. S., & Zhang, E. (2025). Why language models hallucinate. arXiv:2509.04664v1. https://arxiv.org/abs/2509.04664
+        本次打开的 PDF：https://arxiv.org/pdf/2509.04664 ；OpenAI 网站转载的同一文本：https://cdn.openai.com/pdf/d04913be-3f6f-4d2b-b283-ff432ef4aaa5/why-language-models-hallucinate.pdf 。按预印本引用，不是已发表的期刊论文。
+      url: https://arxiv.org/pdf/2509.04664
