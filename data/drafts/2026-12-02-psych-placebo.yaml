@@ -1,0 +1,159 @@
+- id: 2026-12-02-psych-placebo
+  date: '2026-12-02'
+  category: psychology
+  title_zh: 安慰剂是如何起作用的？
+  title_en: How do placebos work?
+  commentary: >-
+    「假药也能治病」把两件不同的事混在一起：对照试验里安慰剂组的改善，并不等于一种已被证实的心理生理效应。真正需要问的是，治疗情境本身如何改变大脑与症状，以及这种效应在哪些领域被更清楚地看到。
+  source_name: The Lancet — Finniss, Kaptchuk, Miller & Benedetti (2010)
+  source_url: https://iris.unito.it/retrieve/e27ce426-c0b1-2581-e053-d805fe0acbaa/Lancet2010_Biological_OA.pdf
+  author: Damien G. Finniss, Ted J. Kaptchuk, Franklin Miller, Fabrizio Benedetti
+  source_type: curated
+  tags:
+  - 安慰剂
+  - 期望
+  - 条件反射
+  - 疼痛
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-02'
+    consensus:
+      label: >-
+        安慰剂效应在至少某些领域（尤其是安慰剂镇痛）是真实的心理生理事件，涉及期望、经典条件反射，并在部分镇痛情形中涉及内源性阿片系统，这一点有较坚实的实验室与部分临床证据；但把随机对照试验中安慰剂组的改善直接叫作「强大的安慰剂效应」，以及 Beecher 1955 年约 35% 的经典数字，则已被严肃批评，不能再当作定量事实
+      note: >-
+        本题以 Damien G. Finniss、Ted J. Kaptchuk、Franklin Miller 与 Fabrizio Benedetti 2010 年发表于 The Lancet 第 375 卷第 9715 期（第 686–695 页）的综述 “Biological, clinical, and ethical advances of placebo effects” 为一手起点。本次打开的是都灵大学机构库中的 Accepted Author Manuscript。[1]
+        该文明确区分：安慰剂对照组中报告的改善，可能包含疾病自然病程、症状波动、向均数回归、报告偏倚或同时接受的其他治疗，而不等于对模拟治疗的真实心理社会反应。[1]
+        关于历史上被广泛引用的数字，Henry K. Beecher 1955 年曾声称约 35% 的患者对安慰剂治疗有阳性反应；Finniss 等人写明，Beecher 助长了一种被夸大的「强大安慰剂」观念，因为他未能把安慰剂反应与其他混淆因素分开。[1]
+        Gunver S. Kienle 与 Helmut Kiene 1997 年在 Journal of Clinical Epidemiology 第 50 卷第 12 期（第 1311–1318 页）对 Beecher 所依据的 15 项试验做了再分析，结论更为严厉：他们认为这些研究中并没有安慰剂效应的证据，所报告的改善大多可由自发改善、症状波动、向均数回归等因素解释。[2]
+    summary: >-
+      要回答「安慰剂如何起作用」，首先需要把用语拆开。一种常见定义把安慰剂看成惰性物质或程序，把安慰剂效应看成给予安慰剂之后发生的事情；Finniss 等人指出其中的悖论：若某物是惰性的，按定义就不能引出效应。[1] 他们建议把注意力从「药丸里没有活性成分」转到「模拟治疗及其周围的临床情境对患者的脑、身体与行为做了什么」，并把安慰剂效应理解为可归因于整体治疗情境的真实心理生理事件。[1] 当给予一种活性治疗时，总体反应是治疗本身与其被给予的情境共同作用的结果。[1]
+      机制上，并不是只有一种安慰剂效应。[1] 从心理学看，得到较充分支持的两条主线是期望与经典条件反射。例如，在实验性疼痛中，同样的局部安慰剂乳膏，若配以「这是强力止痛药」而非「这是惰性的、不会有效」的言语线索，可以改变镇痛反应；在条件反射中，中性刺激若反复与活性药物配对，随后单独出现也可以引出类似该药物的反应，而且在条件化程序之后，安慰剂效应的幅度往往更大。[1] 两者在临床上常常缠在一起，并不总是可以干净分开。[1]
+      从神经生物学看，研究最充分的是安慰剂镇痛。若干研究表明，安慰剂效应可被阿片拮抗剂纳洛酮完全或部分逆转，从而支持内源性阿片参与某些安慰剂镇痛；这种镇痛还可以表现出身区特异性，并同样可被纳洛酮逆转，提示更像是高度特异的内源性阿片释放，而不是脑脊液中阿片浓度的一般性升高。[1] 也存在非阿片机制：一篇被该综述引用的研究表明，先前用阿片药物条件化的安慰剂反应可被纳洛酮逆转，而用非阿片药物条件化则不能，说明条件化所用的药物可以塑造完全不同的机制。[1] 在帕金森病中，给予安慰剂被报告伴随着纹状体多巴胺释放以及基底节与丘脑神经元放电的改变；抑郁与成瘾等领域也有脑代谢或期望操纵的报告，但该综述写明，与疼痛和镇痛相比，这些病况中的机制理解要少得多。[1]
+      把上述机制研究与临床试验中的「安慰剂对照组」混为一谈，是造成「安慰剂有多强」长期争论的主要原因。Finniss 等人回顾若干纳入「无治疗」对照组的元分析后转述：当安慰剂被用作随机对照试验中的对照条件时，效应较小，且限于主观结局；而在专门研究安慰剂机制的实验中，效应要大得多——这并不奇怪，因为机制实验会对言语指导与情境做更受控的操纵。[1] 本次没有打开这些元分析的原文，故不把其汇总效应量写成已核对数字，只转述该综述的判断。[1]
+      因此，较为稳妥的回答是：安慰剂不是靠「无成分」起作用，而是靠治疗情境中的期望、学习以及相应的生理通路起作用；这条路径在疼痛上被描述得最清楚，在其他领域则参差不齐；而历史上那个约 35% 的「强大安慰剂」数字，不应再被当作定量事实来重复。
+    definitions:
+    - term: 安慰剂与安慰剂效应（placebo and placebo effect）
+      text: >-
+        传统上，安慰剂指惰性物质或假程序，安慰剂效应指给予安慰剂之后出现的反应。Finniss 等人强调这一对定义有内在紧张，并主张把安慰剂干预理解为「模拟治疗加上周围临床情境」，把安慰剂效应理解为可归因于这一整体治疗情境的心理生理事件。[1]
+    - term: 安慰剂对照与安慰剂效应的区分（placebo controls versus placebo effects）
+      text: >-
+        随机对照试验中安慰剂组的变化，并不自动等于安慰剂效应。它还可能包含疾病自然病程、症状波动、向均数回归、主观症状的报告偏倚，或同时进行的其他治疗。[1] 要分离出真正由治疗情境引起的效应，需要能够对照这些混淆因素的设计（例如无治疗组）。
+    - term: 期望与经典条件反射（expectancy and classical conditioning）
+      text: >-
+        Finniss 等人列为目前得到较好支持的两条主要心理机制。期望指患者对未来结果的预期，可被言语线索、治疗仪式和医患互动所塑造；经典条件反射指中性刺激因与活性治疗反复配对，随后单独也能引出类似反应。两者在真实临床中常常纠缠。[1]
+    - term: 安慰剂镇痛中的内源性阿片机制（endogenous opioid mechanisms in placebo analgesia）
+      text: >-
+        若干研究用阿片拮抗剂纳洛酮完全或部分逆转安慰剂镇痛，作为内源性阿片系统参与其中的证据；该综述同时强调，并非所有安慰剂效应都经由阿片通路，条件化所用的药物可以导向非阿片机制。[1]
+    milestones:
+    - year: '1955'
+      name: Beecher 发表 “The Powerful Placebo”，给出约 35% 的经典数字
+      explanation: >-
+        Finniss 等人将其称为一项著名的「原型元分析」，并写明 Beecher 声称约 35% 的患者对安慰剂治疗有阳性反应，但未能把安慰剂反应与其他混淆因素分开。[1]
+        本次没有打开 Beecher 1955 年原文，故不从其文本摘句，也不复核其逐项计算；对该数字的再分析依据 Kienle 与 Kiene 1997 年已打开的论文。[2]
+    - year: '1997'
+      name: Kienle 与 Kiene 再分析 Beecher 所依据的 15 项试验
+      explanation: >-
+        Journal of Clinical Epidemiology 第 50 卷第 12 期，第 1311–1318 页。作者署名为 Institut für Angewandte Erkenntnistheorie und medizinische Methodologie, D-79112 Freiburg, Germany；通讯作者为 Dr. med. Gunver S. Kienle。接受日期为 1997 年 8 月 20 日。[2]
+    - year: '2010'
+      name: Finniss、Kaptchuk、Miller 与 Benedetti 在 The Lancet 综述安慰剂效应的生物学、临床与伦理进展
+      explanation: >-
+        The Lancet 第 375 卷第 9715 期，第 686–695 页，DOI 10.1016/S0140-6736(09)61706-2。作者署名单位分别为：Finniss，University of Sydney Pain Management and Research Institute, Royal North Shore Hospital；Kaptchuk，Osher Research Center, Harvard Medical School；Miller，Department of Bioethics, National Institutes of Health；Benedetti，Department of Neuroscience, University of Turin Medical School, and National Institute of Neuroscience, Turin。通讯作者为 Damien G. Finniss。[1]
+    views:
+    - position: 安慰剂效应是可归因于整体治疗情境的真实心理生理事件，其主要心理机制包括期望与条件反射，在安慰剂镇痛中则有内源性阿片等通路的证据
+      consensus_role: >-
+        当代机制研究中的主流工作图景，在疼痛领域证据最强；对其他疾病系统则明确承认了解程度较低
+      evidence:
+        label: 一篇 2010 年的权威综述，综合实验室与部分临床研究，而非一项新的单一试验
+        note: >-
+          关于纳洛酮逆转、身区特异性、条件化药物决定阿片或非阿片通路、以及帕金森病中多巴胺释放等发现，Finniss 等人是在综述先前研究，并给出了相应文献编号。本次以该综述已核对的转述为限，没有逐一打开其所引的单篇实验报告去复核样本量、成像坐标或精确效应量，故不把这些细节写成已直接核对的原始数据。[1]
+          该综述也提醒：对相关患者人群、在较长时间尺度上理解安慰剂效应如何在临床上起作用，并没有跟上主要在健康被试、短时程实验室中完成的机制研究；临床试验又很少包含无治疗组，因而难以辨认真正的安慰剂效应。[1]
+          他们转述的一项临床例证是：在 262 名肠易激综合征患者的单盲随机试验中，「安慰剂仪式 + 支持性医患关系」组 3 周时有 62% 报告充分缓解，「仅安慰剂仪式」组为 44%，无治疗组为 28%（p < 0.001）。[1] 这被用来说明情境成分可以逐步叠加；它是该综述所报告的一项研究，而不是对所有病况的通估。
+      holders:
+      - name: Damien G. Finniss
+        identity: >-
+          该综述第一作者与通讯作者。署名单位为 University of Sydney Pain Management and Research Institute, Royal North Shore Hospital, St Leonards, NSW, Australia；文中学位信息为 MSc [Med]。[1]
+      - name: Ted J. Kaptchuk
+        identity: >-
+          共同作者，署名单位为 Osher Research Center, Harvard Medical School, Boston, MA, USA。[1]
+      - name: Franklin Miller
+        identity: >-
+          共同作者，署名单位为 Department of Bioethics, National Institutes of Health, Bethesda, MD, USA；文中学位信息为 PhD。[1]
+      - name: Fabrizio Benedetti
+        identity: >-
+          共同作者，署名单位为 Department of Neuroscience, University of Turin Medical School, and National Institute of Neuroscience, Turin, Italy；文中职衔为 Prof，学位信息为 MD。[1]
+      argument: >-
+        若把安慰剂只看成「没有药」，就很难解释它如何引起任何事情，也很难解释何以同样的惰性处理在不同的言语线索或学习史上效果不同。[1] 把焦点转到治疗情境后，机制就变得可以研究：期望改变了患者对即将发生之事的预测；条件反射把治疗中的中性线索变成可以发动原有药物反应的信号；在镇痛这一研究最深的领域，这些过程可以动员内源性阿片系统，因而有时能被纳洛酮削弱。[1]
+        这条路线同时说明，安慰剂效应不必等待一粒糖丸：即使给予的是活性治疗，情境仍然可以叠加在药物作用之上；反过来说，专门为了引出安慰剂效应而使用欺骗性假治疗，则是另一项伦理问题，并不能从机制存在直接推出临床上应当这样做。[1]
+        也必须守住领域界线。疼痛上的阿片证据，不能直接写成「所有安慰剂效应都是阿片的」；帕金森病中的多巴胺发现，也不能外推成对抑郁或其他疾病已经同样清楚。综述本身把后者称作「了解很少」。[1]
+      quotes:
+      - text: >-
+          Recent research shows that placebo effects are genuine psychobiological events attributable to the overall therapeutic context, and that these effects can be robust in both laboratory and clinical settings.
+        text_zh: >-
+          近期研究表明，安慰剂效应是可归因于整体治疗情境的真实心理生理事件，并且这些效应在实验室与临床环境中都可以是确凿的。
+        attribution: Damien G. Finniss, Ted J. Kaptchuk, Franklin Miller, and Fabrizio Benedetti, Biological, clinical, and ethical advances of placebo effects
+        locator: The Lancet 375(9715), 2010, 摘要（本次打开的是都灵大学机构库 Accepted Author Manuscript，故按手稿摘要定位，不臆造正式刊出页码）
+        ref: 1
+      - text: >-
+          Some of the mechanisms that underlie placebo effects are summarised in the table, showing that there is not one placebo effect, but many.
+        text_zh: >-
+          表中概括了部分构成安慰剂效应基础的机制，表明并不存在一种安慰剂效应，而是有许多种。
+        attribution: Damien G. Finniss, Ted J. Kaptchuk, Franklin Miller, and Fabrizio Benedetti, Biological, clinical, and ethical advances of placebo effects
+        locator: 手稿 “Mechanisms of placebo effects” 一节起首
+        ref: 1
+      - text: >-
+          Several studies have shown that placebo effects can be completely or partly reversed by the opioid antagonist naloxone, supporting the involvement of endogenous opioids in some placebo analgesic effects.
+        text_zh: >-
+          若干研究表明，安慰剂效应可被阿片拮抗剂纳洛酮完全或部分逆转，从而支持内源性阿片参与某些安慰剂镇痛效应。
+        attribution: Damien G. Finniss, Ted J. Kaptchuk, Franklin Miller, and Fabrizio Benedetti, Biological, clinical, and ethical advances of placebo effects
+        locator: 手稿 “Neurobiological mechanisms” 一节。原文在 “completely” 与 “or partly” 处带有文献上标，此处按连续文句抄录。
+        ref: 1
+    - position: 历史上「约 35% 的患者因安慰剂而改善」这一数字并不可靠；把对照试验中安慰剂组的变化直接当作安慰剂效应，会把自发改善、向均数回归等混淆因素算进去
+      consensus_role: >-
+        对经典「强大安慰剂」叙事的重要纠正，并被 2010 年 Lancet 综述所吸收；它并不否认在受控机制研究中存在真实效应，而是限制那些未加分辨的百分比
+      evidence:
+        label: 对 Beecher 所引 15 项试验的再分析，以及后续综述对混淆因素的概念澄清
+        note: >-
+          Kienle 与 Kiene 写明：Beecher 声称在 15 项涉及不同疾病的试验中，1082 名患者里有 35% 仅凭安慰剂即获得满意缓解；他们的再分析则认为，在这些被引用的研究中没有发现任何安慰剂效应的证据，所报告的改善可由多种其他因素解释。[2]
+          他们列举的造成「假象」的因素包括：自发改善、症状波动、向均数回归、额外治疗、量表偏差、礼貌性回答等，并认为这类问题在当时的安慰剂文献中仍然常见。[2]
+          Finniss 等人并未逐字重复「完全没有效应」这一最强表述，但同样写明 Beecher 助长了被夸大的「强大安慰剂」观念，因为他未能区分安慰剂反应与其他混淆因素；并在概念部分把自然病程、症状波动、向均数回归等列为安慰剂组变化的可能来源。[1]
+          本次没有打开 Beecher 1955 年原文，因此关于这 15 项试验的逐项细节，以 Kienle 与 Kiene 已核对的再分析及 Finniss 等人的评述为限。
+      holders:
+      - name: Gunver S. Kienle
+        identity: >-
+          1997 年再分析的第一作者与通讯作者。署名单位为 Institut für Angewandte Erkenntnistheorie und medizinische Methodologie, D-79112 Freiburg, Germany；通讯行印为 Dr. med. Gunver S. Kienle。[2]
+      - name: Helmut Kiene
+        identity: >-
+          同一篇再分析的共同作者，署名单位同上。[2]
+      argument: >-
+        如果把「给了安慰剂之后病情好转」直接叫作安慰剂效应，几乎任何有波动、会自行缓解的病况都能制造出可观的百分比。[2] Beecher 的 35% 之所以长期被当作科学事实，正是因为它把对照组里各种来源的变化打包成了一种看似统一的治疗力量。[1][2]
+        这一批评并不迫使我们否认安慰剂效应的存在。恰恰相反：只有先去掉自然病程和回归这些背景噪音，实验室里那些对期望、条件化和纳洛酮敏感的变化，才更有资格被称为机制。2010 年综述把两者并置的意义正在于此——机制研究可以说明「如何起作用」，而历史数字不能说明「有多普遍、有多强」。
+      quotes:
+      - text: >-
+          Beecher, however, encouraged an inflated notion of the “powerful placebo” because he failed to distinguish the placebo response from other confounding factors.
+        text_zh: >-
+          然而，Beecher 助长了一种被夸大的「强大安慰剂」观念，因为他未能把安慰剂反应与其他混淆因素区分开来。
+        attribution: Damien G. Finniss, Ted J. Kaptchuk, Franklin Miller, and Fabrizio Benedetti, Biological, clinical, and ethical advances of placebo effects
+        locator: 手稿 Introduction，讨论 Beecher 1955 年主张的段落
+        ref: 1
+      - text: >-
+          In contrast to his claim, no evidence was found of any placebo effect in any of the studies cited by him. There were many other factors that could account for the reported improvements in patients in these trials, but most likely there was no placebo effect whatsoever.
+        text_zh: >-
+          与他的主张相反，在他所引用的任何一项研究中都没有发现任何安慰剂效应的证据。这些试验中患者所报告的改善，可以由许多其他因素解释，但最有可能的是根本不存在安慰剂效应。
+        attribution: "Gunver S. Kienle and Helmut Kiene, The Powerful Placebo Effect: Fact or Fiction?"
+        locator: Journal of Clinical Epidemiology 50(12), 1997, 第 1311 页，摘要
+        ref: 2
+    open_parts: >-
+      机制图景在疼痛上相对清楚，在帕金森病等少数领域有具体的神经化学线索，但在更多临床病况中仍不完整；Finniss 等人已写明，这些条件下的安慰剂机制与镇痛相比「了解很少」。[1] 把实验室短时程、健康被试上的发现外推到长期临床照顾，本身还缺少足够的、带无治疗对照的研究。[1]
+      即便承认情境可以产生有临床意义的症状缓解，如何在不欺骗患者的前提下利用这些机制，仍是该综述后半部分讨论的伦理问题，而不是已经有实践指南的定论。[1] 本次对这一伦理部分只作界限上的提示，不把未逐句展开的规范主张写成已核对的实践标准。
+      关于「安慰剂效应到底有多大」，取决于研究的是机制实验还是作为对照条件的安慰剂臂，也取决于结局是主观症状还是客观指标。Finniss 等人所转述的 Hróbjartsson 与 Gøtzsche 等元分析，本次没有打开原文，故不引用其具体汇总效应量。
+    references:
+    - id: 1
+      citation: >-
+        Finniss, D. G., Kaptchuk, T. J., Miller, F., & Benedetti, F. (2010). Biological, clinical, and ethical advances of placebo effects. The Lancet, 375(9715), 686–695. https://doi.org/10.1016/S0140-6736(09)61706-2
+        本次打开并核对的是都灵大学机构库 Accepted Author Manuscript：https://iris.unito.it/retrieve/e27ce426-c0b1-2581-e053-d805fe0acbaa/Lancet2010_Biological_OA.pdf
+      url: https://iris.unito.it/retrieve/e27ce426-c0b1-2581-e053-d805fe0acbaa/Lancet2010_Biological_OA.pdf
+    - id: 2
+      citation: >-
+        Kienle, G. S., & Kiene, H. (1997). The powerful placebo effect: Fact or fiction? Journal of Clinical Epidemiology, 50(12), 1311–1318. https://doi.org/10.1016/S0895-4356(97)00203-5
+        本次打开并核对的 PDF：https://lbs.co.il/files/redirect/The%20Powerful%20Placebo%20Effect%20Fact%20or%20Fiction.pdf
+      url: https://lbs.co.il/files/redirect/The%20Powerful%20Placebo%20Effect%20Fact%20or%20Fiction.pdf

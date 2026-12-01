@@ -18398,3 +18398,1420 @@
       citation: >-
         Watts, T. W., Duncan, G. J., & Quan, H. (2018). Revisiting the marshmallow test: A conceptual replication investigating links between early delay of gratification and later outcomes. Psychological Science, 29(7). https://doi.org/10.1177/0956797618761661  本次打开并核对的 PDF：https://escholarship.org/content/qt9k92888p/qt9k92888p.pdf
       url: https://escholarship.org/content/qt9k92888p/qt9k92888p.pdf
+
+- id: 2026-12-02-ai-scaling
+  date: '2026-12-02'
+  category: ai
+  title_zh: 为什么扩大模型规模往往能持续提升性能？
+  title_en: Why does scaling up language models reliably improve performance?
+  commentary: 语言模型的损失随规模、数据与计算上升而下降，已经被写成可外推的经验关系，但它首先是观测到的规律，而不是已经完成的机制理论。把「往往能提升」和「为何如此、算力应如何在模型与数据之间分配、能走多远」分开，才能读懂后来的修正。
+  source_name: arXiv — Kaplan et al. (2020)
+  source_url: https://arxiv.org/abs/2001.08361
+  author: Jared Kaplan, Sam McCandlish, Tom Henighan, Tom B. Brown, Benjamin Chess, Rewon Child, Scott Gray, Alec Radford, Jeffrey Wu, and Dario Amodei
+  source_type: curated
+  tags:
+  - 缩放定律
+  - 大语言模型
+  - 计算最优
+  - 训练数据
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-02'
+    consensus:
+      label: 在已研究的尺度范围内，语言模型的交叉熵损失随模型规模、数据量和训练计算一起扩大而平滑下降，是被多次独立拟合的经验规律；计算最优的模型–数据分配后来被修正，数据受约束时还要再加限定；「为什么会有这种幂律」则尚无被普遍接受的理论推导
+      note: >-
+        本题的主导文献是 Kaplan、McCandlish 等人 2020 年的预印本《Scaling Laws for Neural Language Models》（arXiv:2001.08361v1，2020 年 1 月 23 日）。作者把所报告的关系明确称为经验缩放定律，并在讨论中呼吁寻找能从中导出这些关系的理论框架。[1]
+        对「固定算力下应把计算更多用于更大模型还是更多数据」的修正，来自本次打开的 Hoffmann 等人《Training Compute-Optimal Large Language Models》（arXiv:2203.15556，提交于 2022 年 3 月 29 日；所打开 PDF 版权页标明 © 2023 DeepMind）。该文通过训练四百多个模型，主张模型规模与训练 token 数应大致按同等比例扩大，并训练了 Chinchilla 作为检验。[2]
+        当「独特数据」不再可以任意增加时，Muennighoff 等人在 NeurIPS 2023 的论文中给出了数据受约束条件下的经验修正：有限数据上重复训练到约 4 个 epoch，损失与使用全新数据相比变化很小，但更多重复会使继续增加计算的收益逐渐衰减至零。[3]
+        这三篇都是规模可观的经验拟合与验证，不是从第一性原理推出的定律；后两篇也没有推翻「一起扩大通常会降低损失」这一观测，而是改写了最优分配和数据上限。
+    summary: >-
+      Kaplan 等人研究的是 Transformer 语言模型在交叉熵损失上的经验缩放。他们报告：在另外两个因素不成瓶颈时，损失与模型非嵌入参数量 N、数据集大小 D、训练计算量 C 呈幂律关系，部分趋势跨越多个数量级；在相当宽的范围内，深度与宽度等形状超参数的影响则很弱。[1]
+      他们还报告：只要 N 与 D 一起扩大，性能可以可预期地改进；若只固定其中一个，则进入收益递减。按他们的拟合，过拟合惩罚依赖于比值 N^{0.74}/D——模型增大 8 倍时，大约只需把数据增大 5 倍即可避免这一惩罚。[1]
+      在固定计算预算、而对模型大小和数据量没有其他限制时，他们主张计算上更优的做法是训练非常大的模型，并在远未收敛时停止；此时数据需求随计算增长得很慢，文中写成 D ∼ C^{0.27}。[1] 更大的模型也更样本高效。这些是拟合出来的经验规则。作者在讨论中把它们比作理想气体定律那样的宏观关系，并明确希望将来有一种「统计力学」能从底下把这些「热力学」关系推导出来。[1]
+
+
+      Hoffmann 等人针对同一问题做了另一组大规模实验。他们训练了四百多个从约 7,000 万到超过 160 亿参数、在 50 亿到 5,000 亿 token 上训练的语言模型，并主张：就计算最优训练而言，模型规模与训练 token 数应当同等扩大——模型每翻倍，token 数也应翻倍。[2]
+      他们认为，当时许多大模型在扩大计算时主要增加参数、而把训练数据大致固定在约 3,000 亿 token 附近，因而显著训练不足。作为检验，他们用与 Gopher 相同的计算预算训练了预测中计算最优的 Chinchilla：70 亿参数、1.4 万亿 token（文中称数据量约为 Gopher 的 4 倍），并报告它在一系列下游任务上超过 Gopher（2,800 亿参数）以及 GPT-3、Jurassic-1、Megatron-Turing NLG 等更大模型。[2]
+
+
+      上述两条路线都假定还可以找到足够的新数据。Muennighoff 等人则考察独特数据有限、因而必须重复使用语料的情形。在最多约 9,000 亿训练 token、90 亿参数的实验范围内，他们发现：固定计算预算下，重复数据训练到约 4 个 epoch，损失与使用独特数据相比变化可以忽略；但更多重复之后，继续增加计算的价值会逐渐衰减到零。[3]
+      因此，目前较有把握的是：在数据与计算跟得上的区间里，扩大规模确实伴随可预测的损失下降；至于算力应如何在参数与数据之间分配，以及数据重复能把这条曲线延长多远，则是后续经验工作给出的限定，而不是 2020 年那组指数的最终形式。为什么会有近似幂律，仍然是开放的理论问题。
+    definitions:
+    - term: 缩放定律（scaling laws）
+      text: >-
+        在 Kaplan 等人的用法里，指语言模型交叉熵损失与模型规模、数据量和训练计算量之间被拟合出来的经验幂律关系。它们是对观测趋势的定量概括，作者并未将其表述为已从微观训练动力学推导出来的定理。[1]
+    - term: 计算最优（compute-optimal）
+      text: >-
+        在给定训练计算预算下，如何选择模型大小和训练 token 数，以使损失（或下游表现）尽可能好。Kaplan 等人给出的分配偏向「更大的模型、相对较少的数据、并在收敛前停止」；Hoffmann 等人则主张模型大小与 token 数应大致按同等比例扩大。[1][2]
+    - term: 数据受约束的缩放（data-constrained scaling）
+      text: >-
+        Muennighoff 等人考察的情形：可用于训练的独特文本不再能随计算预算任意增加，因而必须重复使用已有数据。他们提出并拟合了把重复 token 的价值递减考虑在内的计算最优缩放关系。[3]
+    milestones:
+    - year: '2020'
+      name: Kaplan 等人发布《神经网络语言模型的缩放定律》
+      explanation: >-
+        arXiv:2001.08361v1，2020 年 1 月 23 日。Jared Kaplan 的署名单位为 Johns Hopkins University 与 OpenAI，其余作者署名为 OpenAI；Kaplan 与 Sam McCandlish 标明为 equal contribution 并主导研究。[1]
+    - year: '2022'
+      name: Hoffmann 等人发布 Chinchilla 计算最优训练结果
+      explanation: >-
+        arXiv:2203.15556，提交于 2022 年 3 月 29 日。通讯作者邮箱为 DeepMind 域名，所打开 PDF 版权页标明 © 2023 DeepMind。Jordan Hoffmann、Sebastian Borgeaud、Arthur Mensch 与 Laurent Sifre 标明为 equal contributions。[2]
+    - year: '2023'
+      name: Muennighoff 等人发表数据受约束条件下的缩放定律
+      explanation: >-
+        正式版本为 NeurIPS 2023 会议论文《Scaling Data-Constrained Language Models》。本次写作主要依据 arXiv:2305.16264v5（2025 年 6 月 28 日）及同期打开的 NeurIPS 正式 PDF。署名单位按该 PDF 首页脚注：多数作者为 Hugging Face，Boaz Barak 为 Harvard University，Sampo Pyysalo 为 University of Turku。[3]
+    views:
+    - position: 在另外两个因素不成瓶颈时，语言模型损失与参数量、数据量和训练计算量呈平滑的幂律关系；计算最优训练倾向于用很大的模型、相对不多的数据，并在远未收敛时停止
+      consensus_role: 2020 年以来被广泛引用的经验出发点；其「算力应更多给模型而不是数据」的分配方案后来被 Chinchilla 一类工作修正，但其「规模一起扩大则损失平滑下降」的观测仍是后续研究的背景
+      evidence:
+        label: 对 Transformer 语言模型交叉熵损失的大规模经验拟合，而不是从优化理论推出的定理
+        note: >-
+          作者在摘要中写到，部分趋势跨越七个数量级以上；在正文要点中则写，与 N、D、C 的幂律在另外两项不成瓶颈时跨越六个数量级以上，并且在已观测的高端「未见偏离」，尽管性能在损失到达零之前终将趋于平坦。[1]
+          关于过拟合惩罚随 N^{0.74}/D 变化、数据需求 D ∼ C^{0.27} 等具体指数，都是该文拟合结果，不应当成与架构、数据分布无关的普适常数。附录还列出对批次大小外推、小数据机制、正则化和计算估计等方面的保留。[1]
+          作者自己也指出，尚不清楚哪些结果依赖于自然语言数据的结构、哪些是普遍的，并希望有理论框架来系统理解这些定律的限度。[1]
+      holders:
+      - name: Jared Kaplan
+        identity: >-
+          该文共同第一作者（与 Sam McCandlish equal contribution），署名单位为 Johns Hopkins University 与 OpenAI，文首标明二人 led the research。[1]
+      - name: Sam McCandlish, Tom Henighan, Tom B. Brown, Benjamin Chess, Rewon Child, Scott Gray, Alec Radford, Jeffrey Wu, and Dario Amodei
+        identity: >-
+          共同作者，均署名为 OpenAI。文首 Contributions 说明：Henighan 贡献 LSTM 实验；Brown、Child、Gray 与 Radford 开发优化的 Transformer 实现；Wu、Chess 与 Radford 开发文本数据集；Amodei 在整个项目中提供指导。[1]
+      argument: >-
+        这篇论文要回答的，首先不是「智能为何涌现」，而是一个更窄、也更可测量的问题：语言模型的交叉熵损失如何随规模变化。作者把规模拆成三个必须一起考虑的因子：非嵌入参数量、数据量和训练计算量。在他们的实验范围内，这三者各自与损失呈幂律关系，而网络偏深还是偏宽的影响相对很小。[1]
+        由此得到的实践含义是：只堆模型或只堆数据都会进入收益递减；而在计算预算给定时，他们主张把更多资源用于更大的模型，并在收敛之前结束训练，因为大模型更样本高效。[1]
+        必须同时记住，这些是拟合曲线，不是机制说明。作者把它们比作理想气体定律那样的宏观关系，并写道，若能找到据以推导出这些关系的「统计力学」，才可能更系统地看出定律在何处失效。[1] 后一点至今仍是开放问题。文中「更大的模型可能比更大的数据更重要」这一判断，也正是随后 Chinchilla 工作直接重新检验的命题。
+      quotes:
+      - text: >-
+          Performance has a power-law relationship with each of the three scale factors N, D, C when not bottlenecked by the other two, with trends spanning more than six orders of magnitude (see Figure 1). We observe no signs of deviation from these trends on the upper end, though performance must flatten out eventually before reaching zero loss.
+        text_zh: >-
+          在另外两个因素不成瓶颈时，性能与三个规模因子 N、D、C 中的每一个都呈幂律关系，趋势跨越六个数量级以上（见图 1）。我们在高端没有观察到这些趋势出现偏离的迹象，尽管性能在到达零损失之前终将趋于平坦。
+        attribution: Jared Kaplan, Sam McCandlish, et al., Scaling Laws for Neural Language Models
+        locator: arXiv:2001.08361v1，第 3 页，§1.1 Summary，「Smooth power laws」条
+        ref: 1
+      - text: >-
+          It would also be exciting to find a theoretical framework from which the scaling relations can be derived: a ‘statistical mechanics’ underlying the ‘thermodynamics’ we have observed. Such a theory might make it possible to derive other more precise predictions, and provide a systematic understanding of the limitations of the scaling laws.
+        text_zh: >-
+          若能找到一个可从中导出这些缩放关系的理论框架，也会令人振奋：一种位于我们所观测到的「热力学」之下的「统计力学」。这样的理论或许使我们能够推出其他更精确的预测，并系统理解缩放定律的限度。
+        attribution: Jared Kaplan, Sam McCandlish, et al., Scaling Laws for Neural Language Models
+        locator: arXiv:2001.08361v1，第 19 页，§8 Discussion
+        ref: 1
+    - position: 就固定计算预算下的最优训练而言，模型规模与训练 token 数应大致按同等比例扩大；按较早「主要增大模型、数据大致保持不变」的做法训练的许多大模型是训练不足的
+      consensus_role: 对 Kaplan 等人计算最优分配的重要经验修正，并在随后的大模型训练中被广泛讨论；它修正的是分配，而不是「规模扩大通常降低损失」这一更粗的观测
+      evidence:
+        label: 四百多个模型的训练曲线与等损失分析，外加用同一计算预算训练的 Chinchilla 与先前更大模型的下游比较
+        note: >-
+          实验范围是约 7,000 万到超过 160 亿参数、50 亿到 5,000 亿 token；Chinchilla 本身是 700 亿参数、在 1.4 万亿 token 上训练，用以检验外推，而不是把外推范围直接测到 7,000 亿参数。[2]
+          文中对比 Kaplan 等人的外推时写到：后者相当于在增加计算时让模型大小增加约 5.5 倍、训练 token 只增加约 1.8 倍；他们自己的结果则是两者按同等比例扩大。[2] 这些倍数是该文对 Kaplan 方案的转述与对照，不应脱离原文的拟合设定单独使用。
+          下游比较（包括 MMLU 上 67.5% 的平均准确率、较 Gopher 提高逾 7 个百分点）是作者报告的评测数字，评估协议与数据集细节以原文为准。[2]
+      holders:
+      - name: Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, and Laurent Sifre
+        identity: >-
+          该文标明的 equal contributions 四位作者，也是通讯作者，邮箱域名为 deepmind.com。版权页标明 © 2023 DeepMind。[2]
+      - name: Elena Buchatskaya, Trevor Cai, Eliza Rutherford, Diego de Las Casas, Lisa Anne Hendricks, Johannes Welbl, Aidan Clark, Tom Hennigan, Eric Noland, Katie Millican, George van den Driessche, Bogdan Damoc, Aurelia Guy, Simon Osindero, Karen Simonyan, Erich Elsen, Jack W. Rae, and Oriol Vinyals
+        identity: >-
+          共同作者。正文与致谢将该工作放在 DeepMind 的研究环境中；本次未在文中逐一核对每位作者的科室头衔，故不以个人职称署名。[2]
+      argument: >-
+        如果损失确实随计算平滑下降，接下来的关键问题就是：同样多的计算，应该用来把模型做得更大，还是用来看更多的数据？Hoffmann 等人认为，当时的主流实践受 Kaplan 等人分配方案和 GPT-3 训练设置的影响，在增加计算时主要增加参数，而把训练 token 数大致留在约 3,000 亿，因而把许多大模型留在了训练不足的区域。[2]
+        他们用三种预测方法得到一致的方向：计算最优的路径上，模型大小和 token 数应差不多同样快地增长。Chinchilla 是对这一预测的一次直接检验——用与 Gopher 相同的计算，把参数从 2,800 亿降到 700 亿，把数据增至 1.4 万亿 token。作者报告，这个更小的模型在大量下游评测上反而更好，推理和微调的计算也更省。[2]
+        这一结果没有取消缩放，它改写的是「把新增计算花在哪里」。它也把「为何损失会按幂律下降」这个问题原封留下：作者提供的是新的经验分配规则和一次大规模验证，而不是新的微观机制。
+      quotes:
+      - text: >-
+          By training over 400 language models ranging from 70 million to over 16 billion parameters on 5 to 500 billion tokens, we find that for compute-optimal training, the model size and the number of training tokens should be scaled equally: for every doubling of model size the number of training tokens should also be doubled.
+        text_zh: >-
+          通过训练四百多个从 7,000 万到超过 160 亿参数、在 50 亿到 5,000 亿 token 上训练的语言模型，我们发现：就计算最优训练而言，模型规模与训练 token 数应当同等扩大——模型每翻倍，训练 token 数也应翻倍。
+        attribution: Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Laurent Sifre, et al., Training Compute-Optimal Large Language Models
+        locator: arXiv:2203.15556（所打开 PDF 页眉为 v1，2022 年 3 月 29 日），首页摘要
+        ref: 2
+      - text: >-
+          Instead, we find that model size and the number of training tokens should be scaled in equal proportions.
+        text_zh: >-
+          相反，我们发现模型大小与训练 token 数应按同等比例扩大。
+        attribution: Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Laurent Sifre, et al., Training Compute-Optimal Large Language Models
+        locator: arXiv:2203.15556，首页引言对照 Kaplan et al. (2020) 的段落
+        ref: 2
+    - position: 当独特数据有限时，把已有语料重复使用到约 4 个 epoch，损失仍可接近使用全新数据的结果；但更多重复会使继续增加计算的收益衰减，最终趋于零
+      consensus_role: 对「只要按计算最优比例继续增加数据即可外推」这一前提的重要限定；结论来自 2023 年的一组受控实验，不是对全部数据重复策略的终局判决
+      evidence:
+        label: 约 400 次训练、参数量至约 90 亿、训练 token 至约 9,000 亿的经验拟合，并提出把重复数据价值递减写进计算最优公式
+        note: >-
+          作者明确把先前工作（包括 Chinchilla）的前提概括为：支持缩放所需的数据被假定是无限的。[3] 他们的实验回答的是独特数据固定时如何分配计算，而不是互联网上究竟还剩多少文本。
+          「最多约 4 个 epoch 时损失差异可忽略、更多重复后收益衰减至零」是在该文实验范围内报告的规律；具体拐点会随数据质量、过滤和任务而变，原文也讨论了加入代码数据等补充办法。[3]
+          本次打开的是 arXiv v5（2025 年 6 月 28 日）及 NeurIPS 2023 正式 PDF，二者首页均标明为第 37 届 NeurIPS。摘句依据这两份全文中一致的摘要与结论表述。
+      holders:
+      - name: Niklas Muennighoff, Alexander M. Rush, Teven Le Scao, Aleksandra Piktus, Nouamane Tazi, Thomas Wolf, and Colin Raffel
+        identity: >-
+          arXiv:2305.16264v5 / NeurIPS 2023 论文作者，首页脚注署名为 Hugging Face。[3]
+      - name: Boaz Barak
+        identity: 同一论文作者，首页脚注署名为 Harvard University。[3]
+      - name: Sampo Pyysalo
+        identity: 同一论文作者，首页脚注署名为 University of Turku。[3]
+      argument: >-
+        若计算最优真的要求数据和模型一起增长，那么可预见的限制之一就是：高质量独特文本可能无法无限增加。Muennighoff 等人把问题改写成：在独特数据固定时，把额外计算用于更多参数还是更多 epoch，以及重复到何时仍然值得。[3]
+        他们的主要经验结论并不戏剧化：重复几个 epoch 并不等于浪费；在他们的设置里，到大约 4 个 epoch 之前，损失几乎可以赶上使用同等数量独特数据的训练。但重复不能无限地代替新数据——再增加 epoch，新增计算的回报会越来越小，终至接近零。[3]
+        这一点把缩放从「一条可以沿算力轴无限延长的幂律」改回「一条在数据约束下会弯曲的经验曲线」。它没有解释幂律从何而来，但说明了这条经验规则在何种资源条件下不再按原来的方式外推。
+      quotes:
+      - text: >-
+          We find that with constrained data for a fixed compute budget, training with up to 4 epochs of repeated data yields negligible changes to loss compared to having unique data. However, with more repetition, the value of adding compute eventually decays to zero.
+        text_zh: >-
+          我们发现，在数据受约束且计算预算固定时，用重复数据训练到最多 4 个 epoch，损失与拥有独特数据相比变化可以忽略。然而，随着更多重复，继续增加计算的价值最终会衰减到零。
+        attribution: Niklas Muennighoff, Alexander M. Rush, Boaz Barak, et al., Scaling Data-Constrained Language Models
+        locator: arXiv:2305.16264v5 与 NeurIPS 2023 正式 PDF，第 1 页摘要（两份文本此处一致）
+        ref: 3
+    open_parts: >-
+      现有文献清楚记录的是经验规律及其边界条件，而不是「扩大规模为何会提升性能」的机制理论。Kaplan 等人已写明，他们希望有一种能导出这些关系、并系统说明其限度的理论框架，但该文本身并不提供这一推导。[1]
+      计算最优分配对数据分布、训练日程、重复使用和下游指标是否普遍成立，仍随实验设置而修正：Chinchilla 改写了 2020 年的分配，数据约束工作又给「继续增加 token」加上了重复收益递减。[2][3]
+      损失的平滑下降是否对应下游能力的平滑提升，Kaplan 等人只作为需要另查的问题提出，并提醒「多即不同」；本次没有打开专门讨论涌现能力或其是否为度量假象的论文，故不把涌现写成已核对的结论。
+      同样，关于互联网高质量文本何时耗尽、合成数据能否替代独特数据，也不在本次打开的三篇论文的直接测量范围之内。
+    references:
+    - id: 1
+      citation: >-
+        Kaplan, J., McCandlish, S., Henighan, T., Brown, T. B., Chess, B., Child, R., Gray, S., Radford, A., Wu, J., & Amodei, D. (2020). Scaling laws for neural language models. arXiv:2001.08361v1. 本次打开并据以摘句的 PDF：https://arxiv.org/pdf/2001.08361
+      url: https://arxiv.org/pdf/2001.08361
+    - id: 2
+      citation: >-
+        Hoffmann, J., Borgeaud, S., Mensch, A., Buchatskaya, E., Cai, T., Rutherford, E., de Las Casas, D., Hendricks, L. A., Welbl, J., Clark, A., Hennigan, T., Noland, E., Millican, K., van den Driessche, G., Damoc, B., Guy, A., Osindero, S., Simonyan, K., Elsen, E., Rae, J. W., Vinyals, O., & Sifre, L. (2022). Training compute-optimal large language models. arXiv:2203.15556. 所打开 PDF 页眉为 v1（2022 年 3 月 29 日），版权页标明 © 2023 DeepMind。本次打开并据以摘句的 PDF：https://arxiv.org/pdf/2203.15556
+      url: https://arxiv.org/pdf/2203.15556
+    - id: 3
+      citation: >-
+        Muennighoff, N., Rush, A. M., Barak, B., Le Scao, T., Piktus, A., Tazi, N., Pyysalo, S., Wolf, T., & Raffel, C. (2023). Scaling data-constrained language models. In Advances in Neural Information Processing Systems 36 (NeurIPS 2023). 本次打开 NeurIPS 论文页 https://papers.nips.cc/paper_files/paper/2023/hash/9d89448b63ce1e2e8dc7af72c984c196-Abstract-Conference.html 与正式 PDF，并据以核对摘要；摘句同时对照 arXiv:2305.16264v5（2025 年 6 月 28 日），https://arxiv.org/pdf/2305.16264
+      url: https://arxiv.org/pdf/2305.16264
+
+- id: 2026-12-02-ai-lottery
+  date: '2026-12-02'
+  category: ai
+  title_zh: 密集神经网络里，是否藏着可以单独训练成功的稀疏「中奖彩票」子网络？
+  title_en: 'The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks'
+  commentary: 剪枝后的稀疏网络通常很难从随机初始化重新训起来，但原网络里似乎藏着可以单独训练成功的子网络。把假设的原话、找出这些子网络的方法，以及它在更大规模上必须改写的条件分开，才能避免把「彩票」说成一句口号。
+  source_name: ICLR — Frankle & Carbin (2019)
+  source_url: https://arxiv.org/abs/1803.03635
+  author: Jonathan Frankle and Michael Carbin
+  source_type: curated
+  tags:
+  - 彩票假设
+  - 稀疏性
+  - 剪枝
+  - 神经网络
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-02'
+    consensus:
+      label: 在较小的视觉分类网络上，用迭代幅值剪枝并重置到原始初始化，可以找到能够单独训练到与密集网络相当精度的稀疏子网络；在 ImageNet 等更大规模设定中，同一程序通常不能在初始化处找到这样的匹配子网络，而需要回退到训练早期的权重
+      note: >-
+        本题的主导文献是 Frankle 与 Carbin 发表于 ICLR 2019 的《The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks》。本次打开并据以摘句的是标明 “Published as a conference paper at ICLR 2019” 的 arXiv:1803.03635v5（2019 年 3 月 4 日，camera ready）。作者把彩票假设表述为一个经验命题，并用 MNIST 与 CIFAR-10 上的全连接和卷积网络来支持它；他们同时提出一个当时尚未检验的「彩票猜想」。[1]
+        对更大规模设定的限定，来自同一作者团队与合作者的后续会议论文：Frankle、Dziugaite、Roy 与 Carbin，《Linear Mode Connectivity and the Lottery Ticket Hypothesis》，ICML 2020，PMLR 119:3259–3269。本次打开了会议录页面与正式 PDF，摘句依据 arXiv:1912.05671v4（2020 年 7 月 18 日）。该文报告：迭代幅值剪枝得到的极稀疏子网络，只有在对 SGD 噪声稳定时才能训到全精度；这种稳定性在部分小规模设定（如 MNIST）出现在初始化处，在 ResNet-50 与 Inception-v3 的 ImageNet 设定中则出现在训练早期。[2]
+        OpenReview 论坛页在本次抓取中被重定向到验证页面，ICLR 正式 HTML 未能作为摘句来源；ICLR 发表身份以所打开 camera-ready PDF 的页眉为准。
+    summary: >-
+      Frankle 与 Carbin 从一个人所熟知的反差出发：训练后的网络常常可以剪掉 90% 以上的参数而不损失测试精度，但把剪枝得到的稀疏结构从随机初始化重新训练，通常很难达到同样效果。[1]
+      他们的核心观察是：标准的幅值剪枝会揭示出一些子网络，其原有的初始化使它们能够有效训练。据此，他们提出彩票假设：一个随机初始化的密集前馈网络中，包含着一些子网络（「中奖彩票」）；这些子网络在隔离条件下、从同一组初始权重单独训练，可以在至多相同的迭代次数内达到与原网络相当的测试精度。所谓「中了初始化彩票」，指的是这些连接的初始权重特别有利于训练。[1]
+      他们用来找出这些子网络的算法是：训练网络，按幅值剪掉一部分参数，再把留下的权重重置回原始初始化；并主要使用迭代剪枝（多次重复「训练—剪枝—重置」）。在 MNIST 与 CIFAR-10 的若干全连接和卷积结构上，他们稳定地找到不足原网络 10–20% 大小的中奖彩票；在此大小之上，这些彩票还学得比原网络更快、测试精度更高。把同样的稀疏结构随机重新初始化后，表现则差得多，因此不能把成功仅仅归因于结构。[1]
+      原文对更深的网络已有保留：在 ResNet-18 与 VGG-19 上，若不使用学习率预热，迭代剪枝往往找不到中奖彩票。[1] 他们还把一个更强的说法写成未检验的猜想：随机初始化的密集网络之所以比剪枝后的稀疏网络更容易训练，是因为其中有更多可能被训练过程找到的子网络。
+
+
+      后续的线性模式连通性工作把问题推进到更大的尺度。作者把迭代幅值剪枝推广为可以回退到训练中任意一步 k，而不只是初始化。他们报告：在更有挑战性的设定中，迭代幅值剪枝并不能在非平凡稀疏度上、于初始化处找到与密集网络精度相匹配的子网络；但若把存活权重设为训练早期的值，这些子网络可以变得对 SGD 噪声稳定，并达到匹配精度。[2]
+      该文因此区分了两种不应混为一谈的说法。当回退步数 k>0 时，子网络已不再是随机初始化，「中奖彩票」这一原初称呼不再恰当。[2] 彩票假设作为「初始化处即存在可单独训练的稀疏子网络」的命题，在小规模设定中有直接证据；在 ImageNet 规模上，被后来工作支持的是一个更弱、也更精确的经验陈述：匹配的稀疏子网络往往出现在训练早期，而不是一开始。
+    definitions:
+    - term: 彩票假设（lottery ticket hypothesis）
+      text: >-
+        Frankle 与 Carbin 的正式表述是：一个随机初始化的密集神经网络中包含着一个子网络，该子网络的初始化使得——在隔离条件下训练时——它可以在至多相同的迭代次数后达到原网络的测试精度。[1]
+    - term: 中奖彩票（winning ticket）
+      text: >-
+        被上述程序找出、并从原始初始化单独训练即可达到与密集网络相当精度的稀疏子网络。作者强调，这些子网络「中了初始化彩票」：其连接具有特别有利于训练的初始权重。随机重新初始化后通常不再具有同样表现。[1]
+    - term: 迭代幅值剪枝（iterative magnitude pruning, IMP）
+      text: >-
+        反复执行「训练、按幅度剪掉一部分存活权重、再把留下的权重重置到指定的早期参数」的程序。2019 年论文中的重置目标是原始初始化；2020 年的工作把它推广为可回退到训练中的第 k 步。[1][2]
+    - term: 回退（rewinding）
+      text: >-
+        在 Frankle、Dziugaite、Roy 与 Carbin (2020) 中，指把剪枝后存活的权重设为训练过程中第 k 步的值，而不是初始化。k=0 对应于原来的彩票程序；k>0 时子网络已不是随机初始化。[2]
+    milestones:
+    - year: '2019'
+      name: Frankle 与 Carbin 在 ICLR 提出彩票假设
+      explanation: >-
+        ICLR 2019 会议论文。本次打开的 camera-ready 为 arXiv:1803.03635v5（2019 年 3 月 4 日）。两位作者均署名为 MIT CSAIL。[1]
+    - year: '2020'
+      name: 同一作者团队用线性模式连通性分析迭代幅值剪枝，并提出回退
+      explanation: >-
+        ICML 2020，PMLR 第 119 卷，第 3259–3269 页。Jonathan Frankle 与 Michael Carbin 署名为 MIT CSAIL，Gintare Karolina Dziugaite 署名为 Element AI，Daniel M. Roy 署名为 University of Toronto 与 Vector Institute。[2]
+    views:
+    - position: 随机初始化的密集前馈网络中包含着稀疏子网络，这些子网络从同一初始化单独训练，可以在不超过原网络的迭代次数内达到相当的测试精度
+      consensus_role: 2019 年论文提出并在 MNIST、CIFAR-10 的中小规模网络上用迭代幅值剪枝支持的核心经验命题；作者同时把更强的优化故事写成未检验猜想，并已指出更深网络上对超参数的依赖
+      evidence:
+        label: MNIST 与 CIFAR-10 上若干全连接和卷积网络的剪枝与随机重新初始化对照实验，不是对 ImageNet 或语言模型的结果
+        note: >-
+          作者报告，在这些架构上可稳定找到不足原大小 10–20% 的中奖彩票；大于这一范围时，找到的彩票学得更快、测试精度更高。[1]
+          剪枝启发式是分层去掉幅度最小的一部分权重（输出层连接的剪枝率减半），核心程序是迭代而非一次性剪枝。[1]
+          对 VGG-19 与 ResNet-18，他们写明：除非使用学习率预热，迭代剪枝无法找到中奖彩票；他们把原因和是否能用更好的寻找程序省去这类超参数修改，列为未来工作。[1]
+          「彩票猜想」——SGD 会寻找并训练到一组初始化良好的权重，密集网络更容易训练是因为可能的子网络更多——被作者明确称为当时尚未检验的猜想。[1]
+      holders:
+      - name: Jonathan Frankle and Michael Carbin
+        identity: 该文作者，均署名为 MIT CSAIL，邮箱分别为 jfrankle@csail.mit.edu 与 mcarbin@csail.mit.edu。[1]
+      argument: >-
+        需要先把假设说准确。它不是「稀疏网络总是和密集网络一样好」，也不是「只靠稀疏结构就够了」。它说的是：在一个已经随机初始化好的密集网络里，存在着一个稀疏子网络，这个子网络必须带着原来的那组初始权重、单独再训练，才能在不超过原来的迭代次数内追上密集网络的测试精度。[1]
+        寻找方法本身已经说明，这不是事先画好的结构。网络先被完整训练，再按幅度剪枝，然后把留下的权重重置回起点重新训练。若把同样的稀疏掩码配上新的随机初始化，精度通常明显下降，因此初始化与结构是绑在一起的。[1]
+        实验范围是 MNIST 和 CIFAR-10 上的前馈网络。作者并没有声称已经在任意深度、任意数据或任意优化器上证明了这件事；相反，他们记录了在更深的 ResNet 与 VGG 上对学习率预热的依赖，并把「SGD 为何会找到这样的子网络」写成猜想。把 2019 年的结果读成一条已经在所有现代网络上成立的定律，超出了原文。
+      quotes:
+      - text: >-
+          The Lottery Ticket Hypothesis. A randomly-initialized, dense neural network contains a subnetwork that is initialized such that—when trained in isolation—it can match the test accuracy of the original network after training for at most the same number of iterations.
+        text_zh: >-
+          彩票假设。一个随机初始化的密集神经网络中包含着一个子网络，该子网络的初始化使得——在隔离条件下训练时——它可以在至多相同的迭代次数后达到原网络的测试精度。
+        attribution: Jonathan Frankle and Michael Carbin, The Lottery Ticket Hypothesis
+        locator: arXiv:1803.03635v5（ICLR 2019 camera ready），第 2 页，Introduction 中的正式陈述
+        ref: 1
+      - text: >-
+          The winning tickets we find have won the initialization lottery: their connections have initial weights that make training particularly effective.
+        text_zh: >-
+          我们所找到的中奖彩票中了初始化彩票：它们的连接具有使训练特别有效的初始权重。
+        attribution: Jonathan Frankle and Michael Carbin, The Lottery Ticket Hypothesis
+        locator: arXiv:1803.03635v5，第 1 页摘要
+        ref: 1
+    - position: 在更大规模的视觉模型上，迭代幅值剪枝得到的极稀疏子网络通常并不能在初始化处训到全精度；它们只有在对 SGD 噪声变得稳定之后——往往是训练早期——才能达到与密集网络相匹配的精度
+      consensus_role: 对原假设在「必须从初始化开始」这一点上的重要限定；由原作者团队在 ICML 2020 给出，并被用来解释为何原先的程序在 ImageNet 等设定中会失败
+      evidence:
+        label: 在 MNIST、CIFAR-10 与 ImageNet 上对标准视觉网络做不稳定性分析，并以线性插值定义的线性模式连通性作为稳定性判据
+        note: >-
+          该文报告：除最小的 MNIST 网络外，所考察的网络在初始化处按线性插值对 SGD 噪声不稳定；但在训练早期（文中举例：CIFAR-10 上的 ResNet-20 约在 3% 的训练进度，ImageNet 上的 ResNet-50 约在 20%）变得稳定。[2]
+          摘要中的大尺度例子是 ImageNet 上的 ResNet-50 与 Inception-v3。[2]
+          作者并提到，先前已有工作（他们引用 Liu et al., 2019；Gale et al., 2019）报告 IMP 在更有挑战性的设定中无法在非平凡稀疏度上找到匹配子网络，而他们自己的实验对此予以确认。[2] 本次没有打开 Liu 与 Gale 的原文，故只作为该文内部的文献转述，不核对其实验细节。
+      holders:
+      - name: Jonathan Frankle and Michael Carbin
+        identity: 共同作者，脚注署名为 MIT CSAIL；通讯作者为 Frankle（jfrankle@mit.edu）。[2]
+      - name: Gintare Karolina Dziugaite
+        identity: 共同作者，脚注署名为 Element AI。[2]
+      - name: Daniel M. Roy
+        identity: 共同作者，脚注署名为 University of Toronto 与 Vector Institute。[2]
+      argument: >-
+        如果 2019 年的程序在更大的网络上不再能从初始化处找到「中奖彩票」，需要解释的就不是假设被一句口号推翻，而是：原先起作用的条件在哪里失效。2020 年的这篇论文引入不稳定性分析：从某一步出发，用不同的数据顺序和增强训练两个副本，再看它们是否落到可以用直线相连、误差不再升高的同一个区域。[2]
+        关键经验发现是：极稀疏的 IMP 子网络，只有在对这种 SGD 噪声稳定时，才能单独训到全精度。在某些小规模设定里，这种稳定性在初始化处就已经具备；在 ImageNet 这类更大的设定里，它往往要到训练进行了一段之后才出现。[2]
+        于是，一个自然的推广是：不要把存活权重重置到第 0 步，而重置到已经稳定的早期步数。作者报告，这样可以在比以往更大的设定中找到精度匹配的稀疏子网络，只是它们不再是「随机初始化的彩票」。[2] 原假设中最容易被口号化的部分——「一开始就藏着一张可单独训练的彩票」——因此必须加上尺度条件来读。
+      quotes:
+      - text: >-
+          We find that these subnetworks only reach full accuracy when they are stable to SGD noise, which either occurs at initialization for small-scale settings (MNIST) or early in training for large-scale settings (ResNet-50 and Inception-v3 on ImageNet).
+        text_zh: >-
+          我们发现，这些子网络只有在对 SGD 噪声稳定时才能达到全精度；这种稳定性在小规模设定（MNIST）中出现在初始化处，在大规模设定（ImageNet 上的 ResNet-50 与 Inception-v3）中则出现在训练早期。
+        attribution: Jonathan Frankle, Gintare Karolina Dziugaite, Daniel M. Roy, and Michael Carbin, Linear Mode Connectivity and the Lottery Ticket Hypothesis
+        locator: arXiv:1912.05671v4，第 1 页摘要；ICML 2020 会议录页面上的摘要与此一致
+        ref: 2
+      - text: >-
+          We find that extremely sparse IMP subnetworks only train to full accuracy when they are stable to SGD noise, which occurs at initialization in some settings but only after some amount of training in others.
+        text_zh: >-
+          我们发现，极稀疏的 IMP 子网络只有在对 SGD 噪声稳定时才能训练到全精度；这种稳定性在某些设定中出现在初始化处，在另一些设定中则要等到经过一定训练之后。
+        attribution: Jonathan Frankle, Gintare Karolina Dziugaite, Daniel M. Roy, and Michael Carbin, Linear Mode Connectivity and the Lottery Ticket Hypothesis
+        locator: arXiv:1912.05671v4，第 9 页，§6 Conclusions
+        ref: 2
+      - text: >-
+          When we rewind to iteration k > 0, subnetworks are no longer randomly initialized, so the term winning ticket is no longer appropriate.
+        text_zh: >-
+          当我们回退到迭代步 k>0 时，子网络已不再是随机初始化的，因此「中奖彩票」这一用语不再恰当。
+        attribution: Jonathan Frankle, Gintare Karolina Dziugaite, Daniel M. Roy, and Michael Carbin, Linear Mode Connectivity and the Lottery Ticket Hypothesis
+        locator: arXiv:1912.05671v4，第 5 页，§4.1 对回退的说明
+        ref: 2
+    open_parts: >-
+      彩票假设仍然主要是经验命题：它说明在某些设定中可以找到可单独训练的稀疏子网络，但没有给出这些子网络为何存在、初始化中哪些性质在起作用的完整理论。2019 年论文已把更强的「SGD 寻找中奖子网络」说法列为未检验猜想，并把更深网络上对学习率预热的依赖列为未解问题。[1]
+      2020 年的工作解释了原程序在更大规模上的失败条件，并提出回退作为一种补救，但它并不恢复「必须从真正的随机初始化开始」这一原初表述。[2] 稳定性与匹配精度之间的联系也是观察结果，而不是推导出来的充要定理。
+      本次没有打开把彩票假设推广到大规模语言模型、或讨论「未训练掩码」（supermask）的原论文，故不把这些后续方向写成已核对的结论。同样，被 2020 年论文引用的 Liu et al. (2019) 与 Gale et al. (2019) 也未在本次打开全文。
+    references:
+    - id: 1
+      citation: >-
+        Frankle, J., & Carbin, M. (2019). The lottery ticket hypothesis: Finding sparse, trainable neural networks. In International Conference on Learning Representations (ICLR 2019). arXiv:1803.03635v5 (4 March 2019, ICLR camera ready). 本次打开并据以摘句的 PDF：https://arxiv.org/pdf/1803.03635 （OpenReview 论坛页本次被重定向，未能作为核对本）
+      url: https://arxiv.org/pdf/1803.03635
+    - id: 2
+      citation: >-
+        Frankle, J., Dziugaite, G. K., Roy, D. M., & Carbin, M. (2020). Linear mode connectivity and the lottery ticket hypothesis. In Proceedings of the 37th International Conference on Machine Learning (PMLR 119:3259–3269). 会议录页面：https://proceedings.mlr.press/v119/frankle20a.html ；正式 PDF 已打开。本次摘句页码据 arXiv:1912.05671v4（18 July 2020），https://arxiv.org/pdf/1912.05671
+      url: https://arxiv.org/pdf/1912.05671
+
+- id: 2026-12-02-biz-equity-premium
+  date: '2026-12-02'
+  category: business
+  title_zh: 为什么股票的历史回报远高于债券？（股权溢价之谜）
+  title_en: Why is the historical return on stocks so much higher than that on bonds? (The equity premium puzzle)
+  commentary: >-
+    股票长期平均回报远高于接近无风险的短期债券，本身只是一项历史统计；真正把问题变成「谜」的，是一组抽象掉摩擦、并把风险厌恶限制在当时文献认为合理范围内的代表性主体一般均衡模型，几乎无法把这一差距同时解释为对总风险的补偿。把「溢价存在」和「这类模型解释不了」分开，才能看清后来的争论究竟在挑战数据、偏好，还是市场完备性。
+  source_name: Journal of Monetary Economics — Mehra & Prescott (1985)
+  source_url: 'https://www.academicwebpages.com/preview/mehra/pdf/The%20Equity%20Premium%20A%20Puzzle.pdf'
+  author: Rajnish Mehra and Edward C. Prescott
+  source_type: curated
+  tags:
+  - 股权溢价
+  - 资产定价
+  - 风险厌恶
+  - 金融市场
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-02'
+    consensus:
+      label: >-
+        就长期样本而言，股票平均回报显著高于相对无风险的短期债券，是广泛记录的历史事实；把它解释为对不可分散总风险的补偿，在标准的时间可分、常相对风险厌恶的代表性主体模型中则普遍被认为不成功，除非接受该文献视为不合理的极高风险厌恶。后来提出的习惯形成、灾难状态、借贷约束与税收等方案仍有争议，并非已经闭合的定论
+      note: >-
+        本题以本次打开的 Rajnish Mehra 与 Edward C. Prescott,《The Equity Premium: A Puzzle》, Journal of Monetary Economics 第 15 卷（1985），第 145–161 页为起点。作者当时分别署名为哥伦比亚大学，以及明尼阿波利斯联邦储备银行与明尼苏达大学。[1]
+        同一作者 2003 年的回顾文章（NBER Working Paper 9525，为《Handbook of the Economics of Finance》准备）被用来核对其后对「谜题」的重述，以及对习惯形成、广义期望效用、灾难状态和借贷约束等后续方案的评价；当时 Mehra 署名为加州大学圣塔芭芭拉分校经济系与 NBER，Prescott 署名为明尼阿波利斯联邦储备银行研究部与 NBER。[2]
+        本次未打开 Constantinides、Rietz、Campbell–Cochrane、Bansal–Yaron 或 Barro 等人的原论文全文，故不以这些原文中的定量主张为据，只转述 Mehra 与 Prescott 在已打开的回顾中自己写下的判断。
+    summary: >-
+      Mehra 与 Prescott 首先记录一项历史事实：在 1889–1978 这九十年里，标准普尔 500 指数的平均实际年收益率约为百分之七，而短期近乎无违约债务的平均收益率不到百分之一。[1] 他们要问的并不是「股票是不是赚得更多」，而是：在抽象掉交易成本、流动性约束以及 Arrow–Debreu 框架中不存在的其他摩擦的模型里，这一巨大的平均收益率差距能否被解释。[1]
+      他们研究的是一类竞争性纯交换经济：均衡的消费增长率与资产回报是平稳的，跨期替代弹性被限制在与微观、宏观和国际贸易经验相一致的范围内，并且人为经济的消费增长具有与美国 1889–1978 年样本相同的均值、方差和序列相关。在这样的经济里，股权的平均实际年收益最多只比短期债务高十分之四个百分点，与所观察到的约六个百分点的溢价形成尖锐对照。[1] 在他们采用的校准中，把相对风险厌恶参数 α 限制在 0 到 10、主观贴现因子 β 限制在 0 到 1，模型能得到的最大溢价为 0.35%；即便改变消费过程的高阶矩，这一上限也只升至 0.39%。[1] 他们强调，这不是一次为了更好估计偏好参数而做的计量练习，而是一次针对特定问题的定量理论检验；模型的失败，不在于某个统计假设被拒绝，而在于它根本无法生成哪怕接近观察值的平均回报。[1]
+      因此必须把两件事分开：较大的历史平均超额回报是数据事实；「谜」在于它与这组摩擦较少、风险厌恶被事先限制的代表性主体模型不相容。他们在结语中还指出，若接受 Friend 与 Blume 关于曲率参数显著大于 1 的判断，谜题的另一面也可能是无风险利率过低，而不仅仅是股权回报过高。[1]
+      近二十年后，他们在回顾中仍把股权溢价定义为风险证券相对相对无风险国债的超额回报，并写道：这一历史规则比标准新古典金融范式所能合理化的风险补偿高出一个数量级，他们称之为「股权溢价之谜」。[2] 他们对当时文献的判断是：若问溢价是否来自对不可分散总风险的补偿，已有研究给出的答案是「否」，除非愿意接受个人具有难以置信的风险厌恶；至于战后的高溢价，他们援引 McGrattan 与 Prescott 的工作，认为更可能来自借贷约束与税收等因素的组合。[2] 习惯形成、灾难状态等方案在该回顾中被讨论，但并未被写成已经解决了谜题。后来的长期风险等文献本次没有打开，故不述其定量主张。
+    definitions:
+    - term: 股权溢价（equity premium）
+      text: >-
+        在 Mehra 与 Prescott 的用法里，指风险证券相对于相对无风险的短期国债（T-bill）所赚得的超额回报。[2] 在 1985 年的论文中，他们用模型里股权与无风险证券的期望回报之差 Re − Rf 作为检验对象，并以美国 1889–1978 年标准普尔 500 相对短期近乎无违约债务的平均实际收益差来对照。[1]
+    - term: 股权溢价之谜（equity premium puzzle）
+      text: >-
+        不是「股票平均回报更高」这一历史事实本身，而是：在标准新古典、近似完备市场的跨期模型中，把该溢价合理化成对承担风险的补偿，所需的风险厌恶远超出作者视为合理的范围。1985 年的具体结果是，匹配美国消费增长矩、并把曲率参数限制在 10 以内的那类经济，最多只能产生约 0.35% 的平均溢价，与样本中约 6% 的溢价相去甚远。[1][2]
+    - term: 相对风险厌恶与曲率参数 α
+      text: >-
+        他们采用常相对风险厌恶效用，α 衡量效用函数的曲率，也衡量人们在相邻年份之间替代消费的意愿。文中综述 Arrow、Friend 与 Blume、Kydland 与 Prescott 等研究后提出：把 α 事先限制在最大为 10，是有文献依据的重要约束；若允许很大的 α，则只需对消费过程作很小改动，就可以得到几乎任意的平均股权回报与无风险回报组合。[1]
+    milestones:
+    - year: '1985'
+      name: Mehra 与 Prescott 发表《股权溢价：一个谜》
+      explanation: >-
+        Journal of Monetary Economics 第 15 卷，第 145–161 页。作者当时分别署名为哥伦比亚大学，以及明尼阿波利斯联邦储备银行与明尼苏达大学。研究在芝加哥大学启动，Mehra 当时是商学院访问学者，Prescott 是经济系的福特基金会访问教授；早期稿本标题为 “A Test of the Intertemporal Asset Pricing Model”。[1]
+    - year: '2003'
+      name: 同一作者发表回顾文章《The Equity Premium in Retrospect》
+      explanation: >-
+        NBER Working Paper 9525（2003 年 2 月），为 Constantinides、Harris 与 Stulz 主编的《Handbook of the Economics of Finance》准备。文章重述谜题、整理美国及其他主要资本市场的历史回报，并评价此后对偏好、异质性、灾难状态、生存偏差以及借贷约束与税收的修改。[2]
+    views:
+    - position: 在匹配美国消费增长矩、并把相对风险厌恶限制在当时文献认为合理范围内的一类无摩擦代表性主体一般均衡模型里，无法同时合理化历史上很高的平均股权回报和很低的平均无风险回报
+      consensus_role: 该经典论文提出的核心命题，也是此后称其为「谜」的标准出发点；它说明的是一类模型的失败，而不是否认历史溢价这一事实
+      evidence:
+        label: 一篇定量理论文章，用校准的纯交换经济对照 1889–1978 年美国消费与资产回报的样本矩，而不是对事后更长样本或国际数据的再估计
+        note: >-
+          他们报告：该九十年里标准普尔 500 的平均实际年收益为 6.98%，相对无风险证券为 0.80%，平均股权溢价为 6.18%（标准误 1.76%）。[1] 在 α ∈ (0, 10]、β ∈ (0, 1) 且平均实际无风险利率介于 0 到 4% 的区域内，模型能得到的最大溢价是 0.35%。[1] 对通货膨胀度量误差、税收、时间加总、消费增长均值与波动、杠杆以及引入生产等情形，他们做了稳健性讨论，并认为这些修改不能推翻检验结果。[1] 这些数字与结论都以该文所用样本和模型类为限。2003 年回顾补充了更长样本与其他国家的描述统计，但那是另一篇文章的数据整理，不能反过来改写 1985 年模型的定量结果。[2]
+      holders:
+      - name: Rajnish Mehra
+        identity: 1985 年该文署名为哥伦比亚大学（Columbia University, New York, NY 10027, USA）。[1]
+      - name: Edward C. Prescott
+        identity: 1985 年该文署名为明尼阿波利斯联邦储备银行与明尼苏达大学（Federal Reserve Bank of Minneapolis; University of Minnesota, Minneapolis, MN 55455, USA）。[1]
+      argument: >-
+        他们把问题从「股票为什么赚得更多」改写成一个可定量检验的理论问题：给定人均实际消费年均增长接近百分之二，若把跨期替代弹性压低到足以产生约六个百分点的平均股权溢价，则模型中的实际利率会远高于观察值；在增长经济里，高风险厌恶的主体相当于更强地贴现未来，因为未来消费很可能高于当前消费，未来消费的边际效用更低，平均利率会被推高。[1]
+        模型采用卢卡斯式纯交换经济的变体，但让禀赋的增长率而非水平服从马尔可夫过程，以便捕捉人均消费的大幅上升。代表性家庭具有常相对风险厌恶偏好；技术由消费增长的均值、波动和序列相关来校准，以匹配 1889–1978 年美国样本。[1] 在这一约束下，观察中的 0.80% 实际无风险回报与约 6% 的股权溢价，明显落在模型可产生的区域之外。[1]
+        他们并不声称一切有摩擦的模型都必然失败，相反，摘要与导论的结论是：最有可能同时合理化「历史上很高的平均股权回报」与「很小的平均无风险回报」的，是一个并非 Arrow–Debreu 经济的均衡模型。[1] 检验的苛刻之处在于：失败不是统计上「差一点」，而是平均回报根本不接近。
+      quotes:
+      - text: >-
+          Historically the average return on equity has far exceeded the average return on short-term virtually default-free debt. Over the ninety-year period 1889–1978 the average real annual yield on the Standard and Poor 500 Index was seven percent, while the average yield on short-term debt was less than one percent. The question addressed in this paper is whether this large differential in average yields can be accounted for by models that abstract from transactions costs, liquidity constraints and other frictions absent in the Arrow–Debreu set-up. Our finding is that it cannot be, at least not for the class of economies considered.
+        text_zh: 历史上，股权的平均回报远远超过短期、几乎无违约债务的平均回报。在 1889–1978 这九十年里，标准普尔 500 指数的平均实际年收益率是百分之七，而短期债务的平均收益率不到百分之一。本文要问的是：这一巨大的平均收益率差距，能否由那些抽象掉交易成本、流动性约束以及 Arrow–Debreu 框架中不存在的其他摩擦的模型来解释。我们的发现是：至少就所考察的这类经济而言，不能。
+        attribution: 'Rajnish Mehra and Edward C. Prescott, The Equity Premium: A Puzzle'
+        locator: Journal of Monetary Economics 15 (1985)，第 145 页
+        ref: 1
+      - text: >-
+          We find that for such economies, the average real annual yield on equity is a maximum of four-tenths of a percent higher than that on short-term debt, in sharp contrast to the six percent premium observed.
+        text_zh: 我们发现，对于这类经济，股权的平均实际年收益最多只比短期债务高十分之四个百分点，与所观察到的六个百分点的溢价形成尖锐对照。
+        attribution: 'Rajnish Mehra and Edward C. Prescott, The Equity Premium: A Puzzle'
+        locator: Journal of Monetary Economics 15 (1985)，第 146 页
+        ref: 1
+      - text: >-
+          The observed real return of 0.80 percent and equity premium of 6 percent is clearly inconsistent with the predictions of the model. The largest premium obtainable with the model is 0.35 percent, which is not close to the observed value.
+        text_zh: 所观察到的 0.80% 实际回报和 6% 的股权溢价，明显与模型的预测不一致。该模型所能得到的最大溢价是 0.35%，与观察值相去不近。
+        attribution: 'Rajnish Mehra and Edward C. Prescott, The Equity Premium: A Puzzle'
+        locator: Journal of Monetary Economics 15 (1985)，第 156 页
+        ref: 1
+    - position: 后来对偏好（包括习惯形成和把风险厌恶与跨期替代分开的广义期望效用）以及引入小概率灾难状态的修改，并未被 Mehra 与 Prescott 在其 2003 年回顾中写成已经解决了「溢价来自对不可分散总风险的补偿」这一问题；他们的判断是，除非接受难以置信的风险厌恶，否则答案仍是「否」
+      consensus_role: 原作者对 2003 年以前主要修正路线的评估，不是对这些后续论文的独立复算；习惯形成与灾难模型在文献中仍被广泛讨论
+      evidence:
+        label: 一篇作者本人的文献回顾与教学性再推导，评价的是当时已发表的偏好修改与灾难状态模型，而不是对 2003 年之后长期风险等文献的审查
+        note: >-
+          在一个他们称为「自由」选择的参数下（相对风险厌恶系数取 10、贴现因子取 0.99），一个简化的对数正态例子产生约 1.4% 的股权风险溢价，远低于他们所称历史上观察到的 6.18%；他们把 1.4% 视为这类模型在其对 α、β 约束下所能得到的最大值。[2] 关于习惯形成，他们区分内部与外部、差分与比率设定，并写道：差分习惯模型原则上可以产生高股权溢价，而比率模型产生的溢价与标准偏好相似。[2] 关于 Rietz（1988）的灾难状态，他们转述其要求约为百分之一概率出现 25% 的消费下降，才能在风险厌恶为 10 时调和溢价，并指出美国有经济数据的年代未曾观察到这一情形；他们还提出，若该机制成立，实际利率应随极端事件被感知的概率反向变动，但战后与古巴导弹危机前后的利率变动并不支持这一预测。[2] 这些定量细节来自他们对他人模型的转述与评价，本次未打开 Rietz 或 Constantinides 原论文来独立核对。2003 年之后的长期风险与更新的灾难模型本次亦未打开。
+      holders:
+      - name: Rajnish Mehra
+        identity: 2003 年该回顾署名为加州大学圣塔芭芭拉分校经济系与 NBER。[2]
+      - name: Edward C. Prescott
+        identity: 2003 年该回顾署名为明尼阿波利斯联邦储备银行研究部（90 Hennepin Avenue, Minneapolis, MN 55480）与 NBER。[2]
+      argument: >-
+        2003 年的回顾把原初挑战概括为：股权溢价比标准新古典范式所能合理化的风险补偿高出一个数量级。[2] 他们首先说明，等弹性、时间可分偏好把风险厌恶系数与跨期替代弹性刚性联结在一起（互为倒数）；由于平均而言消费随时间增长，主体储蓄意愿不足，无风险利率会被推得反常地高——Weil 把由此产生的高无风险利率称作「无风险利率之谜」。[2]
+        Epstein 与 Zin 的广义期望效用允许两者分开参数化，从而在原则上用较大的风险厌恶搭配并不很小的跨期替代，以缓解无风险利率问题；但他们指出，若独立证据显示跨期替代弹性本身就小，这种一般性在准确校准时用处有限。[2] 习惯形成抓住「重复暴露会减弱反应」这一特征，内部习惯与外部习惯（如「赶上琼斯家」）是两条不同路线；他们并不把习惯模型写成已经普遍成功，尤其比率型外部习惯在其说明中并不能自动给出高溢价。[2]
+        对 Rietz 式极低概率、极大消费下跌，他们的态度是可以评估其含义，但认为所要求的事件在美国样本中未见，且利率应随灾难概率变动的含义得不到支持。[2] 因此，就「溢价是否就是对不可分散总风险的补偿」这一问题，他们在开篇给出的总结仍然是：已有研究显示答案为「否」，除非接受难以置信的风险厌恶。[2] 与此同时，他们把借贷约束、流动性溢价和税收列为另一组解释，并援引 McGrattan 与 Prescott，认为战后的高溢价很可能来自这些因素的组合。[2] 这是作者 2003 年的判断，不是对一切后来模型的终审。
+      quotes:
+      - text: >-
+          More than two decades ago, we demonstrated that the equity premium (the return earned by a risky security in excess of that earned by a relatively risk-free T-bill), was an order of magnitude greater than could be rationalized in the context of the standard neoclassical paradigms of financial economics as a premium for bearing risk. We dubbed this historical regularity ‘the equity premium puzzle.’
+        text_zh: 二十多年前我们证明：股权溢价（风险证券相对相对无风险国债所赚得的超额回报）比标准新古典金融经济学范式所能合理化的风险补偿高出一个数量级。我们把这一历史规则称为「股权溢价之谜」。
+        attribution: Rajnish Mehra and Edward C. Prescott, The Equity Premium in Retrospect
+        locator: NBER Working Paper 9525（2003 年 2 月），正文第 2 页
+        ref: 2
+      - text: >-
+          We conclude that research to date suggests that the answer to the first question is ‘no’, unless one is willing to accept that individuals are implausibly risk averse.
+        text_zh: 我们的结论是：迄今的研究表明，对第一个问题的回答是「否」，除非人们愿意接受个人具有难以置信的风险厌恶。
+        attribution: Rajnish Mehra and Edward C. Prescott, The Equity Premium in Retrospect
+        locator: NBER Working Paper 9525（2003 年 2 月），正文第 2 页。此处「第一个问题」指该文 Part 2 所问：股权溢价是否来自对不可分散风险的补偿
+        ref: 2
+    open_parts: >-
+      历史平均溢价的大小依赖于样本起点、算术平均还是几何平均、以及早期数据的质量；Mehra 与 Prescott 在回顾中自己强调，十九世纪的股票与无风险利率数据较为斑驳，不同汇编会给出不同水平的溢价。[2] 即便接受「标准代表性主体模型无法用合理风险厌恶产生观察中的溢价」，仍未裁定哪一种修正是对的：习惯与广义期望效用改变的是偏好，灾难状态改变的是冲击分布，借贷约束与税收改变的是市场完备性和制度环境，而 2003 年之后的长期风险等路线本次没有打开，不能写成已经核对的定量结果。前瞻的、投资者「应当期望」的溢价，也不等于过去样本的平均值；1985 年的文章回答的是历史矩与一类模型是否相容，而不是给出一个供投资决策使用的永久溢价常数。
+    references:
+    - id: 1
+      citation: >-
+        Mehra, R., & Prescott, E. C. (1985). The equity premium: A puzzle. Journal of Monetary Economics, 15(2), 145–161. 本次打开并核对的 PDF：https://www.academicwebpages.com/preview/mehra/pdf/The%20Equity%20Premium%20A%20Puzzle.pdf
+      url: 'https://www.academicwebpages.com/preview/mehra/pdf/The%20Equity%20Premium%20A%20Puzzle.pdf'
+    - id: 2
+      citation: >-
+        Mehra, R., & Prescott, E. C. (2003). The equity premium in retrospect (NBER Working Paper No. 9525). National Bureau of Economic Research. https://doi.org/10.3386/w9525  为 G. M. Constantinides, M. Harris, & R. Stulz（编）《Handbook of the Economics of Finance》准备。本次打开并核对的 PDF：https://www.nber.org/system/files/working_papers/w9525/w9525.pdf
+      url: 'https://www.nber.org/system/files/working_papers/w9525/w9525.pdf'
+
+- id: 2026-12-02-biz-nations
+  date: '2026-12-02'
+  category: business
+  title_zh: 为什么有的国家富、有的国家穷？
+  title_en: Why are some countries rich and others poor?
+  commentary: >-
+    国家之间人均收入的巨大差距，是经济学里最显眼、也最容易被单一故事简化的问题之一。把制度、地理与贸易同时放进可以检验的框架里，并正视识别策略本身的争议，才能避免把「制度重要」或「地理决定」写成已经结案的答案。
+  source_name: American Economic Review — Acemoglu, Johnson & Robinson (2001)
+  source_url: 'https://economics.mit.edu/sites/default/files/publications/colonial-origins-of-comparative-development.pdf'
+  author: Daron Acemoglu, Simon Johnson, and James A. Robinson
+  source_type: curated
+  tags:
+  - 制度
+  - 经济增长
+  - 地理
+  - 比较发展
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-02'
+    consensus:
+      label: >-
+        这是一场仍在进行的经验争论，而不是已经定论的因果问题：产权与法治等制度与收入水平高度相关，并被许多研究视为「深层」决定因素之一；但地理（气候、疾病、运输成本、农业生产力）是否还有重要的直接作用，以及殖民定居者死亡率能否作为制度的有效工具变量，仍有尖锐分歧
+      note: >-
+        本题以本次打开的 Daron Acemoglu、Simon Johnson 与 James A. Robinson,《The Colonial Origins of Comparative Development: An Empirical Investigation》, American Economic Review 第 91 卷第 5 期（2001 年 12 月），第 1369–1401 页为制度路线的出发点。作者当时分别署名为麻省理工学院经济系与加拿大高级研究院、麻省理工学院斯隆管理学院，以及加州大学伯克利分校政治学系与经济系。[1]
+        地理路线使用本次打开的 John Luke Gallup 与 Jeffrey D. Sachs（与 Andrew D. Mellinger）,《Geography and Economic Development》, 哈佛大学国际发展中心（CID）工作论文第 1 号（1999 年 3 月）。文中注明 Gallup 当时为 CID 研究Fellow、哈佛国际发展研究所所务成员及哈佛大学经济系讲师；Sachs 为 CID 与哈佛国际发展研究所所长，并任哈佛大学经济系 Galen L. Stone 国际贸易教授；Mellinger 为 CID 研究助理。[2]
+        Dani Rodrik、Arvind Subramanian 与 Francesco Trebbi 的 NBER 工作论文《Institutions Rule》（第 9305 号，2002 年 10 月）被用来核对立足于工具变量的「赛马」结果：一旦控制制度，地理的直接效应至多很弱，贸易则几乎总是不显著。作者当时分别署名为哈佛大学肯尼迪政府学院与 NBER、国际货币基金组织，以及哈佛大学经济系。[3]
+        David Y. Albouy 在 American Economic Review 第 102 卷第 6 期（2012 年 10 月）的评论，被用来标明 AJR 定居者死亡率数据与工具变量推断所受到的批评；作者当时署名为密歇根大学经济系与 NBER。[4] 本次未打开 Diamond 的《枪炮、病菌与钢铁》原文页，也不把该书的具体历史主张写成已核对事实。
+    summary: >-
+      Acemoglu、Johnson 与 Robinson 在开篇就问：各国人均收入巨大差异的根本原因是什么？他们指出，对此仍少有共识，但制度与产权的差异在当时已受到大量关注。[1] 困难在于，制度与收入的相关性可能反映逆向因果（富国才养得起好制度）或共同的遗漏变量。他们提出，欧洲人在不同殖民地采取了非常不同的殖民政策：在死亡率很高、难以定居的地方，更可能建立以向宗主国转移资源为目的的「榨取性」制度；在宜居并大量移民的地方，则更可能复制强调产权与对政府权力加以约束的制度；而这些早期制度延续到了独立之后。[1] 他们因而用十七至十九世纪驻扎于殖民地的士兵、主教和水手的死亡率——主要依据历史学家 Philip D. Curtin 的工作——作为当前制度的工具变量，并报告制度对人均收入有很大效应；一旦控制了制度，非洲国家或更靠近赤道的国家并不再具有更低的收入。[1]
+      这一识别策略的排除限制是：在回归所包含的控制条件下，一百多年前欧洲定居者的死亡率对今天人均 GDP 没有除了经由制度发展以外的直接影响。[1] 作者自己把疾病环境作为对这一限制的主要担忧，并论证疟疾与黄热病对当时缺乏免疫的欧洲人致命，但不必然以同样方式构成对今天收入的直接通道。他们也强调，制度在文中很大程度上仍是一个「黑箱」，结果并不意味着今天的制度已被殖民政策预先决定、无法改变。[1]
+      地理路线给出了不同的因果图景。Gallup、Sachs 与 Mellinger 要考察的是：在控制经济政策与制度的前提下，地理是否仍可能直接作用于增长，以及地理是否也会影响政策与制度的选择。他们的发现是，区位与气候通过运输成本、疾病负担和农业生产力等渠道，对收入水平和收入增长有很大影响；地理似乎也是经济政策选择的一个因素。[2] 在他们描绘的全球图景里，热带国家几乎都是穷国，高收入国家几乎都在中高纬度；沿海经济体的收入通常高于内陆。他们并不把地理写成与政策无关的宿命，但警告：若忽略地理变量，跨国家增长研究可能高估政策变量的作用，并忽略某些更深的障碍。[2]
+      Rodrik、Subramanian 与 Trebbi 把制度、地理与国际贸易（「一体化」）并列为收入的三类「深层」决定因素，并同时使用 Frankel–Romer 的贸易工具变量与 AJR 的定居者死亡率来估计其结构。他们的核心结果是：制度质量「压倒」其他一切；一旦控制制度，地理指标对收入的直接效应至多很弱，贸易则几乎总是不显著，而且常常带上「错误」（负）号，尽管地理和贸易都可能通过对制度质量的影响而产生间接效应。[3]
+      这些制度优先的估计，在经验上严重依赖 AJR 的死亡率序列。Albouy 的评论认为，该序列的可靠性与可比性存在严重问题：64 个样本国中只有 28 个的死亡率源自本国境内，其余 36 国是按「相似疾病环境」的推测来赋值的；数据也并非来自实际欧洲定居者，而是把不同时期士兵、劳工和主教的死亡率以有利于原假说的方式拼合。在控制这些数据问题后，死亡率与征收风险之间的关系缺乏稳健性，工具变量估计变得不可靠，校正后的置信区间往往是无限的。[4] 因此，把「制度解释了贫富」写成已经由工具变量一锤定音，并不符合已打开的文献。
+    definitions:
+    - term: 制度（institutions），在本题文献中的用法
+      text: >-
+        AJR 关注保护产权、对政府征收施加约束的制度；其实证中使用 Political Risk Services 的「征收风险」指数作为代理，并说明政府征收并不是唯一重要的制度特征，他们的观点是存在一个包括对政府征收的约束、独立司法、产权执行等在内的制度「簇」。[1] Rodrik 等人则把制度更一般地理解为博弈规则，尤其是产权与法治。[3]
+    - term: 定居者死亡率工具变量
+      text: >-
+        AJR 的识别策略：用殖民时期欧洲人面临的潜在死亡率作为当前制度的工具变量。其理论链条是：潜在定居者死亡率影响能否大规模定居，定居模式影响早期制度，早期制度延续为当前制度，再影响当前经济表现。[1] 这一策略是否满足排除限制，以及死亡率数据本身是否可靠，是后来争论的焦点。[1][4]
+    - term: 地理因素（geography）
+      text: >-
+        在 Gallup、Sachs 与 Mellinger 的研究中，主要包括区位与气候，并通过运输成本、疾病负担和农业生产力等渠道进入收入与增长；他们也把距海岸或可通海航道的距离、是否内陆、热带疾病环境等作为可观察的地理条件。[2] Rodrik 等人在赛马回归中则常以距赤道的距离等作为地理的代理。[3]
+    milestones:
+    - year: '1999'
+      name: Gallup、Sachs 与 Mellinger 发表《地理与经济发展》
+      explanation: >-
+        哈佛大学国际发展中心工作论文第 1 号，1999 年 3 月。文章把区位、气候、运输、热带疾病和农业生产力引入跨国收入与增长的经验讨论，并主张在控制政策与制度后地理仍可能有重要作用。[2]
+    - year: '2001'
+      name: Acemoglu、Johnson 与 Robinson 发表《比较发展的殖民起源》
+      explanation: >-
+        American Economic Review 第 91 卷第 5 期，第 1369–1401 页。提出以潜在欧洲定居者死亡率作为当前制度的工具变量，估计制度对人均收入的效应。[1]
+    - year: '2002'
+      name: Rodrik、Subramanian 与 Trebbi 发表工作论文《Institutions Rule》
+      explanation: >-
+        NBER Working Paper 9305，2002 年 10 月。同时引入制度与贸易的工具变量，比较制度、地理与一体化对收入水平的贡献，并得出制度质量「压倒」其他因素的结论。[3]
+    - year: '2012'
+      name: Albouy 发表对 AJR 的评论
+      explanation: >-
+        American Economic Review 第 102 卷第 6 期，第 3059–3076 页。系统批评 AJR 定居者死亡率数据的赋值、可比性与来源构成，并重新评估工具变量推断。[4]
+    views:
+    - position: 在曾经被欧洲殖民的国家中，由潜在欧洲定居者死亡率所标识的制度差异，对当前人均收入有很大的因果效应；一旦控制制度，非洲或靠近赤道本身并不再意味着更低收入
+      consensus_role: 比较发展文献中影响最大的制度识别策略之一，是后来许多「制度优先」估计的基础设施；其数据与排除限制从一开始就有争议，并在 2012 年的评论中受到系统挑战
+      evidence:
+        label: 以历史死亡率为工具变量的跨国截面 2SLS 估计，辅以对纬度、气候、疾病环境等控制的稳健性讨论；不是随机实验，也不是对制度「黑箱」内部机制的分解
+        note: >-
+          AJR 报告：一百多年前定居者面临的死亡率能够解释当前制度变异的 25% 以上；他们的两阶段最小二乘估计「相对精确且很大」。作为一个说明性换算，他们写道：把尼日利亚的制度改善到智利的水平，长期中最多可带来约 7 倍的收入增加（而实际上智利的富裕程度是尼日利亚的 11 倍以上）；在后文更细致的讨论里，他们把由征收风险差距换算出的约 7 倍差异称为上限，因为度量误差会使这一解释复杂化，但认为 Table 4 的估计仍显示制度差异对人均收入有可观、并非不可思议的效应。[1] 他们还报告，加入纬度后制度系数仍然很大，纬度本身变得不显著且符号「错误」；剔除美国、加拿大、澳大利亚和新西兰，或剔除非洲国家后，结果仍然显著。[1] 这些数量结果都以该文的样本、制度代理和工具变量为限。Albouy 后来认为，一旦正视死亡率数据的构造问题，死亡率与征收风险的关系缺乏稳健性，IV 估计不可靠，校正置信区间往往无限，因而这些换算不能被当成已确立的因果幅度。[4]
+      holders:
+      - name: Daron Acemoglu
+        identity: 该文脚注署名为麻省理工学院经济系（Department of Economics, E52-380b, Massachusetts Institute of Technology, Cambridge, MA），以及加拿大高级研究院（Canadian Institute for Advanced Research）。[1]
+      - name: Simon Johnson
+        identity: 该文脚注署名为麻省理工学院斯隆管理学院（Sloan School of Management, Massachusetts Institute of Technology）。[1]
+      - name: James A. Robinson
+        identity: 该文脚注署名为加州大学伯克利分校政治学系与经济系（Department of Political Science and Department of Economics, 210 Barrows Hall, University of California, Berkeley）。[1]
+      argument: >-
+        AJR 的理论建立在三个前提上：欧洲殖民政策造成了不同类型的制度，一端是以比属刚果为典型的榨取性国家，几乎不保护私人产权、也不对政府征收设置制衡，其主要目的是把殖民地资源转移到宗主国；另一端则是大量欧洲人迁入并定居、被 Crosby 称为「新欧洲」的殖民地（如澳大利亚、新西兰、加拿大和美国），其制度强调产权和对政府的约束。[1] 殖民策略部分取决于定居的可行性：疾病环境不利于欧洲定居之处，更可能形成榨取性国家。第三，殖民国家及其制度在独立之后仍然延续。[1]
+        由此得到的经验含义是：潜在定居者死亡率是当前制度的一个可能外生来源。他们用对数人均 GDP 对当前制度做工具变量回归，并用对纬度、气候、当代疾病环境、宗教、自然资源、土壤、族群语言分裂和当前种族构成等控制来讨论稳健性，同时用过度识别检验来查看死亡率是否还有经制度以外的通道影响收入。[1] 他们的解读是：许多经济学家和社会科学家相信制度与国家政策处于人均收入巨大差异的根源，而殖民经验可以提供估计这一效应所需的外生变异；这并不等于说今天的制度已被殖民政策锁死，相反，他们把明治维新时期的日本或 1960 年代的韩国视为制度改善可以带来可观经济收益的例子。[1] 他们也承认，文中的制度指标应被理解为均衡结果，论文并没有指出改善这些制度的具体步骤。
+      quotes:
+      - text: >-
+          We exploit differences in European mortality rates to estimate the effect of institutions on economic performance. Europeans adopted very different colonization policies in different colonies, with different associated institutions. In places where Europeans faced high mortality rates, they could not settle and were more likely to set up extractive institutions. These institutions persisted to the present. Exploiting differences in European mortality rates as an instrument for current institutions, we estimate large effects of institutions on income per capita. Once the effect of institutions is controlled for, countries in Africa or those closer to the equator do not have lower incomes.
+        text_zh: 我们利用欧洲死亡率的差异来估计制度对经济表现的效应。欧洲人在不同殖民地采取了非常不同的殖民政策，并伴随着不同的制度。在欧洲人面临高死亡率的地方，他们无法定居，更可能建立榨取性制度。这些制度延续到了今天。利用欧洲死亡率差异作为当前制度的工具变量，我们估计制度对人均收入有很大效应。一旦控制了制度的效应，非洲国家或更靠近赤道的国家并不具有更低的收入。
+        attribution: 'Daron Acemoglu, Simon Johnson, and James A. Robinson, The Colonial Origins of Comparative Development: An Empirical Investigation'
+        locator: American Economic Review 91(5), 2001，第 1369 页，摘要
+        ref: 1
+    - position: 区位与气候通过运输成本、疾病负担和农业生产力等渠道，对收入水平和增长有很大的直接作用；地理也可能影响政策与制度的选择，因而不能在忽略地理的前提下把跨国收入差异主要归给政策
+      consensus_role: 与制度优先叙事并列的主要替代路线之一，强调地理的直接效应，而不是把地理只当成制度的远因
+      evidence:
+        label: 一篇 1999 年的工作论文，结合地图描述、跨国相关与增长回归，主张在控制政策与制度后地理仍然重要；不是对 AJR 工具变量的直接再估计
+        note: >-
+          作者在摘要中明确说，他们既考察地理在控制政策与制度后的直接作用，也考察地理对政策与制度选择的影响，并发现区位与气候经运输成本、疾病负担和农业生产力等渠道对收入水平与增长有很大效应。[2] 开篇用 Maddison 的数据说明差距的量级，例如称西欧与非洲的人均 GDP 之比大约从 1820 年的 2.9 倍扩大到 1992 年的 13.2 倍；并把 1992 年非洲人均收入与 1820 年西欧的水平相对照。这些数字来自他们对 Maddison（1995）数据的引用。[2] 他们也给出若干描述性的全球集中度观察（例如靠近海岸的温带核心区以很小的土地和人口份额贡献了很大一部分世界 GDP），但这些是加总描述，不是单一的因果系数。文章后半把许多具体政策含义写成有待更好研究的议程，并承认运输成本、疾病和农业生产力如何加总到总体表现，仍需要更准确的空间模型。[2]
+      holders:
+      - name: John Luke Gallup
+        identity: 该工作论文作者介绍中写明：当时为哈佛大学国际发展中心（CID）研究Fellow，哈佛国际发展研究所所务成员（Institute Associate），以及哈佛大学经济系讲师。[2]
+      - name: Jeffrey D. Sachs
+        identity: 该工作论文作者介绍中写明：当时为 CID 与哈佛国际发展研究所所长，以及哈佛大学经济系 Galen L. Stone 国际贸易教授。[2]
+      - name: Andrew D. Mellinger
+        identity: 该工作论文作者介绍中写明：当时为 CID 研究助理，专长于地理信息系统应用。[2]
+      argument: >-
+        在他们看来，现代经济增长开始两百年后，物质福利的巨大缺口仍少有弥合的迹象；而从全球地图上可以直接看到两个地理相关事实：热带国家几乎都穷，高收入国家几乎都在中高纬度；沿海经济通常比内陆更富。[2] 他们要推进的，不只是「我们在中学地理课上就知道气候和位置重要」，而是在控制其他经济表现决定因素的前提下，系统量化不同地区的优势与劣势。[2]
+        由此得到的图景是：不那么有利于现代经济增长的地理区域，往往同时具有高人口密度和快速的人口增长，尤其是远离海岸、因而国际贸易运输成本很高的人口，以及处于高疾病负担热带地区的人口；并且未来数十年的人口增长很可能集中在这些地理上不利的区域。[2] 他们把最难缓解的贫困，部分描绘为亚洲与非洲那些远离海岸的贫困人口集中。[2] 政策含义上，他们主张重新思考援助，并把人口迁移问题放到更清晰的焦点上；同时警告，忽视地理变量可能高估政策变量在经济增长中的作用。[2] 与 AJR 把纬度等地理变量在控制制度后视为不再显著的解读相比，这条路线坚持地理可以有重要的直接通道——疾病、运输和农业并不必然只通过殖民制度起作用。
+      quotes:
+      - text: >-
+          We find that location and climate have large effects on income levels and income growth, through their effects on transport costs, disease burdens, and agricultural productivity, among other channels. Furthermore, geography seems to be a factor in the choice of economic policy itself.
+        text_zh: 我们发现，区位与气候通过其对运输成本、疾病负担和农业生产力等渠道，对收入水平和收入增长有很大影响。此外，地理似乎也是经济政策选择本身的一个因素。
+        attribution: 'John Luke Gallup and Jeffrey D. Sachs, with Andrew D. Mellinger, Geography and Economic Development'
+        locator: CID Working Paper No. 1（1999 年 3 月），摘要
+        ref: 2
+    - position: 在同时估计制度、地理与贸易对收入水平的贡献时，制度质量压倒其他因素；地理和贸易对收入的直接效应变弱，尽管它们仍可能通过对制度的影响而间接起作用。但这一赛马结果使用了 AJR 的死亡率工具变量，因而也继承了对该工具的批评
+      consensus_role: 对「制度、地理、一体化哪一个更重要」的有影响的比较估计；其结论的强度取决于所借用的制度工具是否有效
+      evidence:
+        label: 一篇 2002 年的 NBER 工作论文，用 Frankel–Romer 贸易工具变量与 AJR 定居者死亡率同时估计结构方程；不是对新样本或新工具的最终裁决
+        note: >-
+          作者自己把「用任何一个（甚至全部）深层决定因素来充分说明数百年经济史」称作表面看来荒唐的想法，并说明他们要问的是这些简单故事单独、共同以及彼此相对而言能解释多少。[3] 其鲜明结果是：一旦控制制度，一体化对收入没有直接效应，地理的直接效应至多很弱；贸易常常以负号进入收入方程，而产权与法治指标总是符号正确且统计显著。[3] 他们也发现制度质量会正向影响一体化，一体化也会正向影响制度质量，地理则显著影响制度质量，从而保留了间接通道。[3] 由于制度的外生变异来自 AJR 的定居者死亡率，Albouy 对该序列的批评——36/64 的死亡率来自跨国赋值、来源不可比、控制这些问题后第一阶段关系缺乏稳健、IV 置信区间往往无限——同样适用于把「制度压倒一切」写成已确认事实的做法。[4]
+      holders:
+      - name: Dani Rodrik
+        identity: 该工作论文署名为哈佛大学肯尼迪政府学院与 NBER。[3]
+      - name: Arvind Subramanian
+        identity: 该工作论文署名为国际货币基金组织（International Monetary Fund, 700 19th Street, NW, Washington, DC 20431）。[3]
+      - name: Francesco Trebbi
+        identity: 该工作论文署名为哈佛大学经济系。[3]
+      - name: David Y. Albouy
+        identity: 2012 年该评论文脚注署名为密歇根大学经济系（University of Michigan, Department of Economics, Lorch Hall, 611 Tappan St., Ann Arbor, MI 48109-1220）与 NBER。[4]
+      argument: >-
+        Rodrik 等人把解释贫富差距的思潮分成三支：以 Diamond、Sachs 等为代表的地理传统；以市场一体化与贸易为生产率变化驱动力的一体化观点；以及以产权和法治为核心的制度观点。[3] 他们强调，积累与技术变化至多是增长的近因，真正要问的是哪些社会能够更快地积累与创新。经验上的困难是分离因果：地理可以直接影响农业与发病，也可以通过距离市场或通过制度间接起作用；贸易和制度则都可能既是收入的原因，也是收入的结果。[3]
+        他们的策略是把当时被认为相对可信的两套工具变量同时放进一个结构中。由此得到的「制度压倒一切」并不是否认地理或贸易完全无用，而是说，在他们的设定里，后两者的直接收入效应经不住与制度同场比较，尽管间接效应仍然存在。[3]
+        Albouy 并不否认 AJR 重新激活了产权与增长关系的讨论，但他把批评的重点放在工具变量的数据基础：历史死亡率资料稀薄，序列由不同人群、不同时期、有时是战役中的士兵死亡率拼接而成，并在许多国家之间共享赋值；战役死亡率更高，而 AJR 又更常在征收风险高、GDP 低的国家使用战役费率，从而有利于原假说。[4] 他的结论是，在现有资料下，似乎不太可能构造出一套令人信服的定居者死亡率，因而跨国增长回归无法把定居者死亡率的效应，从地理、气候、文化或先前发展等同样可能解释制度与增长的变量中分离出来，AJR 的理论假说也就缺少坚实的经验基础。[4] 把这条批评与 Rodrik 等人的赛马放在一起看，制度优先仍然是一条极有影响的假说，但它尚未被这套工具变量干净地证明。
+      quotes:
+      - text: >-
+          Our results indicate that the quality of institutions "trumps" everything else. Once institutions are controlled for, measures of geography have at best weak direct effects on incomes, although they have a strong indirect effect by influencing the quality of institutions. Similarly, once institutions are controlled for, trade is almost always insignificant, and often enters the income equation with the "wrong" (i.e., negative) sign, although trade too has a positive effect on institutional quality.
+        text_zh: 我们的结果表明，制度质量「压倒」其他一切。一旦控制了制度，地理指标对收入的直接效应至多很弱，尽管它们通过影响制度质量而有很强的间接效应。同样，一旦控制了制度，贸易几乎总是不显著，并且常常以「错误的」（即负的）符号进入收入方程，尽管贸易对制度质量也有正向效应。
+        attribution: 'Dani Rodrik, Arvind Subramanian, and Francesco Trebbi, Institutions Rule: The Primacy of Institutions over Geography and Integration in Economic Development'
+        locator: NBER Working Paper 9305（2002 年 10 月），摘要
+        ref: 3
+      - text: >-
+          Given the limited data sources currently available, it seems unlikely that a convincing set of settler mortality rates can be constructed. As such, cross-country growth regressions cannot disentangle the effect of settler mortality from that of other variables that may explain institutions and growth, such as geography, climate, culture, and preexisting development, leaving the AJR theoretical hypotheses without a strong empirical foundation.
+        text_zh: 鉴于目前可获得的资料有限，似乎不太可能构造出一套令人信服的定居者死亡率。因此，跨国增长回归无法把定居者死亡率的效应，从地理、气候、文化以及先前的发展状况等其他可能解释制度与增长的变量中分离出来，从而使 AJR 的理论假说缺少坚实的经验基础。
+        attribution: 'David Y. Albouy, The Colonial Origins of Comparative Development: An Empirical Investigation: Comment'
+        locator: American Economic Review 102(6), 2012，第 3073 页，第三节结论
+        ref: 4
+    open_parts: >-
+      即使接受「制度与收入强烈相关」，仍有三件事情没有被已打开的文献结算。第一，定居者死亡率是否满足排除限制，以及该序列本身是否足够可靠，直接决定 AJR 与许多后续「制度压倒地理和贸易」的估计能被信任到什么程度；Albouy 的批评之后，原作者另有回复，本次未打开该回复与再评论的全文，故不把争论写成已经由某一方胜出。[4] 第二，地理的直接效应与间接效应如何定量分割，仍然依赖于制度被如何度量、如何被工具化；把纬度不显著等同于「地理不重要」，或把沿海与热带的相关等同于宿命，都过度。第三，AJR 自己也把制度当作黑箱：降低征收风险或改善法治在估计中对应可观的收入差异，但论文并不提供可操作的制度改革步骤，更不能自动回答「在一个具体国家现在应该改哪一条规则」。文化、人力资本、殖民以前的国家能力与奴隶贸易等其他深层因素，本次没有打开其代表性原文，故不展开其主张。
+    references:
+    - id: 1
+      citation: >-
+        Acemoglu, D., Johnson, S., & Robinson, J. A. (2001). The colonial origins of comparative development: An empirical investigation. American Economic Review, 91(5), 1369–1401. https://doi.org/10.1257/aer.91.5.1369  本次打开并核对的是麻省理工学院经济系公开的 AER/JSTOR 扫描 PDF：https://economics.mit.edu/sites/default/files/publications/colonial-origins-of-comparative-development.pdf
+      url: 'https://economics.mit.edu/sites/default/files/publications/colonial-origins-of-comparative-development.pdf'
+    - id: 2
+      citation: >-
+        Gallup, J. L., Sachs, J. D., & Mellinger, A. D. (1999). Geography and economic development (CID Working Paper No. 1). Center for International Development, Harvard University. 本次打开并核对的 PDF：https://www.hks.harvard.edu/sites/default/files/centers/cid/files/publications/faculty-working-papers/001.pdf
+      url: 'https://www.hks.harvard.edu/sites/default/files/centers/cid/files/publications/faculty-working-papers/001.pdf'
+    - id: 3
+      citation: >-
+        Rodrik, D., Subramanian, A., & Trebbi, F. (2002). Institutions rule: The primacy of institutions over geography and integration in economic development (NBER Working Paper No. 9305). National Bureau of Economic Research. https://doi.org/10.3386/w9305  本次打开并核对的 PDF：https://www.nber.org/system/files/working_papers/w9305/w9305.pdf
+      url: 'https://www.nber.org/system/files/working_papers/w9305/w9305.pdf'
+    - id: 4
+      citation: >-
+        Albouy, D. Y. (2012). The colonial origins of comparative development: An empirical investigation: Comment. American Economic Review, 102(6), 3059–3076. https://doi.org/10.1257/aer.102.6.3059  本次打开并核对的是作者主页提供的 PDF：https://davidalbouy.com/s/AJRrev.pdf
+      url: 'https://davidalbouy.com/s/AJRrev.pdf'
+
+- id: 2026-12-02-sci-arrow
+  date: '2026-12-02'
+  category: science
+  title_zh: 时间为什么有方向？
+  title_en: Why does time have a direction? (The arrow of time)
+  commentary: 微观物理定律大多可以倒着走，宏观过程却几乎总是单向的。时间的方向首先是一个需要解释的经验事实；它是否已经由宇宙的特殊初始条件说明，至今仍有认真的分歧。
+  source_name: Stanford Encyclopedia of Philosophy — Callender, “Thermodynamic Asymmetry in Time”
+  source_url: https://plato.stanford.edu/entries/time-thermo/
+  author: Craig Callender
+  source_type: curated
+  tags:
+  - 时间之箭
+  - 熵
+  - 热力学
+  - 统计力学
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-02'
+    consensus:
+      label: 宏观世界呈现明显的热力学时间不对称——系统会自发趋向平衡，而不会自发离开平衡——这一点本身几乎没有争议；但在微观定律大致时间对称的前提下，这一不对称是否已由宇宙的低熵初始条件解释，以及它是否还能说明心理、辐射等其他「箭头」，则仍有实质分歧
+      note: >-
+        本题的主导文献是 Craig Callender 为《斯坦福哲学百科全书》撰写的词条 “Thermodynamic Asymmetry in Time”。本次打开的是现行条目 https://plato.stanford.edu/entries/time-thermo/ ，页面标明首次发表于 2001 年 11 月 15 日，实质性修订于 2026 年 6 月 12 日；版权页署名为 Craig Callender，联系邮箱为 ccallender@ucsd.edu。官方引用信息页建议引用 Summer 2026 归档版，该归档页本次亦已打开并核对。[1]
+        「时间之箭」这一用语来自本次打开的 Arthur Eddington，《The Nature of the Physical World》（1927 年 Gifford 讲座，1928 年麦克米兰初版；本次核对的是 1929 年 4 月重印本，Internet Archive 扫描件 natureofphysical00eddi），第 IV 章。[2]
+        统计力学方面的代表性综述，本次打开的是 Joel L. Lebowitz 发表于 Physics Today 1993 年 9 月号、第 32–38 页的《Boltzmann's Entropy and Time's Arrow》。Lebowitz 在文中为玻尔兹曼的说明作了强辩护，认为他所知道的「不自洽」指责都不能成立，也无需另起炉灶的替代解释。[3]
+        本解答把热力学箭头的经验内容、玻尔兹曼–Lebowitz 的典型性加初始条件说明，以及 Callender 所梳理的剩余争议分开写。不把其中任何一种哲学立场写成已经由物理学裁定的唯一答案。
+    summary: >-
+      宏观过程几乎总是单向的：热从高温流向低温，气味在可用空间里散开，引擎把燃料变成功和热，而把这些过程倒过来看却不会自发发生。Callender 把这类概括归于热力学的核心主张：系统会自发演化到未来的平衡态，而不会自发离开平衡态。[1]
+      Eddington 在 1927–1928 年把时间这种「没有空间对应物的单向性质」称作 time's arrow（时间之箭）。在他看来，就物理学所能给出的区分而言，箭头指向的是世界中随机成分（他随后将之与熵联系起来）增加的方向；其他统计特征若能辨别这一箭头，也只是在熵能够辨别时才成功。[2]
+
+
+      困难在于，底层动力学在很好的近似下是时间对称的：把解中的 t 换成 −t，往往仍是解。于是需要解释的是，时间对称的微观定律如何产生时间不对称的宏观定律。Callender 把当代讨论概括为两个关于「奠基」的问题：第一，热力学的时间不对称由什么来奠基；第二，这一不对称是否又奠基了其他时间不对称，例如我们关于过去的知识多于关于未来的知识。[1]
+
+
+      一条影响最大的路线，是玻尔兹曼的统计说明，Lebowitz 在 1993 年的综述里再次加以辩护。它给宏观系统的每一个微观状态指定一个玻尔兹曼熵 S_B；对非平衡的孤立系统，S_B 通常会增加，从而说明趋向平衡的演化。这里依赖的是宏观与微观尺度的巨大分离，以及「典型」微观状态的行为，而不是必须假设系统已经严格满足各态历经或「先验等概率」。[3]
+      仅有典型性还不够。因为微观定律可逆，从统计上看，一个非平衡的现在，既「应当」向更高熵的未来演化，也「应当」来自更高熵的过去。Callender 把后一种与经验不符的过渡称为需要排除的一方。排除它的标准办法，不是改写动力学定律，而是加上时间不对称的边界条件：假定遥远过去的熵极低。David Albert 把这一宇宙学假定称为「过去假说」（Past Hypothesis），Callender 在词条中转述并讨论了这一命名。[1]
+      Lebowitz 走得更远：他认为心理箭头、电磁势的推迟与超前之别等其他箭头，归根结底也都表现为这个非常大的宏观宇宙始于一个极低熵的状态。[3]
+
+
+      这一说明是否已经把问题解决，并没有成为定论。Callender 写到，过去假说提供了一种优美的方案，但也引出若干顾虑：有人觉得用极其特殊的初始条件去说明处处、时时的热力学行为令人难以置信；亦有人讨论是否应把过去假说说成定律，以及它本身是否还需要解释。[1]
+      热力学箭头是否像「上下」之别归约为局部引力梯度那样，为知识、心理、因果或辐射等其他箭头提供基础，同样存在不同的「依赖关系图」，词条明确表示不以裁定哪一张图为正确作为目标。[1] 关于电磁学中推迟解与超前解的不对称，词条也提醒：多数人同意波动不对称最终是「热力学的」，但再往下就有争议，不宜说热力学箭头已经一统其他箭头。[1]
+    definitions:
+    - term: 时间之箭（time's arrow）
+      text: >-
+        Eddington 用来指时间那种「没有空间对应物的单向性质」的用语。在他的物理判准里，顺着箭头走，世界的随机成分增加，箭头便指向未来；随机成分减少，则指向过去。[2]
+    - term: 热力学时间不对称（thermodynamic time asymmetry）
+      text: >-
+        Callender 所概括的宏观规律：系统会自发演化到未来的平衡态，而不会自发离开平衡态。热传导、扩散、热机做功等日常不可逆过程，都被看作这一概括的后果。[1]
+    - term: 玻尔兹曼熵（Boltzmann entropy, S_B）
+      text: >-
+        Lebowitz 的表述是：玻尔兹曼的统计理论为宏观系统的每一个微观状态指定一个数 S_B，即该状态的「玻尔兹曼熵」。与吉布斯熵不同，S_B 即使在系统尚未平衡时也会随宏观状态而变化，并通常在趋向平衡时增加。[3]
+    - term: 过去假说（Past Hypothesis）
+      text: >-
+        按 Callender 对 Albert (2000) 的转述：一种宇宙学假定，认为宇宙始于其可用相空间中一个极其微小的区域，从而使遥远过去的熵远低于现在。它被用来阻断「非平衡的现在应来自更高熵的过去」这一与经验不符的统计推论。本次没有打开 Albert 原书，故这一定名与论证细节以词条的转述为准。[1]
+    milestones:
+    - year: '1928'
+      name: Eddington 出版《物理世界的本质》，使用 “time's arrow” 这一用语
+      explanation: >-
+        该书是他 1927 年 1 月至 3 月在爱丁堡大学所做 Gifford 讲座的修订稿。标题页署名为 A. S. Eddington，剑桥大学 Plumian Professor of Astronomy。本次打开的是纽约 Macmillan 1928 年初版、1929 年 4 月重印本的合法扫描件；「时间之箭」的界说在第 IV 章《宇宙的运行下降》（The Running-Down of the Universe），第 68–69 页。[2]
+    - year: '1993'
+      name: Lebowitz 发表《玻尔兹曼熵与时间之箭》
+      explanation: >-
+        Physics Today，1993 年 9 月，第 32–38 页。文中作者简介写明：Joel Lebowitz 是 Rutgers University（新泽西州 New Brunswick）数学系与物理系的 George William Hill Professor。[3]
+    - year: '2001'
+      name: Callender 的 SEP 词条首次发表
+      explanation: >-
+        《斯坦福哲学百科全书》词条 “Thermodynamic Asymmetry in Time” 于 2001 年 11 月 15 日首次发表；本次打开的是 2026 年 6 月 12 日实质性修订后的现行文本，官方建议引用 Summer 2026 归档版。[1]
+    views:
+    - position: 时间在物理学中可辨认的方向，首先表现为热力学的单向过程：随机性或熵增加的方向就是未来的方向
+      consensus_role: 对「宏观世界确有一个热力学箭头」的标准描述；它记录现象并给出判准，本身还不等于已经解释了箭头的起源
+      evidence:
+        label: 热力学作为宏观经验科学的概括，以及 Eddington 对「时间之箭」一词的经典规定
+        note: >-
+          Callender 强调，在热力学这一「现象」科学的层面上，定律首先因其宏观经验上的充分性而被接受，并不在这一阶段再向微物理寻求根据。[1]
+          Eddington 把熵称为可以增加但永不减少的随机成分的实用量度，并认为就物理学而言，时间之箭是单独属于熵的性质。[2] 这些是概念与经验概括，不是对宇宙初始条件的测量。
+      holders:
+      - name: Craig Callender
+        identity: >-
+          《斯坦福哲学百科全书》词条 “Thermodynamic Asymmetry in Time” 的作者；页面版权行列出的联系邮箱为 ccallender@ucsd.edu。本次未打开单独的个人简历页来核对教职头衔。[1]
+      - name: A. S. Eddington
+        identity: >-
+          《The Nature of the Physical World》作者；该书标题页署其为剑桥大学 Plumian Professor of Astronomy，并列出 M.A., LL.D., D.Sc., F.R.S.。[2]
+      argument: >-
+        先要分开两件事：我们观察到时间有方向，与我们已经解释了这个方向。热会均匀、气味会扩散、打碎的杯子不会自发复原，这些是几乎无人否认的宏观事实。Callender 用热力学把它们收成一句话：系统会自发走向未来的平衡，而不会自发离开平衡。[1]
+        Eddington 要处理的是另一层困难：在相对论的四维图景里，过去与未来像地图上的点一样铺开，几何本身并不告诉你这是一条单行道。他主张，不必先求助于意识，只要研究「组织」或随机性的变化，就可以在这张地图上画出箭头：随机成分增加的方向是未来，减少的方向是过去。这被他说成物理学所知道的唯一区分，并被命名为时间之箭。[2]
+        把箭头等同于熵增加，是给现象一个精确判准，还不是说明「为什么熵会增加而不是减少」。后一个问题要把微观定律的可逆性考虑进来，这正是玻尔兹曼传统和当代哲学争论的起点。
+      quotes:
+      - text: >-
+          The thermodynamic time asymmetry is one of the most salient and consequential features of the physical universe. Heat flows from hot to cold. The smell of coffee spreads throughout its available volume. Car engines convert fuel energy into work and thermal energy. And so on. The temporally reversed order of these processes never happen.
+        text_zh: >-
+          热力学的时间不对称，是物理宇宙最显著、也最有后果的特征之一。热从高温流向低温。咖啡的气味在其可用容积中散开。汽车引擎把燃料能量转化为功和热能。如此等等。这些过程在时间上颠倒的顺序从不会发生。
+        attribution: Craig Callender, Thermodynamic Asymmetry in Time
+        locator: Stanford Encyclopedia of Philosophy 现行条目（实质性修订 2026-06-12；Summer 2026 归档版）开篇
+        ref: 1
+      - text: >-
+          I shall use the phrase “time’s arrow” to express this one-way property of time which has no analogue in space.
+        text_zh: >-
+          我将使用「时间之箭」这一用语，来表达时间这种在空间中没有对应物的单向性质。
+        attribution: A. S. Eddington, The Nature of the Physical World
+        locator: 1929 年 4 月重印本（Macmillan，1928 年初版），第 IV 章，第 69 页。本次据扫描页核对文字。
+        ref: 2
+      - text: >-
+          Let us draw an arrow arbitrarily. If as we follow the arrow we find more and more of the random element in the state of the world, then the arrow is pointing towards the future; if the random element decreases the arrow points towards the past. That is the only distinction known to physics.
+        text_zh: >-
+          让我们任意画一支箭头。若顺着箭头走，我们在世界的状态中发现越来越多的随机成分，则箭头指向未来；若随机成分减少，则箭头指向过去。这是物理学所知道的唯一区分。
+        attribution: A. S. Eddington, The Nature of the Physical World
+        locator: 同上，第 69 页
+        ref: 2
+    - position: 在时间对称的微观定律下，宏观不可逆来自尺度分离中的典型行为，再加上宇宙始于极低熵状态；其他时间箭头也可以追溯到这一初始条件
+      consensus_role: 统计力学传统中影响最大的工作说明，Lebowitz 对其作了明确辩护；它被许多物理学家视为已经足够，但在哲学文献中，初始条件是否算作「解释完成」仍有争论
+      evidence:
+        label: 一篇面向物理学家的综述性辩护，依据玻尔兹曼的概念框架与典型性论证，而不是一篇新的宇宙学观测报告
+        note: >-
+          Lebowitz 认为，他所知道的「不自洽」指责都是错的，也无需替代解释；宏观演化的本质特征并不依赖李雅普诺夫指数为正、各态历经或混合等特定动力学性质，也不依赖「先验等概率」被严格满足。[3]
+          「宇宙始于极低熵状态」在该文中是说明性的原理陈述，文中没有给出独立的实测数据来确定这个初始熵的数值。把同一说明推广到心理箭头和电磁推迟势，是作者的判断（“I believe”），并不是已经完成的推导。[3]
+      holders:
+      - name: Joel L. Lebowitz
+        identity: >-
+          该文作者。文中作者简介写明：他是 Rutgers University（新泽西州 New Brunswick）数学系与物理系的 George William Hill Professor。[3]
+      argument: >-
+        Lebowitz 要回答的问题，正是微观定律可逆、宏观事件却有优选时间方向。他的答案沿用玻尔兹曼：为每个微观状态指定玻尔兹曼熵，并指出，在宏观自由度极大的系统中，绝大多数与当前宏观状态相容的微观状态，都会走向熵更高的宏观状态。这种「典型性」非常强健——气体自发重新分开之类的事件，要等到与宇宙年龄相比不可想象的长时间才会出现。[3]
+        可逆性悖论仍然在：若只看当前的非平衡状态，朝过去外推似乎也应该走向更高的熵。要阻断这条与经验相反的推论，就必须承认我们实际看到的演化，是从某个可以制备或可以追溯的低熵初始条件出发的。Lebowitz 把最终的初始条件放到宇宙本身：一个非常大的宏观宇宙，始于极低熵的状态。[3]
+        他并且认为，心理箭头、电磁相互作用中推迟势与超前势之别，最终都是这一事实的表现。[3] 这是一条统一而有力的说明，也把解释的重负转移到了「为何初始熵如此之低」这一步——而这一步正是 Callender 所梳理的争议所在。
+      quotes:
+      - text: >-
+          All claims of inconsistencies that I know of are, in my opinion, wrong; I see no need for alternate explanations.
+        text_zh: >-
+          据我所知，所有关于不自洽的说法在我看来都是错的；我认为没有必要寻求替代解释。
+        attribution: Joel L. Lebowitz, Boltzmann's Entropy and Time's Arrow
+        locator: Physics Today，1993 年 9 月，第 32 页。本次据 Rutgers 提供的扫描 PDF 核对。
+        ref: 3
+      - text: >-
+          I believe the same is true of other arrows of time such as the psychological one or that given by retarded versus advanced electromagnetic potentials. Ultimately all arrows of time and our being here to discuss them are manifestations of our (very large, macroscopic) universe's having started in a very low-entropy state.
+        text_zh: >-
+          我相信，其他时间之箭——例如心理上的箭头，或由推迟电磁势与超前电磁势所给出的箭头——也同样如此。归根结底，所有的时间之箭，以及我们会在这里讨论它们这一事实，都表现为我们这个（非常大的、宏观的）宇宙始于一个极低熵的状态。
+        attribution: Joel L. Lebowitz, Boltzmann's Entropy and Time's Arrow
+        locator: Physics Today，1993 年 9 月，第 38 页
+        ref: 3
+    - position: 用「过去假说」来排除从高熵到低熵的反向过渡，是标准策略，但它是否算作完整解释、应否被视为定律、以及热力学箭头是否奠基其他箭头，仍然存在认真的分歧
+      consensus_role: 当代科学哲学与物理学基础文献中的主流问题框架，而不是与 Lebowitz 简单对立的单一学派结论
+      evidence:
+        label: 一篇权威百科综述对多种立场的梳理，不是新的判决性实验
+        note: >-
+          Callender 把策略概括为两条：用特殊边界条件，或改用（或限制到）时间反演不对称的定律；他认为许多自称「第三条路」的方案，细看后往往仍落在这一两难之中。[1]
+          关于过去假说的疑虑（包括 Penrose 对所需初始状态概率极小的估计），词条是作为文献中的顾虑来介绍的；本次没有打开 Penrose 1989 年来独立核对那个数值，故不转写具体数字。[1]
+          词条也讨论电磁学、宇宙学、量子力学等其他候选来源，并明确说：多数人同意波动不对称最终是「热力学的」，但再往后则有争议，不宜宣称热力学箭头已经统摄其余。[1] 心理、认知与因果箭头的「依赖关系图」同样因哲学立场而异；Suhler 与 Callender (2011) 等具体论证本次未打开原文，只按词条转述其在讨论中的位置。
+      holders:
+      - name: Craig Callender
+        identity: 同上，该词条作者。[1]
+      argument: >-
+        即便接受玻尔兹曼熵与典型性，统计推理本身是时间对称的：一个非平衡的现在，既很可能走向更接近平衡的未来，也「同样很可能」来自更接近平衡的过去。经验上这两种过渡不会同时发生。Callender 据此把问题写成：要么假定更早的宇宙处于相对低熵、而相对较晚的状态并非同样低熵，要么引入时间反演不对称的定律。[1]
+        过去假说走的是第一条路。它的吸引力在于不必改写微观定律，就能说明我们为何看不到熵减的宏观过程。它的代价是把极其特殊的初始条件放进世界观。词条记录了两种进一步的反应：有人主张把过去假说说成定律，于是这个状态的「概率」若有意义就变成 1；也有人追问，过去假说本身是否还需要解释，以及那会是怎样一种解释。[1]
+        第二个问题则是：即便热力学箭头被说明了，知识、可改变性、心理态度、因果与反事实等其他箭头，是否因此也一起被说明。词条列举了这些箭头，并指出不同作者画出过不同的依赖关系；它的任务不是宣布哪一张图表正确，而是追问其中是否有些箭头像「上下」之于引力梯度那样，以热力学箭头为基础。[1]
+        因此，把「时间为什么有方向」写成已经由低熵大爆炸彻底解决，或写成热力学与心理学无关的两个问题，都比文献中的实际争论更整齐。未决的是解释的标准，而不只是还缺一个数据点。
+      quotes:
+      - text: >-
+          Albert (2000) calls this the “Past Hypothesis” and argues that it solves both this problem of the direction of time and also the one to be discussed below.
+        text_zh: >-
+          Albert（2000）称之为「过去假说」，并主张它既解决了这里这个时间方向问题，也解决了下文将讨论的那个问题。
+        attribution: Craig Callender, Thermodynamic Asymmetry in Time
+        locator: 同上现行 / Summer 2026 条目，§3.1 Past Hypothesis
+        ref: 1
+      - text: >-
+          The Past Hypothesis offers an elegant solution to the problem of the direction of time. However, there are some concerns.
+        text_zh: >-
+          过去假说为时间方向问题提供了一种优美的解决方案。然而，也存在一些顾虑。
+        attribution: Craig Callender, Thermodynamic Asymmetry in Time
+        locator: 同上，§3.1 随后一段的起句
+        ref: 1
+      - text: >-
+          Most agree that the wave asymmetry is ultimately “thermodynamic” but after that matters are contested.
+        text_zh: >-
+          多数人同意，波动不对称最终是「热力学的」，但在此之后，问题便有争议。
+        attribution: Craig Callender, Thermodynamic Asymmetry in Time
+        locator: 同上，§3.2 Electromagnetism
+        ref: 1
+    open_parts: >-
+      宏观热力学箭头的存在几乎没有争议，有争议的是它在何种意义上被「解释」。用宇宙的低熵初始条件加上典型性，是目前最有影响的工作说明，但它把问题转移到过去假说本身：它是否还需要解释、应否被视为定律、其极低概率是否不可接受，在哲学文献中仍无共识。[1][3]
+      热力学箭头与心理箭头、电磁辐射箭头、宇宙膨胀箭头之间的关系，文献中有统一论（Lebowitz 将其他箭头最终归于同一低熵开端），也有更审慎的分疏（Callender 指出电磁学中多种箭头不宜被简单地归为一条）。[1][3] 这些论断依赖于概念分析和对既有物理理论的解读，而不是一次新的判决性测量。
+      本次打开了 Eddington 的原书章节、Lebowitz 的综述和 Callender 的词条，但没有打开 Boltzmann 的原始论文、Albert《Time and Chance》(2000) 或 Price 的专著全文，故对后几部著作的具体论证只按已打开文献的转述处理，不直接摘句。量子宇宙学、干涉主义等词条中列举的其他方案，同样需要各自的原文才能详细评价。
+    references:
+    - id: 1
+      citation: >-
+        Callender, C. (2026). Thermodynamic asymmetry in time. In E. N. Zalta & U. Nodelman (Eds.), The Stanford Encyclopedia of Philosophy (Summer 2026 Edition). https://plato.stanford.edu/archives/sum2026/entries/time-thermo/  条目首次发表于 2001 年 11 月 15 日，本次打开的现行页（https://plato.stanford.edu/entries/time-thermo/）标明实质性修订于 2026 年 6 月 12 日；官方引用信息页亦已打开。
+      url: https://plato.stanford.edu/archives/sum2026/entries/time-thermo/
+    - id: 2
+      citation: >-
+        Eddington, A. S. (1928/1929). The nature of the physical world (Gifford Lectures, 1927). New York: The Macmillan Company. 本次打开并据以核对引文的是 1929 年 4 月重印本扫描件（版权页标明 Published November 1928），Internet Archive 标识 natureofphysical00eddi，https://archive.org/details/natureofphysical00eddi ；PDF：https://archive.org/download/natureofphysical00eddi/natureofphysical00eddi.pdf
+      url: https://archive.org/details/natureofphysical00eddi
+    - id: 3
+      citation: >-
+        Lebowitz, J. L. (1993). Boltzmann's entropy and time's arrow. Physics Today, September 1993, 32–38. 本次打开并据以摘句的 PDF：https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications-archived/lebowitz_370.pdf
+      url: https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications-archived/lebowitz_370.pdf
+
+- id: 2026-12-02-phil-evil
+  date: '2026-12-02'
+  category: philosophy
+  title_zh: 如果上帝全善又能全能，世间为何仍有苦难？（恶的问题）
+  title_en: If God is perfectly good and all-powerful, why is there evil and suffering? (The problem of evil)
+  commentary: >-
+    这道问题的力量，不在于单纯列举世上的苦难，而在于把「全能」「全善」与「恶存在」放在一起，追问它们是逻辑上不能两立，还是虽可两立、却使从世界推断一位仁慈上帝变得极为困难。把逻辑问题与证据问题分开，才能看清无神论论证和自由意志等神义论回应各自在回答哪一层。
+  source_name: Mind — Mackie (1955)
+  source_url: 'https://jwood.faculty.unlv.edu/unlv/Articles/evilomnipotence.pdf'
+  author: J. L. Mackie
+  source_type: curated
+  tags:
+  - 恶的问题
+  - 神义论
+  - 全能
+  - 自由意志
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-02'
+    consensus:
+      label: >-
+        就「全能且全善的上帝与恶的存在是否在逻辑上不相容」而言，当代讨论通常不再把简单的逻辑矛盾视为已经定案；但就世界上具体而深重的苦难是否构成反对有神论的有力证据而言，争论仍然尖锐分裂。逻辑问题、证据问题、以及「辩护」（defense）与「神义论」（theodicy）所承诺的目标，需要分开处理
+      note: >-
+        本题以本次打开的 J. L. Mackie,《Evil and Omnipotence》, Mind 新序列第 64 卷第 254 期（1955 年 4 月），第 200–212 页为逻辑问题的一手表述。文末署名为悉尼大学（University of Sydney）。[1]
+        大卫·休谟《自然宗教对话录》第十、十一章，由 Hume Texts Online 所载 1779 年文本核对，段落号与 Kemp Smith（KS）页码由该站点印出；Philo 在此把苦难对「从世界推断上帝道德属性」的威胁说得非常清楚。[2][3]
+        Michael Tooley 为《斯坦福哲学百科》撰写的条目「The Problem of Evil」被用来核对逻辑（不相容）表述与证据性（归纳／概率）表述的区分，以及「完全驳斥、神义论、辩护」这一分类。该条目首次发布于 2002 年 9 月 16 日，实质性修订日期为 2015 年 3 月 3 日；站点的作者与引用信息页标明最新可引用版本为 Fall 2025 Edition（其后多为小修正，最后修改日期为 2025 年 8 月 28 日）。[4] Tooley 在条目中的身份，本次仅能核实其为该条目作者，未在已打开页面中核对其机构职务。
+        本次未能打开 Plantinga 的《God, Freedom, and Evil》或《The Nature of Necessity》全文，故不摘引 Plantinga 的原文措辞；对其自由意志进路的转述，仅限于 Mackie 已讨论的传统方案，以及 Tooley 在条目中所作的谨慎概括。
+    summary: >-
+      Mackie 把他所讨论的恶的问题限定为：只对那些相信存在一位既全能又完全善的上帝的人构成问题。它是一个逻辑问题，要澄清并调和若干信念，而不是靠进一步观察去解决的科学问题，或靠做一个决定去解决的实践问题。[1] 其最简单的形式是：上帝全能；上帝完全善；然而恶存在。这三者看起来有矛盾，任何两者为真，第三者就应为假；但它们又同时是大多数有神论立场的本质部分，有神论者似乎必须一并坚持、又不能一致地一并坚持。[1] 矛盾并不直接出现，还需要补充前提：善与恶相对立，因而善的事物会尽力消除恶；以及全能者的能力没有限制。由此推出：一个既善又全能的存在会把恶完全消除，于是「这样的存在存在」与「恶存在」不相容。[1]
+      休谟笔下的 Philo 则把问题更多地推向推断。他允许上帝的能力是无限的，但指出：人和其他动物并不幸福，因此上帝似乎并不意愿他们的幸福；自然的进程也不指向人类或动物的福乐。[2] 他引用「伊壁鸠鲁的老问题」：若上帝愿意阻止恶却不能，则他无能为力；若能够却不愿意，则他存心不良；若既能且愿意，恶又从何而来？[2] 在第十一章，Philo 甚至退一步承认：就他作为怀疑论者所能允许的范围而言，这些不良现象也许仍可与 Cleanthes 所假设的属性相容；但它们绝不能证明这些属性。若上帝的善必须从现象推断，而世界里又有如此多本可被补救的苦难，这样的推断就没有根据。[3] 这已经接近后来所称的证据性或概率性论证：重点不再只是「逻辑上可不可能同时为真」，而是「从我们所看到的世界，能否合理地推出一位全善全能的上帝」。
+      Tooley 把上述两种写法明确区分开来。不相容表述试图演绎地证明：关于恶的某些事实在逻辑上与上帝存在不相容，其中一种特别强的形式主张：任何恶的存在与上帝存在在逻辑上就不可能同时成立。证据性（或归纳／概率）表述则只主张：世界上实际存在的某些恶，使上帝存在变得不太可能，或非常不太可能。[4] 他也区分三类回应：试图表明恶甚至不构成表面上不利于信仰的理由（「完全驳斥」）；为世上每一种实际的恶指出一种可以合理相信其存在、并能给全能全知者提供充足道德理由的事态（「神义论」）；以及在逻辑问题中提出一个同时包含上帝与恶、且逻辑一致的故事，以表明二者并非形式不相容（「辩护」）。[4]
+      最常被提出的有神论回应之一是自由意志。Mackie 把这一方案表述为：恶不应归给上帝，而应归给被赋予自由意志的人的独立行动；为解释为何全善的上帝仍要给予人自由，必须主张：人自由行动、有时犯错，整体上优于他们作为完全被决定的无辜自动机正确地行动。[1] 他的关键反问是：若一个人在一次或数次场合自由地选择善并无逻辑不可能，为何不可能在一切场合都自由地选择善？上帝并非只能在「无辜自动机」与「自由但有时会错」之间选择，他还本可以造出自由却总是行善的存在。[1] Tooley 对自由意志神义论的概括与批评沿同一方向推进，并补充：即使承认自由意志有价值，也不蕴涵不应干预严重罪行，也不蕴涵必须赋予人极大的伤害能力；地震、飓风与疾病等自然恶看起来也并非来自人的道德错误。[4] 灵魂塑造（soul-making）把世界理解为一个使人经自由选择而精神成长的环境，但 Tooley 认为它难以说明极端苦难、动物痛苦以及幼童的受苦。[4] 这些回应与反驳都还在争论中；把恶的问题写成已经证明有神论破产，或已经由自由意志一劳永逸地消解，都不符合已打开的文本。
+    definitions:
+    - term: 恶的问题（problem of evil）
+      text: >-
+        在 Mackie 的用法里，它是一个逻辑问题：如何澄清并调和「上帝全能」「上帝完全善」与「恶存在」这些信念；在补充「善者会尽力消除恶」与「全能者的能力没有限制」之后，一个既善又全能的存在与恶的存在被他写成不相容。[1] Tooley 则把更一般的「来自恶的论证」区分为不相容表述与证据性表述。[4]
+    - term: 逻辑问题与证据性问题
+      text: >-
+        逻辑（或不相容）表述试图表明，关于恶的某些事实与上帝存在在逻辑上不能同时为真。证据性（归纳或概率）表述不要求证明绝对不可能，而主张实际存在的恶使上帝存在变得不太可能。[4] 休谟笔下 Philo 强调「可能相容」并不足以从现有混杂的现象中证明纯粹、不受限制的神性属性，已经指向后一种问题。[2][3]
+    - term: 神义论与辩护（theodicy and defense）
+      text: >-
+        据 Tooley 的用法，完整的神义论要求：对世界上每一种实际的恶，都能描述某种可以合理相信其存在的事态，并且若该事态存在，就能给一位全能全知的存在提供允许这种恶的充足道德理由。[4] 在抽象的不相容论证语境中，「辩护」通常指提出一个在逻辑上一致、并同时包含上帝与恶的故事，以表明二者并非形式不相容；Tooley 提醒，仅仅给出逻辑一致的故事，并不足以回答证据性论证。[4]
+    - term: 自由意志方案（free-will solution）
+      text: >-
+        一种把道德恶主要归于受造者自由选择的回应。Mackie 所考察的版本主张：自由是比被决定地产生的同情、英勇等更高阶的善，而某些二阶恶被假定为自由在逻辑上必要的伴随物。[1] 后来文献常把这一思路与所谓「自由意志论的」（libertarian）自由联系在一起：按 Tooley 的概括，这种自由的定义就包含行动不能由行动者之外的任何事物——甚至上帝——所引起。[4]
+    milestones:
+    - year: '1779'
+      name: 休谟《自然宗教对话录》出版
+      explanation: >-
+        Dialogues concerning Natural Religion 在休谟去世后于 1779 年刊行。第十、十一章集中讨论人的苦难与自然恶，以及能否从现有世界推断上帝的道德属性。本次核对的是 Hume Texts Online 的文本，并使用该站点印出的段落号与 Kemp Smith 页码。[2][3]
+    - year: '1955'
+      name: Mackie 发表《恶与全能》
+      explanation: >-
+        Mind 新序列第 64 卷第 254 期，第 200–212 页。作者文末署名为悉尼大学。该文把恶的问题写成有神论核心命题之间的逻辑不一致，并批评包括自由意志在内的多种「解决方案」。[1]
+    views:
+    - position: 在补充「善者会尽力消除恶」与「全能者的能力没有限制」之后，一个全能且完全善的存在与恶的存在在逻辑上不相容；所考察的解决方案若要成立，就必须以严重触及有神论核心的方式修改其中至少一项命题
+      consensus_role: 二十世纪逻辑问题最常被引用的无神论表述之一；后来的讨论多认为更强的「任何恶都与上帝逻辑不相容」形式可以被动摇，但 Mackie 对「适当修改」的要求仍然是辩论的标准参照
+      evidence:
+        label: 一篇概念分析与论证文章，考察当时常见的几种解决方案，而不是对后世自由意志「辩护」的逐条形式化回应
+        note: >-
+          Mackie 自己区分了「充分的解决方案」与他要批评的方案：若有人愿意放弃上帝完全善、或放弃名副其实的全能、或否认恶存在、或否认善与现有这类恶相对立、或承认全能也有限度，则这个问题对他不会出现；这些是否为真是另一回事，但它们在逻辑上足以使问题不产生。[1] 他的判断是：所考察的方案没有经受住批评，并且这项研究强烈暗示，不存在一种既有效、又不必以严重触及有神论本质核心的方式修改构成命题的解决。[1] 他并未声称已经穷尽一切可能方案。Plantinga 等后来以「辩护」为名的形式化回应，本次未打开其原书，不能在此代表其完整论证。
+      holders:
+      - name: J. L. Mackie
+        identity: 该文文末署名为悉尼大学（University of Sydney）。[1]
+      argument: >-
+        Mackie 首先把问题从「宗教信念是否缺乏理性支持」推进到更强的指控：传统有神论的若干部分彼此不一致，因而有神论者若要维持其立场的整体，就必须比「承认上帝存在无法被理性证明」更极端地拒斥理性——他必须准备相信不仅有些事情不能被证明，而且有些他所持有的其他信念可以被否证。[1]
+        在给出补充前提之后，不相容性被写成一个形式结果：全能的善者会把恶完全消除。接下来的工作是检查那些看起来既想保留三项核心命题、又想解除矛盾的方案，包括限制全能的意义、把恶说成幻象或善的缺乏、以及自由意志方案等。他的标准很严：一种「几乎被采纳」却在其他语境中又把被放弃的命题收回的做法，不算真正解决。[1] 对自由意志方案，他的关键步骤是切断「自由」与「有时必定犯错」之间被假定的逻辑联系：从「某人可以自由地一次行善」推不出「他不可能总是自由地行善」；若把自由理解成完全的随机性以便把责任从上帝那里挪走，又很难说明这种自由何以是意志的特性，更难说明它何以是最重要的善。[1] 因此，在他看来，这个方案要显得成立，就必须在两种不同的「自由」意义之间滑动。
+      quotes:
+      - text: >-
+          The problem of evil, in the sense in which I shall be using the phrase, is a problem only for someone who believes that there is a God who is both omnipotent and wholly good. And it is a logical problem, the problem of clarifying and reconciling a number of beliefs: it is not a scientific problem that might be solved by further observations, or a practical problem that might be solved by a decision or an action.
+        text_zh: 就我将使用这一用语的意义而言，恶的问题只对那些相信存在一位既全能又完全善的上帝的人构成问题。它是一个逻辑问题，即澄清并调和若干信念的问题：它不是一个可以靠进一步观察来解决的科学问题，也不是一个可以靠某个决定或行动来解决的实践问题。
+        attribution: J. L. Mackie, Evil and Omnipotence
+        locator: 'Mind 64 (1955)，第 200 页'
+        ref: 1
+      - text: >-
+          These additional principles are that good is opposed to evil, in such a way that a good thing always eliminates evil as far as it can, and that there are no limits to what an omnipotent thing can do. From these it follows that a good omnipotent thing eliminates evil completely, and then the propositions that a good omnipotent thing exists, and that evil exists, are incompatible.
+        text_zh: 这些补充原则是：善与恶相对立，其方式是善的事物总会尽其所能消除恶；以及全能者所能做的事情没有限制。由此可以推出，一个既善又全能的存在会把恶完全消除，于是「一个既善又全能的存在存在」与「恶存在」这两项命题便不相容。
+        attribution: J. L. Mackie, Evil and Omnipotence
+        locator: 'Mind 64 (1955)，第 201 页'
+        ref: 1
+      - text: >-
+          I should ask this: if God has made men such that in their free choices they sometimes prefer what is good and sometimes what is evil, why could he not have made men such that they always freely choose the good? If there is no logical impossibility in a man's freely choosing the good on one, or on several, occasions, there cannot be a logical impossibility in his freely choosing the good on every occasion.
+        text_zh: 我要问的是：如果上帝造人，使得他们在自由选择中有时偏爱善、有时偏爱好，他为何不能造出总是自由地选择善的人？若一个人在一次或数次场合自由地选择善并无逻辑上的不可能，那么他在一切场合都自由地选择善，也就不可能有逻辑上的不可能。
+        attribution: J. L. Mackie, Evil and Omnipotence
+        locator: 'Mind 64 (1955)，第 209 页'
+        ref: 1
+    - position: 即使承认苦难与无限的能力、智慧和善良在逻辑上或许可以相容，从我们实际看到的混杂、充满苦痛的世界，也不足以推断出一位具有这些纯粹道德属性的上帝；「伊壁鸠鲁的老问题」仍然没有被回答
+      consensus_role: 近代哲学中最有影响的证据性／推断性表述之一，常被当作后来概率论证的先声；它是对话中的角色论证，而不是休谟以自己名义写下的一篇形式证明
+      evidence:
+        label: 一部哲学对话的第十、十一章，由角色 Philo 提出并推进；不能直接等同于休谟本人在所有语境中的最后立场
+        note: >-
+          本次打开的是 Hume Texts Online 的 1779 年文本。Philo 在第十章先铺陈人与动物的苦难，再对 Cleanthes 的拟人神论提出上述推断；第十一章讨论自然恶所依赖的四种情形，并区分「与所假设的属性相容」和「从现象证明这些属性」。[2][3] Cleanthes 曾尝试用一位有限却远超人类的、受必然性约束的仁慈设计者来说明现世的恶，Philo 并不把这种有限神论写成已经成功的推断。对话体意味着这些句子首先是角色的论证。把它们用作恶的问题的经典表述是文献中的常见做法，但需要标明说话者是 Philo。
+      holders:
+      - name: David Hume
+        identity: 《自然宗教对话录》（Dialogues concerning Natural Religion, 1779）的作者。下列引语在文本中由角色 Philo 说出。[2][3]
+      argument: >-
+        Philo 的策略不是先抽象地定义全能与全善，再演示一个形式矛盾，而是从「我们实际观察到的生活」出发：苦难与互相折磨是诗文与日常经验不断确认的事实；自然的「精巧」似乎只够维持个体生存与物种繁衍，并不显得在意其成员的幸福。[2] 若仍坚持上帝的正义、仁慈与正直和人类的这些德性是同一种东西，就会遇到他所谓比任何人类知识中的推断都更确定的推论：上帝并不意愿人与动物的幸福，自然也不是为此而设。[2]
+        「伊壁鸠鲁的老问题」把能力、意愿与恶的来源三项并列，逼问拟人神论还剩下什么可以称为仁慈。[2] 更关键的一步出现在他愿意作出的让步之后：就算承认人的苦痛与上帝的无限能力和善良可以相容，相容本身什么也没有推进；还必须从当下这些混杂、冲突的现象中证明那些纯粹而不受限制的属性，而他认为这是没有希望的事业。[2] 第十一章把这一点说得更清楚：若上帝的善可以先天地建立，这些不利现象或许能以某种未知方式与之调和；但若善必须从现象推断，那么在苦难如此之多、并且就人类所能判断的范围而言又似乎如此容易被补救时，这样的推断就没有根据。[3] 因此，他所攻击的主要是自然神学里「由世界证明神的道德属性」这条路，而不只是「上帝与恶在逻辑上绝对不能共存」这一种最强的不相容命题。
+      quotes:
+      - text: >-
+          Epicurus's old questions are yet unanswered. Is he willing to prevent evil, but not able? then is he impotent. Is he able, but not willing? then is he malevolent. Is he both able and willing? whence then is evil?
+        text_zh: 伊壁鸠鲁的老问题至今仍未得到回答。他愿意阻止恶，却没有能力吗？那么他便是无能的。他有能力，却不愿意吗？那么他便是存心不良的。他既能且愿意吗？那么恶又从何而来？
+        attribution: 'David Hume, Dialogues concerning Natural Religion, 角色 Philo'
+        locator: 'Part X, D 10.25，KS 198。本次打开的是 Hume Texts Online 所载 1779 年文本：https://davidhume.org/texts/d/10'
+        ref: 2
+      - text: >-
+          I am Sceptic enough to allow, that the bad appearances, notwithstanding all my reasonings, may be compatible with such attributes as you suppose: But surely they can never prove these attributes.
+        text_zh: 作为怀疑论者，我足以承认：尽管有我的全部推理，这些不良的现象仍可能与你所假定的那些属性相容；但它们当然绝不能证明这些属性。
+        attribution: 'David Hume, Dialogues concerning Natural Religion, 角色 Philo'
+        locator: 'Part XI, D 11.12，KS 210–211。本次打开的是 Hume Texts Online 所载 1779 年文本：https://davidhume.org/texts/d/11'
+        ref: 3
+    - position: 自由意志（以及把世界视为「灵魂塑造」场所的神义论）试图表明上帝允许恶可以有道德上的理由，或至少与上帝存在并非逻辑不相容；但已打开的文献认为，这些方案既未消除 Mackie 关于「为何不造出总是自由行善者」的追问，也难以覆盖自然恶、极端苦难和动物痛苦
+      consensus_role: 有神论一侧最常被调用的回应类型；作为针对逻辑问题的「辩护」，它在当代仍有重要辩护者，但作为针对具体苦难的完整神义论，则受到持续而有力的批评
+      evidence:
+        label: 对传统自由意志方案的一手批评（Mackie），加上 SEP 条目对自由意志神义论与灵魂塑造神义论的综述性评估；不是对 Plantinga 原书论证的逐页核对
+        note: >-
+          Mackie 所批评的是他当时陈述的自由意志解决方案，尤其是把二阶恶当作自由之逻辑必要伴随、以及把自由视为更高阶的善。[1] Tooley 把自由意志进路概括为三个想法：自由意志论意义上的自由具有重大价值；按其定义，连上帝也不能引起一个人自由地去做正当的事；由于这种自由价值巨大，上帝宁愿创造一个其中行动者拥有这种自由、却可能误用它的世界，也不创造一个没有这种自由的世界。[4] 他提出的反驳包括：尚无令人满意的自由意志论自由的形而上学说明；自由有价值并不蕴涵不应干预强奸或谋杀，也不蕴涵应使人拥有对他人造成巨大伤害的能力；地震、飓风和疾病等自然恶看起来并非来自道德上错误的行动。[4] 关于自然恶可能最终源于超自然存在之不道德行动，Tooley 提到 Lewis 与 Plantinga 曾提出这类想法，并认为即便逻辑上可能，其概率也极低；本次未打开这些原书来核对他们的具体论证，故只记录 Tooley 的这一转述与评估。[4] 灵魂塑造神义论以 Hick 为重要代表，Tooley 对其价值判断有引述，但同时认为它难以说明极端苦难、动物捕食以及幼童的受苦。[4]
+      holders:
+      - name: J. L. Mackie
+        identity: 同上。[1]
+      - name: Michael Tooley
+        identity: 《斯坦福哲学百科》条目「The Problem of Evil」的作者；该条目首次发布于 2002 年 9 月 16 日，实质性修订于 2015 年 3 月 3 日。[4]
+      argument: >-
+        自由意志方案的吸引力在于它试图保住「上帝完全善」而又不把世间的道德恶直接写成上帝的作为：错的是受造者的选择。Mackie 承认这是所提出的方案中最重要的一种，但他要求这项方案在「自由」的意义上保持一致：用来证明自由极为宝贵的那种自由，不能在需要推卸责任时变成完全的随机；而若自由并不是随机，他就看不出为何上帝不能造出总是自由选择善的行动者。[1]
+        Tooley 把后来更常出现的「自由意志论」表述写得更清楚，同时把批评从概念一致性扩展到道德直觉与经验范围：我们几乎不会认为，在能够阻止残暴罪行时袖手旁观是对的；一个拥有自由意志的世界，也不必是一个其中人们能够酷刑和谋杀他人的世界；更何况还有大量看不出是由人类过错造成的自然恶。[4] 灵魂塑造进路把世界从「本应是享乐乐园」改写成「性格与德行的训练场」，从而给部分挑战和试探提供目的论位置；但若幼童与动物的巨大痛苦并不服务于可识别的灵魂塑造目的，这一神义论就会留下明显缺口。[4]
+        按照 Tooley 的分类，即便有人认为自由意志故事足以表明「上帝与恶在逻辑上可以共存」，这至多是针对不相容论证的辩护，而不能自动回答休谟式的证据问题：我们看到的这些苦难，是否仍使「存在一位全善全能的上帝」变得不太可能。[3][4] 在未能打开 Plantinga 原书的前提下，不能把后来以「跨世界堕落」等技术概念展开的辩护写成已经在此被核对或被驳倒的定理；只能记录：逻辑问题与证据问题已被文献分开，而针对后者，已打开的有神论方案仍面对自然恶与极端苦难的压力。
+      quotes:
+      - text: >-
+          First, and most important, the fact that libertarian free will is valuable does not entail that one should never intervene in the exercise of libertarian free will. Indeed, very few people think that one should not intervene to prevent someone from committing rape or murder. On the contrary, almost everyone would hold that a failure to prevent heinously evil actions when one can do so would be seriously wrong.
+        text_zh: 首先，也是最重要的一点：自由意志论意义上的自由具有价值，并不蕴涵人们永远不应干预这种自由的行使。事实上，很少有人认为不应当干预以阻止某人实施强奸或谋杀。相反，几乎所有人都会认为，在能够阻止极端邪恶的行为时却不去阻止，会是严重的错误。
+        attribution: 'Michael Tooley, The Problem of Evil'
+        locator: 'Stanford Encyclopedia of Philosophy 条目 “The Problem of Evil”，第 7.2 节「Free Will」。本次打开的是 https://plato.stanford.edu/entries/evil/ （条目标明实质性修订于 2015 年 3 月 3 日）'
+        ref: 4
+    open_parts: >-
+      逻辑问题是否已经被某种自由意志「辩护」消解，取决于如何定义全能、自由以及「逻辑可能性」，而 Plantinga 等关键原书本次未能打开，不能在此代表其完整形式化方案。[1][4] 证据性问题则更依赖具体苦难的细节、背景概率以及对「未知的更高善」可以承诺到什么程度；休谟让 Philo 承认相容之可能，却否定由现象作出的证明，这一区分仍然规定着当代争论的形状。[3][4] 自然恶、动物痛苦和幼童的极端受苦，是自由意志与灵魂塑造方案都特别吃力的区域。全知、预定与自由意志的关系，以及把上帝置于时间之外能否挽救全能与自由的组合，是相邻但并不相同的问题，不能用本题的结论直接代替。与「全知、全能、全在是否自洽」这类属性内部的一致性问题相比，恶的问题加入了世界上可观察的苦难，因而也不能被前者的讨论所吸收。
+    references:
+    - id: 1
+      citation: >-
+        Mackie, J. L. (1955). Evil and omnipotence. Mind, 64(254), 200–212. https://doi.org/10.1093/mind/LXIV.254.200  本次打开并核对的是内华达大学拉斯维加斯分校教师页提供的 JSTOR 扫描 PDF：https://jwood.faculty.unlv.edu/unlv/Articles/evilomnipotence.pdf
+      url: 'https://jwood.faculty.unlv.edu/unlv/Articles/evilomnipotence.pdf'
+    - id: 2
+      citation: >-
+        Hume, D. (1779). Dialogues concerning natural religion, Part X. Hume Texts Online, https://davidhume.org/texts/d/10  段落定位使用该站点印出的 D 10.x 编号与 Kemp Smith（KS）页码。
+      url: 'https://davidhume.org/texts/d/10'
+    - id: 3
+      citation: >-
+        Hume, D. (1779). Dialogues concerning natural religion, Part XI. Hume Texts Online, https://davidhume.org/texts/d/11  段落定位使用该站点印出的 D 11.x 编号与 Kemp Smith（KS）页码。
+      url: 'https://davidhume.org/texts/d/11'
+    - id: 4
+      citation: >-
+        Tooley, M. (2015/2025). The problem of evil. In E. N. Zalta & U. Nodelman (Eds.), The Stanford Encyclopedia of Philosophy (Fall 2025 Edition). https://plato.stanford.edu/archives/fall2025/entries/evil/  条目首次发布于 2002 年 9 月 16 日，实质性修订于 2015 年 3 月 3 日。本次打开并阅读的是现行条目页 https://plato.stanford.edu/entries/evil/ ，并核对其作者与引用信息页 https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=evil （标明最后修改于 2025 年 8 月 28 日）。
+      url: 'https://plato.stanford.edu/entries/evil/'
+
+- id: 2026-12-02-phil-experience
+  date: '2026-12-02'
+  category: philosophy
+  title_zh: 如果能进入一部只给你快乐体验的机器，你会进去吗？（体验机器）
+  title_en: If you could plug into an experience machine that would give you any experiences you desired, would you do it?
+  commentary: >-
+    诺齐克用一部能提供任意所欲体验的机器，把「好生活是否只取决于内在感觉」收成一个必须作答的思想实验。它针对的不是科幻设定本身，而是把价值全部放在体验之上的享乐主义（以及更广的心理状态理论）。
+  source_name: Anarchy, State, and Utopia — Nozick (1974)
+  source_url: https://philosophy.as.uky.edu/sites/default/files/The%20Experience%20Machine%20-%20Robert%20Nozick.pdf
+  author: Robert Nozick
+  source_type: curated
+  tags:
+  - 体验机器
+  - 享乐主义
+  - 幸福
+  - 诺齐克
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-02'
+    consensus:
+      label: >-
+        体验机器已被广泛用作对「只有感觉到的体验才构成好生活」这一主张的反驳；诺齐克关于「我们不会接入」的判断在哲学讨论中影响很大，但这一直觉是否真的证明人们看重与实在接触，还是也可能由现状偏见等心理因素解释，则已有实质性争论
+      note: >-
+        本题以罗伯特·诺齐克 1974 年《无政府、国家与乌托邦》（Anarchy, State, and Utopia，Basic Books，纽约）第三章中的专节 “The Experience Machine” 为一手起点。本次打开并据以摘句的是肯塔基大学哲学系网站上的该书第 42–45 页扫描件；目录页亦由 Bard College 图书馆所藏该书前页扫描核对该节起始页码为第 42 页。[1]
+        此后的实验哲学讨论中，Felipe De Brigard 2010 年在 Philosophical Psychology 第 23 卷第 1 期（第 43–57 页）发表的 “If you like it, does it matter if it's real?” 用改写后的「已经接入」情境，质疑把拒斥接入的直觉直接读成「人们看重实在」。[2]
+        《斯坦福哲学百科》中 Andrew Moore 与 Joseph Burke 撰写的 “Hedonism” 条目（2004 年 4 月 20 日首次发布，实质性修订日期为 2026 年 11 月 17 日）以及 Roger Crisp 撰写的 “Well-Being” 条目（2001 年 11 月 6 日首次发布，实质性修订日期为 2026 年 1 月 13 日）把该思想实验放在对享乐主义与福利理论的标准反驳之列；本次仅将这两条目用作文献地图，不把其中对其他作者的转述当成那些作者的原文来摘句。[3][4]
+    summary: >-
+      诺齐克在讨论道德约束与功利主义是否足以说明「除了内在感觉，还有什么是要紧的」时，引入了体验机器。设定是：超级神经心理学家可以刺激你的大脑，使你以为自己在写一部伟大的小说、交朋友或读一本有趣的书，而你实际上一直漂在一只接有电极的槽里；你可以预先编排一生的体验，在槽中也不会知道自己身在其中。[1]
+      他接着追问：你愿意终身接入吗？除了生活从内部感觉起来的样子，还有什么能对我们是要紧的？他给出三个理由：第一，我们想要去做某些事情，而不只是拥有做这些事的体验；第二，我们想要成为某种人，而长期浮在槽里的人是一团不确定的「模糊物」，谈不上勇敢、善良或聪慧，接入近乎一种自杀；第三，机器把我们限制在人造的实在里，没有与任何更深实在的真实接触。[1]
+      他的方法论步骤写得很明确：我们是通过想象这部机器并意识到自己不会使用它，才得知除了体验之外还有事情对我们是要紧的。[1] 这一步既是对心理享乐主义或「只有体验才有价值」的反驳，也被后来文献用作对更广义的心理状态福利理论的压力测试。
+      这一「我们不会接入」的直觉，并不像一条已被测量的经验定律。De Brigard 指出，许多人把拒斥接入直接读成「人们看重与实在生活在一起」，但这本身是一个很少被检验的假定。[2] 他给被试呈现「你其实一直连在机器上」的回溯式情境：当被告知断开后的现实是监狱时，87% 的人选择继续连接；当现实是住在摩纳哥的千万富翁艺术家时，选择各占一半；在未说明现实好坏的中性情境中，54% 选择回到现实、46% 选择留下。[2] 在进一步把「外面的生活与你至此所经历的完全不同」说清楚的随访中，59% 的人选择留下。[2] 他用现状偏见来解释这些结果，并主张：既然同一套说明也能解释人们对诺齐克原初版本的反应，就不能把那一直觉当作「人们看重与实在接触」的证据。[2]
+      因此，思想实验所确立的，首先是一种规范性压力——若你拒绝接入，你似乎就承认了体验并不是好生活的全部；至于人们为什么拒绝、以及拒绝是否稳定，则是另一项有待更严格检验的经验问题。
+    definitions:
+    - term: 体验机器（experience machine）
+      text: >-
+        诺齐克设想的装置：超级神经心理学家刺激你的大脑，使你获得任何所欲的体验，而你实际上漂在接有电极的槽中；在槽里你不会知道自己身在其中，并会以为这一切正在真实发生。他用它来追问：除了生活从内部感觉起来的样子，还有什么对我们是要紧的。[1]
+    - term: 享乐主义 / 体验价值论（hedonism / experientialism about the good life）
+      text: >-
+        此处所指的是一种关于好生活或福利的主张：最终要紧的只是感觉到的体验（快乐、痛苦或更广义的「从内部看起来如何」）。体验机器的锋芒在于：若只有体验有价值，则终身接入一部可提供任意所欲体验的机器似乎是合理的；若人们仍拒绝接入，就需要说明体验之外还有什么在起作用。[1][3][4]
+    - term: 现状偏见（status quo bias）
+      text: >-
+        De Brigard 借自行为经济学与心理学的说明模型：人们在面对涉及改变的决策时，会偏向维持当前所处的状态。他用这一偏向来解释：被试（以及面对诺齐克原初版本的读者）可能只是不愿放弃自己已经熟悉的生活，而不论这生活被描述为真实还是虚拟。[2]
+    milestones:
+    - year: '1974'
+      name: 诺齐克在《无政府、国家与乌托邦》中提出体验机器
+      explanation: >-
+        该节位于第一编第三章 “Moral Constraints and the State”，印本页码为第 42–45 页，出版社为 Basic Books, Inc., New York。[1]
+        本书致谢页写明：前九章写于 1971–1972 年，当时作者是加州 Palo Alto 行为科学高级研究中心（Center for Advanced Study in the Behavioral Sciences）的 Fellow；全书手稿于 1973 年夏改定。[1]
+    - year: '2010'
+      name: De Brigard 发表对体验机器直觉的实验检验
+      explanation: >-
+        Philosophical Psychology 第 23 卷第 1 期，2010 年 2 月，第 43–57 页；在线出版日期为 2010 年 2 月 8 日。作者当时的身份说明为北卡罗来纳大学哲学系五年级研究生，通讯地址为 University of North Carolina at Chapel Hill，Department of Philosophy。[2]
+    views:
+    - position: 我们不会接入体验机器，这说明除了感觉到的体验，行动、成为某种人以及与实在接触也对好生活是要紧的
+      consensus_role: >-
+        该思想实验的原初哲学立场，并已成为反驳纯粹体验论或心理享乐主义的标准出发点之一；其规范含义被广泛讨论，但「人们事实上不会接入」并不是一条已有系统测量的经验共识
+      evidence:
+        label: 思想实验与概念论证，不是一项抽样调查
+        note: >-
+          诺齐克的关键步骤是：通过想象这部机器并「意识到我们不会使用它」，得知体验之外还有事情是要紧的。[1] 他并未在文本中报告一项关于「会不会接入」的调查百分比。后文把拒绝接入的理由展开为行动、人格与接触更深实在三点，并补充转化机器、结果机器等变体，以说明即使补上「成为某种人」或「在世界上造成结果」，「由机器代我们生活」仍然令人不安。[1]
+          这一论证的力量取决于读者是否分享「不会接入」的直觉，以及这一直觉是否确实由「看重实在」所驱动；这两点都可以被质疑，但不是 1974 年文本已经自行消解的点。
+      holders:
+      - name: Robert Nozick
+        identity: >-
+          《无政府、国家与乌托邦》（1974）的作者。本次打开的书前页与致谢页写明出版社为 Basic Books, Inc., New York；前九章写于 1971–1972 年，当时他是行为科学高级研究中心（Palo Alto）的 Fellow。[1]
+      argument: >-
+        若好生活只取决于体验从内部看起来如何，则一部可以提供任意所欲体验、且在槽中让你误以为一切真实发生的机器，似乎已经穷尽了价值。诺齐克认为并非如此。我们首先想要去做某些事情，而不只是拥有做这些事或自以为做过的体验；其次想要成为某种人——长期待在槽里的人谈不上具有勇敢、善良、聪慧等品质，接入是一种自杀；再次，机器把我们封闭在人造实在里，许多人仍希望向更深的意义保持开放。[1]
+        他接着设想转化机器与结果机器，以填补前两个缺口，并写道：这些机器最令人不安的，是它们在替我们过我们的生活。或许我们所欲求的，是自己去生活（一个主动动词），并与实在保持接触，而这是机器无法代劳的。[1]
+        需要把规范性主张与经验主张分开：即使许多读者分享「不会接入」的反应，这一反应本身并不自动量出「看重实在」的强度；它首先是对「只有体验有价值」的概念压力。
+      quotes:
+      - text: >-
+          What does matter to us in addition to our experiences? First, we want to do certain things, and not just have the experience of doing them.
+        text_zh: >-
+          除了我们的体验，还有什么对我们是要紧的？第一，我们想要去做某些事情，而不只是拥有做这些事的体验。
+        attribution: Robert Nozick, Anarchy, State, and Utopia
+        locator: 第 43 页，提出三条理由的起首。本次打开并据以核对的是肯塔基大学哲学系网站上的 1974 年印本扫描件。
+        ref: 1
+      - text: >-
+          A second reason for not plugging in is that we want to be a certain way, to be a certain sort of person. Someone floating in a tank is an indeterminate blob. There is no answer to the question of what a person is like who has long been in the tank.
+        text_zh: >-
+          不接入的第二个理由是，我们想要成为某种样子，成为某种人。一个浮在槽里的人是一团不确定的模糊物。对于一个长期待在槽里的人是什么样的，根本没有答案。
+        attribution: Robert Nozick, Anarchy, State, and Utopia
+        locator: 第 43 页
+        ref: 1
+      - text: >-
+          We learn that something matters to us in addition to experience by imagining an experience machine and then realizing that we would not use it.
+        text_zh: >-
+          我们是通过想象一部体验机器、然后意识到自己不会使用它，才得知除了体验之外还有事情对我们是要紧的。
+        attribution: Robert Nozick, Anarchy, State, and Utopia
+        locator: 第 44 页
+        ref: 1
+    - position: 拒斥接入的直觉也可以由现状偏见解释，因此不能把它直接当作「人们看重与实在接触」的证据
+      consensus_role: >-
+        实验哲学中对原初直觉之解释的重要质疑，样本限于未修过哲学的本科生，尚未构成对思想实验规范性用法的全面否定
+      evidence:
+        label: 两项小型情景实验，被试为北卡罗来纳大学本科生
+        note: >-
+          第一项研究将 72 名「此前未接触过哲学」的本科生随机分入三种情境，每组 24 人，每人只读一则短文并在「保持连接」与「回到现实」之间选择。[2]
+          当断开后的现实被描述为监狱时，13% 选择现实、87% 选择留下；当现实被描述为住在摩纳哥的千万富翁艺术家时，各为 50%；在未说明现实好坏的中性情境中，54% 选择回到现实，46% 选择留下。[2]
+          随访另有 80 名同样背景的本科生阅读「第二中性」短文（明确告知外面的生活与至此所经历的完全不同）：59% 选择留下，41% 选择断开；作者还报告，在选择断开的人中，只有三分之一在解释里明确提到对实在的偏好。[2]
+          这些是强制二项选择的百分比，不是对「看重实在」的量表测量；样本与情景都高度特定，不能外推为普遍人口的接入意愿。作者自己把解释模型称作源自现状偏见，并承认人们似乎在某种程度上既看重与实在的接触，也看重快乐。[2]
+      holders:
+      - name: Felipe De Brigard
+        identity: >-
+          该文作者。文中身份说明为：北卡罗来纳大学哲学系五年级研究生；通讯地址为 University of North Carolina at Chapel Hill，Department of Philosophy，CB# 3125, Caldwell Hall。[2]
+      argument: >-
+        De Brigard 并不否认许多人在面对诺齐克原初版本时不愿接入；他质疑的是对这一反应的标准解读。标准解读假定：人们拒绝接入，是因为他们把真实生活看得比虚拟的快乐体验更重。可是，当思想实验被改写成「你其实一直连在机器上，要不要断开」时，选择会随断开后的生活被描述得多糟或多好而大幅摆动；即便在近乎中性、只是强调生活将发生变化的版本里，过半被试也选择留下。[2]
+        若驱动选择的是「不愿放弃已经熟悉的生活」，则原初版本里的「不愿接入」也可以是同一种偏向：读者不愿放弃此刻正在过的生活，而不必是在不同生活之间专门为「实在」投票。[2] 由此并不能推出享乐主义就是对的，只能推出：不能再把这一直觉单独当作「人们看重与实在接触」的证据。
+      quotes:
+      - text: >-
+          I report some experimental evidence suggesting that the intuition elicited by the thought-experiment may be explainable by the fact that people are averse to abandon the life they have been experiencing so far, regardless of whether such life is virtual or real.
+        text_zh: >-
+          我报告的一些实验证据表明：该思想实验所引出的直觉，也许可以用人们不愿放弃自己至此一直在经历的生活来解释，而不论这生活是虚拟的还是真实的。
+        attribution: Felipe De Brigard, If you like it, does it matter if it's real?
+        locator: Philosophical Psychology 23(1), 2010, 第 43 页，摘要
+        ref: 2
+      - text: >-
+          Finally, I argue that since this explanation also accounts for people’s reaction toward Nozick’s thought-experiment, it would be wrong to take such intuition as evidence that people value being in touch with reality.
+        text_zh: >-
+          最后我主张：既然这一说明也能解释人们对诺齐克思想实验的反应，把这一直觉当作「人们看重与实在保持接触」的证据就是错误的。
+        attribution: Felipe De Brigard, If you like it, does it matter if it's real?
+        locator: Philosophical Psychology 23(1), 2010, 第 43 页，摘要
+        ref: 2
+    open_parts: >-
+      即便接受「许多人不会接入诺齐克所描述的机器」，仍需要区分两种问题：一是规范问题，即好生活是否应当只取决于体验；二是经验问题，即人们拒绝接入究竟是因为看重实在、害怕失去现状、不信任机器，还是其他混杂考虑。De Brigard 的实验支持第二种问题上的谨慎，但其样本小、均为本科生，短文也仍可能带来对身份连续性、预编程或机器可靠性的担忧；这些边界条件，连他本人引用的 Sumner 等人也早已指出难以彻底排除。[2]
+      享乐主义者还可以「硬接」：承认自己会接入，或主张经过充分澄清后的直觉并不可靠。这类回应在综述文献中被提到，但本次没有打开其代表性原论文来摘句或复核其论证细节。[3][4]
+      诺齐克自己在 1989 年《被审视的生活》中对幸福是否为生活中唯一重要之事另有讨论；本次虽在一份课程摘录中见到该文本的重打字稿，但不是 1989 年印本的页面扫描，故不据以摘句，也不把其页码写成已核对事实。
+    references:
+    - id: 1
+      citation: >-
+        Nozick, R. (1974). Anarchy, state, and utopia (pp. 42–45, “The Experience Machine”). New York: Basic Books. 本次打开并据以摘句的印本扫描件：https://philosophy.as.uky.edu/sites/default/files/The%20Experience%20Machine%20-%20Robert%20Nozick.pdf
+        书名页、目录与致谢页另核对照：https://www.bard.edu/library/pdfs/archives/2023/06/Nozick-AnarchyStateAndUtopia.pdf
+      url: https://philosophy.as.uky.edu/sites/default/files/The%20Experience%20Machine%20-%20Robert%20Nozick.pdf
+    - id: 2
+      citation: >-
+        De Brigard, F. (2010). If you like it, does it matter if it's real? Philosophical Psychology, 23(1), 43–57. https://doi.org/10.1080/09515080903532290
+        本次打开并核对的作者页 PDF：https://people.duke.edu/~fd13/2010/De_Brigard_2010_PhilPsych.pdf
+      url: https://people.duke.edu/~fd13/2010/De_Brigard_2010_PhilPsych.pdf
+    - id: 3
+      citation: >-
+        Moore, A., & Burke, J. (2026). Hedonism. In E. N. Zalta & U. Nodelman (Eds.), The Stanford Encyclopedia of Philosophy (forthcoming Winter 2026 Edition). 本次打开的是现行条目 https://plato.stanford.edu/entries/hedonism/ （首次发布 2004 年 4 月 20 日，最后修改 2026 年 11 月 17 日）。官方引用页说明该修订尚待 2026 年冬季存档。
+        本次仅用作文献地图，不从中转引其他作者的原文。
+      url: https://plato.stanford.edu/entries/hedonism/
+    - id: 4
+      citation: >-
+        Crisp, R. (2026). Well-being. In E. N. Zalta & U. Nodelman (Eds.), The Stanford Encyclopedia of Philosophy (Spring 2026 Edition). 本次打开的是现行条目 https://plato.stanford.edu/entries/well-being/ （首次发布 2001 年 11 月 6 日，最后修改 2026 年 1 月 13 日）。
+        本次仅用作文献地图，不从中转引其他作者的原文。
+      url: https://plato.stanford.edu/entries/well-being/
+
+- id: 2026-12-02-psych-dunning
+  date: '2026-12-02'
+  category: psychology
+  title_zh: 「邓宁-克鲁格效应」真正说明了什么？
+  title_en: What does the Dunning–Kruger effect actually show?
+  commentary: >-
+    这一效应常被说成「越无能越自信」。原论文的主张更窄：在特定技能上表现最差的人，往往严重高估自己的相对位置，作者把它归因于元认知不足；后来的统计批评则追问，这一图形有多少只是向均数回归与「好于平均」偏差的产物。
+  source_name: Journal of Personality and Social Psychology — Kruger & Dunning (1999)
+  source_url: https://sites.lsa.umich.edu/sasi/wp-content/uploads/sites/275/2015/11/krugerdunning99.pdf
+  author: Justin Kruger and David Dunning
+  source_type: curated
+  tags:
+  - 邓宁-克鲁格效应
+  - 元认知
+  - 过度自信
+  - 自我评价
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-02'
+    consensus:
+      label: >-
+        用原论文那种按客观成绩四分位、比较自评与实绩的作图方式，底层四分位严重高估自己相对位置的图形被多次报告过；但这一图形是否独特地证明「无能者缺乏认识自己不足的元认知能力」，抑或在很大程度上可由「好于平均」效应与向均数回归产生，则已是实质性争论。流行说法比许多后续分析所接受的结论更强
+      note: >-
+        本题以 Justin Kruger 与 David Dunning 1999 年发表于 Journal of Personality and Social Psychology 第 77 卷第 6 期（第 1121–1134 页）的 “Unskilled and Unaware of It” 为一手起点。文首署名单位为康奈尔大学心理学系。[1]
+        两人在 2002 年同期期刊的短评中回应 Joachim Krueger 与 Ross A. Mueller 的批评：后者主张「好于平均」效应加上回归伪迹更能解释底层高估；Kruger 与 Dunning 则认为对方使用的测验不可靠、中介变量测量不恰当，且回归–BTA 说明无法解释 1999 年的实验数据及按对方程序所作的再分析。[2]
+        本次未能打开 Krueger 与 Mueller 2002 年原文，故只依据已打开的 2002 年回应以及 Gignac 与 Zajenkowski 2020 年论文中对这一批评的转述来说明其立场，不从 2002 年批评原文摘句。[2][3]
+        Gilles E. Gignac 与 Marcin Zajenkowski 2020 年在 Intelligence 第 80 卷（文章编号 101449）中主张：常规四分位作图会与「好于平均」效应和向均数回归相混淆；他们在 929 名社区样本的智力自评与高级瑞文测验上，用 Glejser 异方差检验与二次回归未得到对「邓宁-克鲁格假说」的支持。[3]
+    summary: >-
+      1999 年论文的核心主张并不是一条关于「愚蠢的人总是很自负」的人格定律，而是一项关于特定技能领域的元认知论点：使一个人在某领域表现胜任的那些技能，往往也正是评估该领域表现（自己的或他人的）所需的技能；因此，在该领域不胜任的人承受双重负担——既得出错误结论、做出糟糕选择，又被这份不胜任剥夺了意识到这一点的能力。[1]
+      作者在幽默、逻辑推理与英语语法上做了四项研究，被试均为康奈尔大学本科生。摘要中汇总的结果是：底层四分位的测验成绩位于第 12 百分位，他们却估计自己大约在第 62 百分位。[1] 分项上看，幽默测验底层（n = 16）实际约第 12 百分位、自评第 58 百分位；逻辑测验底层（n = 11）实际约第 12 百分位，能力自评第 68、成绩自评第 62 百分位；语法测验底层（n = 17）实际约第 10 百分位，能力与成绩自评分别为第 67 与第 61 百分位。[1]
+      顶层四分位则往往低估自己的相对位置（例如语法测验中实际约第 89 百分位，能力与成绩自评为第 72 与第 70 百分位）。[1] 在研究 4 中，对逻辑推理的训练提高了底层被试监控对错的准确度，并使其自评更接近实绩：受训底层组（n = 19）的成绩百分位估计从约第 51 降到第 32，原始得分估计从 5.3 题降到 1.0 题；未受训底层组没有相应改善。[1] 作者把这一点读成对元认知说明的实验支持，并认为单纯的回归效应解释不了训练所带来的变化，也解释不了底层误判远大于顶层的不对称。[1]
+      需要把三件事分开。第一是 1999 年实际报告的图形与实验操纵；第二是后来进入流行文化的口号，它常常省略样本限制、领域特异性，以及顶层也会误判（方向相反且幅度较小）这一事实；第三是统计批评。Gignac 与 Zajenkowski 指出，按客观能力四分位去比较「自评均值与客观均值之差」，会与普遍的「好于平均」偏差以及相关不完美时必然出现的向均数回归纠缠在一起。[3] 他们在智力数据上复现了那种「底层差距更大」的四分位图形，但 Glejser 相关为 r(927) = −0.05（p = .132），二次项也不显著，因而认为人们自评智力的准确度在客观智力谱上大致均匀，先前用均值差方法报告的效应可能被大大高估。[3]
+      原作者并未无视回归问题：1999 年文中已讨论过这一替代解释，2002 年回应则同意测量误差可以贡献一部分表层误判，但主张在较可靠的测验上（他们举研究 4，Spearman–Brown = .93）按对方程序校正后，底层仍高估约 40 个百分位，且回归–BTA 说明无法涵盖训练实验。[1][2] 争论至今仍在，不能把该效应说成「已被推翻」，也不能把它说成「无能者独一无二地缺乏自知」这一流行表述的已证定律。
+    definitions:
+    - term: 邓宁-克鲁格效应 / 邓宁-克鲁格假说（Dunning–Kruger effect / hypothesis）
+      text: >-
+        后来对 1999 年这一发现的通行名称。Gignac 与 Zajenkowski 把该假说表述为：人们准确估计自身能力的程度，部分取决于他们是否具备该能力本身，因而能力较低者往往比能力较高者更不善于自评。[3]
+        1999 年原文使用的是「不胜任且未意识到」（unskilled and unaware）这一提法，并把机制放在元认知技能的缺乏上。[1]
+    - term: 元认知技能（metacognitive skill）
+      text: >-
+        1999 年论文用来指：知道自己表现得怎样、判断何时可能正确、何时可能出错的能力。作者认为，在幽默、语法、逻辑这类领域里，产生正确判断的知识，也正是认出错误所需的知识；因此不胜任会同时损害表现与自我评估。[1]
+    - term: 「好于平均」效应与向均数回归（better-than-average effect and regression toward the mean）
+      text: >-
+        统计批评中的两条主要混淆源。「好于平均」指人们总体倾向于把自己评得高于平均；向均数回归则是：当自评与实绩相关并不完美时，极端实绩组的自评会向总体均值靠拢。把两者叠在按实绩分组的图上，即使底层并不特别缺乏元认知，也可以出现「底层高估更大、顶层略微低估」的不对称。[2][3]
+    milestones:
+    - year: '1999'
+      name: Kruger 与 Dunning 发表「Unskilled and Unaware of It」
+      explanation: >-
+        Journal of Personality and Social Psychology 第 77 卷第 6 期，第 1121–1134 页。作者当时署名为康奈尔大学心理学系；通讯地址写明 Kruger 已转至伊利诺伊大学厄巴纳-香槟分校心理学系，Dunning 仍在康奈尔大学 Uris Hall。[1]
+        收稿日期 1999 年 1 月 25 日，修订稿 1999 年 5 月 28 日，接受 1999 年 6 月 10 日。
+    - year: '2002'
+      name: Kruger 与 Dunning 发表对 Krueger 与 Mueller 的回应
+      explanation: >-
+        Journal of Personality and Social Psychology 第 82 卷第 2 期，第 189–192 页。署名分别为伊利诺伊大学的 Justin Kruger 与康奈尔大学的 David Dunning。[2]
+        本次未能打开被回应的 Krueger 与 Mueller 原文，故该文的具体统计细节只在 2002 年回应所转述的范围内提及。
+    - year: '2020'
+      name: Gignac 与 Zajenkowski 用异方差与非线性回归检验该假说
+      explanation: >-
+        Intelligence 第 80 卷，文章编号 101449。作者署名为：Gilles E. Gignac，西澳大利亚大学；Marcin Zajenkowski，华沙大学心理学系。通讯作者为 Gignac，地址为 School of Psychology, University of Western Australia, 35 Stirling Highway, Crawley, Western Australia 6009。[3]
+    views:
+    - position: 在特定技能上表现最差的人，会严重高估自己的能力与相对成绩，这在相当程度上是因为同一套技能的缺乏也损害了他们的元认知
+      consensus_role: >-
+        原初理论立场，并在作者 2002 年的回应中得到重申；它解释的是领域内的自评偏差，而不是一条关于一般智力或人格的普遍定律
+      evidence:
+        label: 四项以康奈尔本科生为被试的实验室研究，含一项训练操纵
+        note: >-
+          研究 1 幽默测验 n = 65，底层 n = 16；研究 2 逻辑 n = 45，底层 n = 11；研究 3 语法 n = 84，底层 n = 17；研究 4 逻辑 n 约为 140（分析自由度为 139），底层 n = 37。[1]
+          摘要中的「第 12 对第 62 百分位」是跨研究的概括，不是单独一项测验的唯一数字；分项估计见上文。[1]
+          作者在研究 1 中已讨论回归效应，并主张若只是回归，底层与顶层的误判幅度应大致相当，而图 1 并非如此；他们还以研究 4 的训练效应作为反驳：单纯回归并不预测元认知技能提高后自评会改善。[1]
+          全部被试来自同一所大学的本科生，任务集中在幽默、语法与逻辑，不能自动外推到所有人群或所有技能。作者在文末也写明，他们并不认为人们在任何情况下都对自己的不足毫无察觉。[1]
+      holders:
+      - name: Justin Kruger
+        identity: >-
+          1999 年论文的第一作者，当时署名为康奈尔大学心理学系；文中通讯地址写明他已转至伊利诺伊大学厄巴纳-香槟分校心理学系。2002 年回应的署名单位为 University of Illinois。[1][2]
+      - name: David Dunning
+        identity: >-
+          1999 年论文与 2002 年回应的共同作者，两文通讯地址均为 Department of Psychology, Uris Hall, Cornell University, Ithaca, New York 14853-7601。[1][2]
+      argument: >-
+        若评估某项表现所需的知识，与做出该表现所需的知识是同一套，那么最缺乏这些知识的人就处在双重困境中：他们既做不好，也不容易看出自己做不好。[1] 四项研究中，底层被试的相对位置估计稳定地落在平均线附近或略高于平均，与真实的底部位置相去甚远；顶层则倾向于低估自己的百分位，作者后来把它与虚假共识或对社会比较信息的利用联系起来。[1][2]
+        研究 3 的第二阶段邀请底层与顶层回来批改同学试卷：作者报告底层更不善于判断他人的表现，并且在看到他人答卷后仍难以修正对自己的评价；研究 4 则显示，逻辑训练既改善了底层监控对错的准确度，也降低了他们的高估。[1]
+        2002 年的回应进一步收窄了统计批评的打击面：作者同意测验不可靠会放大两端的表层误判，但主张在他们较可靠的测验上，按对方提出的校正程序处理后，不对称并未消失，而训练实验仍需要一种机制性说明。[2] 即便如此，这一说明仍然依赖特定任务、特定样本，以及「百分位自评」这种比较性尺度；它并不自动等于流行文化里那句更强的口号。
+      quotes:
+      - text: >-
+          Across 4 studies, the authors found that participants scoring in the bottom quartile on tests of humor, grammar, and logic grossly overestimated their test performance and ability. Although their test scores put them in the 12th percentile, they estimated themselves to be in the 62nd.
+        text_zh: >-
+          在四项研究中，作者发现：在幽默、语法和逻辑测验上处于底层四分位的参与者，严重高估了自己的测验成绩与能力。尽管他们的测验分数使其处于第 12 百分位，他们却估计自己处于第 62 百分位。
+        attribution: Justin Kruger and David Dunning, Unskilled and Unaware of It
+        locator: Journal of Personality and Social Psychology 77(6), 1999, 第 1121 页，摘要
+        ref: 1
+      - text: >-
+          We argue that when people are incompetent in the strategies they adopt to achieve success and satisfaction, they suffer a dual burden: Not only do they reach erroneous conclusions and make unfortunate choices, but their incompetence robs them of the ability to realize it.
+        text_zh: >-
+          我们主张：当人们在用来获取成功与满足的策略上不胜任时，他们承受着双重负担：他们不仅得出错误结论、做出不幸的选择，他们的不胜任还剥夺了他们意识到这一点的能力。
+        attribution: Justin Kruger and David Dunning, Unskilled and Unaware of It
+        locator: Journal of Personality and Social Psychology 77(6), 1999, 第 1121 页，引言
+        ref: 1
+      - text: >-
+          Although we agree that test unreliability can contribute to the apparent miscalibration of top and bottom performers, it cannot fully explain this miscalibration.
+        text_zh: >-
+          虽然我们同意测验不可靠会对顶层与底层表现者表面上的校准不良有所贡献，但它并不能完全解释这种校准不良。
+        attribution: Justin Kruger and David Dunning, Unskilled and Unaware—But Why?
+        locator: Journal of Personality and Social Psychology 82(2), 2002, 第 190 页
+        ref: 2
+    - position: 常被报告的「底层高估更大」图形，在相当程度上可以是「好于平均」效应与向均数回归的统计产物；用较少混淆的检验时，该效应可能被大大高估，甚至检测不到
+      consensus_role: >-
+        对该效应最重要的方法学批评之一；2020 年的智力数据分析支持「常规作图会高估效应」，但并不自动否定在所有技能、所有设计上都不存在任何元认知不对称
+      evidence:
+        label: 一项 n = 929 的社区智力样本上的再分析策略，以及论文对更早统计批评的综述
+        note: >-
+          Gignac 与 Zajenkowski 使用一项一般社区样本：929 人完成智力自评与高级瑞文渐进矩阵。他们报告了很大的「好于平均」效应（d = 1.71），自评与客观智力相关为 r = 0.28。[3]
+          若采用传统方法——按客观智力四分位比较自评与实绩的均值差——底层差距更大（他们报告的均值差：低 = 32.63，中低 = 22.05，中高 = 20.15，高 = 12.68），方差分析显著，看起来像是对该假说的支持。[3]
+          但 Glejser 检验（客观智力与回归绝对残差的相关）为 r(927) = −0.05，95% CI [−0.11, 0.02]，p = .132；二次项 R² 增量 ≤ 0.01，p = .545。作者据此认为，误估程度在客观智力谱上大致均匀，线性关系已足以描述数据。[3]
+          这一分析针对的是流体智力的单项自评，不是 1999 年那种领域测验加百分位估计的精确复制；作者在摘要中也写明，该现象在某些技能上「在某种程度上或许仍是合理的」，只是幅度可能比先前报告的小得多。[3]
+          Krueger 与 Mueller 2002 年的原文本次未能打开，其具体样本与校正图只通过已打开文献的转述来定位，不另作未核对的摘句。[2][3]
+      holders:
+      - name: Gilles E. Gignac
+        identity: >-
+          2020 年论文第一作者与通讯作者，署名为西澳大利亚大学；通讯地址为 School of Psychology, University of Western Australia, 35 Stirling Highway, Crawley, Western Australia 6009。[3]
+      - name: Marcin Zajenkowski
+        identity: >-
+          同一篇论文的共同作者，署名为 Faculty of Psychology, University of Warsaw, Poland。[3]
+      argument: >-
+        即便完全承认 1999 年图形是可复现的，仍然要问：它测量的究竟是「无能者特有的元认知缺陷」，还是几乎任何「普遍高估 + 不完美相关」的数据都会画出来的形状。[3] 在智力这种被广泛研究的能力上，人们本来就会把自己评得偏高，而自评与测验分的相关又远小于 1，于是最底层的实绩会显得「比自评低出更多」，最顶层则容易显得「略被低估」。这并不需要底层具有一种额外的、独特的盲目。[3]
+        Gignac 与 Zajenkowski 的要点是方法：他们并不否认传统四分位图可以画出来，而是主张这种图无法把假说从已知混淆里分离出去；在他们建议的检验下，至少就这份智力数据而言，假说未得到支持。[3] 若这一批评成立，流行文化把「底层高估」直接读成「越蠢越自信」，就不仅夸大了原研究的外推范围，也忽略了图形本身可能被统计结构放大。
+      quotes:
+      - text: >-
+          It is concluded that, although the phenomenon described by the Dunning-Kruger hypothesis may be to some degree plausible for some skills, the magnitude of the effect may be much smaller than reported previously.
+        text_zh: >-
+          结论是：尽管邓宁-克鲁格假说所描述的现象对某些技能而言在某种程度上或许仍是合理的，但该效应的幅度可能比先前报告的要小得多。
+        attribution: Gilles E. Gignac and Marcin Zajenkowski, The Dunning-Kruger effect is (mostly) a statistical artefact
+        locator: Intelligence 80 (2020), 文章编号 101449，摘要
+        ref: 3
+      - text: >-
+          When such valid statistical analyses are applied to individual differences data, we believe that evidence ostensibly supportive of the Dunning-Kruger hypothesis derived from the mean difference approach employed by Kruger and Dunning (1999) will be found to be substantially overestimated.
+        text_zh: >-
+          当这类有效的统计分析被应用于个别差异数据时，我们相信：由 Kruger 与 Dunning（1999）所采用的均值差方法得出的、表面上支持邓宁-克鲁格假说的证据，将被发现在很大程度上被高估了。
+        attribution: Gilles E. Gignac and Marcin Zajenkowski, The Dunning-Kruger effect is (mostly) a statistical artefact
+        locator: Intelligence 80 (2020), 文章编号 101449，结论部分。本次打开的 PDF 以文章编号分页，故不以臆造的传统页码定位。
+        ref: 3
+    open_parts: >-
+      仍未解决的核心问题是：在控制「好于平均」与回归之后，是否还存在一种随能力水平而变化的元认知不对称，以及它在哪些任务上足够大、足以具有实际意义。1999 年的训练实验是原作者最强的因果性论据之一，但批评者的新检验主要做在个别差异数据上，两边并没有在同一套设计里完全交锋。
+      本次未能打开 Krueger 与 Mueller 2002 年的原文，也未能打开此后所有相关再分析（例如 Nuhfer 等人的工作），因此不能把那些未核论文的具体系数写成已核对事实。
+      此外，1999 年使用的是与同伴比较的百分位估计，Gignac 与 Zajenkowski 使用的是智力的绝对自评，两种测量并不等价；把其中一种上的结论直接搬到另一种上，本身需要额外论证。流行表述往往还把效应从「某一测验上的底层四分位」吹成「无能的人」，这一跳跃既没有被原论文如此断言，也不被统计批评所支持。
+    references:
+    - id: 1
+      citation: >-
+        Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology, 77(6), 1121–1134. https://doi.org/10.1037/0022-3514.77.6.1121
+        本次打开并核对的大学托管 PDF：https://sites.lsa.umich.edu/sasi/wp-content/uploads/sites/275/2015/11/krugerdunning99.pdf
+      url: https://sites.lsa.umich.edu/sasi/wp-content/uploads/sites/275/2015/11/krugerdunning99.pdf
+    - id: 2
+      citation: >-
+        Kruger, J., & Dunning, D. (2002). Unskilled and unaware—but why? A reply to Krueger and Mueller (2002). Journal of Personality and Social Psychology, 82(2), 189–192. https://doi.org/10.1037/0022-3514.82.2.189
+        本次打开并核对的大学托管 PDF：https://sites.lsa.umich.edu/sasi/wp-content/uploads/sites/275/2015/11/krugerdunning02.pdf
+      url: https://sites.lsa.umich.edu/sasi/wp-content/uploads/sites/275/2015/11/krugerdunning02.pdf
+    - id: 3
+      citation: >-
+        Gignac, G. E., & Zajenkowski, M. (2020). The Dunning-Kruger effect is (mostly) a statistical artefact: Valid approaches to testing the hypothesis with individual differences data. Intelligence, 80, 101449. https://doi.org/10.1016/j.intell.2020.101449
+        本次打开并核对的 PDF：https://gwern.net/doc/iq/2020-gignac.pdf
+      url: https://gwern.net/doc/iq/2020-gignac.pdf
+
+- id: 2026-12-02-psych-placebo
+  date: '2026-12-02'
+  category: psychology
+  title_zh: 安慰剂是如何起作用的？
+  title_en: How do placebos work?
+  commentary: >-
+    「假药也能治病」把两件不同的事混在一起：对照试验里安慰剂组的改善，并不等于一种已被证实的心理生理效应。真正需要问的是，治疗情境本身如何改变大脑与症状，以及这种效应在哪些领域被更清楚地看到。
+  source_name: The Lancet — Finniss, Kaptchuk, Miller & Benedetti (2010)
+  source_url: https://iris.unito.it/retrieve/e27ce426-c0b1-2581-e053-d805fe0acbaa/Lancet2010_Biological_OA.pdf
+  author: Damien G. Finniss, Ted J. Kaptchuk, Franklin Miller, Fabrizio Benedetti
+  source_type: curated
+  tags:
+  - 安慰剂
+  - 期望
+  - 条件反射
+  - 疼痛
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-02'
+    consensus:
+      label: >-
+        安慰剂效应在至少某些领域（尤其是安慰剂镇痛）是真实的心理生理事件，涉及期望、经典条件反射，并在部分镇痛情形中涉及内源性阿片系统，这一点有较坚实的实验室与部分临床证据；但把随机对照试验中安慰剂组的改善直接叫作「强大的安慰剂效应」，以及 Beecher 1955 年约 35% 的经典数字，则已被严肃批评，不能再当作定量事实
+      note: >-
+        本题以 Damien G. Finniss、Ted J. Kaptchuk、Franklin Miller 与 Fabrizio Benedetti 2010 年发表于 The Lancet 第 375 卷第 9715 期（第 686–695 页）的综述 “Biological, clinical, and ethical advances of placebo effects” 为一手起点。本次打开的是都灵大学机构库中的 Accepted Author Manuscript。[1]
+        该文明确区分：安慰剂对照组中报告的改善，可能包含疾病自然病程、症状波动、向均数回归、报告偏倚或同时接受的其他治疗，而不等于对模拟治疗的真实心理社会反应。[1]
+        关于历史上被广泛引用的数字，Henry K. Beecher 1955 年曾声称约 35% 的患者对安慰剂治疗有阳性反应；Finniss 等人写明，Beecher 助长了一种被夸大的「强大安慰剂」观念，因为他未能把安慰剂反应与其他混淆因素分开。[1]
+        Gunver S. Kienle 与 Helmut Kiene 1997 年在 Journal of Clinical Epidemiology 第 50 卷第 12 期（第 1311–1318 页）对 Beecher 所依据的 15 项试验做了再分析，结论更为严厉：他们认为这些研究中并没有安慰剂效应的证据，所报告的改善大多可由自发改善、症状波动、向均数回归等因素解释。[2]
+    summary: >-
+      要回答「安慰剂如何起作用」，首先需要把用语拆开。一种常见定义把安慰剂看成惰性物质或程序，把安慰剂效应看成给予安慰剂之后发生的事情；Finniss 等人指出其中的悖论：若某物是惰性的，按定义就不能引出效应。[1] 他们建议把注意力从「药丸里没有活性成分」转到「模拟治疗及其周围的临床情境对患者的脑、身体与行为做了什么」，并把安慰剂效应理解为可归因于整体治疗情境的真实心理生理事件。[1] 当给予一种活性治疗时，总体反应是治疗本身与其被给予的情境共同作用的结果。[1]
+      机制上，并不是只有一种安慰剂效应。[1] 从心理学看，得到较充分支持的两条主线是期望与经典条件反射。例如，在实验性疼痛中，同样的局部安慰剂乳膏，若配以「这是强力止痛药」而非「这是惰性的、不会有效」的言语线索，可以改变镇痛反应；在条件反射中，中性刺激若反复与活性药物配对，随后单独出现也可以引出类似该药物的反应，而且在条件化程序之后，安慰剂效应的幅度往往更大。[1] 两者在临床上常常缠在一起，并不总是可以干净分开。[1]
+      从神经生物学看，研究最充分的是安慰剂镇痛。若干研究表明，安慰剂效应可被阿片拮抗剂纳洛酮完全或部分逆转，从而支持内源性阿片参与某些安慰剂镇痛；这种镇痛还可以表现出身区特异性，并同样可被纳洛酮逆转，提示更像是高度特异的内源性阿片释放，而不是脑脊液中阿片浓度的一般性升高。[1] 也存在非阿片机制：一篇被该综述引用的研究表明，先前用阿片药物条件化的安慰剂反应可被纳洛酮逆转，而用非阿片药物条件化则不能，说明条件化所用的药物可以塑造完全不同的机制。[1] 在帕金森病中，给予安慰剂被报告伴随着纹状体多巴胺释放以及基底节与丘脑神经元放电的改变；抑郁与成瘾等领域也有脑代谢或期望操纵的报告，但该综述写明，与疼痛和镇痛相比，这些病况中的机制理解要少得多。[1]
+      把上述机制研究与临床试验中的「安慰剂对照组」混为一谈，是造成「安慰剂有多强」长期争论的主要原因。Finniss 等人回顾若干纳入「无治疗」对照组的元分析后转述：当安慰剂被用作随机对照试验中的对照条件时，效应较小，且限于主观结局；而在专门研究安慰剂机制的实验中，效应要大得多——这并不奇怪，因为机制实验会对言语指导与情境做更受控的操纵。[1] 本次没有打开这些元分析的原文，故不把其汇总效应量写成已核对数字，只转述该综述的判断。[1]
+      因此，较为稳妥的回答是：安慰剂不是靠「无成分」起作用，而是靠治疗情境中的期望、学习以及相应的生理通路起作用；这条路径在疼痛上被描述得最清楚，在其他领域则参差不齐；而历史上那个约 35% 的「强大安慰剂」数字，不应再被当作定量事实来重复。
+    definitions:
+    - term: 安慰剂与安慰剂效应（placebo and placebo effect）
+      text: >-
+        传统上，安慰剂指惰性物质或假程序，安慰剂效应指给予安慰剂之后出现的反应。Finniss 等人强调这一对定义有内在紧张，并主张把安慰剂干预理解为「模拟治疗加上周围临床情境」，把安慰剂效应理解为可归因于这一整体治疗情境的心理生理事件。[1]
+    - term: 安慰剂对照与安慰剂效应的区分（placebo controls versus placebo effects）
+      text: >-
+        随机对照试验中安慰剂组的变化，并不自动等于安慰剂效应。它还可能包含疾病自然病程、症状波动、向均数回归、主观症状的报告偏倚，或同时进行的其他治疗。[1] 要分离出真正由治疗情境引起的效应，需要能够对照这些混淆因素的设计（例如无治疗组）。
+    - term: 期望与经典条件反射（expectancy and classical conditioning）
+      text: >-
+        Finniss 等人列为目前得到较好支持的两条主要心理机制。期望指患者对未来结果的预期，可被言语线索、治疗仪式和医患互动所塑造；经典条件反射指中性刺激因与活性治疗反复配对，随后单独也能引出类似反应。两者在真实临床中常常纠缠。[1]
+    - term: 安慰剂镇痛中的内源性阿片机制（endogenous opioid mechanisms in placebo analgesia）
+      text: >-
+        若干研究用阿片拮抗剂纳洛酮完全或部分逆转安慰剂镇痛，作为内源性阿片系统参与其中的证据；该综述同时强调，并非所有安慰剂效应都经由阿片通路，条件化所用的药物可以导向非阿片机制。[1]
+    milestones:
+    - year: '1955'
+      name: Beecher 发表 “The Powerful Placebo”，给出约 35% 的经典数字
+      explanation: >-
+        Finniss 等人将其称为一项著名的「原型元分析」，并写明 Beecher 声称约 35% 的患者对安慰剂治疗有阳性反应，但未能把安慰剂反应与其他混淆因素分开。[1]
+        本次没有打开 Beecher 1955 年原文，故不从其文本摘句，也不复核其逐项计算；对该数字的再分析依据 Kienle 与 Kiene 1997 年已打开的论文。[2]
+    - year: '1997'
+      name: Kienle 与 Kiene 再分析 Beecher 所依据的 15 项试验
+      explanation: >-
+        Journal of Clinical Epidemiology 第 50 卷第 12 期，第 1311–1318 页。作者署名为 Institut für Angewandte Erkenntnistheorie und medizinische Methodologie, D-79112 Freiburg, Germany；通讯作者为 Dr. med. Gunver S. Kienle。接受日期为 1997 年 8 月 20 日。[2]
+    - year: '2010'
+      name: Finniss、Kaptchuk、Miller 与 Benedetti 在 The Lancet 综述安慰剂效应的生物学、临床与伦理进展
+      explanation: >-
+        The Lancet 第 375 卷第 9715 期，第 686–695 页，DOI 10.1016/S0140-6736(09)61706-2。作者署名单位分别为：Finniss，University of Sydney Pain Management and Research Institute, Royal North Shore Hospital；Kaptchuk，Osher Research Center, Harvard Medical School；Miller，Department of Bioethics, National Institutes of Health；Benedetti，Department of Neuroscience, University of Turin Medical School, and National Institute of Neuroscience, Turin。通讯作者为 Damien G. Finniss。[1]
+    views:
+    - position: 安慰剂效应是可归因于整体治疗情境的真实心理生理事件，其主要心理机制包括期望与条件反射，在安慰剂镇痛中则有内源性阿片等通路的证据
+      consensus_role: >-
+        当代机制研究中的主流工作图景，在疼痛领域证据最强；对其他疾病系统则明确承认了解程度较低
+      evidence:
+        label: 一篇 2010 年的权威综述，综合实验室与部分临床研究，而非一项新的单一试验
+        note: >-
+          关于纳洛酮逆转、身区特异性、条件化药物决定阿片或非阿片通路、以及帕金森病中多巴胺释放等发现，Finniss 等人是在综述先前研究，并给出了相应文献编号。本次以该综述已核对的转述为限，没有逐一打开其所引的单篇实验报告去复核样本量、成像坐标或精确效应量，故不把这些细节写成已直接核对的原始数据。[1]
+          该综述也提醒：对相关患者人群、在较长时间尺度上理解安慰剂效应如何在临床上起作用，并没有跟上主要在健康被试、短时程实验室中完成的机制研究；临床试验又很少包含无治疗组，因而难以辨认真正的安慰剂效应。[1]
+          他们转述的一项临床例证是：在 262 名肠易激综合征患者的单盲随机试验中，「安慰剂仪式 + 支持性医患关系」组 3 周时有 62% 报告充分缓解，「仅安慰剂仪式」组为 44%，无治疗组为 28%（p < 0.001）。[1] 这被用来说明情境成分可以逐步叠加；它是该综述所报告的一项研究，而不是对所有病况的通估。
+      holders:
+      - name: Damien G. Finniss
+        identity: >-
+          该综述第一作者与通讯作者。署名单位为 University of Sydney Pain Management and Research Institute, Royal North Shore Hospital, St Leonards, NSW, Australia；文中学位信息为 MSc [Med]。[1]
+      - name: Ted J. Kaptchuk
+        identity: >-
+          共同作者，署名单位为 Osher Research Center, Harvard Medical School, Boston, MA, USA。[1]
+      - name: Franklin Miller
+        identity: >-
+          共同作者，署名单位为 Department of Bioethics, National Institutes of Health, Bethesda, MD, USA；文中学位信息为 PhD。[1]
+      - name: Fabrizio Benedetti
+        identity: >-
+          共同作者，署名单位为 Department of Neuroscience, University of Turin Medical School, and National Institute of Neuroscience, Turin, Italy；文中职衔为 Prof，学位信息为 MD。[1]
+      argument: >-
+        若把安慰剂只看成「没有药」，就很难解释它如何引起任何事情，也很难解释何以同样的惰性处理在不同的言语线索或学习史上效果不同。[1] 把焦点转到治疗情境后，机制就变得可以研究：期望改变了患者对即将发生之事的预测；条件反射把治疗中的中性线索变成可以发动原有药物反应的信号；在镇痛这一研究最深的领域，这些过程可以动员内源性阿片系统，因而有时能被纳洛酮削弱。[1]
+        这条路线同时说明，安慰剂效应不必等待一粒糖丸：即使给予的是活性治疗，情境仍然可以叠加在药物作用之上；反过来说，专门为了引出安慰剂效应而使用欺骗性假治疗，则是另一项伦理问题，并不能从机制存在直接推出临床上应当这样做。[1]
+        也必须守住领域界线。疼痛上的阿片证据，不能直接写成「所有安慰剂效应都是阿片的」；帕金森病中的多巴胺发现，也不能外推成对抑郁或其他疾病已经同样清楚。综述本身把后者称作「了解很少」。[1]
+      quotes:
+      - text: >-
+          Recent research shows that placebo effects are genuine psychobiological events attributable to the overall therapeutic context, and that these effects can be robust in both laboratory and clinical settings.
+        text_zh: >-
+          近期研究表明，安慰剂效应是可归因于整体治疗情境的真实心理生理事件，并且这些效应在实验室与临床环境中都可以是确凿的。
+        attribution: Damien G. Finniss, Ted J. Kaptchuk, Franklin Miller, and Fabrizio Benedetti, Biological, clinical, and ethical advances of placebo effects
+        locator: The Lancet 375(9715), 2010, 摘要（本次打开的是都灵大学机构库 Accepted Author Manuscript，故按手稿摘要定位，不臆造正式刊出页码）
+        ref: 1
+      - text: >-
+          Some of the mechanisms that underlie placebo effects are summarised in the table, showing that there is not one placebo effect, but many.
+        text_zh: >-
+          表中概括了部分构成安慰剂效应基础的机制，表明并不存在一种安慰剂效应，而是有许多种。
+        attribution: Damien G. Finniss, Ted J. Kaptchuk, Franklin Miller, and Fabrizio Benedetti, Biological, clinical, and ethical advances of placebo effects
+        locator: 手稿 “Mechanisms of placebo effects” 一节起首
+        ref: 1
+      - text: >-
+          Several studies have shown that placebo effects can be completely or partly reversed by the opioid antagonist naloxone, supporting the involvement of endogenous opioids in some placebo analgesic effects.
+        text_zh: >-
+          若干研究表明，安慰剂效应可被阿片拮抗剂纳洛酮完全或部分逆转，从而支持内源性阿片参与某些安慰剂镇痛效应。
+        attribution: Damien G. Finniss, Ted J. Kaptchuk, Franklin Miller, and Fabrizio Benedetti, Biological, clinical, and ethical advances of placebo effects
+        locator: 手稿 “Neurobiological mechanisms” 一节。原文在 “completely” 与 “or partly” 处带有文献上标，此处按连续文句抄录。
+        ref: 1
+    - position: 历史上「约 35% 的患者因安慰剂而改善」这一数字并不可靠；把对照试验中安慰剂组的变化直接当作安慰剂效应，会把自发改善、向均数回归等混淆因素算进去
+      consensus_role: >-
+        对经典「强大安慰剂」叙事的重要纠正，并被 2010 年 Lancet 综述所吸收；它并不否认在受控机制研究中存在真实效应，而是限制那些未加分辨的百分比
+      evidence:
+        label: 对 Beecher 所引 15 项试验的再分析，以及后续综述对混淆因素的概念澄清
+        note: >-
+          Kienle 与 Kiene 写明：Beecher 声称在 15 项涉及不同疾病的试验中，1082 名患者里有 35% 仅凭安慰剂即获得满意缓解；他们的再分析则认为，在这些被引用的研究中没有发现任何安慰剂效应的证据，所报告的改善可由多种其他因素解释。[2]
+          他们列举的造成「假象」的因素包括：自发改善、症状波动、向均数回归、额外治疗、量表偏差、礼貌性回答等，并认为这类问题在当时的安慰剂文献中仍然常见。[2]
+          Finniss 等人并未逐字重复「完全没有效应」这一最强表述，但同样写明 Beecher 助长了被夸大的「强大安慰剂」观念，因为他未能区分安慰剂反应与其他混淆因素；并在概念部分把自然病程、症状波动、向均数回归等列为安慰剂组变化的可能来源。[1]
+          本次没有打开 Beecher 1955 年原文，因此关于这 15 项试验的逐项细节，以 Kienle 与 Kiene 已核对的再分析及 Finniss 等人的评述为限。
+      holders:
+      - name: Gunver S. Kienle
+        identity: >-
+          1997 年再分析的第一作者与通讯作者。署名单位为 Institut für Angewandte Erkenntnistheorie und medizinische Methodologie, D-79112 Freiburg, Germany；通讯行印为 Dr. med. Gunver S. Kienle。[2]
+      - name: Helmut Kiene
+        identity: >-
+          同一篇再分析的共同作者，署名单位同上。[2]
+      argument: >-
+        如果把「给了安慰剂之后病情好转」直接叫作安慰剂效应，几乎任何有波动、会自行缓解的病况都能制造出可观的百分比。[2] Beecher 的 35% 之所以长期被当作科学事实，正是因为它把对照组里各种来源的变化打包成了一种看似统一的治疗力量。[1][2]
+        这一批评并不迫使我们否认安慰剂效应的存在。恰恰相反：只有先去掉自然病程和回归这些背景噪音，实验室里那些对期望、条件化和纳洛酮敏感的变化，才更有资格被称为机制。2010 年综述把两者并置的意义正在于此——机制研究可以说明「如何起作用」，而历史数字不能说明「有多普遍、有多强」。
+      quotes:
+      - text: >-
+          Beecher, however, encouraged an inflated notion of the “powerful placebo” because he failed to distinguish the placebo response from other confounding factors.
+        text_zh: >-
+          然而，Beecher 助长了一种被夸大的「强大安慰剂」观念，因为他未能把安慰剂反应与其他混淆因素区分开来。
+        attribution: Damien G. Finniss, Ted J. Kaptchuk, Franklin Miller, and Fabrizio Benedetti, Biological, clinical, and ethical advances of placebo effects
+        locator: 手稿 Introduction，讨论 Beecher 1955 年主张的段落
+        ref: 1
+      - text: >-
+          In contrast to his claim, no evidence was found of any placebo effect in any of the studies cited by him. There were many other factors that could account for the reported improvements in patients in these trials, but most likely there was no placebo effect whatsoever.
+        text_zh: >-
+          与他的主张相反，在他所引用的任何一项研究中都没有发现任何安慰剂效应的证据。这些试验中患者所报告的改善，可以由许多其他因素解释，但最有可能的是根本不存在安慰剂效应。
+        attribution: "Gunver S. Kienle and Helmut Kiene, The Powerful Placebo Effect: Fact or Fiction?"
+        locator: Journal of Clinical Epidemiology 50(12), 1997, 第 1311 页，摘要
+        ref: 2
+    open_parts: >-
+      机制图景在疼痛上相对清楚，在帕金森病等少数领域有具体的神经化学线索，但在更多临床病况中仍不完整；Finniss 等人已写明，这些条件下的安慰剂机制与镇痛相比「了解很少」。[1] 把实验室短时程、健康被试上的发现外推到长期临床照顾，本身还缺少足够的、带无治疗对照的研究。[1]
+      即便承认情境可以产生有临床意义的症状缓解，如何在不欺骗患者的前提下利用这些机制，仍是该综述后半部分讨论的伦理问题，而不是已经有实践指南的定论。[1] 本次对这一伦理部分只作界限上的提示，不把未逐句展开的规范主张写成已核对的实践标准。
+      关于「安慰剂效应到底有多大」，取决于研究的是机制实验还是作为对照条件的安慰剂臂，也取决于结局是主观症状还是客观指标。Finniss 等人所转述的 Hróbjartsson 与 Gøtzsche 等元分析，本次没有打开原文，故不引用其具体汇总效应量。
+    references:
+    - id: 1
+      citation: >-
+        Finniss, D. G., Kaptchuk, T. J., Miller, F., & Benedetti, F. (2010). Biological, clinical, and ethical advances of placebo effects. The Lancet, 375(9715), 686–695. https://doi.org/10.1016/S0140-6736(09)61706-2
+        本次打开并核对的是都灵大学机构库 Accepted Author Manuscript：https://iris.unito.it/retrieve/e27ce426-c0b1-2581-e053-d805fe0acbaa/Lancet2010_Biological_OA.pdf
+      url: https://iris.unito.it/retrieve/e27ce426-c0b1-2581-e053-d805fe0acbaa/Lancet2010_Biological_OA.pdf
+    - id: 2
+      citation: >-
+        Kienle, G. S., & Kiene, H. (1997). The powerful placebo effect: Fact or fiction? Journal of Clinical Epidemiology, 50(12), 1311–1318. https://doi.org/10.1016/S0895-4356(97)00203-5
+        本次打开并核对的 PDF：https://lbs.co.il/files/redirect/The%20Powerful%20Placebo%20Effect%20Fact%20or%20Fiction.pdf
+      url: https://lbs.co.il/files/redirect/The%20Powerful%20Placebo%20Effect%20Fact%20or%20Fiction.pdf

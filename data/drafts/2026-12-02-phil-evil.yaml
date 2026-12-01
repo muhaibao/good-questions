@@ -1,0 +1,152 @@
+- id: 2026-12-02-phil-evil
+  date: '2026-12-02'
+  category: philosophy
+  title_zh: 如果上帝全善又能全能，世间为何仍有苦难？（恶的问题）
+  title_en: If God is perfectly good and all-powerful, why is there evil and suffering? (The problem of evil)
+  commentary: >-
+    这道问题的力量，不在于单纯列举世上的苦难，而在于把「全能」「全善」与「恶存在」放在一起，追问它们是逻辑上不能两立，还是虽可两立、却使从世界推断一位仁慈上帝变得极为困难。把逻辑问题与证据问题分开，才能看清无神论论证和自由意志等神义论回应各自在回答哪一层。
+  source_name: Mind — Mackie (1955)
+  source_url: 'https://jwood.faculty.unlv.edu/unlv/Articles/evilomnipotence.pdf'
+  author: J. L. Mackie
+  source_type: curated
+  tags:
+  - 恶的问题
+  - 神义论
+  - 全能
+  - 自由意志
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-02'
+    consensus:
+      label: >-
+        就「全能且全善的上帝与恶的存在是否在逻辑上不相容」而言，当代讨论通常不再把简单的逻辑矛盾视为已经定案；但就世界上具体而深重的苦难是否构成反对有神论的有力证据而言，争论仍然尖锐分裂。逻辑问题、证据问题、以及「辩护」（defense）与「神义论」（theodicy）所承诺的目标，需要分开处理
+      note: >-
+        本题以本次打开的 J. L. Mackie,《Evil and Omnipotence》, Mind 新序列第 64 卷第 254 期（1955 年 4 月），第 200–212 页为逻辑问题的一手表述。文末署名为悉尼大学（University of Sydney）。[1]
+        大卫·休谟《自然宗教对话录》第十、十一章，由 Hume Texts Online 所载 1779 年文本核对，段落号与 Kemp Smith（KS）页码由该站点印出；Philo 在此把苦难对「从世界推断上帝道德属性」的威胁说得非常清楚。[2][3]
+        Michael Tooley 为《斯坦福哲学百科》撰写的条目「The Problem of Evil」被用来核对逻辑（不相容）表述与证据性（归纳／概率）表述的区分，以及「完全驳斥、神义论、辩护」这一分类。该条目首次发布于 2002 年 9 月 16 日，实质性修订日期为 2015 年 3 月 3 日；站点的作者与引用信息页标明最新可引用版本为 Fall 2025 Edition（其后多为小修正，最后修改日期为 2025 年 8 月 28 日）。[4] Tooley 在条目中的身份，本次仅能核实其为该条目作者，未在已打开页面中核对其机构职务。
+        本次未能打开 Plantinga 的《God, Freedom, and Evil》或《The Nature of Necessity》全文，故不摘引 Plantinga 的原文措辞；对其自由意志进路的转述，仅限于 Mackie 已讨论的传统方案，以及 Tooley 在条目中所作的谨慎概括。
+    summary: >-
+      Mackie 把他所讨论的恶的问题限定为：只对那些相信存在一位既全能又完全善的上帝的人构成问题。它是一个逻辑问题，要澄清并调和若干信念，而不是靠进一步观察去解决的科学问题，或靠做一个决定去解决的实践问题。[1] 其最简单的形式是：上帝全能；上帝完全善；然而恶存在。这三者看起来有矛盾，任何两者为真，第三者就应为假；但它们又同时是大多数有神论立场的本质部分，有神论者似乎必须一并坚持、又不能一致地一并坚持。[1] 矛盾并不直接出现，还需要补充前提：善与恶相对立，因而善的事物会尽力消除恶；以及全能者的能力没有限制。由此推出：一个既善又全能的存在会把恶完全消除，于是「这样的存在存在」与「恶存在」不相容。[1]
+      休谟笔下的 Philo 则把问题更多地推向推断。他允许上帝的能力是无限的，但指出：人和其他动物并不幸福，因此上帝似乎并不意愿他们的幸福；自然的进程也不指向人类或动物的福乐。[2] 他引用「伊壁鸠鲁的老问题」：若上帝愿意阻止恶却不能，则他无能为力；若能够却不愿意，则他存心不良；若既能且愿意，恶又从何而来？[2] 在第十一章，Philo 甚至退一步承认：就他作为怀疑论者所能允许的范围而言，这些不良现象也许仍可与 Cleanthes 所假设的属性相容；但它们绝不能证明这些属性。若上帝的善必须从现象推断，而世界里又有如此多本可被补救的苦难，这样的推断就没有根据。[3] 这已经接近后来所称的证据性或概率性论证：重点不再只是「逻辑上可不可能同时为真」，而是「从我们所看到的世界，能否合理地推出一位全善全能的上帝」。
+      Tooley 把上述两种写法明确区分开来。不相容表述试图演绎地证明：关于恶的某些事实在逻辑上与上帝存在不相容，其中一种特别强的形式主张：任何恶的存在与上帝存在在逻辑上就不可能同时成立。证据性（或归纳／概率）表述则只主张：世界上实际存在的某些恶，使上帝存在变得不太可能，或非常不太可能。[4] 他也区分三类回应：试图表明恶甚至不构成表面上不利于信仰的理由（「完全驳斥」）；为世上每一种实际的恶指出一种可以合理相信其存在、并能给全能全知者提供充足道德理由的事态（「神义论」）；以及在逻辑问题中提出一个同时包含上帝与恶、且逻辑一致的故事，以表明二者并非形式不相容（「辩护」）。[4]
+      最常被提出的有神论回应之一是自由意志。Mackie 把这一方案表述为：恶不应归给上帝，而应归给被赋予自由意志的人的独立行动；为解释为何全善的上帝仍要给予人自由，必须主张：人自由行动、有时犯错，整体上优于他们作为完全被决定的无辜自动机正确地行动。[1] 他的关键反问是：若一个人在一次或数次场合自由地选择善并无逻辑不可能，为何不可能在一切场合都自由地选择善？上帝并非只能在「无辜自动机」与「自由但有时会错」之间选择，他还本可以造出自由却总是行善的存在。[1] Tooley 对自由意志神义论的概括与批评沿同一方向推进，并补充：即使承认自由意志有价值，也不蕴涵不应干预严重罪行，也不蕴涵必须赋予人极大的伤害能力；地震、飓风与疾病等自然恶看起来也并非来自人的道德错误。[4] 灵魂塑造（soul-making）把世界理解为一个使人经自由选择而精神成长的环境，但 Tooley 认为它难以说明极端苦难、动物痛苦以及幼童的受苦。[4] 这些回应与反驳都还在争论中；把恶的问题写成已经证明有神论破产，或已经由自由意志一劳永逸地消解，都不符合已打开的文本。
+    definitions:
+    - term: 恶的问题（problem of evil）
+      text: >-
+        在 Mackie 的用法里，它是一个逻辑问题：如何澄清并调和「上帝全能」「上帝完全善」与「恶存在」这些信念；在补充「善者会尽力消除恶」与「全能者的能力没有限制」之后，一个既善又全能的存在与恶的存在被他写成不相容。[1] Tooley 则把更一般的「来自恶的论证」区分为不相容表述与证据性表述。[4]
+    - term: 逻辑问题与证据性问题
+      text: >-
+        逻辑（或不相容）表述试图表明，关于恶的某些事实与上帝存在在逻辑上不能同时为真。证据性（归纳或概率）表述不要求证明绝对不可能，而主张实际存在的恶使上帝存在变得不太可能。[4] 休谟笔下 Philo 强调「可能相容」并不足以从现有混杂的现象中证明纯粹、不受限制的神性属性，已经指向后一种问题。[2][3]
+    - term: 神义论与辩护（theodicy and defense）
+      text: >-
+        据 Tooley 的用法，完整的神义论要求：对世界上每一种实际的恶，都能描述某种可以合理相信其存在的事态，并且若该事态存在，就能给一位全能全知的存在提供允许这种恶的充足道德理由。[4] 在抽象的不相容论证语境中，「辩护」通常指提出一个在逻辑上一致、并同时包含上帝与恶的故事，以表明二者并非形式不相容；Tooley 提醒，仅仅给出逻辑一致的故事，并不足以回答证据性论证。[4]
+    - term: 自由意志方案（free-will solution）
+      text: >-
+        一种把道德恶主要归于受造者自由选择的回应。Mackie 所考察的版本主张：自由是比被决定地产生的同情、英勇等更高阶的善，而某些二阶恶被假定为自由在逻辑上必要的伴随物。[1] 后来文献常把这一思路与所谓「自由意志论的」（libertarian）自由联系在一起：按 Tooley 的概括，这种自由的定义就包含行动不能由行动者之外的任何事物——甚至上帝——所引起。[4]
+    milestones:
+    - year: '1779'
+      name: 休谟《自然宗教对话录》出版
+      explanation: >-
+        Dialogues concerning Natural Religion 在休谟去世后于 1779 年刊行。第十、十一章集中讨论人的苦难与自然恶，以及能否从现有世界推断上帝的道德属性。本次核对的是 Hume Texts Online 的文本，并使用该站点印出的段落号与 Kemp Smith 页码。[2][3]
+    - year: '1955'
+      name: Mackie 发表《恶与全能》
+      explanation: >-
+        Mind 新序列第 64 卷第 254 期，第 200–212 页。作者文末署名为悉尼大学。该文把恶的问题写成有神论核心命题之间的逻辑不一致，并批评包括自由意志在内的多种「解决方案」。[1]
+    views:
+    - position: 在补充「善者会尽力消除恶」与「全能者的能力没有限制」之后，一个全能且完全善的存在与恶的存在在逻辑上不相容；所考察的解决方案若要成立，就必须以严重触及有神论核心的方式修改其中至少一项命题
+      consensus_role: 二十世纪逻辑问题最常被引用的无神论表述之一；后来的讨论多认为更强的「任何恶都与上帝逻辑不相容」形式可以被动摇，但 Mackie 对「适当修改」的要求仍然是辩论的标准参照
+      evidence:
+        label: 一篇概念分析与论证文章，考察当时常见的几种解决方案，而不是对后世自由意志「辩护」的逐条形式化回应
+        note: >-
+          Mackie 自己区分了「充分的解决方案」与他要批评的方案：若有人愿意放弃上帝完全善、或放弃名副其实的全能、或否认恶存在、或否认善与现有这类恶相对立、或承认全能也有限度，则这个问题对他不会出现；这些是否为真是另一回事，但它们在逻辑上足以使问题不产生。[1] 他的判断是：所考察的方案没有经受住批评，并且这项研究强烈暗示，不存在一种既有效、又不必以严重触及有神论本质核心的方式修改构成命题的解决。[1] 他并未声称已经穷尽一切可能方案。Plantinga 等后来以「辩护」为名的形式化回应，本次未打开其原书，不能在此代表其完整论证。
+      holders:
+      - name: J. L. Mackie
+        identity: 该文文末署名为悉尼大学（University of Sydney）。[1]
+      argument: >-
+        Mackie 首先把问题从「宗教信念是否缺乏理性支持」推进到更强的指控：传统有神论的若干部分彼此不一致，因而有神论者若要维持其立场的整体，就必须比「承认上帝存在无法被理性证明」更极端地拒斥理性——他必须准备相信不仅有些事情不能被证明，而且有些他所持有的其他信念可以被否证。[1]
+        在给出补充前提之后，不相容性被写成一个形式结果：全能的善者会把恶完全消除。接下来的工作是检查那些看起来既想保留三项核心命题、又想解除矛盾的方案，包括限制全能的意义、把恶说成幻象或善的缺乏、以及自由意志方案等。他的标准很严：一种「几乎被采纳」却在其他语境中又把被放弃的命题收回的做法，不算真正解决。[1] 对自由意志方案，他的关键步骤是切断「自由」与「有时必定犯错」之间被假定的逻辑联系：从「某人可以自由地一次行善」推不出「他不可能总是自由地行善」；若把自由理解成完全的随机性以便把责任从上帝那里挪走，又很难说明这种自由何以是意志的特性，更难说明它何以是最重要的善。[1] 因此，在他看来，这个方案要显得成立，就必须在两种不同的「自由」意义之间滑动。
+      quotes:
+      - text: >-
+          The problem of evil, in the sense in which I shall be using the phrase, is a problem only for someone who believes that there is a God who is both omnipotent and wholly good. And it is a logical problem, the problem of clarifying and reconciling a number of beliefs: it is not a scientific problem that might be solved by further observations, or a practical problem that might be solved by a decision or an action.
+        text_zh: 就我将使用这一用语的意义而言，恶的问题只对那些相信存在一位既全能又完全善的上帝的人构成问题。它是一个逻辑问题，即澄清并调和若干信念的问题：它不是一个可以靠进一步观察来解决的科学问题，也不是一个可以靠某个决定或行动来解决的实践问题。
+        attribution: J. L. Mackie, Evil and Omnipotence
+        locator: 'Mind 64 (1955)，第 200 页'
+        ref: 1
+      - text: >-
+          These additional principles are that good is opposed to evil, in such a way that a good thing always eliminates evil as far as it can, and that there are no limits to what an omnipotent thing can do. From these it follows that a good omnipotent thing eliminates evil completely, and then the propositions that a good omnipotent thing exists, and that evil exists, are incompatible.
+        text_zh: 这些补充原则是：善与恶相对立，其方式是善的事物总会尽其所能消除恶；以及全能者所能做的事情没有限制。由此可以推出，一个既善又全能的存在会把恶完全消除，于是「一个既善又全能的存在存在」与「恶存在」这两项命题便不相容。
+        attribution: J. L. Mackie, Evil and Omnipotence
+        locator: 'Mind 64 (1955)，第 201 页'
+        ref: 1
+      - text: >-
+          I should ask this: if God has made men such that in their free choices they sometimes prefer what is good and sometimes what is evil, why could he not have made men such that they always freely choose the good? If there is no logical impossibility in a man's freely choosing the good on one, or on several, occasions, there cannot be a logical impossibility in his freely choosing the good on every occasion.
+        text_zh: 我要问的是：如果上帝造人，使得他们在自由选择中有时偏爱善、有时偏爱好，他为何不能造出总是自由地选择善的人？若一个人在一次或数次场合自由地选择善并无逻辑上的不可能，那么他在一切场合都自由地选择善，也就不可能有逻辑上的不可能。
+        attribution: J. L. Mackie, Evil and Omnipotence
+        locator: 'Mind 64 (1955)，第 209 页'
+        ref: 1
+    - position: 即使承认苦难与无限的能力、智慧和善良在逻辑上或许可以相容，从我们实际看到的混杂、充满苦痛的世界，也不足以推断出一位具有这些纯粹道德属性的上帝；「伊壁鸠鲁的老问题」仍然没有被回答
+      consensus_role: 近代哲学中最有影响的证据性／推断性表述之一，常被当作后来概率论证的先声；它是对话中的角色论证，而不是休谟以自己名义写下的一篇形式证明
+      evidence:
+        label: 一部哲学对话的第十、十一章，由角色 Philo 提出并推进；不能直接等同于休谟本人在所有语境中的最后立场
+        note: >-
+          本次打开的是 Hume Texts Online 的 1779 年文本。Philo 在第十章先铺陈人与动物的苦难，再对 Cleanthes 的拟人神论提出上述推断；第十一章讨论自然恶所依赖的四种情形，并区分「与所假设的属性相容」和「从现象证明这些属性」。[2][3] Cleanthes 曾尝试用一位有限却远超人类的、受必然性约束的仁慈设计者来说明现世的恶，Philo 并不把这种有限神论写成已经成功的推断。对话体意味着这些句子首先是角色的论证。把它们用作恶的问题的经典表述是文献中的常见做法，但需要标明说话者是 Philo。
+      holders:
+      - name: David Hume
+        identity: 《自然宗教对话录》（Dialogues concerning Natural Religion, 1779）的作者。下列引语在文本中由角色 Philo 说出。[2][3]
+      argument: >-
+        Philo 的策略不是先抽象地定义全能与全善，再演示一个形式矛盾，而是从「我们实际观察到的生活」出发：苦难与互相折磨是诗文与日常经验不断确认的事实；自然的「精巧」似乎只够维持个体生存与物种繁衍，并不显得在意其成员的幸福。[2] 若仍坚持上帝的正义、仁慈与正直和人类的这些德性是同一种东西，就会遇到他所谓比任何人类知识中的推断都更确定的推论：上帝并不意愿人与动物的幸福，自然也不是为此而设。[2]
+        「伊壁鸠鲁的老问题」把能力、意愿与恶的来源三项并列，逼问拟人神论还剩下什么可以称为仁慈。[2] 更关键的一步出现在他愿意作出的让步之后：就算承认人的苦痛与上帝的无限能力和善良可以相容，相容本身什么也没有推进；还必须从当下这些混杂、冲突的现象中证明那些纯粹而不受限制的属性，而他认为这是没有希望的事业。[2] 第十一章把这一点说得更清楚：若上帝的善可以先天地建立，这些不利现象或许能以某种未知方式与之调和；但若善必须从现象推断，那么在苦难如此之多、并且就人类所能判断的范围而言又似乎如此容易被补救时，这样的推断就没有根据。[3] 因此，他所攻击的主要是自然神学里「由世界证明神的道德属性」这条路，而不只是「上帝与恶在逻辑上绝对不能共存」这一种最强的不相容命题。
+      quotes:
+      - text: >-
+          Epicurus's old questions are yet unanswered. Is he willing to prevent evil, but not able? then is he impotent. Is he able, but not willing? then is he malevolent. Is he both able and willing? whence then is evil?
+        text_zh: 伊壁鸠鲁的老问题至今仍未得到回答。他愿意阻止恶，却没有能力吗？那么他便是无能的。他有能力，却不愿意吗？那么他便是存心不良的。他既能且愿意吗？那么恶又从何而来？
+        attribution: 'David Hume, Dialogues concerning Natural Religion, 角色 Philo'
+        locator: 'Part X, D 10.25，KS 198。本次打开的是 Hume Texts Online 所载 1779 年文本：https://davidhume.org/texts/d/10'
+        ref: 2
+      - text: >-
+          I am Sceptic enough to allow, that the bad appearances, notwithstanding all my reasonings, may be compatible with such attributes as you suppose: But surely they can never prove these attributes.
+        text_zh: 作为怀疑论者，我足以承认：尽管有我的全部推理，这些不良的现象仍可能与你所假定的那些属性相容；但它们当然绝不能证明这些属性。
+        attribution: 'David Hume, Dialogues concerning Natural Religion, 角色 Philo'
+        locator: 'Part XI, D 11.12，KS 210–211。本次打开的是 Hume Texts Online 所载 1779 年文本：https://davidhume.org/texts/d/11'
+        ref: 3
+    - position: 自由意志（以及把世界视为「灵魂塑造」场所的神义论）试图表明上帝允许恶可以有道德上的理由，或至少与上帝存在并非逻辑不相容；但已打开的文献认为，这些方案既未消除 Mackie 关于「为何不造出总是自由行善者」的追问，也难以覆盖自然恶、极端苦难和动物痛苦
+      consensus_role: 有神论一侧最常被调用的回应类型；作为针对逻辑问题的「辩护」，它在当代仍有重要辩护者，但作为针对具体苦难的完整神义论，则受到持续而有力的批评
+      evidence:
+        label: 对传统自由意志方案的一手批评（Mackie），加上 SEP 条目对自由意志神义论与灵魂塑造神义论的综述性评估；不是对 Plantinga 原书论证的逐页核对
+        note: >-
+          Mackie 所批评的是他当时陈述的自由意志解决方案，尤其是把二阶恶当作自由之逻辑必要伴随、以及把自由视为更高阶的善。[1] Tooley 把自由意志进路概括为三个想法：自由意志论意义上的自由具有重大价值；按其定义，连上帝也不能引起一个人自由地去做正当的事；由于这种自由价值巨大，上帝宁愿创造一个其中行动者拥有这种自由、却可能误用它的世界，也不创造一个没有这种自由的世界。[4] 他提出的反驳包括：尚无令人满意的自由意志论自由的形而上学说明；自由有价值并不蕴涵不应干预强奸或谋杀，也不蕴涵应使人拥有对他人造成巨大伤害的能力；地震、飓风和疾病等自然恶看起来并非来自道德上错误的行动。[4] 关于自然恶可能最终源于超自然存在之不道德行动，Tooley 提到 Lewis 与 Plantinga 曾提出这类想法，并认为即便逻辑上可能，其概率也极低；本次未打开这些原书来核对他们的具体论证，故只记录 Tooley 的这一转述与评估。[4] 灵魂塑造神义论以 Hick 为重要代表，Tooley 对其价值判断有引述，但同时认为它难以说明极端苦难、动物捕食以及幼童的受苦。[4]
+      holders:
+      - name: J. L. Mackie
+        identity: 同上。[1]
+      - name: Michael Tooley
+        identity: 《斯坦福哲学百科》条目「The Problem of Evil」的作者；该条目首次发布于 2002 年 9 月 16 日，实质性修订于 2015 年 3 月 3 日。[4]
+      argument: >-
+        自由意志方案的吸引力在于它试图保住「上帝完全善」而又不把世间的道德恶直接写成上帝的作为：错的是受造者的选择。Mackie 承认这是所提出的方案中最重要的一种，但他要求这项方案在「自由」的意义上保持一致：用来证明自由极为宝贵的那种自由，不能在需要推卸责任时变成完全的随机；而若自由并不是随机，他就看不出为何上帝不能造出总是自由选择善的行动者。[1]
+        Tooley 把后来更常出现的「自由意志论」表述写得更清楚，同时把批评从概念一致性扩展到道德直觉与经验范围：我们几乎不会认为，在能够阻止残暴罪行时袖手旁观是对的；一个拥有自由意志的世界，也不必是一个其中人们能够酷刑和谋杀他人的世界；更何况还有大量看不出是由人类过错造成的自然恶。[4] 灵魂塑造进路把世界从「本应是享乐乐园」改写成「性格与德行的训练场」，从而给部分挑战和试探提供目的论位置；但若幼童与动物的巨大痛苦并不服务于可识别的灵魂塑造目的，这一神义论就会留下明显缺口。[4]
+        按照 Tooley 的分类，即便有人认为自由意志故事足以表明「上帝与恶在逻辑上可以共存」，这至多是针对不相容论证的辩护，而不能自动回答休谟式的证据问题：我们看到的这些苦难，是否仍使「存在一位全善全能的上帝」变得不太可能。[3][4] 在未能打开 Plantinga 原书的前提下，不能把后来以「跨世界堕落」等技术概念展开的辩护写成已经在此被核对或被驳倒的定理；只能记录：逻辑问题与证据问题已被文献分开，而针对后者，已打开的有神论方案仍面对自然恶与极端苦难的压力。
+      quotes:
+      - text: >-
+          First, and most important, the fact that libertarian free will is valuable does not entail that one should never intervene in the exercise of libertarian free will. Indeed, very few people think that one should not intervene to prevent someone from committing rape or murder. On the contrary, almost everyone would hold that a failure to prevent heinously evil actions when one can do so would be seriously wrong.
+        text_zh: 首先，也是最重要的一点：自由意志论意义上的自由具有价值，并不蕴涵人们永远不应干预这种自由的行使。事实上，很少有人认为不应当干预以阻止某人实施强奸或谋杀。相反，几乎所有人都会认为，在能够阻止极端邪恶的行为时却不去阻止，会是严重的错误。
+        attribution: 'Michael Tooley, The Problem of Evil'
+        locator: 'Stanford Encyclopedia of Philosophy 条目 “The Problem of Evil”，第 7.2 节「Free Will」。本次打开的是 https://plato.stanford.edu/entries/evil/ （条目标明实质性修订于 2015 年 3 月 3 日）'
+        ref: 4
+    open_parts: >-
+      逻辑问题是否已经被某种自由意志「辩护」消解，取决于如何定义全能、自由以及「逻辑可能性」，而 Plantinga 等关键原书本次未能打开，不能在此代表其完整形式化方案。[1][4] 证据性问题则更依赖具体苦难的细节、背景概率以及对「未知的更高善」可以承诺到什么程度；休谟让 Philo 承认相容之可能，却否定由现象作出的证明，这一区分仍然规定着当代争论的形状。[3][4] 自然恶、动物痛苦和幼童的极端受苦，是自由意志与灵魂塑造方案都特别吃力的区域。全知、预定与自由意志的关系，以及把上帝置于时间之外能否挽救全能与自由的组合，是相邻但并不相同的问题，不能用本题的结论直接代替。与「全知、全能、全在是否自洽」这类属性内部的一致性问题相比，恶的问题加入了世界上可观察的苦难，因而也不能被前者的讨论所吸收。
+    references:
+    - id: 1
+      citation: >-
+        Mackie, J. L. (1955). Evil and omnipotence. Mind, 64(254), 200–212. https://doi.org/10.1093/mind/LXIV.254.200  本次打开并核对的是内华达大学拉斯维加斯分校教师页提供的 JSTOR 扫描 PDF：https://jwood.faculty.unlv.edu/unlv/Articles/evilomnipotence.pdf
+      url: 'https://jwood.faculty.unlv.edu/unlv/Articles/evilomnipotence.pdf'
+    - id: 2
+      citation: >-
+        Hume, D. (1779). Dialogues concerning natural religion, Part X. Hume Texts Online, https://davidhume.org/texts/d/10  段落定位使用该站点印出的 D 10.x 编号与 Kemp Smith（KS）页码。
+      url: 'https://davidhume.org/texts/d/10'
+    - id: 3
+      citation: >-
+        Hume, D. (1779). Dialogues concerning natural religion, Part XI. Hume Texts Online, https://davidhume.org/texts/d/11  段落定位使用该站点印出的 D 11.x 编号与 Kemp Smith（KS）页码。
+      url: 'https://davidhume.org/texts/d/11'
+    - id: 4
+      citation: >-
+        Tooley, M. (2015/2025). The problem of evil. In E. N. Zalta & U. Nodelman (Eds.), The Stanford Encyclopedia of Philosophy (Fall 2025 Edition). https://plato.stanford.edu/archives/fall2025/entries/evil/  条目首次发布于 2002 年 9 月 16 日，实质性修订于 2015 年 3 月 3 日。本次打开并阅读的是现行条目页 https://plato.stanford.edu/entries/evil/ ，并核对其作者与引用信息页 https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=evil （标明最后修改于 2025 年 8 月 28 日）。
+      url: 'https://plato.stanford.edu/entries/evil/'

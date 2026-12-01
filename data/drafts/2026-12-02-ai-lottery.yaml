@@ -1,0 +1,141 @@
+- id: 2026-12-02-ai-lottery
+  date: '2026-12-02'
+  category: ai
+  title_zh: 密集神经网络里，是否藏着可以单独训练成功的稀疏「中奖彩票」子网络？
+  title_en: 'The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks'
+  commentary: 剪枝后的稀疏网络通常很难从随机初始化重新训起来，但原网络里似乎藏着可以单独训练成功的子网络。把假设的原话、找出这些子网络的方法，以及它在更大规模上必须改写的条件分开，才能避免把「彩票」说成一句口号。
+  source_name: ICLR — Frankle & Carbin (2019)
+  source_url: https://arxiv.org/abs/1803.03635
+  author: Jonathan Frankle and Michael Carbin
+  source_type: curated
+  tags:
+  - 彩票假设
+  - 稀疏性
+  - 剪枝
+  - 神经网络
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-02'
+    consensus:
+      label: 在较小的视觉分类网络上，用迭代幅值剪枝并重置到原始初始化，可以找到能够单独训练到与密集网络相当精度的稀疏子网络；在 ImageNet 等更大规模设定中，同一程序通常不能在初始化处找到这样的匹配子网络，而需要回退到训练早期的权重
+      note: >-
+        本题的主导文献是 Frankle 与 Carbin 发表于 ICLR 2019 的《The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks》。本次打开并据以摘句的是标明 “Published as a conference paper at ICLR 2019” 的 arXiv:1803.03635v5（2019 年 3 月 4 日，camera ready）。作者把彩票假设表述为一个经验命题，并用 MNIST 与 CIFAR-10 上的全连接和卷积网络来支持它；他们同时提出一个当时尚未检验的「彩票猜想」。[1]
+        对更大规模设定的限定，来自同一作者团队与合作者的后续会议论文：Frankle、Dziugaite、Roy 与 Carbin，《Linear Mode Connectivity and the Lottery Ticket Hypothesis》，ICML 2020，PMLR 119:3259–3269。本次打开了会议录页面与正式 PDF，摘句依据 arXiv:1912.05671v4（2020 年 7 月 18 日）。该文报告：迭代幅值剪枝得到的极稀疏子网络，只有在对 SGD 噪声稳定时才能训到全精度；这种稳定性在部分小规模设定（如 MNIST）出现在初始化处，在 ResNet-50 与 Inception-v3 的 ImageNet 设定中则出现在训练早期。[2]
+        OpenReview 论坛页在本次抓取中被重定向到验证页面，ICLR 正式 HTML 未能作为摘句来源；ICLR 发表身份以所打开 camera-ready PDF 的页眉为准。
+    summary: >-
+      Frankle 与 Carbin 从一个人所熟知的反差出发：训练后的网络常常可以剪掉 90% 以上的参数而不损失测试精度，但把剪枝得到的稀疏结构从随机初始化重新训练，通常很难达到同样效果。[1]
+      他们的核心观察是：标准的幅值剪枝会揭示出一些子网络，其原有的初始化使它们能够有效训练。据此，他们提出彩票假设：一个随机初始化的密集前馈网络中，包含着一些子网络（「中奖彩票」）；这些子网络在隔离条件下、从同一组初始权重单独训练，可以在至多相同的迭代次数内达到与原网络相当的测试精度。所谓「中了初始化彩票」，指的是这些连接的初始权重特别有利于训练。[1]
+      他们用来找出这些子网络的算法是：训练网络，按幅值剪掉一部分参数，再把留下的权重重置回原始初始化；并主要使用迭代剪枝（多次重复「训练—剪枝—重置」）。在 MNIST 与 CIFAR-10 的若干全连接和卷积结构上，他们稳定地找到不足原网络 10–20% 大小的中奖彩票；在此大小之上，这些彩票还学得比原网络更快、测试精度更高。把同样的稀疏结构随机重新初始化后，表现则差得多，因此不能把成功仅仅归因于结构。[1]
+      原文对更深的网络已有保留：在 ResNet-18 与 VGG-19 上，若不使用学习率预热，迭代剪枝往往找不到中奖彩票。[1] 他们还把一个更强的说法写成未检验的猜想：随机初始化的密集网络之所以比剪枝后的稀疏网络更容易训练，是因为其中有更多可能被训练过程找到的子网络。
+
+
+      后续的线性模式连通性工作把问题推进到更大的尺度。作者把迭代幅值剪枝推广为可以回退到训练中任意一步 k，而不只是初始化。他们报告：在更有挑战性的设定中，迭代幅值剪枝并不能在非平凡稀疏度上、于初始化处找到与密集网络精度相匹配的子网络；但若把存活权重设为训练早期的值，这些子网络可以变得对 SGD 噪声稳定，并达到匹配精度。[2]
+      该文因此区分了两种不应混为一谈的说法。当回退步数 k>0 时，子网络已不再是随机初始化，「中奖彩票」这一原初称呼不再恰当。[2] 彩票假设作为「初始化处即存在可单独训练的稀疏子网络」的命题，在小规模设定中有直接证据；在 ImageNet 规模上，被后来工作支持的是一个更弱、也更精确的经验陈述：匹配的稀疏子网络往往出现在训练早期，而不是一开始。
+    definitions:
+    - term: 彩票假设（lottery ticket hypothesis）
+      text: >-
+        Frankle 与 Carbin 的正式表述是：一个随机初始化的密集神经网络中包含着一个子网络，该子网络的初始化使得——在隔离条件下训练时——它可以在至多相同的迭代次数后达到原网络的测试精度。[1]
+    - term: 中奖彩票（winning ticket）
+      text: >-
+        被上述程序找出、并从原始初始化单独训练即可达到与密集网络相当精度的稀疏子网络。作者强调，这些子网络「中了初始化彩票」：其连接具有特别有利于训练的初始权重。随机重新初始化后通常不再具有同样表现。[1]
+    - term: 迭代幅值剪枝（iterative magnitude pruning, IMP）
+      text: >-
+        反复执行「训练、按幅度剪掉一部分存活权重、再把留下的权重重置到指定的早期参数」的程序。2019 年论文中的重置目标是原始初始化；2020 年的工作把它推广为可回退到训练中的第 k 步。[1][2]
+    - term: 回退（rewinding）
+      text: >-
+        在 Frankle、Dziugaite、Roy 与 Carbin (2020) 中，指把剪枝后存活的权重设为训练过程中第 k 步的值，而不是初始化。k=0 对应于原来的彩票程序；k>0 时子网络已不是随机初始化。[2]
+    milestones:
+    - year: '2019'
+      name: Frankle 与 Carbin 在 ICLR 提出彩票假设
+      explanation: >-
+        ICLR 2019 会议论文。本次打开的 camera-ready 为 arXiv:1803.03635v5（2019 年 3 月 4 日）。两位作者均署名为 MIT CSAIL。[1]
+    - year: '2020'
+      name: 同一作者团队用线性模式连通性分析迭代幅值剪枝，并提出回退
+      explanation: >-
+        ICML 2020，PMLR 第 119 卷，第 3259–3269 页。Jonathan Frankle 与 Michael Carbin 署名为 MIT CSAIL，Gintare Karolina Dziugaite 署名为 Element AI，Daniel M. Roy 署名为 University of Toronto 与 Vector Institute。[2]
+    views:
+    - position: 随机初始化的密集前馈网络中包含着稀疏子网络，这些子网络从同一初始化单独训练，可以在不超过原网络的迭代次数内达到相当的测试精度
+      consensus_role: 2019 年论文提出并在 MNIST、CIFAR-10 的中小规模网络上用迭代幅值剪枝支持的核心经验命题；作者同时把更强的优化故事写成未检验猜想，并已指出更深网络上对超参数的依赖
+      evidence:
+        label: MNIST 与 CIFAR-10 上若干全连接和卷积网络的剪枝与随机重新初始化对照实验，不是对 ImageNet 或语言模型的结果
+        note: >-
+          作者报告，在这些架构上可稳定找到不足原大小 10–20% 的中奖彩票；大于这一范围时，找到的彩票学得更快、测试精度更高。[1]
+          剪枝启发式是分层去掉幅度最小的一部分权重（输出层连接的剪枝率减半），核心程序是迭代而非一次性剪枝。[1]
+          对 VGG-19 与 ResNet-18，他们写明：除非使用学习率预热，迭代剪枝无法找到中奖彩票；他们把原因和是否能用更好的寻找程序省去这类超参数修改，列为未来工作。[1]
+          「彩票猜想」——SGD 会寻找并训练到一组初始化良好的权重，密集网络更容易训练是因为可能的子网络更多——被作者明确称为当时尚未检验的猜想。[1]
+      holders:
+      - name: Jonathan Frankle and Michael Carbin
+        identity: 该文作者，均署名为 MIT CSAIL，邮箱分别为 jfrankle@csail.mit.edu 与 mcarbin@csail.mit.edu。[1]
+      argument: >-
+        需要先把假设说准确。它不是「稀疏网络总是和密集网络一样好」，也不是「只靠稀疏结构就够了」。它说的是：在一个已经随机初始化好的密集网络里，存在着一个稀疏子网络，这个子网络必须带着原来的那组初始权重、单独再训练，才能在不超过原来的迭代次数内追上密集网络的测试精度。[1]
+        寻找方法本身已经说明，这不是事先画好的结构。网络先被完整训练，再按幅度剪枝，然后把留下的权重重置回起点重新训练。若把同样的稀疏掩码配上新的随机初始化，精度通常明显下降，因此初始化与结构是绑在一起的。[1]
+        实验范围是 MNIST 和 CIFAR-10 上的前馈网络。作者并没有声称已经在任意深度、任意数据或任意优化器上证明了这件事；相反，他们记录了在更深的 ResNet 与 VGG 上对学习率预热的依赖，并把「SGD 为何会找到这样的子网络」写成猜想。把 2019 年的结果读成一条已经在所有现代网络上成立的定律，超出了原文。
+      quotes:
+      - text: >-
+          The Lottery Ticket Hypothesis. A randomly-initialized, dense neural network contains a subnetwork that is initialized such that—when trained in isolation—it can match the test accuracy of the original network after training for at most the same number of iterations.
+        text_zh: >-
+          彩票假设。一个随机初始化的密集神经网络中包含着一个子网络，该子网络的初始化使得——在隔离条件下训练时——它可以在至多相同的迭代次数后达到原网络的测试精度。
+        attribution: Jonathan Frankle and Michael Carbin, The Lottery Ticket Hypothesis
+        locator: arXiv:1803.03635v5（ICLR 2019 camera ready），第 2 页，Introduction 中的正式陈述
+        ref: 1
+      - text: >-
+          The winning tickets we find have won the initialization lottery: their connections have initial weights that make training particularly effective.
+        text_zh: >-
+          我们所找到的中奖彩票中了初始化彩票：它们的连接具有使训练特别有效的初始权重。
+        attribution: Jonathan Frankle and Michael Carbin, The Lottery Ticket Hypothesis
+        locator: arXiv:1803.03635v5，第 1 页摘要
+        ref: 1
+    - position: 在更大规模的视觉模型上，迭代幅值剪枝得到的极稀疏子网络通常并不能在初始化处训到全精度；它们只有在对 SGD 噪声变得稳定之后——往往是训练早期——才能达到与密集网络相匹配的精度
+      consensus_role: 对原假设在「必须从初始化开始」这一点上的重要限定；由原作者团队在 ICML 2020 给出，并被用来解释为何原先的程序在 ImageNet 等设定中会失败
+      evidence:
+        label: 在 MNIST、CIFAR-10 与 ImageNet 上对标准视觉网络做不稳定性分析，并以线性插值定义的线性模式连通性作为稳定性判据
+        note: >-
+          该文报告：除最小的 MNIST 网络外，所考察的网络在初始化处按线性插值对 SGD 噪声不稳定；但在训练早期（文中举例：CIFAR-10 上的 ResNet-20 约在 3% 的训练进度，ImageNet 上的 ResNet-50 约在 20%）变得稳定。[2]
+          摘要中的大尺度例子是 ImageNet 上的 ResNet-50 与 Inception-v3。[2]
+          作者并提到，先前已有工作（他们引用 Liu et al., 2019；Gale et al., 2019）报告 IMP 在更有挑战性的设定中无法在非平凡稀疏度上找到匹配子网络，而他们自己的实验对此予以确认。[2] 本次没有打开 Liu 与 Gale 的原文，故只作为该文内部的文献转述，不核对其实验细节。
+      holders:
+      - name: Jonathan Frankle and Michael Carbin
+        identity: 共同作者，脚注署名为 MIT CSAIL；通讯作者为 Frankle（jfrankle@mit.edu）。[2]
+      - name: Gintare Karolina Dziugaite
+        identity: 共同作者，脚注署名为 Element AI。[2]
+      - name: Daniel M. Roy
+        identity: 共同作者，脚注署名为 University of Toronto 与 Vector Institute。[2]
+      argument: >-
+        如果 2019 年的程序在更大的网络上不再能从初始化处找到「中奖彩票」，需要解释的就不是假设被一句口号推翻，而是：原先起作用的条件在哪里失效。2020 年的这篇论文引入不稳定性分析：从某一步出发，用不同的数据顺序和增强训练两个副本，再看它们是否落到可以用直线相连、误差不再升高的同一个区域。[2]
+        关键经验发现是：极稀疏的 IMP 子网络，只有在对这种 SGD 噪声稳定时，才能单独训到全精度。在某些小规模设定里，这种稳定性在初始化处就已经具备；在 ImageNet 这类更大的设定里，它往往要到训练进行了一段之后才出现。[2]
+        于是，一个自然的推广是：不要把存活权重重置到第 0 步，而重置到已经稳定的早期步数。作者报告，这样可以在比以往更大的设定中找到精度匹配的稀疏子网络，只是它们不再是「随机初始化的彩票」。[2] 原假设中最容易被口号化的部分——「一开始就藏着一张可单独训练的彩票」——因此必须加上尺度条件来读。
+      quotes:
+      - text: >-
+          We find that these subnetworks only reach full accuracy when they are stable to SGD noise, which either occurs at initialization for small-scale settings (MNIST) or early in training for large-scale settings (ResNet-50 and Inception-v3 on ImageNet).
+        text_zh: >-
+          我们发现，这些子网络只有在对 SGD 噪声稳定时才能达到全精度；这种稳定性在小规模设定（MNIST）中出现在初始化处，在大规模设定（ImageNet 上的 ResNet-50 与 Inception-v3）中则出现在训练早期。
+        attribution: Jonathan Frankle, Gintare Karolina Dziugaite, Daniel M. Roy, and Michael Carbin, Linear Mode Connectivity and the Lottery Ticket Hypothesis
+        locator: arXiv:1912.05671v4，第 1 页摘要；ICML 2020 会议录页面上的摘要与此一致
+        ref: 2
+      - text: >-
+          We find that extremely sparse IMP subnetworks only train to full accuracy when they are stable to SGD noise, which occurs at initialization in some settings but only after some amount of training in others.
+        text_zh: >-
+          我们发现，极稀疏的 IMP 子网络只有在对 SGD 噪声稳定时才能训练到全精度；这种稳定性在某些设定中出现在初始化处，在另一些设定中则要等到经过一定训练之后。
+        attribution: Jonathan Frankle, Gintare Karolina Dziugaite, Daniel M. Roy, and Michael Carbin, Linear Mode Connectivity and the Lottery Ticket Hypothesis
+        locator: arXiv:1912.05671v4，第 9 页，§6 Conclusions
+        ref: 2
+      - text: >-
+          When we rewind to iteration k > 0, subnetworks are no longer randomly initialized, so the term winning ticket is no longer appropriate.
+        text_zh: >-
+          当我们回退到迭代步 k>0 时，子网络已不再是随机初始化的，因此「中奖彩票」这一用语不再恰当。
+        attribution: Jonathan Frankle, Gintare Karolina Dziugaite, Daniel M. Roy, and Michael Carbin, Linear Mode Connectivity and the Lottery Ticket Hypothesis
+        locator: arXiv:1912.05671v4，第 5 页，§4.1 对回退的说明
+        ref: 2
+    open_parts: >-
+      彩票假设仍然主要是经验命题：它说明在某些设定中可以找到可单独训练的稀疏子网络，但没有给出这些子网络为何存在、初始化中哪些性质在起作用的完整理论。2019 年论文已把更强的「SGD 寻找中奖子网络」说法列为未检验猜想，并把更深网络上对学习率预热的依赖列为未解问题。[1]
+      2020 年的工作解释了原程序在更大规模上的失败条件，并提出回退作为一种补救，但它并不恢复「必须从真正的随机初始化开始」这一原初表述。[2] 稳定性与匹配精度之间的联系也是观察结果，而不是推导出来的充要定理。
+      本次没有打开把彩票假设推广到大规模语言模型、或讨论「未训练掩码」（supermask）的原论文，故不把这些后续方向写成已核对的结论。同样，被 2020 年论文引用的 Liu et al. (2019) 与 Gale et al. (2019) 也未在本次打开全文。
+    references:
+    - id: 1
+      citation: >-
+        Frankle, J., & Carbin, M. (2019). The lottery ticket hypothesis: Finding sparse, trainable neural networks. In International Conference on Learning Representations (ICLR 2019). arXiv:1803.03635v5 (4 March 2019, ICLR camera ready). 本次打开并据以摘句的 PDF：https://arxiv.org/pdf/1803.03635 （OpenReview 论坛页本次被重定向，未能作为核对本）
+      url: https://arxiv.org/pdf/1803.03635
+    - id: 2
+      citation: >-
+        Frankle, J., Dziugaite, G. K., Roy, D. M., & Carbin, M. (2020). Linear mode connectivity and the lottery ticket hypothesis. In Proceedings of the 37th International Conference on Machine Learning (PMLR 119:3259–3269). 会议录页面：https://proceedings.mlr.press/v119/frankle20a.html ；正式 PDF 已打开。本次摘句页码据 arXiv:1912.05671v4（18 July 2020），https://arxiv.org/pdf/1912.05671
+      url: https://arxiv.org/pdf/1912.05671

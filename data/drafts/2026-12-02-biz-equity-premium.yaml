@@ -1,0 +1,124 @@
+- id: 2026-12-02-biz-equity-premium
+  date: '2026-12-02'
+  category: business
+  title_zh: 为什么股票的历史回报远高于债券？（股权溢价之谜）
+  title_en: Why is the historical return on stocks so much higher than that on bonds? (The equity premium puzzle)
+  commentary: >-
+    股票长期平均回报远高于接近无风险的短期债券，本身只是一项历史统计；真正把问题变成「谜」的，是一组抽象掉摩擦、并把风险厌恶限制在当时文献认为合理范围内的代表性主体一般均衡模型，几乎无法把这一差距同时解释为对总风险的补偿。把「溢价存在」和「这类模型解释不了」分开，才能看清后来的争论究竟在挑战数据、偏好，还是市场完备性。
+  source_name: Journal of Monetary Economics — Mehra & Prescott (1985)
+  source_url: 'https://www.academicwebpages.com/preview/mehra/pdf/The%20Equity%20Premium%20A%20Puzzle.pdf'
+  author: Rajnish Mehra and Edward C. Prescott
+  source_type: curated
+  tags:
+  - 股权溢价
+  - 资产定价
+  - 风险厌恶
+  - 金融市场
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-02'
+    consensus:
+      label: >-
+        就长期样本而言，股票平均回报显著高于相对无风险的短期债券，是广泛记录的历史事实；把它解释为对不可分散总风险的补偿，在标准的时间可分、常相对风险厌恶的代表性主体模型中则普遍被认为不成功，除非接受该文献视为不合理的极高风险厌恶。后来提出的习惯形成、灾难状态、借贷约束与税收等方案仍有争议，并非已经闭合的定论
+      note: >-
+        本题以本次打开的 Rajnish Mehra 与 Edward C. Prescott,《The Equity Premium: A Puzzle》, Journal of Monetary Economics 第 15 卷（1985），第 145–161 页为起点。作者当时分别署名为哥伦比亚大学，以及明尼阿波利斯联邦储备银行与明尼苏达大学。[1]
+        同一作者 2003 年的回顾文章（NBER Working Paper 9525，为《Handbook of the Economics of Finance》准备）被用来核对其后对「谜题」的重述，以及对习惯形成、广义期望效用、灾难状态和借贷约束等后续方案的评价；当时 Mehra 署名为加州大学圣塔芭芭拉分校经济系与 NBER，Prescott 署名为明尼阿波利斯联邦储备银行研究部与 NBER。[2]
+        本次未打开 Constantinides、Rietz、Campbell–Cochrane、Bansal–Yaron 或 Barro 等人的原论文全文，故不以这些原文中的定量主张为据，只转述 Mehra 与 Prescott 在已打开的回顾中自己写下的判断。
+    summary: >-
+      Mehra 与 Prescott 首先记录一项历史事实：在 1889–1978 这九十年里，标准普尔 500 指数的平均实际年收益率约为百分之七，而短期近乎无违约债务的平均收益率不到百分之一。[1] 他们要问的并不是「股票是不是赚得更多」，而是：在抽象掉交易成本、流动性约束以及 Arrow–Debreu 框架中不存在的其他摩擦的模型里，这一巨大的平均收益率差距能否被解释。[1]
+      他们研究的是一类竞争性纯交换经济：均衡的消费增长率与资产回报是平稳的，跨期替代弹性被限制在与微观、宏观和国际贸易经验相一致的范围内，并且人为经济的消费增长具有与美国 1889–1978 年样本相同的均值、方差和序列相关。在这样的经济里，股权的平均实际年收益最多只比短期债务高十分之四个百分点，与所观察到的约六个百分点的溢价形成尖锐对照。[1] 在他们采用的校准中，把相对风险厌恶参数 α 限制在 0 到 10、主观贴现因子 β 限制在 0 到 1，模型能得到的最大溢价为 0.35%；即便改变消费过程的高阶矩，这一上限也只升至 0.39%。[1] 他们强调，这不是一次为了更好估计偏好参数而做的计量练习，而是一次针对特定问题的定量理论检验；模型的失败，不在于某个统计假设被拒绝，而在于它根本无法生成哪怕接近观察值的平均回报。[1]
+      因此必须把两件事分开：较大的历史平均超额回报是数据事实；「谜」在于它与这组摩擦较少、风险厌恶被事先限制的代表性主体模型不相容。他们在结语中还指出，若接受 Friend 与 Blume 关于曲率参数显著大于 1 的判断，谜题的另一面也可能是无风险利率过低，而不仅仅是股权回报过高。[1]
+      近二十年后，他们在回顾中仍把股权溢价定义为风险证券相对相对无风险国债的超额回报，并写道：这一历史规则比标准新古典金融范式所能合理化的风险补偿高出一个数量级，他们称之为「股权溢价之谜」。[2] 他们对当时文献的判断是：若问溢价是否来自对不可分散总风险的补偿，已有研究给出的答案是「否」，除非愿意接受个人具有难以置信的风险厌恶；至于战后的高溢价，他们援引 McGrattan 与 Prescott 的工作，认为更可能来自借贷约束与税收等因素的组合。[2] 习惯形成、灾难状态等方案在该回顾中被讨论，但并未被写成已经解决了谜题。后来的长期风险等文献本次没有打开，故不述其定量主张。
+    definitions:
+    - term: 股权溢价（equity premium）
+      text: >-
+        在 Mehra 与 Prescott 的用法里，指风险证券相对于相对无风险的短期国债（T-bill）所赚得的超额回报。[2] 在 1985 年的论文中，他们用模型里股权与无风险证券的期望回报之差 Re − Rf 作为检验对象，并以美国 1889–1978 年标准普尔 500 相对短期近乎无违约债务的平均实际收益差来对照。[1]
+    - term: 股权溢价之谜（equity premium puzzle）
+      text: >-
+        不是「股票平均回报更高」这一历史事实本身，而是：在标准新古典、近似完备市场的跨期模型中，把该溢价合理化成对承担风险的补偿，所需的风险厌恶远超出作者视为合理的范围。1985 年的具体结果是，匹配美国消费增长矩、并把曲率参数限制在 10 以内的那类经济，最多只能产生约 0.35% 的平均溢价，与样本中约 6% 的溢价相去甚远。[1][2]
+    - term: 相对风险厌恶与曲率参数 α
+      text: >-
+        他们采用常相对风险厌恶效用，α 衡量效用函数的曲率，也衡量人们在相邻年份之间替代消费的意愿。文中综述 Arrow、Friend 与 Blume、Kydland 与 Prescott 等研究后提出：把 α 事先限制在最大为 10，是有文献依据的重要约束；若允许很大的 α，则只需对消费过程作很小改动，就可以得到几乎任意的平均股权回报与无风险回报组合。[1]
+    milestones:
+    - year: '1985'
+      name: Mehra 与 Prescott 发表《股权溢价：一个谜》
+      explanation: >-
+        Journal of Monetary Economics 第 15 卷，第 145–161 页。作者当时分别署名为哥伦比亚大学，以及明尼阿波利斯联邦储备银行与明尼苏达大学。研究在芝加哥大学启动，Mehra 当时是商学院访问学者，Prescott 是经济系的福特基金会访问教授；早期稿本标题为 “A Test of the Intertemporal Asset Pricing Model”。[1]
+    - year: '2003'
+      name: 同一作者发表回顾文章《The Equity Premium in Retrospect》
+      explanation: >-
+        NBER Working Paper 9525（2003 年 2 月），为 Constantinides、Harris 与 Stulz 主编的《Handbook of the Economics of Finance》准备。文章重述谜题、整理美国及其他主要资本市场的历史回报，并评价此后对偏好、异质性、灾难状态、生存偏差以及借贷约束与税收的修改。[2]
+    views:
+    - position: 在匹配美国消费增长矩、并把相对风险厌恶限制在当时文献认为合理范围内的一类无摩擦代表性主体一般均衡模型里，无法同时合理化历史上很高的平均股权回报和很低的平均无风险回报
+      consensus_role: 该经典论文提出的核心命题，也是此后称其为「谜」的标准出发点；它说明的是一类模型的失败，而不是否认历史溢价这一事实
+      evidence:
+        label: 一篇定量理论文章，用校准的纯交换经济对照 1889–1978 年美国消费与资产回报的样本矩，而不是对事后更长样本或国际数据的再估计
+        note: >-
+          他们报告：该九十年里标准普尔 500 的平均实际年收益为 6.98%，相对无风险证券为 0.80%，平均股权溢价为 6.18%（标准误 1.76%）。[1] 在 α ∈ (0, 10]、β ∈ (0, 1) 且平均实际无风险利率介于 0 到 4% 的区域内，模型能得到的最大溢价是 0.35%。[1] 对通货膨胀度量误差、税收、时间加总、消费增长均值与波动、杠杆以及引入生产等情形，他们做了稳健性讨论，并认为这些修改不能推翻检验结果。[1] 这些数字与结论都以该文所用样本和模型类为限。2003 年回顾补充了更长样本与其他国家的描述统计，但那是另一篇文章的数据整理，不能反过来改写 1985 年模型的定量结果。[2]
+      holders:
+      - name: Rajnish Mehra
+        identity: 1985 年该文署名为哥伦比亚大学（Columbia University, New York, NY 10027, USA）。[1]
+      - name: Edward C. Prescott
+        identity: 1985 年该文署名为明尼阿波利斯联邦储备银行与明尼苏达大学（Federal Reserve Bank of Minneapolis; University of Minnesota, Minneapolis, MN 55455, USA）。[1]
+      argument: >-
+        他们把问题从「股票为什么赚得更多」改写成一个可定量检验的理论问题：给定人均实际消费年均增长接近百分之二，若把跨期替代弹性压低到足以产生约六个百分点的平均股权溢价，则模型中的实际利率会远高于观察值；在增长经济里，高风险厌恶的主体相当于更强地贴现未来，因为未来消费很可能高于当前消费，未来消费的边际效用更低，平均利率会被推高。[1]
+        模型采用卢卡斯式纯交换经济的变体，但让禀赋的增长率而非水平服从马尔可夫过程，以便捕捉人均消费的大幅上升。代表性家庭具有常相对风险厌恶偏好；技术由消费增长的均值、波动和序列相关来校准，以匹配 1889–1978 年美国样本。[1] 在这一约束下，观察中的 0.80% 实际无风险回报与约 6% 的股权溢价，明显落在模型可产生的区域之外。[1]
+        他们并不声称一切有摩擦的模型都必然失败，相反，摘要与导论的结论是：最有可能同时合理化「历史上很高的平均股权回报」与「很小的平均无风险回报」的，是一个并非 Arrow–Debreu 经济的均衡模型。[1] 检验的苛刻之处在于：失败不是统计上「差一点」，而是平均回报根本不接近。
+      quotes:
+      - text: >-
+          Historically the average return on equity has far exceeded the average return on short-term virtually default-free debt. Over the ninety-year period 1889–1978 the average real annual yield on the Standard and Poor 500 Index was seven percent, while the average yield on short-term debt was less than one percent. The question addressed in this paper is whether this large differential in average yields can be accounted for by models that abstract from transactions costs, liquidity constraints and other frictions absent in the Arrow–Debreu set-up. Our finding is that it cannot be, at least not for the class of economies considered.
+        text_zh: 历史上，股权的平均回报远远超过短期、几乎无违约债务的平均回报。在 1889–1978 这九十年里，标准普尔 500 指数的平均实际年收益率是百分之七，而短期债务的平均收益率不到百分之一。本文要问的是：这一巨大的平均收益率差距，能否由那些抽象掉交易成本、流动性约束以及 Arrow–Debreu 框架中不存在的其他摩擦的模型来解释。我们的发现是：至少就所考察的这类经济而言，不能。
+        attribution: 'Rajnish Mehra and Edward C. Prescott, The Equity Premium: A Puzzle'
+        locator: Journal of Monetary Economics 15 (1985)，第 145 页
+        ref: 1
+      - text: >-
+          We find that for such economies, the average real annual yield on equity is a maximum of four-tenths of a percent higher than that on short-term debt, in sharp contrast to the six percent premium observed.
+        text_zh: 我们发现，对于这类经济，股权的平均实际年收益最多只比短期债务高十分之四个百分点，与所观察到的六个百分点的溢价形成尖锐对照。
+        attribution: 'Rajnish Mehra and Edward C. Prescott, The Equity Premium: A Puzzle'
+        locator: Journal of Monetary Economics 15 (1985)，第 146 页
+        ref: 1
+      - text: >-
+          The observed real return of 0.80 percent and equity premium of 6 percent is clearly inconsistent with the predictions of the model. The largest premium obtainable with the model is 0.35 percent, which is not close to the observed value.
+        text_zh: 所观察到的 0.80% 实际回报和 6% 的股权溢价，明显与模型的预测不一致。该模型所能得到的最大溢价是 0.35%，与观察值相去不近。
+        attribution: 'Rajnish Mehra and Edward C. Prescott, The Equity Premium: A Puzzle'
+        locator: Journal of Monetary Economics 15 (1985)，第 156 页
+        ref: 1
+    - position: 后来对偏好（包括习惯形成和把风险厌恶与跨期替代分开的广义期望效用）以及引入小概率灾难状态的修改，并未被 Mehra 与 Prescott 在其 2003 年回顾中写成已经解决了「溢价来自对不可分散总风险的补偿」这一问题；他们的判断是，除非接受难以置信的风险厌恶，否则答案仍是「否」
+      consensus_role: 原作者对 2003 年以前主要修正路线的评估，不是对这些后续论文的独立复算；习惯形成与灾难模型在文献中仍被广泛讨论
+      evidence:
+        label: 一篇作者本人的文献回顾与教学性再推导，评价的是当时已发表的偏好修改与灾难状态模型，而不是对 2003 年之后长期风险等文献的审查
+        note: >-
+          在一个他们称为「自由」选择的参数下（相对风险厌恶系数取 10、贴现因子取 0.99），一个简化的对数正态例子产生约 1.4% 的股权风险溢价，远低于他们所称历史上观察到的 6.18%；他们把 1.4% 视为这类模型在其对 α、β 约束下所能得到的最大值。[2] 关于习惯形成，他们区分内部与外部、差分与比率设定，并写道：差分习惯模型原则上可以产生高股权溢价，而比率模型产生的溢价与标准偏好相似。[2] 关于 Rietz（1988）的灾难状态，他们转述其要求约为百分之一概率出现 25% 的消费下降，才能在风险厌恶为 10 时调和溢价，并指出美国有经济数据的年代未曾观察到这一情形；他们还提出，若该机制成立，实际利率应随极端事件被感知的概率反向变动，但战后与古巴导弹危机前后的利率变动并不支持这一预测。[2] 这些定量细节来自他们对他人模型的转述与评价，本次未打开 Rietz 或 Constantinides 原论文来独立核对。2003 年之后的长期风险与更新的灾难模型本次亦未打开。
+      holders:
+      - name: Rajnish Mehra
+        identity: 2003 年该回顾署名为加州大学圣塔芭芭拉分校经济系与 NBER。[2]
+      - name: Edward C. Prescott
+        identity: 2003 年该回顾署名为明尼阿波利斯联邦储备银行研究部（90 Hennepin Avenue, Minneapolis, MN 55480）与 NBER。[2]
+      argument: >-
+        2003 年的回顾把原初挑战概括为：股权溢价比标准新古典范式所能合理化的风险补偿高出一个数量级。[2] 他们首先说明，等弹性、时间可分偏好把风险厌恶系数与跨期替代弹性刚性联结在一起（互为倒数）；由于平均而言消费随时间增长，主体储蓄意愿不足，无风险利率会被推得反常地高——Weil 把由此产生的高无风险利率称作「无风险利率之谜」。[2]
+        Epstein 与 Zin 的广义期望效用允许两者分开参数化，从而在原则上用较大的风险厌恶搭配并不很小的跨期替代，以缓解无风险利率问题；但他们指出，若独立证据显示跨期替代弹性本身就小，这种一般性在准确校准时用处有限。[2] 习惯形成抓住「重复暴露会减弱反应」这一特征，内部习惯与外部习惯（如「赶上琼斯家」）是两条不同路线；他们并不把习惯模型写成已经普遍成功，尤其比率型外部习惯在其说明中并不能自动给出高溢价。[2]
+        对 Rietz 式极低概率、极大消费下跌，他们的态度是可以评估其含义，但认为所要求的事件在美国样本中未见，且利率应随灾难概率变动的含义得不到支持。[2] 因此，就「溢价是否就是对不可分散总风险的补偿」这一问题，他们在开篇给出的总结仍然是：已有研究显示答案为「否」，除非接受难以置信的风险厌恶。[2] 与此同时，他们把借贷约束、流动性溢价和税收列为另一组解释，并援引 McGrattan 与 Prescott，认为战后的高溢价很可能来自这些因素的组合。[2] 这是作者 2003 年的判断，不是对一切后来模型的终审。
+      quotes:
+      - text: >-
+          More than two decades ago, we demonstrated that the equity premium (the return earned by a risky security in excess of that earned by a relatively risk-free T-bill), was an order of magnitude greater than could be rationalized in the context of the standard neoclassical paradigms of financial economics as a premium for bearing risk. We dubbed this historical regularity ‘the equity premium puzzle.’
+        text_zh: 二十多年前我们证明：股权溢价（风险证券相对相对无风险国债所赚得的超额回报）比标准新古典金融经济学范式所能合理化的风险补偿高出一个数量级。我们把这一历史规则称为「股权溢价之谜」。
+        attribution: Rajnish Mehra and Edward C. Prescott, The Equity Premium in Retrospect
+        locator: NBER Working Paper 9525（2003 年 2 月），正文第 2 页
+        ref: 2
+      - text: >-
+          We conclude that research to date suggests that the answer to the first question is ‘no’, unless one is willing to accept that individuals are implausibly risk averse.
+        text_zh: 我们的结论是：迄今的研究表明，对第一个问题的回答是「否」，除非人们愿意接受个人具有难以置信的风险厌恶。
+        attribution: Rajnish Mehra and Edward C. Prescott, The Equity Premium in Retrospect
+        locator: NBER Working Paper 9525（2003 年 2 月），正文第 2 页。此处「第一个问题」指该文 Part 2 所问：股权溢价是否来自对不可分散风险的补偿
+        ref: 2
+    open_parts: >-
+      历史平均溢价的大小依赖于样本起点、算术平均还是几何平均、以及早期数据的质量；Mehra 与 Prescott 在回顾中自己强调，十九世纪的股票与无风险利率数据较为斑驳，不同汇编会给出不同水平的溢价。[2] 即便接受「标准代表性主体模型无法用合理风险厌恶产生观察中的溢价」，仍未裁定哪一种修正是对的：习惯与广义期望效用改变的是偏好，灾难状态改变的是冲击分布，借贷约束与税收改变的是市场完备性和制度环境，而 2003 年之后的长期风险等路线本次没有打开，不能写成已经核对的定量结果。前瞻的、投资者「应当期望」的溢价，也不等于过去样本的平均值；1985 年的文章回答的是历史矩与一类模型是否相容，而不是给出一个供投资决策使用的永久溢价常数。
+    references:
+    - id: 1
+      citation: >-
+        Mehra, R., & Prescott, E. C. (1985). The equity premium: A puzzle. Journal of Monetary Economics, 15(2), 145–161. 本次打开并核对的 PDF：https://www.academicwebpages.com/preview/mehra/pdf/The%20Equity%20Premium%20A%20Puzzle.pdf
+      url: 'https://www.academicwebpages.com/preview/mehra/pdf/The%20Equity%20Premium%20A%20Puzzle.pdf'
+    - id: 2
+      citation: >-
+        Mehra, R., & Prescott, E. C. (2003). The equity premium in retrospect (NBER Working Paper No. 9525). National Bureau of Economic Research. https://doi.org/10.3386/w9525  为 G. M. Constantinides, M. Harris, & R. Stulz（编）《Handbook of the Economics of Finance》准备。本次打开并核对的 PDF：https://www.nber.org/system/files/working_papers/w9525/w9525.pdf
+      url: 'https://www.nber.org/system/files/working_papers/w9525/w9525.pdf'

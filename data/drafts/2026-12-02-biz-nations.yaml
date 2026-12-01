@@ -1,0 +1,158 @@
+- id: 2026-12-02-biz-nations
+  date: '2026-12-02'
+  category: business
+  title_zh: 为什么有的国家富、有的国家穷？
+  title_en: Why are some countries rich and others poor?
+  commentary: >-
+    国家之间人均收入的巨大差距，是经济学里最显眼、也最容易被单一故事简化的问题之一。把制度、地理与贸易同时放进可以检验的框架里，并正视识别策略本身的争议，才能避免把「制度重要」或「地理决定」写成已经结案的答案。
+  source_name: American Economic Review — Acemoglu, Johnson & Robinson (2001)
+  source_url: 'https://economics.mit.edu/sites/default/files/publications/colonial-origins-of-comparative-development.pdf'
+  author: Daron Acemoglu, Simon Johnson, and James A. Robinson
+  source_type: curated
+  tags:
+  - 制度
+  - 经济增长
+  - 地理
+  - 比较发展
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-02'
+    consensus:
+      label: >-
+        这是一场仍在进行的经验争论，而不是已经定论的因果问题：产权与法治等制度与收入水平高度相关，并被许多研究视为「深层」决定因素之一；但地理（气候、疾病、运输成本、农业生产力）是否还有重要的直接作用，以及殖民定居者死亡率能否作为制度的有效工具变量，仍有尖锐分歧
+      note: >-
+        本题以本次打开的 Daron Acemoglu、Simon Johnson 与 James A. Robinson,《The Colonial Origins of Comparative Development: An Empirical Investigation》, American Economic Review 第 91 卷第 5 期（2001 年 12 月），第 1369–1401 页为制度路线的出发点。作者当时分别署名为麻省理工学院经济系与加拿大高级研究院、麻省理工学院斯隆管理学院，以及加州大学伯克利分校政治学系与经济系。[1]
+        地理路线使用本次打开的 John Luke Gallup 与 Jeffrey D. Sachs（与 Andrew D. Mellinger）,《Geography and Economic Development》, 哈佛大学国际发展中心（CID）工作论文第 1 号（1999 年 3 月）。文中注明 Gallup 当时为 CID 研究Fellow、哈佛国际发展研究所所务成员及哈佛大学经济系讲师；Sachs 为 CID 与哈佛国际发展研究所所长，并任哈佛大学经济系 Galen L. Stone 国际贸易教授；Mellinger 为 CID 研究助理。[2]
+        Dani Rodrik、Arvind Subramanian 与 Francesco Trebbi 的 NBER 工作论文《Institutions Rule》（第 9305 号，2002 年 10 月）被用来核对立足于工具变量的「赛马」结果：一旦控制制度，地理的直接效应至多很弱，贸易则几乎总是不显著。作者当时分别署名为哈佛大学肯尼迪政府学院与 NBER、国际货币基金组织，以及哈佛大学经济系。[3]
+        David Y. Albouy 在 American Economic Review 第 102 卷第 6 期（2012 年 10 月）的评论，被用来标明 AJR 定居者死亡率数据与工具变量推断所受到的批评；作者当时署名为密歇根大学经济系与 NBER。[4] 本次未打开 Diamond 的《枪炮、病菌与钢铁》原文页，也不把该书的具体历史主张写成已核对事实。
+    summary: >-
+      Acemoglu、Johnson 与 Robinson 在开篇就问：各国人均收入巨大差异的根本原因是什么？他们指出，对此仍少有共识，但制度与产权的差异在当时已受到大量关注。[1] 困难在于，制度与收入的相关性可能反映逆向因果（富国才养得起好制度）或共同的遗漏变量。他们提出，欧洲人在不同殖民地采取了非常不同的殖民政策：在死亡率很高、难以定居的地方，更可能建立以向宗主国转移资源为目的的「榨取性」制度；在宜居并大量移民的地方，则更可能复制强调产权与对政府权力加以约束的制度；而这些早期制度延续到了独立之后。[1] 他们因而用十七至十九世纪驻扎于殖民地的士兵、主教和水手的死亡率——主要依据历史学家 Philip D. Curtin 的工作——作为当前制度的工具变量，并报告制度对人均收入有很大效应；一旦控制了制度，非洲国家或更靠近赤道的国家并不再具有更低的收入。[1]
+      这一识别策略的排除限制是：在回归所包含的控制条件下，一百多年前欧洲定居者的死亡率对今天人均 GDP 没有除了经由制度发展以外的直接影响。[1] 作者自己把疾病环境作为对这一限制的主要担忧，并论证疟疾与黄热病对当时缺乏免疫的欧洲人致命，但不必然以同样方式构成对今天收入的直接通道。他们也强调，制度在文中很大程度上仍是一个「黑箱」，结果并不意味着今天的制度已被殖民政策预先决定、无法改变。[1]
+      地理路线给出了不同的因果图景。Gallup、Sachs 与 Mellinger 要考察的是：在控制经济政策与制度的前提下，地理是否仍可能直接作用于增长，以及地理是否也会影响政策与制度的选择。他们的发现是，区位与气候通过运输成本、疾病负担和农业生产力等渠道，对收入水平和收入增长有很大影响；地理似乎也是经济政策选择的一个因素。[2] 在他们描绘的全球图景里，热带国家几乎都是穷国，高收入国家几乎都在中高纬度；沿海经济体的收入通常高于内陆。他们并不把地理写成与政策无关的宿命，但警告：若忽略地理变量，跨国家增长研究可能高估政策变量的作用，并忽略某些更深的障碍。[2]
+      Rodrik、Subramanian 与 Trebbi 把制度、地理与国际贸易（「一体化」）并列为收入的三类「深层」决定因素，并同时使用 Frankel–Romer 的贸易工具变量与 AJR 的定居者死亡率来估计其结构。他们的核心结果是：制度质量「压倒」其他一切；一旦控制制度，地理指标对收入的直接效应至多很弱，贸易则几乎总是不显著，而且常常带上「错误」（负）号，尽管地理和贸易都可能通过对制度质量的影响而产生间接效应。[3]
+      这些制度优先的估计，在经验上严重依赖 AJR 的死亡率序列。Albouy 的评论认为，该序列的可靠性与可比性存在严重问题：64 个样本国中只有 28 个的死亡率源自本国境内，其余 36 国是按「相似疾病环境」的推测来赋值的；数据也并非来自实际欧洲定居者，而是把不同时期士兵、劳工和主教的死亡率以有利于原假说的方式拼合。在控制这些数据问题后，死亡率与征收风险之间的关系缺乏稳健性，工具变量估计变得不可靠，校正后的置信区间往往是无限的。[4] 因此，把「制度解释了贫富」写成已经由工具变量一锤定音，并不符合已打开的文献。
+    definitions:
+    - term: 制度（institutions），在本题文献中的用法
+      text: >-
+        AJR 关注保护产权、对政府征收施加约束的制度；其实证中使用 Political Risk Services 的「征收风险」指数作为代理，并说明政府征收并不是唯一重要的制度特征，他们的观点是存在一个包括对政府征收的约束、独立司法、产权执行等在内的制度「簇」。[1] Rodrik 等人则把制度更一般地理解为博弈规则，尤其是产权与法治。[3]
+    - term: 定居者死亡率工具变量
+      text: >-
+        AJR 的识别策略：用殖民时期欧洲人面临的潜在死亡率作为当前制度的工具变量。其理论链条是：潜在定居者死亡率影响能否大规模定居，定居模式影响早期制度，早期制度延续为当前制度，再影响当前经济表现。[1] 这一策略是否满足排除限制，以及死亡率数据本身是否可靠，是后来争论的焦点。[1][4]
+    - term: 地理因素（geography）
+      text: >-
+        在 Gallup、Sachs 与 Mellinger 的研究中，主要包括区位与气候，并通过运输成本、疾病负担和农业生产力等渠道进入收入与增长；他们也把距海岸或可通海航道的距离、是否内陆、热带疾病环境等作为可观察的地理条件。[2] Rodrik 等人在赛马回归中则常以距赤道的距离等作为地理的代理。[3]
+    milestones:
+    - year: '1999'
+      name: Gallup、Sachs 与 Mellinger 发表《地理与经济发展》
+      explanation: >-
+        哈佛大学国际发展中心工作论文第 1 号，1999 年 3 月。文章把区位、气候、运输、热带疾病和农业生产力引入跨国收入与增长的经验讨论，并主张在控制政策与制度后地理仍可能有重要作用。[2]
+    - year: '2001'
+      name: Acemoglu、Johnson 与 Robinson 发表《比较发展的殖民起源》
+      explanation: >-
+        American Economic Review 第 91 卷第 5 期，第 1369–1401 页。提出以潜在欧洲定居者死亡率作为当前制度的工具变量，估计制度对人均收入的效应。[1]
+    - year: '2002'
+      name: Rodrik、Subramanian 与 Trebbi 发表工作论文《Institutions Rule》
+      explanation: >-
+        NBER Working Paper 9305，2002 年 10 月。同时引入制度与贸易的工具变量，比较制度、地理与一体化对收入水平的贡献，并得出制度质量「压倒」其他因素的结论。[3]
+    - year: '2012'
+      name: Albouy 发表对 AJR 的评论
+      explanation: >-
+        American Economic Review 第 102 卷第 6 期，第 3059–3076 页。系统批评 AJR 定居者死亡率数据的赋值、可比性与来源构成，并重新评估工具变量推断。[4]
+    views:
+    - position: 在曾经被欧洲殖民的国家中，由潜在欧洲定居者死亡率所标识的制度差异，对当前人均收入有很大的因果效应；一旦控制制度，非洲或靠近赤道本身并不再意味着更低收入
+      consensus_role: 比较发展文献中影响最大的制度识别策略之一，是后来许多「制度优先」估计的基础设施；其数据与排除限制从一开始就有争议，并在 2012 年的评论中受到系统挑战
+      evidence:
+        label: 以历史死亡率为工具变量的跨国截面 2SLS 估计，辅以对纬度、气候、疾病环境等控制的稳健性讨论；不是随机实验，也不是对制度「黑箱」内部机制的分解
+        note: >-
+          AJR 报告：一百多年前定居者面临的死亡率能够解释当前制度变异的 25% 以上；他们的两阶段最小二乘估计「相对精确且很大」。作为一个说明性换算，他们写道：把尼日利亚的制度改善到智利的水平，长期中最多可带来约 7 倍的收入增加（而实际上智利的富裕程度是尼日利亚的 11 倍以上）；在后文更细致的讨论里，他们把由征收风险差距换算出的约 7 倍差异称为上限，因为度量误差会使这一解释复杂化，但认为 Table 4 的估计仍显示制度差异对人均收入有可观、并非不可思议的效应。[1] 他们还报告，加入纬度后制度系数仍然很大，纬度本身变得不显著且符号「错误」；剔除美国、加拿大、澳大利亚和新西兰，或剔除非洲国家后，结果仍然显著。[1] 这些数量结果都以该文的样本、制度代理和工具变量为限。Albouy 后来认为，一旦正视死亡率数据的构造问题，死亡率与征收风险的关系缺乏稳健性，IV 估计不可靠，校正置信区间往往无限，因而这些换算不能被当成已确立的因果幅度。[4]
+      holders:
+      - name: Daron Acemoglu
+        identity: 该文脚注署名为麻省理工学院经济系（Department of Economics, E52-380b, Massachusetts Institute of Technology, Cambridge, MA），以及加拿大高级研究院（Canadian Institute for Advanced Research）。[1]
+      - name: Simon Johnson
+        identity: 该文脚注署名为麻省理工学院斯隆管理学院（Sloan School of Management, Massachusetts Institute of Technology）。[1]
+      - name: James A. Robinson
+        identity: 该文脚注署名为加州大学伯克利分校政治学系与经济系（Department of Political Science and Department of Economics, 210 Barrows Hall, University of California, Berkeley）。[1]
+      argument: >-
+        AJR 的理论建立在三个前提上：欧洲殖民政策造成了不同类型的制度，一端是以比属刚果为典型的榨取性国家，几乎不保护私人产权、也不对政府征收设置制衡，其主要目的是把殖民地资源转移到宗主国；另一端则是大量欧洲人迁入并定居、被 Crosby 称为「新欧洲」的殖民地（如澳大利亚、新西兰、加拿大和美国），其制度强调产权和对政府的约束。[1] 殖民策略部分取决于定居的可行性：疾病环境不利于欧洲定居之处，更可能形成榨取性国家。第三，殖民国家及其制度在独立之后仍然延续。[1]
+        由此得到的经验含义是：潜在定居者死亡率是当前制度的一个可能外生来源。他们用对数人均 GDP 对当前制度做工具变量回归，并用对纬度、气候、当代疾病环境、宗教、自然资源、土壤、族群语言分裂和当前种族构成等控制来讨论稳健性，同时用过度识别检验来查看死亡率是否还有经制度以外的通道影响收入。[1] 他们的解读是：许多经济学家和社会科学家相信制度与国家政策处于人均收入巨大差异的根源，而殖民经验可以提供估计这一效应所需的外生变异；这并不等于说今天的制度已被殖民政策锁死，相反，他们把明治维新时期的日本或 1960 年代的韩国视为制度改善可以带来可观经济收益的例子。[1] 他们也承认，文中的制度指标应被理解为均衡结果，论文并没有指出改善这些制度的具体步骤。
+      quotes:
+      - text: >-
+          We exploit differences in European mortality rates to estimate the effect of institutions on economic performance. Europeans adopted very different colonization policies in different colonies, with different associated institutions. In places where Europeans faced high mortality rates, they could not settle and were more likely to set up extractive institutions. These institutions persisted to the present. Exploiting differences in European mortality rates as an instrument for current institutions, we estimate large effects of institutions on income per capita. Once the effect of institutions is controlled for, countries in Africa or those closer to the equator do not have lower incomes.
+        text_zh: 我们利用欧洲死亡率的差异来估计制度对经济表现的效应。欧洲人在不同殖民地采取了非常不同的殖民政策，并伴随着不同的制度。在欧洲人面临高死亡率的地方，他们无法定居，更可能建立榨取性制度。这些制度延续到了今天。利用欧洲死亡率差异作为当前制度的工具变量，我们估计制度对人均收入有很大效应。一旦控制了制度的效应，非洲国家或更靠近赤道的国家并不具有更低的收入。
+        attribution: 'Daron Acemoglu, Simon Johnson, and James A. Robinson, The Colonial Origins of Comparative Development: An Empirical Investigation'
+        locator: American Economic Review 91(5), 2001，第 1369 页，摘要
+        ref: 1
+    - position: 区位与气候通过运输成本、疾病负担和农业生产力等渠道，对收入水平和增长有很大的直接作用；地理也可能影响政策与制度的选择，因而不能在忽略地理的前提下把跨国收入差异主要归给政策
+      consensus_role: 与制度优先叙事并列的主要替代路线之一，强调地理的直接效应，而不是把地理只当成制度的远因
+      evidence:
+        label: 一篇 1999 年的工作论文，结合地图描述、跨国相关与增长回归，主张在控制政策与制度后地理仍然重要；不是对 AJR 工具变量的直接再估计
+        note: >-
+          作者在摘要中明确说，他们既考察地理在控制政策与制度后的直接作用，也考察地理对政策与制度选择的影响，并发现区位与气候经运输成本、疾病负担和农业生产力等渠道对收入水平与增长有很大效应。[2] 开篇用 Maddison 的数据说明差距的量级，例如称西欧与非洲的人均 GDP 之比大约从 1820 年的 2.9 倍扩大到 1992 年的 13.2 倍；并把 1992 年非洲人均收入与 1820 年西欧的水平相对照。这些数字来自他们对 Maddison（1995）数据的引用。[2] 他们也给出若干描述性的全球集中度观察（例如靠近海岸的温带核心区以很小的土地和人口份额贡献了很大一部分世界 GDP），但这些是加总描述，不是单一的因果系数。文章后半把许多具体政策含义写成有待更好研究的议程，并承认运输成本、疾病和农业生产力如何加总到总体表现，仍需要更准确的空间模型。[2]
+      holders:
+      - name: John Luke Gallup
+        identity: 该工作论文作者介绍中写明：当时为哈佛大学国际发展中心（CID）研究Fellow，哈佛国际发展研究所所务成员（Institute Associate），以及哈佛大学经济系讲师。[2]
+      - name: Jeffrey D. Sachs
+        identity: 该工作论文作者介绍中写明：当时为 CID 与哈佛国际发展研究所所长，以及哈佛大学经济系 Galen L. Stone 国际贸易教授。[2]
+      - name: Andrew D. Mellinger
+        identity: 该工作论文作者介绍中写明：当时为 CID 研究助理，专长于地理信息系统应用。[2]
+      argument: >-
+        在他们看来，现代经济增长开始两百年后，物质福利的巨大缺口仍少有弥合的迹象；而从全球地图上可以直接看到两个地理相关事实：热带国家几乎都穷，高收入国家几乎都在中高纬度；沿海经济通常比内陆更富。[2] 他们要推进的，不只是「我们在中学地理课上就知道气候和位置重要」，而是在控制其他经济表现决定因素的前提下，系统量化不同地区的优势与劣势。[2]
+        由此得到的图景是：不那么有利于现代经济增长的地理区域，往往同时具有高人口密度和快速的人口增长，尤其是远离海岸、因而国际贸易运输成本很高的人口，以及处于高疾病负担热带地区的人口；并且未来数十年的人口增长很可能集中在这些地理上不利的区域。[2] 他们把最难缓解的贫困，部分描绘为亚洲与非洲那些远离海岸的贫困人口集中。[2] 政策含义上，他们主张重新思考援助，并把人口迁移问题放到更清晰的焦点上；同时警告，忽视地理变量可能高估政策变量在经济增长中的作用。[2] 与 AJR 把纬度等地理变量在控制制度后视为不再显著的解读相比，这条路线坚持地理可以有重要的直接通道——疾病、运输和农业并不必然只通过殖民制度起作用。
+      quotes:
+      - text: >-
+          We find that location and climate have large effects on income levels and income growth, through their effects on transport costs, disease burdens, and agricultural productivity, among other channels. Furthermore, geography seems to be a factor in the choice of economic policy itself.
+        text_zh: 我们发现，区位与气候通过其对运输成本、疾病负担和农业生产力等渠道，对收入水平和收入增长有很大影响。此外，地理似乎也是经济政策选择本身的一个因素。
+        attribution: 'John Luke Gallup and Jeffrey D. Sachs, with Andrew D. Mellinger, Geography and Economic Development'
+        locator: CID Working Paper No. 1（1999 年 3 月），摘要
+        ref: 2
+    - position: 在同时估计制度、地理与贸易对收入水平的贡献时，制度质量压倒其他因素；地理和贸易对收入的直接效应变弱，尽管它们仍可能通过对制度的影响而间接起作用。但这一赛马结果使用了 AJR 的死亡率工具变量，因而也继承了对该工具的批评
+      consensus_role: 对「制度、地理、一体化哪一个更重要」的有影响的比较估计；其结论的强度取决于所借用的制度工具是否有效
+      evidence:
+        label: 一篇 2002 年的 NBER 工作论文，用 Frankel–Romer 贸易工具变量与 AJR 定居者死亡率同时估计结构方程；不是对新样本或新工具的最终裁决
+        note: >-
+          作者自己把「用任何一个（甚至全部）深层决定因素来充分说明数百年经济史」称作表面看来荒唐的想法，并说明他们要问的是这些简单故事单独、共同以及彼此相对而言能解释多少。[3] 其鲜明结果是：一旦控制制度，一体化对收入没有直接效应，地理的直接效应至多很弱；贸易常常以负号进入收入方程，而产权与法治指标总是符号正确且统计显著。[3] 他们也发现制度质量会正向影响一体化，一体化也会正向影响制度质量，地理则显著影响制度质量，从而保留了间接通道。[3] 由于制度的外生变异来自 AJR 的定居者死亡率，Albouy 对该序列的批评——36/64 的死亡率来自跨国赋值、来源不可比、控制这些问题后第一阶段关系缺乏稳健、IV 置信区间往往无限——同样适用于把「制度压倒一切」写成已确认事实的做法。[4]
+      holders:
+      - name: Dani Rodrik
+        identity: 该工作论文署名为哈佛大学肯尼迪政府学院与 NBER。[3]
+      - name: Arvind Subramanian
+        identity: 该工作论文署名为国际货币基金组织（International Monetary Fund, 700 19th Street, NW, Washington, DC 20431）。[3]
+      - name: Francesco Trebbi
+        identity: 该工作论文署名为哈佛大学经济系。[3]
+      - name: David Y. Albouy
+        identity: 2012 年该评论文脚注署名为密歇根大学经济系（University of Michigan, Department of Economics, Lorch Hall, 611 Tappan St., Ann Arbor, MI 48109-1220）与 NBER。[4]
+      argument: >-
+        Rodrik 等人把解释贫富差距的思潮分成三支：以 Diamond、Sachs 等为代表的地理传统；以市场一体化与贸易为生产率变化驱动力的一体化观点；以及以产权和法治为核心的制度观点。[3] 他们强调，积累与技术变化至多是增长的近因，真正要问的是哪些社会能够更快地积累与创新。经验上的困难是分离因果：地理可以直接影响农业与发病，也可以通过距离市场或通过制度间接起作用；贸易和制度则都可能既是收入的原因，也是收入的结果。[3]
+        他们的策略是把当时被认为相对可信的两套工具变量同时放进一个结构中。由此得到的「制度压倒一切」并不是否认地理或贸易完全无用，而是说，在他们的设定里，后两者的直接收入效应经不住与制度同场比较，尽管间接效应仍然存在。[3]
+        Albouy 并不否认 AJR 重新激活了产权与增长关系的讨论，但他把批评的重点放在工具变量的数据基础：历史死亡率资料稀薄，序列由不同人群、不同时期、有时是战役中的士兵死亡率拼接而成，并在许多国家之间共享赋值；战役死亡率更高，而 AJR 又更常在征收风险高、GDP 低的国家使用战役费率，从而有利于原假说。[4] 他的结论是，在现有资料下，似乎不太可能构造出一套令人信服的定居者死亡率，因而跨国增长回归无法把定居者死亡率的效应，从地理、气候、文化或先前发展等同样可能解释制度与增长的变量中分离出来，AJR 的理论假说也就缺少坚实的经验基础。[4] 把这条批评与 Rodrik 等人的赛马放在一起看，制度优先仍然是一条极有影响的假说，但它尚未被这套工具变量干净地证明。
+      quotes:
+      - text: >-
+          Our results indicate that the quality of institutions "trumps" everything else. Once institutions are controlled for, measures of geography have at best weak direct effects on incomes, although they have a strong indirect effect by influencing the quality of institutions. Similarly, once institutions are controlled for, trade is almost always insignificant, and often enters the income equation with the "wrong" (i.e., negative) sign, although trade too has a positive effect on institutional quality.
+        text_zh: 我们的结果表明，制度质量「压倒」其他一切。一旦控制了制度，地理指标对收入的直接效应至多很弱，尽管它们通过影响制度质量而有很强的间接效应。同样，一旦控制了制度，贸易几乎总是不显著，并且常常以「错误的」（即负的）符号进入收入方程，尽管贸易对制度质量也有正向效应。
+        attribution: 'Dani Rodrik, Arvind Subramanian, and Francesco Trebbi, Institutions Rule: The Primacy of Institutions over Geography and Integration in Economic Development'
+        locator: NBER Working Paper 9305（2002 年 10 月），摘要
+        ref: 3
+      - text: >-
+          Given the limited data sources currently available, it seems unlikely that a convincing set of settler mortality rates can be constructed. As such, cross-country growth regressions cannot disentangle the effect of settler mortality from that of other variables that may explain institutions and growth, such as geography, climate, culture, and preexisting development, leaving the AJR theoretical hypotheses without a strong empirical foundation.
+        text_zh: 鉴于目前可获得的资料有限，似乎不太可能构造出一套令人信服的定居者死亡率。因此，跨国增长回归无法把定居者死亡率的效应，从地理、气候、文化以及先前的发展状况等其他可能解释制度与增长的变量中分离出来，从而使 AJR 的理论假说缺少坚实的经验基础。
+        attribution: 'David Y. Albouy, The Colonial Origins of Comparative Development: An Empirical Investigation: Comment'
+        locator: American Economic Review 102(6), 2012，第 3073 页，第三节结论
+        ref: 4
+    open_parts: >-
+      即使接受「制度与收入强烈相关」，仍有三件事情没有被已打开的文献结算。第一，定居者死亡率是否满足排除限制，以及该序列本身是否足够可靠，直接决定 AJR 与许多后续「制度压倒地理和贸易」的估计能被信任到什么程度；Albouy 的批评之后，原作者另有回复，本次未打开该回复与再评论的全文，故不把争论写成已经由某一方胜出。[4] 第二，地理的直接效应与间接效应如何定量分割，仍然依赖于制度被如何度量、如何被工具化；把纬度不显著等同于「地理不重要」，或把沿海与热带的相关等同于宿命，都过度。第三，AJR 自己也把制度当作黑箱：降低征收风险或改善法治在估计中对应可观的收入差异，但论文并不提供可操作的制度改革步骤，更不能自动回答「在一个具体国家现在应该改哪一条规则」。文化、人力资本、殖民以前的国家能力与奴隶贸易等其他深层因素，本次没有打开其代表性原文，故不展开其主张。
+    references:
+    - id: 1
+      citation: >-
+        Acemoglu, D., Johnson, S., & Robinson, J. A. (2001). The colonial origins of comparative development: An empirical investigation. American Economic Review, 91(5), 1369–1401. https://doi.org/10.1257/aer.91.5.1369  本次打开并核对的是麻省理工学院经济系公开的 AER/JSTOR 扫描 PDF：https://economics.mit.edu/sites/default/files/publications/colonial-origins-of-comparative-development.pdf
+      url: 'https://economics.mit.edu/sites/default/files/publications/colonial-origins-of-comparative-development.pdf'
+    - id: 2
+      citation: >-
+        Gallup, J. L., Sachs, J. D., & Mellinger, A. D. (1999). Geography and economic development (CID Working Paper No. 1). Center for International Development, Harvard University. 本次打开并核对的 PDF：https://www.hks.harvard.edu/sites/default/files/centers/cid/files/publications/faculty-working-papers/001.pdf
+      url: 'https://www.hks.harvard.edu/sites/default/files/centers/cid/files/publications/faculty-working-papers/001.pdf'
+    - id: 3
+      citation: >-
+        Rodrik, D., Subramanian, A., & Trebbi, F. (2002). Institutions rule: The primacy of institutions over geography and integration in economic development (NBER Working Paper No. 9305). National Bureau of Economic Research. https://doi.org/10.3386/w9305  本次打开并核对的 PDF：https://www.nber.org/system/files/working_papers/w9305/w9305.pdf
+      url: 'https://www.nber.org/system/files/working_papers/w9305/w9305.pdf'
+    - id: 4
+      citation: >-
+        Albouy, D. Y. (2012). The colonial origins of comparative development: An empirical investigation: Comment. American Economic Review, 102(6), 3059–3076. https://doi.org/10.1257/aer.102.6.3059  本次打开并核对的是作者主页提供的 PDF：https://davidalbouy.com/s/AJRrev.pdf
+      url: 'https://davidalbouy.com/s/AJRrev.pdf'

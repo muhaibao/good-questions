@@ -1,0 +1,192 @@
+- id: 2026-12-02-sci-arrow
+  date: '2026-12-02'
+  category: science
+  title_zh: 时间为什么有方向？
+  title_en: Why does time have a direction? (The arrow of time)
+  commentary: 微观物理定律大多可以倒着走，宏观过程却几乎总是单向的。时间的方向首先是一个需要解释的经验事实；它是否已经由宇宙的特殊初始条件说明，至今仍有认真的分歧。
+  source_name: Stanford Encyclopedia of Philosophy — Callender, “Thermodynamic Asymmetry in Time”
+  source_url: https://plato.stanford.edu/entries/time-thermo/
+  author: Craig Callender
+  source_type: curated
+  tags:
+  - 时间之箭
+  - 熵
+  - 热力学
+  - 统计力学
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-02'
+    consensus:
+      label: 宏观世界呈现明显的热力学时间不对称——系统会自发趋向平衡，而不会自发离开平衡——这一点本身几乎没有争议；但在微观定律大致时间对称的前提下，这一不对称是否已由宇宙的低熵初始条件解释，以及它是否还能说明心理、辐射等其他「箭头」，则仍有实质分歧
+      note: >-
+        本题的主导文献是 Craig Callender 为《斯坦福哲学百科全书》撰写的词条 “Thermodynamic Asymmetry in Time”。本次打开的是现行条目 https://plato.stanford.edu/entries/time-thermo/ ，页面标明首次发表于 2001 年 11 月 15 日，实质性修订于 2026 年 6 月 12 日；版权页署名为 Craig Callender，联系邮箱为 ccallender@ucsd.edu。官方引用信息页建议引用 Summer 2026 归档版，该归档页本次亦已打开并核对。[1]
+        「时间之箭」这一用语来自本次打开的 Arthur Eddington，《The Nature of the Physical World》（1927 年 Gifford 讲座，1928 年麦克米兰初版；本次核对的是 1929 年 4 月重印本，Internet Archive 扫描件 natureofphysical00eddi），第 IV 章。[2]
+        统计力学方面的代表性综述，本次打开的是 Joel L. Lebowitz 发表于 Physics Today 1993 年 9 月号、第 32–38 页的《Boltzmann's Entropy and Time's Arrow》。Lebowitz 在文中为玻尔兹曼的说明作了强辩护，认为他所知道的「不自洽」指责都不能成立，也无需另起炉灶的替代解释。[3]
+        本解答把热力学箭头的经验内容、玻尔兹曼–Lebowitz 的典型性加初始条件说明，以及 Callender 所梳理的剩余争议分开写。不把其中任何一种哲学立场写成已经由物理学裁定的唯一答案。
+    summary: >-
+      宏观过程几乎总是单向的：热从高温流向低温，气味在可用空间里散开，引擎把燃料变成功和热，而把这些过程倒过来看却不会自发发生。Callender 把这类概括归于热力学的核心主张：系统会自发演化到未来的平衡态，而不会自发离开平衡态。[1]
+      Eddington 在 1927–1928 年把时间这种「没有空间对应物的单向性质」称作 time's arrow（时间之箭）。在他看来，就物理学所能给出的区分而言，箭头指向的是世界中随机成分（他随后将之与熵联系起来）增加的方向；其他统计特征若能辨别这一箭头，也只是在熵能够辨别时才成功。[2]
+
+
+      困难在于，底层动力学在很好的近似下是时间对称的：把解中的 t 换成 −t，往往仍是解。于是需要解释的是，时间对称的微观定律如何产生时间不对称的宏观定律。Callender 把当代讨论概括为两个关于「奠基」的问题：第一，热力学的时间不对称由什么来奠基；第二，这一不对称是否又奠基了其他时间不对称，例如我们关于过去的知识多于关于未来的知识。[1]
+
+
+      一条影响最大的路线，是玻尔兹曼的统计说明，Lebowitz 在 1993 年的综述里再次加以辩护。它给宏观系统的每一个微观状态指定一个玻尔兹曼熵 S_B；对非平衡的孤立系统，S_B 通常会增加，从而说明趋向平衡的演化。这里依赖的是宏观与微观尺度的巨大分离，以及「典型」微观状态的行为，而不是必须假设系统已经严格满足各态历经或「先验等概率」。[3]
+      仅有典型性还不够。因为微观定律可逆，从统计上看，一个非平衡的现在，既「应当」向更高熵的未来演化，也「应当」来自更高熵的过去。Callender 把后一种与经验不符的过渡称为需要排除的一方。排除它的标准办法，不是改写动力学定律，而是加上时间不对称的边界条件：假定遥远过去的熵极低。David Albert 把这一宇宙学假定称为「过去假说」（Past Hypothesis），Callender 在词条中转述并讨论了这一命名。[1]
+      Lebowitz 走得更远：他认为心理箭头、电磁势的推迟与超前之别等其他箭头，归根结底也都表现为这个非常大的宏观宇宙始于一个极低熵的状态。[3]
+
+
+      这一说明是否已经把问题解决，并没有成为定论。Callender 写到，过去假说提供了一种优美的方案，但也引出若干顾虑：有人觉得用极其特殊的初始条件去说明处处、时时的热力学行为令人难以置信；亦有人讨论是否应把过去假说说成定律，以及它本身是否还需要解释。[1]
+      热力学箭头是否像「上下」之别归约为局部引力梯度那样，为知识、心理、因果或辐射等其他箭头提供基础，同样存在不同的「依赖关系图」，词条明确表示不以裁定哪一张图为正确作为目标。[1] 关于电磁学中推迟解与超前解的不对称，词条也提醒：多数人同意波动不对称最终是「热力学的」，但再往下就有争议，不宜说热力学箭头已经一统其他箭头。[1]
+    definitions:
+    - term: 时间之箭（time's arrow）
+      text: >-
+        Eddington 用来指时间那种「没有空间对应物的单向性质」的用语。在他的物理判准里，顺着箭头走，世界的随机成分增加，箭头便指向未来；随机成分减少，则指向过去。[2]
+    - term: 热力学时间不对称（thermodynamic time asymmetry）
+      text: >-
+        Callender 所概括的宏观规律：系统会自发演化到未来的平衡态，而不会自发离开平衡态。热传导、扩散、热机做功等日常不可逆过程，都被看作这一概括的后果。[1]
+    - term: 玻尔兹曼熵（Boltzmann entropy, S_B）
+      text: >-
+        Lebowitz 的表述是：玻尔兹曼的统计理论为宏观系统的每一个微观状态指定一个数 S_B，即该状态的「玻尔兹曼熵」。与吉布斯熵不同，S_B 即使在系统尚未平衡时也会随宏观状态而变化，并通常在趋向平衡时增加。[3]
+    - term: 过去假说（Past Hypothesis）
+      text: >-
+        按 Callender 对 Albert (2000) 的转述：一种宇宙学假定，认为宇宙始于其可用相空间中一个极其微小的区域，从而使遥远过去的熵远低于现在。它被用来阻断「非平衡的现在应来自更高熵的过去」这一与经验不符的统计推论。本次没有打开 Albert 原书，故这一定名与论证细节以词条的转述为准。[1]
+    milestones:
+    - year: '1928'
+      name: Eddington 出版《物理世界的本质》，使用 “time's arrow” 这一用语
+      explanation: >-
+        该书是他 1927 年 1 月至 3 月在爱丁堡大学所做 Gifford 讲座的修订稿。标题页署名为 A. S. Eddington，剑桥大学 Plumian Professor of Astronomy。本次打开的是纽约 Macmillan 1928 年初版、1929 年 4 月重印本的合法扫描件；「时间之箭」的界说在第 IV 章《宇宙的运行下降》（The Running-Down of the Universe），第 68–69 页。[2]
+    - year: '1993'
+      name: Lebowitz 发表《玻尔兹曼熵与时间之箭》
+      explanation: >-
+        Physics Today，1993 年 9 月，第 32–38 页。文中作者简介写明：Joel Lebowitz 是 Rutgers University（新泽西州 New Brunswick）数学系与物理系的 George William Hill Professor。[3]
+    - year: '2001'
+      name: Callender 的 SEP 词条首次发表
+      explanation: >-
+        《斯坦福哲学百科全书》词条 “Thermodynamic Asymmetry in Time” 于 2001 年 11 月 15 日首次发表；本次打开的是 2026 年 6 月 12 日实质性修订后的现行文本，官方建议引用 Summer 2026 归档版。[1]
+    views:
+    - position: 时间在物理学中可辨认的方向，首先表现为热力学的单向过程：随机性或熵增加的方向就是未来的方向
+      consensus_role: 对「宏观世界确有一个热力学箭头」的标准描述；它记录现象并给出判准，本身还不等于已经解释了箭头的起源
+      evidence:
+        label: 热力学作为宏观经验科学的概括，以及 Eddington 对「时间之箭」一词的经典规定
+        note: >-
+          Callender 强调，在热力学这一「现象」科学的层面上，定律首先因其宏观经验上的充分性而被接受，并不在这一阶段再向微物理寻求根据。[1]
+          Eddington 把熵称为可以增加但永不减少的随机成分的实用量度，并认为就物理学而言，时间之箭是单独属于熵的性质。[2] 这些是概念与经验概括，不是对宇宙初始条件的测量。
+      holders:
+      - name: Craig Callender
+        identity: >-
+          《斯坦福哲学百科全书》词条 “Thermodynamic Asymmetry in Time” 的作者；页面版权行列出的联系邮箱为 ccallender@ucsd.edu。本次未打开单独的个人简历页来核对教职头衔。[1]
+      - name: A. S. Eddington
+        identity: >-
+          《The Nature of the Physical World》作者；该书标题页署其为剑桥大学 Plumian Professor of Astronomy，并列出 M.A., LL.D., D.Sc., F.R.S.。[2]
+      argument: >-
+        先要分开两件事：我们观察到时间有方向，与我们已经解释了这个方向。热会均匀、气味会扩散、打碎的杯子不会自发复原，这些是几乎无人否认的宏观事实。Callender 用热力学把它们收成一句话：系统会自发走向未来的平衡，而不会自发离开平衡。[1]
+        Eddington 要处理的是另一层困难：在相对论的四维图景里，过去与未来像地图上的点一样铺开，几何本身并不告诉你这是一条单行道。他主张，不必先求助于意识，只要研究「组织」或随机性的变化，就可以在这张地图上画出箭头：随机成分增加的方向是未来，减少的方向是过去。这被他说成物理学所知道的唯一区分，并被命名为时间之箭。[2]
+        把箭头等同于熵增加，是给现象一个精确判准，还不是说明「为什么熵会增加而不是减少」。后一个问题要把微观定律的可逆性考虑进来，这正是玻尔兹曼传统和当代哲学争论的起点。
+      quotes:
+      - text: >-
+          The thermodynamic time asymmetry is one of the most salient and consequential features of the physical universe. Heat flows from hot to cold. The smell of coffee spreads throughout its available volume. Car engines convert fuel energy into work and thermal energy. And so on. The temporally reversed order of these processes never happen.
+        text_zh: >-
+          热力学的时间不对称，是物理宇宙最显著、也最有后果的特征之一。热从高温流向低温。咖啡的气味在其可用容积中散开。汽车引擎把燃料能量转化为功和热能。如此等等。这些过程在时间上颠倒的顺序从不会发生。
+        attribution: Craig Callender, Thermodynamic Asymmetry in Time
+        locator: Stanford Encyclopedia of Philosophy 现行条目（实质性修订 2026-06-12；Summer 2026 归档版）开篇
+        ref: 1
+      - text: >-
+          I shall use the phrase “time’s arrow” to express this one-way property of time which has no analogue in space.
+        text_zh: >-
+          我将使用「时间之箭」这一用语，来表达时间这种在空间中没有对应物的单向性质。
+        attribution: A. S. Eddington, The Nature of the Physical World
+        locator: 1929 年 4 月重印本（Macmillan，1928 年初版），第 IV 章，第 69 页。本次据扫描页核对文字。
+        ref: 2
+      - text: >-
+          Let us draw an arrow arbitrarily. If as we follow the arrow we find more and more of the random element in the state of the world, then the arrow is pointing towards the future; if the random element decreases the arrow points towards the past. That is the only distinction known to physics.
+        text_zh: >-
+          让我们任意画一支箭头。若顺着箭头走，我们在世界的状态中发现越来越多的随机成分，则箭头指向未来；若随机成分减少，则箭头指向过去。这是物理学所知道的唯一区分。
+        attribution: A. S. Eddington, The Nature of the Physical World
+        locator: 同上，第 69 页
+        ref: 2
+    - position: 在时间对称的微观定律下，宏观不可逆来自尺度分离中的典型行为，再加上宇宙始于极低熵状态；其他时间箭头也可以追溯到这一初始条件
+      consensus_role: 统计力学传统中影响最大的工作说明，Lebowitz 对其作了明确辩护；它被许多物理学家视为已经足够，但在哲学文献中，初始条件是否算作「解释完成」仍有争论
+      evidence:
+        label: 一篇面向物理学家的综述性辩护，依据玻尔兹曼的概念框架与典型性论证，而不是一篇新的宇宙学观测报告
+        note: >-
+          Lebowitz 认为，他所知道的「不自洽」指责都是错的，也无需替代解释；宏观演化的本质特征并不依赖李雅普诺夫指数为正、各态历经或混合等特定动力学性质，也不依赖「先验等概率」被严格满足。[3]
+          「宇宙始于极低熵状态」在该文中是说明性的原理陈述，文中没有给出独立的实测数据来确定这个初始熵的数值。把同一说明推广到心理箭头和电磁推迟势，是作者的判断（“I believe”），并不是已经完成的推导。[3]
+      holders:
+      - name: Joel L. Lebowitz
+        identity: >-
+          该文作者。文中作者简介写明：他是 Rutgers University（新泽西州 New Brunswick）数学系与物理系的 George William Hill Professor。[3]
+      argument: >-
+        Lebowitz 要回答的问题，正是微观定律可逆、宏观事件却有优选时间方向。他的答案沿用玻尔兹曼：为每个微观状态指定玻尔兹曼熵，并指出，在宏观自由度极大的系统中，绝大多数与当前宏观状态相容的微观状态，都会走向熵更高的宏观状态。这种「典型性」非常强健——气体自发重新分开之类的事件，要等到与宇宙年龄相比不可想象的长时间才会出现。[3]
+        可逆性悖论仍然在：若只看当前的非平衡状态，朝过去外推似乎也应该走向更高的熵。要阻断这条与经验相反的推论，就必须承认我们实际看到的演化，是从某个可以制备或可以追溯的低熵初始条件出发的。Lebowitz 把最终的初始条件放到宇宙本身：一个非常大的宏观宇宙，始于极低熵的状态。[3]
+        他并且认为，心理箭头、电磁相互作用中推迟势与超前势之别，最终都是这一事实的表现。[3] 这是一条统一而有力的说明，也把解释的重负转移到了「为何初始熵如此之低」这一步——而这一步正是 Callender 所梳理的争议所在。
+      quotes:
+      - text: >-
+          All claims of inconsistencies that I know of are, in my opinion, wrong; I see no need for alternate explanations.
+        text_zh: >-
+          据我所知，所有关于不自洽的说法在我看来都是错的；我认为没有必要寻求替代解释。
+        attribution: Joel L. Lebowitz, Boltzmann's Entropy and Time's Arrow
+        locator: Physics Today，1993 年 9 月，第 32 页。本次据 Rutgers 提供的扫描 PDF 核对。
+        ref: 3
+      - text: >-
+          I believe the same is true of other arrows of time such as the psychological one or that given by retarded versus advanced electromagnetic potentials. Ultimately all arrows of time and our being here to discuss them are manifestations of our (very large, macroscopic) universe's having started in a very low-entropy state.
+        text_zh: >-
+          我相信，其他时间之箭——例如心理上的箭头，或由推迟电磁势与超前电磁势所给出的箭头——也同样如此。归根结底，所有的时间之箭，以及我们会在这里讨论它们这一事实，都表现为我们这个（非常大的、宏观的）宇宙始于一个极低熵的状态。
+        attribution: Joel L. Lebowitz, Boltzmann's Entropy and Time's Arrow
+        locator: Physics Today，1993 年 9 月，第 38 页
+        ref: 3
+    - position: 用「过去假说」来排除从高熵到低熵的反向过渡，是标准策略，但它是否算作完整解释、应否被视为定律、以及热力学箭头是否奠基其他箭头，仍然存在认真的分歧
+      consensus_role: 当代科学哲学与物理学基础文献中的主流问题框架，而不是与 Lebowitz 简单对立的单一学派结论
+      evidence:
+        label: 一篇权威百科综述对多种立场的梳理，不是新的判决性实验
+        note: >-
+          Callender 把策略概括为两条：用特殊边界条件，或改用（或限制到）时间反演不对称的定律；他认为许多自称「第三条路」的方案，细看后往往仍落在这一两难之中。[1]
+          关于过去假说的疑虑（包括 Penrose 对所需初始状态概率极小的估计），词条是作为文献中的顾虑来介绍的；本次没有打开 Penrose 1989 年来独立核对那个数值，故不转写具体数字。[1]
+          词条也讨论电磁学、宇宙学、量子力学等其他候选来源，并明确说：多数人同意波动不对称最终是「热力学的」，但再往后则有争议，不宜宣称热力学箭头已经统摄其余。[1] 心理、认知与因果箭头的「依赖关系图」同样因哲学立场而异；Suhler 与 Callender (2011) 等具体论证本次未打开原文，只按词条转述其在讨论中的位置。
+      holders:
+      - name: Craig Callender
+        identity: 同上，该词条作者。[1]
+      argument: >-
+        即便接受玻尔兹曼熵与典型性，统计推理本身是时间对称的：一个非平衡的现在，既很可能走向更接近平衡的未来，也「同样很可能」来自更接近平衡的过去。经验上这两种过渡不会同时发生。Callender 据此把问题写成：要么假定更早的宇宙处于相对低熵、而相对较晚的状态并非同样低熵，要么引入时间反演不对称的定律。[1]
+        过去假说走的是第一条路。它的吸引力在于不必改写微观定律，就能说明我们为何看不到熵减的宏观过程。它的代价是把极其特殊的初始条件放进世界观。词条记录了两种进一步的反应：有人主张把过去假说说成定律，于是这个状态的「概率」若有意义就变成 1；也有人追问，过去假说本身是否还需要解释，以及那会是怎样一种解释。[1]
+        第二个问题则是：即便热力学箭头被说明了，知识、可改变性、心理态度、因果与反事实等其他箭头，是否因此也一起被说明。词条列举了这些箭头，并指出不同作者画出过不同的依赖关系；它的任务不是宣布哪一张图表正确，而是追问其中是否有些箭头像「上下」之于引力梯度那样，以热力学箭头为基础。[1]
+        因此，把「时间为什么有方向」写成已经由低熵大爆炸彻底解决，或写成热力学与心理学无关的两个问题，都比文献中的实际争论更整齐。未决的是解释的标准，而不只是还缺一个数据点。
+      quotes:
+      - text: >-
+          Albert (2000) calls this the “Past Hypothesis” and argues that it solves both this problem of the direction of time and also the one to be discussed below.
+        text_zh: >-
+          Albert（2000）称之为「过去假说」，并主张它既解决了这里这个时间方向问题，也解决了下文将讨论的那个问题。
+        attribution: Craig Callender, Thermodynamic Asymmetry in Time
+        locator: 同上现行 / Summer 2026 条目，§3.1 Past Hypothesis
+        ref: 1
+      - text: >-
+          The Past Hypothesis offers an elegant solution to the problem of the direction of time. However, there are some concerns.
+        text_zh: >-
+          过去假说为时间方向问题提供了一种优美的解决方案。然而，也存在一些顾虑。
+        attribution: Craig Callender, Thermodynamic Asymmetry in Time
+        locator: 同上，§3.1 随后一段的起句
+        ref: 1
+      - text: >-
+          Most agree that the wave asymmetry is ultimately “thermodynamic” but after that matters are contested.
+        text_zh: >-
+          多数人同意，波动不对称最终是「热力学的」，但在此之后，问题便有争议。
+        attribution: Craig Callender, Thermodynamic Asymmetry in Time
+        locator: 同上，§3.2 Electromagnetism
+        ref: 1
+    open_parts: >-
+      宏观热力学箭头的存在几乎没有争议，有争议的是它在何种意义上被「解释」。用宇宙的低熵初始条件加上典型性，是目前最有影响的工作说明，但它把问题转移到过去假说本身：它是否还需要解释、应否被视为定律、其极低概率是否不可接受，在哲学文献中仍无共识。[1][3]
+      热力学箭头与心理箭头、电磁辐射箭头、宇宙膨胀箭头之间的关系，文献中有统一论（Lebowitz 将其他箭头最终归于同一低熵开端），也有更审慎的分疏（Callender 指出电磁学中多种箭头不宜被简单地归为一条）。[1][3] 这些论断依赖于概念分析和对既有物理理论的解读，而不是一次新的判决性测量。
+      本次打开了 Eddington 的原书章节、Lebowitz 的综述和 Callender 的词条，但没有打开 Boltzmann 的原始论文、Albert《Time and Chance》(2000) 或 Price 的专著全文，故对后几部著作的具体论证只按已打开文献的转述处理，不直接摘句。量子宇宙学、干涉主义等词条中列举的其他方案，同样需要各自的原文才能详细评价。
+    references:
+    - id: 1
+      citation: >-
+        Callender, C. (2026). Thermodynamic asymmetry in time. In E. N. Zalta & U. Nodelman (Eds.), The Stanford Encyclopedia of Philosophy (Summer 2026 Edition). https://plato.stanford.edu/archives/sum2026/entries/time-thermo/  条目首次发表于 2001 年 11 月 15 日，本次打开的现行页（https://plato.stanford.edu/entries/time-thermo/）标明实质性修订于 2026 年 6 月 12 日；官方引用信息页亦已打开。
+      url: https://plato.stanford.edu/archives/sum2026/entries/time-thermo/
+    - id: 2
+      citation: >-
+        Eddington, A. S. (1928/1929). The nature of the physical world (Gifford Lectures, 1927). New York: The Macmillan Company. 本次打开并据以核对引文的是 1929 年 4 月重印本扫描件（版权页标明 Published November 1928），Internet Archive 标识 natureofphysical00eddi，https://archive.org/details/natureofphysical00eddi ；PDF：https://archive.org/download/natureofphysical00eddi/natureofphysical00eddi.pdf
+      url: https://archive.org/details/natureofphysical00eddi
+    - id: 3
+      citation: >-
+        Lebowitz, J. L. (1993). Boltzmann's entropy and time's arrow. Physics Today, September 1993, 32–38. 本次打开并据以摘句的 PDF：https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications-archived/lebowitz_370.pdf
+      url: https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications-archived/lebowitz_370.pdf

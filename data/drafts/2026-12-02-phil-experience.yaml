@@ -1,0 +1,148 @@
+- id: 2026-12-02-phil-experience
+  date: '2026-12-02'
+  category: philosophy
+  title_zh: 如果能进入一部只给你快乐体验的机器，你会进去吗？（体验机器）
+  title_en: If you could plug into an experience machine that would give you any experiences you desired, would you do it?
+  commentary: >-
+    诺齐克用一部能提供任意所欲体验的机器，把「好生活是否只取决于内在感觉」收成一个必须作答的思想实验。它针对的不是科幻设定本身，而是把价值全部放在体验之上的享乐主义（以及更广的心理状态理论）。
+  source_name: Anarchy, State, and Utopia — Nozick (1974)
+  source_url: https://philosophy.as.uky.edu/sites/default/files/The%20Experience%20Machine%20-%20Robert%20Nozick.pdf
+  author: Robert Nozick
+  source_type: curated
+  tags:
+  - 体验机器
+  - 享乐主义
+  - 幸福
+  - 诺齐克
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-02'
+    consensus:
+      label: >-
+        体验机器已被广泛用作对「只有感觉到的体验才构成好生活」这一主张的反驳；诺齐克关于「我们不会接入」的判断在哲学讨论中影响很大，但这一直觉是否真的证明人们看重与实在接触，还是也可能由现状偏见等心理因素解释，则已有实质性争论
+      note: >-
+        本题以罗伯特·诺齐克 1974 年《无政府、国家与乌托邦》（Anarchy, State, and Utopia，Basic Books，纽约）第三章中的专节 “The Experience Machine” 为一手起点。本次打开并据以摘句的是肯塔基大学哲学系网站上的该书第 42–45 页扫描件；目录页亦由 Bard College 图书馆所藏该书前页扫描核对该节起始页码为第 42 页。[1]
+        此后的实验哲学讨论中，Felipe De Brigard 2010 年在 Philosophical Psychology 第 23 卷第 1 期（第 43–57 页）发表的 “If you like it, does it matter if it's real?” 用改写后的「已经接入」情境，质疑把拒斥接入的直觉直接读成「人们看重实在」。[2]
+        《斯坦福哲学百科》中 Andrew Moore 与 Joseph Burke 撰写的 “Hedonism” 条目（2004 年 4 月 20 日首次发布，实质性修订日期为 2026 年 11 月 17 日）以及 Roger Crisp 撰写的 “Well-Being” 条目（2001 年 11 月 6 日首次发布，实质性修订日期为 2026 年 1 月 13 日）把该思想实验放在对享乐主义与福利理论的标准反驳之列；本次仅将这两条目用作文献地图，不把其中对其他作者的转述当成那些作者的原文来摘句。[3][4]
+    summary: >-
+      诺齐克在讨论道德约束与功利主义是否足以说明「除了内在感觉，还有什么是要紧的」时，引入了体验机器。设定是：超级神经心理学家可以刺激你的大脑，使你以为自己在写一部伟大的小说、交朋友或读一本有趣的书，而你实际上一直漂在一只接有电极的槽里；你可以预先编排一生的体验，在槽中也不会知道自己身在其中。[1]
+      他接着追问：你愿意终身接入吗？除了生活从内部感觉起来的样子，还有什么能对我们是要紧的？他给出三个理由：第一，我们想要去做某些事情，而不只是拥有做这些事的体验；第二，我们想要成为某种人，而长期浮在槽里的人是一团不确定的「模糊物」，谈不上勇敢、善良或聪慧，接入近乎一种自杀；第三，机器把我们限制在人造的实在里，没有与任何更深实在的真实接触。[1]
+      他的方法论步骤写得很明确：我们是通过想象这部机器并意识到自己不会使用它，才得知除了体验之外还有事情对我们是要紧的。[1] 这一步既是对心理享乐主义或「只有体验才有价值」的反驳，也被后来文献用作对更广义的心理状态福利理论的压力测试。
+      这一「我们不会接入」的直觉，并不像一条已被测量的经验定律。De Brigard 指出，许多人把拒斥接入直接读成「人们看重与实在生活在一起」，但这本身是一个很少被检验的假定。[2] 他给被试呈现「你其实一直连在机器上」的回溯式情境：当被告知断开后的现实是监狱时，87% 的人选择继续连接；当现实是住在摩纳哥的千万富翁艺术家时，选择各占一半；在未说明现实好坏的中性情境中，54% 选择回到现实、46% 选择留下。[2] 在进一步把「外面的生活与你至此所经历的完全不同」说清楚的随访中，59% 的人选择留下。[2] 他用现状偏见来解释这些结果，并主张：既然同一套说明也能解释人们对诺齐克原初版本的反应，就不能把那一直觉当作「人们看重与实在接触」的证据。[2]
+      因此，思想实验所确立的，首先是一种规范性压力——若你拒绝接入，你似乎就承认了体验并不是好生活的全部；至于人们为什么拒绝、以及拒绝是否稳定，则是另一项有待更严格检验的经验问题。
+    definitions:
+    - term: 体验机器（experience machine）
+      text: >-
+        诺齐克设想的装置：超级神经心理学家刺激你的大脑，使你获得任何所欲的体验，而你实际上漂在接有电极的槽中；在槽里你不会知道自己身在其中，并会以为这一切正在真实发生。他用它来追问：除了生活从内部感觉起来的样子，还有什么对我们是要紧的。[1]
+    - term: 享乐主义 / 体验价值论（hedonism / experientialism about the good life）
+      text: >-
+        此处所指的是一种关于好生活或福利的主张：最终要紧的只是感觉到的体验（快乐、痛苦或更广义的「从内部看起来如何」）。体验机器的锋芒在于：若只有体验有价值，则终身接入一部可提供任意所欲体验的机器似乎是合理的；若人们仍拒绝接入，就需要说明体验之外还有什么在起作用。[1][3][4]
+    - term: 现状偏见（status quo bias）
+      text: >-
+        De Brigard 借自行为经济学与心理学的说明模型：人们在面对涉及改变的决策时，会偏向维持当前所处的状态。他用这一偏向来解释：被试（以及面对诺齐克原初版本的读者）可能只是不愿放弃自己已经熟悉的生活，而不论这生活被描述为真实还是虚拟。[2]
+    milestones:
+    - year: '1974'
+      name: 诺齐克在《无政府、国家与乌托邦》中提出体验机器
+      explanation: >-
+        该节位于第一编第三章 “Moral Constraints and the State”，印本页码为第 42–45 页，出版社为 Basic Books, Inc., New York。[1]
+        本书致谢页写明：前九章写于 1971–1972 年，当时作者是加州 Palo Alto 行为科学高级研究中心（Center for Advanced Study in the Behavioral Sciences）的 Fellow；全书手稿于 1973 年夏改定。[1]
+    - year: '2010'
+      name: De Brigard 发表对体验机器直觉的实验检验
+      explanation: >-
+        Philosophical Psychology 第 23 卷第 1 期，2010 年 2 月，第 43–57 页；在线出版日期为 2010 年 2 月 8 日。作者当时的身份说明为北卡罗来纳大学哲学系五年级研究生，通讯地址为 University of North Carolina at Chapel Hill，Department of Philosophy。[2]
+    views:
+    - position: 我们不会接入体验机器，这说明除了感觉到的体验，行动、成为某种人以及与实在接触也对好生活是要紧的
+      consensus_role: >-
+        该思想实验的原初哲学立场，并已成为反驳纯粹体验论或心理享乐主义的标准出发点之一；其规范含义被广泛讨论，但「人们事实上不会接入」并不是一条已有系统测量的经验共识
+      evidence:
+        label: 思想实验与概念论证，不是一项抽样调查
+        note: >-
+          诺齐克的关键步骤是：通过想象这部机器并「意识到我们不会使用它」，得知体验之外还有事情是要紧的。[1] 他并未在文本中报告一项关于「会不会接入」的调查百分比。后文把拒绝接入的理由展开为行动、人格与接触更深实在三点，并补充转化机器、结果机器等变体，以说明即使补上「成为某种人」或「在世界上造成结果」，「由机器代我们生活」仍然令人不安。[1]
+          这一论证的力量取决于读者是否分享「不会接入」的直觉，以及这一直觉是否确实由「看重实在」所驱动；这两点都可以被质疑，但不是 1974 年文本已经自行消解的点。
+      holders:
+      - name: Robert Nozick
+        identity: >-
+          《无政府、国家与乌托邦》（1974）的作者。本次打开的书前页与致谢页写明出版社为 Basic Books, Inc., New York；前九章写于 1971–1972 年，当时他是行为科学高级研究中心（Palo Alto）的 Fellow。[1]
+      argument: >-
+        若好生活只取决于体验从内部看起来如何，则一部可以提供任意所欲体验、且在槽中让你误以为一切真实发生的机器，似乎已经穷尽了价值。诺齐克认为并非如此。我们首先想要去做某些事情，而不只是拥有做这些事或自以为做过的体验；其次想要成为某种人——长期待在槽里的人谈不上具有勇敢、善良、聪慧等品质，接入是一种自杀；再次，机器把我们封闭在人造实在里，许多人仍希望向更深的意义保持开放。[1]
+        他接着设想转化机器与结果机器，以填补前两个缺口，并写道：这些机器最令人不安的，是它们在替我们过我们的生活。或许我们所欲求的，是自己去生活（一个主动动词），并与实在保持接触，而这是机器无法代劳的。[1]
+        需要把规范性主张与经验主张分开：即使许多读者分享「不会接入」的反应，这一反应本身并不自动量出「看重实在」的强度；它首先是对「只有体验有价值」的概念压力。
+      quotes:
+      - text: >-
+          What does matter to us in addition to our experiences? First, we want to do certain things, and not just have the experience of doing them.
+        text_zh: >-
+          除了我们的体验，还有什么对我们是要紧的？第一，我们想要去做某些事情，而不只是拥有做这些事的体验。
+        attribution: Robert Nozick, Anarchy, State, and Utopia
+        locator: 第 43 页，提出三条理由的起首。本次打开并据以核对的是肯塔基大学哲学系网站上的 1974 年印本扫描件。
+        ref: 1
+      - text: >-
+          A second reason for not plugging in is that we want to be a certain way, to be a certain sort of person. Someone floating in a tank is an indeterminate blob. There is no answer to the question of what a person is like who has long been in the tank.
+        text_zh: >-
+          不接入的第二个理由是，我们想要成为某种样子，成为某种人。一个浮在槽里的人是一团不确定的模糊物。对于一个长期待在槽里的人是什么样的，根本没有答案。
+        attribution: Robert Nozick, Anarchy, State, and Utopia
+        locator: 第 43 页
+        ref: 1
+      - text: >-
+          We learn that something matters to us in addition to experience by imagining an experience machine and then realizing that we would not use it.
+        text_zh: >-
+          我们是通过想象一部体验机器、然后意识到自己不会使用它，才得知除了体验之外还有事情对我们是要紧的。
+        attribution: Robert Nozick, Anarchy, State, and Utopia
+        locator: 第 44 页
+        ref: 1
+    - position: 拒斥接入的直觉也可以由现状偏见解释，因此不能把它直接当作「人们看重与实在接触」的证据
+      consensus_role: >-
+        实验哲学中对原初直觉之解释的重要质疑，样本限于未修过哲学的本科生，尚未构成对思想实验规范性用法的全面否定
+      evidence:
+        label: 两项小型情景实验，被试为北卡罗来纳大学本科生
+        note: >-
+          第一项研究将 72 名「此前未接触过哲学」的本科生随机分入三种情境，每组 24 人，每人只读一则短文并在「保持连接」与「回到现实」之间选择。[2]
+          当断开后的现实被描述为监狱时，13% 选择现实、87% 选择留下；当现实被描述为住在摩纳哥的千万富翁艺术家时，各为 50%；在未说明现实好坏的中性情境中，54% 选择回到现实，46% 选择留下。[2]
+          随访另有 80 名同样背景的本科生阅读「第二中性」短文（明确告知外面的生活与至此所经历的完全不同）：59% 选择留下，41% 选择断开；作者还报告，在选择断开的人中，只有三分之一在解释里明确提到对实在的偏好。[2]
+          这些是强制二项选择的百分比，不是对「看重实在」的量表测量；样本与情景都高度特定，不能外推为普遍人口的接入意愿。作者自己把解释模型称作源自现状偏见，并承认人们似乎在某种程度上既看重与实在的接触，也看重快乐。[2]
+      holders:
+      - name: Felipe De Brigard
+        identity: >-
+          该文作者。文中身份说明为：北卡罗来纳大学哲学系五年级研究生；通讯地址为 University of North Carolina at Chapel Hill，Department of Philosophy，CB# 3125, Caldwell Hall。[2]
+      argument: >-
+        De Brigard 并不否认许多人在面对诺齐克原初版本时不愿接入；他质疑的是对这一反应的标准解读。标准解读假定：人们拒绝接入，是因为他们把真实生活看得比虚拟的快乐体验更重。可是，当思想实验被改写成「你其实一直连在机器上，要不要断开」时，选择会随断开后的生活被描述得多糟或多好而大幅摆动；即便在近乎中性、只是强调生活将发生变化的版本里，过半被试也选择留下。[2]
+        若驱动选择的是「不愿放弃已经熟悉的生活」，则原初版本里的「不愿接入」也可以是同一种偏向：读者不愿放弃此刻正在过的生活，而不必是在不同生活之间专门为「实在」投票。[2] 由此并不能推出享乐主义就是对的，只能推出：不能再把这一直觉单独当作「人们看重与实在接触」的证据。
+      quotes:
+      - text: >-
+          I report some experimental evidence suggesting that the intuition elicited by the thought-experiment may be explainable by the fact that people are averse to abandon the life they have been experiencing so far, regardless of whether such life is virtual or real.
+        text_zh: >-
+          我报告的一些实验证据表明：该思想实验所引出的直觉，也许可以用人们不愿放弃自己至此一直在经历的生活来解释，而不论这生活是虚拟的还是真实的。
+        attribution: Felipe De Brigard, If you like it, does it matter if it's real?
+        locator: Philosophical Psychology 23(1), 2010, 第 43 页，摘要
+        ref: 2
+      - text: >-
+          Finally, I argue that since this explanation also accounts for people’s reaction toward Nozick’s thought-experiment, it would be wrong to take such intuition as evidence that people value being in touch with reality.
+        text_zh: >-
+          最后我主张：既然这一说明也能解释人们对诺齐克思想实验的反应，把这一直觉当作「人们看重与实在保持接触」的证据就是错误的。
+        attribution: Felipe De Brigard, If you like it, does it matter if it's real?
+        locator: Philosophical Psychology 23(1), 2010, 第 43 页，摘要
+        ref: 2
+    open_parts: >-
+      即便接受「许多人不会接入诺齐克所描述的机器」，仍需要区分两种问题：一是规范问题，即好生活是否应当只取决于体验；二是经验问题，即人们拒绝接入究竟是因为看重实在、害怕失去现状、不信任机器，还是其他混杂考虑。De Brigard 的实验支持第二种问题上的谨慎，但其样本小、均为本科生，短文也仍可能带来对身份连续性、预编程或机器可靠性的担忧；这些边界条件，连他本人引用的 Sumner 等人也早已指出难以彻底排除。[2]
+      享乐主义者还可以「硬接」：承认自己会接入，或主张经过充分澄清后的直觉并不可靠。这类回应在综述文献中被提到，但本次没有打开其代表性原论文来摘句或复核其论证细节。[3][4]
+      诺齐克自己在 1989 年《被审视的生活》中对幸福是否为生活中唯一重要之事另有讨论；本次虽在一份课程摘录中见到该文本的重打字稿，但不是 1989 年印本的页面扫描，故不据以摘句，也不把其页码写成已核对事实。
+    references:
+    - id: 1
+      citation: >-
+        Nozick, R. (1974). Anarchy, state, and utopia (pp. 42–45, “The Experience Machine”). New York: Basic Books. 本次打开并据以摘句的印本扫描件：https://philosophy.as.uky.edu/sites/default/files/The%20Experience%20Machine%20-%20Robert%20Nozick.pdf
+        书名页、目录与致谢页另核对照：https://www.bard.edu/library/pdfs/archives/2023/06/Nozick-AnarchyStateAndUtopia.pdf
+      url: https://philosophy.as.uky.edu/sites/default/files/The%20Experience%20Machine%20-%20Robert%20Nozick.pdf
+    - id: 2
+      citation: >-
+        De Brigard, F. (2010). If you like it, does it matter if it's real? Philosophical Psychology, 23(1), 43–57. https://doi.org/10.1080/09515080903532290
+        本次打开并核对的作者页 PDF：https://people.duke.edu/~fd13/2010/De_Brigard_2010_PhilPsych.pdf
+      url: https://people.duke.edu/~fd13/2010/De_Brigard_2010_PhilPsych.pdf
+    - id: 3
+      citation: >-
+        Moore, A., & Burke, J. (2026). Hedonism. In E. N. Zalta & U. Nodelman (Eds.), The Stanford Encyclopedia of Philosophy (forthcoming Winter 2026 Edition). 本次打开的是现行条目 https://plato.stanford.edu/entries/hedonism/ （首次发布 2004 年 4 月 20 日，最后修改 2026 年 11 月 17 日）。官方引用页说明该修订尚待 2026 年冬季存档。
+        本次仅用作文献地图，不从中转引其他作者的原文。
+      url: https://plato.stanford.edu/entries/hedonism/
+    - id: 4
+      citation: >-
+        Crisp, R. (2026). Well-being. In E. N. Zalta & U. Nodelman (Eds.), The Stanford Encyclopedia of Philosophy (Spring 2026 Edition). 本次打开的是现行条目 https://plato.stanford.edu/entries/well-being/ （首次发布 2001 年 11 月 6 日，最后修改 2026 年 1 月 13 日）。
+        本次仅用作文献地图，不从中转引其他作者的原文。
+      url: https://plato.stanford.edu/entries/well-being/

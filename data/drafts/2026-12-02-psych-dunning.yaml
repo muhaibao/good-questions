@@ -1,0 +1,159 @@
+- id: 2026-12-02-psych-dunning
+  date: '2026-12-02'
+  category: psychology
+  title_zh: 「邓宁-克鲁格效应」真正说明了什么？
+  title_en: What does the Dunning–Kruger effect actually show?
+  commentary: >-
+    这一效应常被说成「越无能越自信」。原论文的主张更窄：在特定技能上表现最差的人，往往严重高估自己的相对位置，作者把它归因于元认知不足；后来的统计批评则追问，这一图形有多少只是向均数回归与「好于平均」偏差的产物。
+  source_name: Journal of Personality and Social Psychology — Kruger & Dunning (1999)
+  source_url: https://sites.lsa.umich.edu/sasi/wp-content/uploads/sites/275/2015/11/krugerdunning99.pdf
+  author: Justin Kruger and David Dunning
+  source_type: curated
+  tags:
+  - 邓宁-克鲁格效应
+  - 元认知
+  - 过度自信
+  - 自我评价
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-02'
+    consensus:
+      label: >-
+        用原论文那种按客观成绩四分位、比较自评与实绩的作图方式，底层四分位严重高估自己相对位置的图形被多次报告过；但这一图形是否独特地证明「无能者缺乏认识自己不足的元认知能力」，抑或在很大程度上可由「好于平均」效应与向均数回归产生，则已是实质性争论。流行说法比许多后续分析所接受的结论更强
+      note: >-
+        本题以 Justin Kruger 与 David Dunning 1999 年发表于 Journal of Personality and Social Psychology 第 77 卷第 6 期（第 1121–1134 页）的 “Unskilled and Unaware of It” 为一手起点。文首署名单位为康奈尔大学心理学系。[1]
+        两人在 2002 年同期期刊的短评中回应 Joachim Krueger 与 Ross A. Mueller 的批评：后者主张「好于平均」效应加上回归伪迹更能解释底层高估；Kruger 与 Dunning 则认为对方使用的测验不可靠、中介变量测量不恰当，且回归–BTA 说明无法解释 1999 年的实验数据及按对方程序所作的再分析。[2]
+        本次未能打开 Krueger 与 Mueller 2002 年原文，故只依据已打开的 2002 年回应以及 Gignac 与 Zajenkowski 2020 年论文中对这一批评的转述来说明其立场，不从 2002 年批评原文摘句。[2][3]
+        Gilles E. Gignac 与 Marcin Zajenkowski 2020 年在 Intelligence 第 80 卷（文章编号 101449）中主张：常规四分位作图会与「好于平均」效应和向均数回归相混淆；他们在 929 名社区样本的智力自评与高级瑞文测验上，用 Glejser 异方差检验与二次回归未得到对「邓宁-克鲁格假说」的支持。[3]
+    summary: >-
+      1999 年论文的核心主张并不是一条关于「愚蠢的人总是很自负」的人格定律，而是一项关于特定技能领域的元认知论点：使一个人在某领域表现胜任的那些技能，往往也正是评估该领域表现（自己的或他人的）所需的技能；因此，在该领域不胜任的人承受双重负担——既得出错误结论、做出糟糕选择，又被这份不胜任剥夺了意识到这一点的能力。[1]
+      作者在幽默、逻辑推理与英语语法上做了四项研究，被试均为康奈尔大学本科生。摘要中汇总的结果是：底层四分位的测验成绩位于第 12 百分位，他们却估计自己大约在第 62 百分位。[1] 分项上看，幽默测验底层（n = 16）实际约第 12 百分位、自评第 58 百分位；逻辑测验底层（n = 11）实际约第 12 百分位，能力自评第 68、成绩自评第 62 百分位；语法测验底层（n = 17）实际约第 10 百分位，能力与成绩自评分别为第 67 与第 61 百分位。[1]
+      顶层四分位则往往低估自己的相对位置（例如语法测验中实际约第 89 百分位，能力与成绩自评为第 72 与第 70 百分位）。[1] 在研究 4 中，对逻辑推理的训练提高了底层被试监控对错的准确度，并使其自评更接近实绩：受训底层组（n = 19）的成绩百分位估计从约第 51 降到第 32，原始得分估计从 5.3 题降到 1.0 题；未受训底层组没有相应改善。[1] 作者把这一点读成对元认知说明的实验支持，并认为单纯的回归效应解释不了训练所带来的变化，也解释不了底层误判远大于顶层的不对称。[1]
+      需要把三件事分开。第一是 1999 年实际报告的图形与实验操纵；第二是后来进入流行文化的口号，它常常省略样本限制、领域特异性，以及顶层也会误判（方向相反且幅度较小）这一事实；第三是统计批评。Gignac 与 Zajenkowski 指出，按客观能力四分位去比较「自评均值与客观均值之差」，会与普遍的「好于平均」偏差以及相关不完美时必然出现的向均数回归纠缠在一起。[3] 他们在智力数据上复现了那种「底层差距更大」的四分位图形，但 Glejser 相关为 r(927) = −0.05（p = .132），二次项也不显著，因而认为人们自评智力的准确度在客观智力谱上大致均匀，先前用均值差方法报告的效应可能被大大高估。[3]
+      原作者并未无视回归问题：1999 年文中已讨论过这一替代解释，2002 年回应则同意测量误差可以贡献一部分表层误判，但主张在较可靠的测验上（他们举研究 4，Spearman–Brown = .93）按对方程序校正后，底层仍高估约 40 个百分位，且回归–BTA 说明无法涵盖训练实验。[1][2] 争论至今仍在，不能把该效应说成「已被推翻」，也不能把它说成「无能者独一无二地缺乏自知」这一流行表述的已证定律。
+    definitions:
+    - term: 邓宁-克鲁格效应 / 邓宁-克鲁格假说（Dunning–Kruger effect / hypothesis）
+      text: >-
+        后来对 1999 年这一发现的通行名称。Gignac 与 Zajenkowski 把该假说表述为：人们准确估计自身能力的程度，部分取决于他们是否具备该能力本身，因而能力较低者往往比能力较高者更不善于自评。[3]
+        1999 年原文使用的是「不胜任且未意识到」（unskilled and unaware）这一提法，并把机制放在元认知技能的缺乏上。[1]
+    - term: 元认知技能（metacognitive skill）
+      text: >-
+        1999 年论文用来指：知道自己表现得怎样、判断何时可能正确、何时可能出错的能力。作者认为，在幽默、语法、逻辑这类领域里，产生正确判断的知识，也正是认出错误所需的知识；因此不胜任会同时损害表现与自我评估。[1]
+    - term: 「好于平均」效应与向均数回归（better-than-average effect and regression toward the mean）
+      text: >-
+        统计批评中的两条主要混淆源。「好于平均」指人们总体倾向于把自己评得高于平均；向均数回归则是：当自评与实绩相关并不完美时，极端实绩组的自评会向总体均值靠拢。把两者叠在按实绩分组的图上，即使底层并不特别缺乏元认知，也可以出现「底层高估更大、顶层略微低估」的不对称。[2][3]
+    milestones:
+    - year: '1999'
+      name: Kruger 与 Dunning 发表「Unskilled and Unaware of It」
+      explanation: >-
+        Journal of Personality and Social Psychology 第 77 卷第 6 期，第 1121–1134 页。作者当时署名为康奈尔大学心理学系；通讯地址写明 Kruger 已转至伊利诺伊大学厄巴纳-香槟分校心理学系，Dunning 仍在康奈尔大学 Uris Hall。[1]
+        收稿日期 1999 年 1 月 25 日，修订稿 1999 年 5 月 28 日，接受 1999 年 6 月 10 日。
+    - year: '2002'
+      name: Kruger 与 Dunning 发表对 Krueger 与 Mueller 的回应
+      explanation: >-
+        Journal of Personality and Social Psychology 第 82 卷第 2 期，第 189–192 页。署名分别为伊利诺伊大学的 Justin Kruger 与康奈尔大学的 David Dunning。[2]
+        本次未能打开被回应的 Krueger 与 Mueller 原文，故该文的具体统计细节只在 2002 年回应所转述的范围内提及。
+    - year: '2020'
+      name: Gignac 与 Zajenkowski 用异方差与非线性回归检验该假说
+      explanation: >-
+        Intelligence 第 80 卷，文章编号 101449。作者署名为：Gilles E. Gignac，西澳大利亚大学；Marcin Zajenkowski，华沙大学心理学系。通讯作者为 Gignac，地址为 School of Psychology, University of Western Australia, 35 Stirling Highway, Crawley, Western Australia 6009。[3]
+    views:
+    - position: 在特定技能上表现最差的人，会严重高估自己的能力与相对成绩，这在相当程度上是因为同一套技能的缺乏也损害了他们的元认知
+      consensus_role: >-
+        原初理论立场，并在作者 2002 年的回应中得到重申；它解释的是领域内的自评偏差，而不是一条关于一般智力或人格的普遍定律
+      evidence:
+        label: 四项以康奈尔本科生为被试的实验室研究，含一项训练操纵
+        note: >-
+          研究 1 幽默测验 n = 65，底层 n = 16；研究 2 逻辑 n = 45，底层 n = 11；研究 3 语法 n = 84，底层 n = 17；研究 4 逻辑 n 约为 140（分析自由度为 139），底层 n = 37。[1]
+          摘要中的「第 12 对第 62 百分位」是跨研究的概括，不是单独一项测验的唯一数字；分项估计见上文。[1]
+          作者在研究 1 中已讨论回归效应，并主张若只是回归，底层与顶层的误判幅度应大致相当，而图 1 并非如此；他们还以研究 4 的训练效应作为反驳：单纯回归并不预测元认知技能提高后自评会改善。[1]
+          全部被试来自同一所大学的本科生，任务集中在幽默、语法与逻辑，不能自动外推到所有人群或所有技能。作者在文末也写明，他们并不认为人们在任何情况下都对自己的不足毫无察觉。[1]
+      holders:
+      - name: Justin Kruger
+        identity: >-
+          1999 年论文的第一作者，当时署名为康奈尔大学心理学系；文中通讯地址写明他已转至伊利诺伊大学厄巴纳-香槟分校心理学系。2002 年回应的署名单位为 University of Illinois。[1][2]
+      - name: David Dunning
+        identity: >-
+          1999 年论文与 2002 年回应的共同作者，两文通讯地址均为 Department of Psychology, Uris Hall, Cornell University, Ithaca, New York 14853-7601。[1][2]
+      argument: >-
+        若评估某项表现所需的知识，与做出该表现所需的知识是同一套，那么最缺乏这些知识的人就处在双重困境中：他们既做不好，也不容易看出自己做不好。[1] 四项研究中，底层被试的相对位置估计稳定地落在平均线附近或略高于平均，与真实的底部位置相去甚远；顶层则倾向于低估自己的百分位，作者后来把它与虚假共识或对社会比较信息的利用联系起来。[1][2]
+        研究 3 的第二阶段邀请底层与顶层回来批改同学试卷：作者报告底层更不善于判断他人的表现，并且在看到他人答卷后仍难以修正对自己的评价；研究 4 则显示，逻辑训练既改善了底层监控对错的准确度，也降低了他们的高估。[1]
+        2002 年的回应进一步收窄了统计批评的打击面：作者同意测验不可靠会放大两端的表层误判，但主张在他们较可靠的测验上，按对方提出的校正程序处理后，不对称并未消失，而训练实验仍需要一种机制性说明。[2] 即便如此，这一说明仍然依赖特定任务、特定样本，以及「百分位自评」这种比较性尺度；它并不自动等于流行文化里那句更强的口号。
+      quotes:
+      - text: >-
+          Across 4 studies, the authors found that participants scoring in the bottom quartile on tests of humor, grammar, and logic grossly overestimated their test performance and ability. Although their test scores put them in the 12th percentile, they estimated themselves to be in the 62nd.
+        text_zh: >-
+          在四项研究中，作者发现：在幽默、语法和逻辑测验上处于底层四分位的参与者，严重高估了自己的测验成绩与能力。尽管他们的测验分数使其处于第 12 百分位，他们却估计自己处于第 62 百分位。
+        attribution: Justin Kruger and David Dunning, Unskilled and Unaware of It
+        locator: Journal of Personality and Social Psychology 77(6), 1999, 第 1121 页，摘要
+        ref: 1
+      - text: >-
+          We argue that when people are incompetent in the strategies they adopt to achieve success and satisfaction, they suffer a dual burden: Not only do they reach erroneous conclusions and make unfortunate choices, but their incompetence robs them of the ability to realize it.
+        text_zh: >-
+          我们主张：当人们在用来获取成功与满足的策略上不胜任时，他们承受着双重负担：他们不仅得出错误结论、做出不幸的选择，他们的不胜任还剥夺了他们意识到这一点的能力。
+        attribution: Justin Kruger and David Dunning, Unskilled and Unaware of It
+        locator: Journal of Personality and Social Psychology 77(6), 1999, 第 1121 页，引言
+        ref: 1
+      - text: >-
+          Although we agree that test unreliability can contribute to the apparent miscalibration of top and bottom performers, it cannot fully explain this miscalibration.
+        text_zh: >-
+          虽然我们同意测验不可靠会对顶层与底层表现者表面上的校准不良有所贡献，但它并不能完全解释这种校准不良。
+        attribution: Justin Kruger and David Dunning, Unskilled and Unaware—But Why?
+        locator: Journal of Personality and Social Psychology 82(2), 2002, 第 190 页
+        ref: 2
+    - position: 常被报告的「底层高估更大」图形，在相当程度上可以是「好于平均」效应与向均数回归的统计产物；用较少混淆的检验时，该效应可能被大大高估，甚至检测不到
+      consensus_role: >-
+        对该效应最重要的方法学批评之一；2020 年的智力数据分析支持「常规作图会高估效应」，但并不自动否定在所有技能、所有设计上都不存在任何元认知不对称
+      evidence:
+        label: 一项 n = 929 的社区智力样本上的再分析策略，以及论文对更早统计批评的综述
+        note: >-
+          Gignac 与 Zajenkowski 使用一项一般社区样本：929 人完成智力自评与高级瑞文渐进矩阵。他们报告了很大的「好于平均」效应（d = 1.71），自评与客观智力相关为 r = 0.28。[3]
+          若采用传统方法——按客观智力四分位比较自评与实绩的均值差——底层差距更大（他们报告的均值差：低 = 32.63，中低 = 22.05，中高 = 20.15，高 = 12.68），方差分析显著，看起来像是对该假说的支持。[3]
+          但 Glejser 检验（客观智力与回归绝对残差的相关）为 r(927) = −0.05，95% CI [−0.11, 0.02]，p = .132；二次项 R² 增量 ≤ 0.01，p = .545。作者据此认为，误估程度在客观智力谱上大致均匀，线性关系已足以描述数据。[3]
+          这一分析针对的是流体智力的单项自评，不是 1999 年那种领域测验加百分位估计的精确复制；作者在摘要中也写明，该现象在某些技能上「在某种程度上或许仍是合理的」，只是幅度可能比先前报告的小得多。[3]
+          Krueger 与 Mueller 2002 年的原文本次未能打开，其具体样本与校正图只通过已打开文献的转述来定位，不另作未核对的摘句。[2][3]
+      holders:
+      - name: Gilles E. Gignac
+        identity: >-
+          2020 年论文第一作者与通讯作者，署名为西澳大利亚大学；通讯地址为 School of Psychology, University of Western Australia, 35 Stirling Highway, Crawley, Western Australia 6009。[3]
+      - name: Marcin Zajenkowski
+        identity: >-
+          同一篇论文的共同作者，署名为 Faculty of Psychology, University of Warsaw, Poland。[3]
+      argument: >-
+        即便完全承认 1999 年图形是可复现的，仍然要问：它测量的究竟是「无能者特有的元认知缺陷」，还是几乎任何「普遍高估 + 不完美相关」的数据都会画出来的形状。[3] 在智力这种被广泛研究的能力上，人们本来就会把自己评得偏高，而自评与测验分的相关又远小于 1，于是最底层的实绩会显得「比自评低出更多」，最顶层则容易显得「略被低估」。这并不需要底层具有一种额外的、独特的盲目。[3]
+        Gignac 与 Zajenkowski 的要点是方法：他们并不否认传统四分位图可以画出来，而是主张这种图无法把假说从已知混淆里分离出去；在他们建议的检验下，至少就这份智力数据而言，假说未得到支持。[3] 若这一批评成立，流行文化把「底层高估」直接读成「越蠢越自信」，就不仅夸大了原研究的外推范围，也忽略了图形本身可能被统计结构放大。
+      quotes:
+      - text: >-
+          It is concluded that, although the phenomenon described by the Dunning-Kruger hypothesis may be to some degree plausible for some skills, the magnitude of the effect may be much smaller than reported previously.
+        text_zh: >-
+          结论是：尽管邓宁-克鲁格假说所描述的现象对某些技能而言在某种程度上或许仍是合理的，但该效应的幅度可能比先前报告的要小得多。
+        attribution: Gilles E. Gignac and Marcin Zajenkowski, The Dunning-Kruger effect is (mostly) a statistical artefact
+        locator: Intelligence 80 (2020), 文章编号 101449，摘要
+        ref: 3
+      - text: >-
+          When such valid statistical analyses are applied to individual differences data, we believe that evidence ostensibly supportive of the Dunning-Kruger hypothesis derived from the mean difference approach employed by Kruger and Dunning (1999) will be found to be substantially overestimated.
+        text_zh: >-
+          当这类有效的统计分析被应用于个别差异数据时，我们相信：由 Kruger 与 Dunning（1999）所采用的均值差方法得出的、表面上支持邓宁-克鲁格假说的证据，将被发现在很大程度上被高估了。
+        attribution: Gilles E. Gignac and Marcin Zajenkowski, The Dunning-Kruger effect is (mostly) a statistical artefact
+        locator: Intelligence 80 (2020), 文章编号 101449，结论部分。本次打开的 PDF 以文章编号分页，故不以臆造的传统页码定位。
+        ref: 3
+    open_parts: >-
+      仍未解决的核心问题是：在控制「好于平均」与回归之后，是否还存在一种随能力水平而变化的元认知不对称，以及它在哪些任务上足够大、足以具有实际意义。1999 年的训练实验是原作者最强的因果性论据之一，但批评者的新检验主要做在个别差异数据上，两边并没有在同一套设计里完全交锋。
+      本次未能打开 Krueger 与 Mueller 2002 年的原文，也未能打开此后所有相关再分析（例如 Nuhfer 等人的工作），因此不能把那些未核论文的具体系数写成已核对事实。
+      此外，1999 年使用的是与同伴比较的百分位估计，Gignac 与 Zajenkowski 使用的是智力的绝对自评，两种测量并不等价；把其中一种上的结论直接搬到另一种上，本身需要额外论证。流行表述往往还把效应从「某一测验上的底层四分位」吹成「无能的人」，这一跳跃既没有被原论文如此断言，也不被统计批评所支持。
+    references:
+    - id: 1
+      citation: >-
+        Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology, 77(6), 1121–1134. https://doi.org/10.1037/0022-3514.77.6.1121
+        本次打开并核对的大学托管 PDF：https://sites.lsa.umich.edu/sasi/wp-content/uploads/sites/275/2015/11/krugerdunning99.pdf
+      url: https://sites.lsa.umich.edu/sasi/wp-content/uploads/sites/275/2015/11/krugerdunning99.pdf
+    - id: 2
+      citation: >-
+        Kruger, J., & Dunning, D. (2002). Unskilled and unaware—but why? A reply to Krueger and Mueller (2002). Journal of Personality and Social Psychology, 82(2), 189–192. https://doi.org/10.1037/0022-3514.82.2.189
+        本次打开并核对的大学托管 PDF：https://sites.lsa.umich.edu/sasi/wp-content/uploads/sites/275/2015/11/krugerdunning02.pdf
+      url: https://sites.lsa.umich.edu/sasi/wp-content/uploads/sites/275/2015/11/krugerdunning02.pdf
+    - id: 3
+      citation: >-
+        Gignac, G. E., & Zajenkowski, M. (2020). The Dunning-Kruger effect is (mostly) a statistical artefact: Valid approaches to testing the hypothesis with individual differences data. Intelligence, 80, 101449. https://doi.org/10.1016/j.intell.2020.101449
+        本次打开并核对的 PDF：https://gwern.net/doc/iq/2020-gignac.pdf
+      url: https://gwern.net/doc/iq/2020-gignac.pdf

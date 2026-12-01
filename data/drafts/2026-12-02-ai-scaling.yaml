@@ -1,0 +1,175 @@
+- id: 2026-12-02-ai-scaling
+  date: '2026-12-02'
+  category: ai
+  title_zh: 为什么扩大模型规模往往能持续提升性能？
+  title_en: Why does scaling up language models reliably improve performance?
+  commentary: 语言模型的损失随规模、数据与计算上升而下降，已经被写成可外推的经验关系，但它首先是观测到的规律，而不是已经完成的机制理论。把「往往能提升」和「为何如此、算力应如何在模型与数据之间分配、能走多远」分开，才能读懂后来的修正。
+  source_name: arXiv — Kaplan et al. (2020)
+  source_url: https://arxiv.org/abs/2001.08361
+  author: Jared Kaplan, Sam McCandlish, Tom Henighan, Tom B. Brown, Benjamin Chess, Rewon Child, Scott Gray, Alec Radford, Jeffrey Wu, and Dario Amodei
+  source_type: curated
+  tags:
+  - 缩放定律
+  - 大语言模型
+  - 计算最优
+  - 训练数据
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-02'
+    consensus:
+      label: 在已研究的尺度范围内，语言模型的交叉熵损失随模型规模、数据量和训练计算一起扩大而平滑下降，是被多次独立拟合的经验规律；计算最优的模型–数据分配后来被修正，数据受约束时还要再加限定；「为什么会有这种幂律」则尚无被普遍接受的理论推导
+      note: >-
+        本题的主导文献是 Kaplan、McCandlish 等人 2020 年的预印本《Scaling Laws for Neural Language Models》（arXiv:2001.08361v1，2020 年 1 月 23 日）。作者把所报告的关系明确称为经验缩放定律，并在讨论中呼吁寻找能从中导出这些关系的理论框架。[1]
+        对「固定算力下应把计算更多用于更大模型还是更多数据」的修正，来自本次打开的 Hoffmann 等人《Training Compute-Optimal Large Language Models》（arXiv:2203.15556，提交于 2022 年 3 月 29 日；所打开 PDF 版权页标明 © 2023 DeepMind）。该文通过训练四百多个模型，主张模型规模与训练 token 数应大致按同等比例扩大，并训练了 Chinchilla 作为检验。[2]
+        当「独特数据」不再可以任意增加时，Muennighoff 等人在 NeurIPS 2023 的论文中给出了数据受约束条件下的经验修正：有限数据上重复训练到约 4 个 epoch，损失与使用全新数据相比变化很小，但更多重复会使继续增加计算的收益逐渐衰减至零。[3]
+        这三篇都是规模可观的经验拟合与验证，不是从第一性原理推出的定律；后两篇也没有推翻「一起扩大通常会降低损失」这一观测，而是改写了最优分配和数据上限。
+    summary: >-
+      Kaplan 等人研究的是 Transformer 语言模型在交叉熵损失上的经验缩放。他们报告：在另外两个因素不成瓶颈时，损失与模型非嵌入参数量 N、数据集大小 D、训练计算量 C 呈幂律关系，部分趋势跨越多个数量级；在相当宽的范围内，深度与宽度等形状超参数的影响则很弱。[1]
+      他们还报告：只要 N 与 D 一起扩大，性能可以可预期地改进；若只固定其中一个，则进入收益递减。按他们的拟合，过拟合惩罚依赖于比值 N^{0.74}/D——模型增大 8 倍时，大约只需把数据增大 5 倍即可避免这一惩罚。[1]
+      在固定计算预算、而对模型大小和数据量没有其他限制时，他们主张计算上更优的做法是训练非常大的模型，并在远未收敛时停止；此时数据需求随计算增长得很慢，文中写成 D ∼ C^{0.27}。[1] 更大的模型也更样本高效。这些是拟合出来的经验规则。作者在讨论中把它们比作理想气体定律那样的宏观关系，并明确希望将来有一种「统计力学」能从底下把这些「热力学」关系推导出来。[1]
+
+
+      Hoffmann 等人针对同一问题做了另一组大规模实验。他们训练了四百多个从约 7,000 万到超过 160 亿参数、在 50 亿到 5,000 亿 token 上训练的语言模型，并主张：就计算最优训练而言，模型规模与训练 token 数应当同等扩大——模型每翻倍，token 数也应翻倍。[2]
+      他们认为，当时许多大模型在扩大计算时主要增加参数、而把训练数据大致固定在约 3,000 亿 token 附近，因而显著训练不足。作为检验，他们用与 Gopher 相同的计算预算训练了预测中计算最优的 Chinchilla：70 亿参数、1.4 万亿 token（文中称数据量约为 Gopher 的 4 倍），并报告它在一系列下游任务上超过 Gopher（2,800 亿参数）以及 GPT-3、Jurassic-1、Megatron-Turing NLG 等更大模型。[2]
+
+
+      上述两条路线都假定还可以找到足够的新数据。Muennighoff 等人则考察独特数据有限、因而必须重复使用语料的情形。在最多约 9,000 亿训练 token、90 亿参数的实验范围内，他们发现：固定计算预算下，重复数据训练到约 4 个 epoch，损失与使用独特数据相比变化可以忽略；但更多重复之后，继续增加计算的价值会逐渐衰减到零。[3]
+      因此，目前较有把握的是：在数据与计算跟得上的区间里，扩大规模确实伴随可预测的损失下降；至于算力应如何在参数与数据之间分配，以及数据重复能把这条曲线延长多远，则是后续经验工作给出的限定，而不是 2020 年那组指数的最终形式。为什么会有近似幂律，仍然是开放的理论问题。
+    definitions:
+    - term: 缩放定律（scaling laws）
+      text: >-
+        在 Kaplan 等人的用法里，指语言模型交叉熵损失与模型规模、数据量和训练计算量之间被拟合出来的经验幂律关系。它们是对观测趋势的定量概括，作者并未将其表述为已从微观训练动力学推导出来的定理。[1]
+    - term: 计算最优（compute-optimal）
+      text: >-
+        在给定训练计算预算下，如何选择模型大小和训练 token 数，以使损失（或下游表现）尽可能好。Kaplan 等人给出的分配偏向「更大的模型、相对较少的数据、并在收敛前停止」；Hoffmann 等人则主张模型大小与 token 数应大致按同等比例扩大。[1][2]
+    - term: 数据受约束的缩放（data-constrained scaling）
+      text: >-
+        Muennighoff 等人考察的情形：可用于训练的独特文本不再能随计算预算任意增加，因而必须重复使用已有数据。他们提出并拟合了把重复 token 的价值递减考虑在内的计算最优缩放关系。[3]
+    milestones:
+    - year: '2020'
+      name: Kaplan 等人发布《神经网络语言模型的缩放定律》
+      explanation: >-
+        arXiv:2001.08361v1，2020 年 1 月 23 日。Jared Kaplan 的署名单位为 Johns Hopkins University 与 OpenAI，其余作者署名为 OpenAI；Kaplan 与 Sam McCandlish 标明为 equal contribution 并主导研究。[1]
+    - year: '2022'
+      name: Hoffmann 等人发布 Chinchilla 计算最优训练结果
+      explanation: >-
+        arXiv:2203.15556，提交于 2022 年 3 月 29 日。通讯作者邮箱为 DeepMind 域名，所打开 PDF 版权页标明 © 2023 DeepMind。Jordan Hoffmann、Sebastian Borgeaud、Arthur Mensch 与 Laurent Sifre 标明为 equal contributions。[2]
+    - year: '2023'
+      name: Muennighoff 等人发表数据受约束条件下的缩放定律
+      explanation: >-
+        正式版本为 NeurIPS 2023 会议论文《Scaling Data-Constrained Language Models》。本次写作主要依据 arXiv:2305.16264v5（2025 年 6 月 28 日）及同期打开的 NeurIPS 正式 PDF。署名单位按该 PDF 首页脚注：多数作者为 Hugging Face，Boaz Barak 为 Harvard University，Sampo Pyysalo 为 University of Turku。[3]
+    views:
+    - position: 在另外两个因素不成瓶颈时，语言模型损失与参数量、数据量和训练计算量呈平滑的幂律关系；计算最优训练倾向于用很大的模型、相对不多的数据，并在远未收敛时停止
+      consensus_role: 2020 年以来被广泛引用的经验出发点；其「算力应更多给模型而不是数据」的分配方案后来被 Chinchilla 一类工作修正，但其「规模一起扩大则损失平滑下降」的观测仍是后续研究的背景
+      evidence:
+        label: 对 Transformer 语言模型交叉熵损失的大规模经验拟合，而不是从优化理论推出的定理
+        note: >-
+          作者在摘要中写到，部分趋势跨越七个数量级以上；在正文要点中则写，与 N、D、C 的幂律在另外两项不成瓶颈时跨越六个数量级以上，并且在已观测的高端「未见偏离」，尽管性能在损失到达零之前终将趋于平坦。[1]
+          关于过拟合惩罚随 N^{0.74}/D 变化、数据需求 D ∼ C^{0.27} 等具体指数，都是该文拟合结果，不应当成与架构、数据分布无关的普适常数。附录还列出对批次大小外推、小数据机制、正则化和计算估计等方面的保留。[1]
+          作者自己也指出，尚不清楚哪些结果依赖于自然语言数据的结构、哪些是普遍的，并希望有理论框架来系统理解这些定律的限度。[1]
+      holders:
+      - name: Jared Kaplan
+        identity: >-
+          该文共同第一作者（与 Sam McCandlish equal contribution），署名单位为 Johns Hopkins University 与 OpenAI，文首标明二人 led the research。[1]
+      - name: Sam McCandlish, Tom Henighan, Tom B. Brown, Benjamin Chess, Rewon Child, Scott Gray, Alec Radford, Jeffrey Wu, and Dario Amodei
+        identity: >-
+          共同作者，均署名为 OpenAI。文首 Contributions 说明：Henighan 贡献 LSTM 实验；Brown、Child、Gray 与 Radford 开发优化的 Transformer 实现；Wu、Chess 与 Radford 开发文本数据集；Amodei 在整个项目中提供指导。[1]
+      argument: >-
+        这篇论文要回答的，首先不是「智能为何涌现」，而是一个更窄、也更可测量的问题：语言模型的交叉熵损失如何随规模变化。作者把规模拆成三个必须一起考虑的因子：非嵌入参数量、数据量和训练计算量。在他们的实验范围内，这三者各自与损失呈幂律关系，而网络偏深还是偏宽的影响相对很小。[1]
+        由此得到的实践含义是：只堆模型或只堆数据都会进入收益递减；而在计算预算给定时，他们主张把更多资源用于更大的模型，并在收敛之前结束训练，因为大模型更样本高效。[1]
+        必须同时记住，这些是拟合曲线，不是机制说明。作者把它们比作理想气体定律那样的宏观关系，并写道，若能找到据以推导出这些关系的「统计力学」，才可能更系统地看出定律在何处失效。[1] 后一点至今仍是开放问题。文中「更大的模型可能比更大的数据更重要」这一判断，也正是随后 Chinchilla 工作直接重新检验的命题。
+      quotes:
+      - text: >-
+          Performance has a power-law relationship with each of the three scale factors N, D, C when not bottlenecked by the other two, with trends spanning more than six orders of magnitude (see Figure 1). We observe no signs of deviation from these trends on the upper end, though performance must flatten out eventually before reaching zero loss.
+        text_zh: >-
+          在另外两个因素不成瓶颈时，性能与三个规模因子 N、D、C 中的每一个都呈幂律关系，趋势跨越六个数量级以上（见图 1）。我们在高端没有观察到这些趋势出现偏离的迹象，尽管性能在到达零损失之前终将趋于平坦。
+        attribution: Jared Kaplan, Sam McCandlish, et al., Scaling Laws for Neural Language Models
+        locator: arXiv:2001.08361v1，第 3 页，§1.1 Summary，「Smooth power laws」条
+        ref: 1
+      - text: >-
+          It would also be exciting to find a theoretical framework from which the scaling relations can be derived: a ‘statistical mechanics’ underlying the ‘thermodynamics’ we have observed. Such a theory might make it possible to derive other more precise predictions, and provide a systematic understanding of the limitations of the scaling laws.
+        text_zh: >-
+          若能找到一个可从中导出这些缩放关系的理论框架，也会令人振奋：一种位于我们所观测到的「热力学」之下的「统计力学」。这样的理论或许使我们能够推出其他更精确的预测，并系统理解缩放定律的限度。
+        attribution: Jared Kaplan, Sam McCandlish, et al., Scaling Laws for Neural Language Models
+        locator: arXiv:2001.08361v1，第 19 页，§8 Discussion
+        ref: 1
+    - position: 就固定计算预算下的最优训练而言，模型规模与训练 token 数应大致按同等比例扩大；按较早「主要增大模型、数据大致保持不变」的做法训练的许多大模型是训练不足的
+      consensus_role: 对 Kaplan 等人计算最优分配的重要经验修正，并在随后的大模型训练中被广泛讨论；它修正的是分配，而不是「规模扩大通常降低损失」这一更粗的观测
+      evidence:
+        label: 四百多个模型的训练曲线与等损失分析，外加用同一计算预算训练的 Chinchilla 与先前更大模型的下游比较
+        note: >-
+          实验范围是约 7,000 万到超过 160 亿参数、50 亿到 5,000 亿 token；Chinchilla 本身是 700 亿参数、在 1.4 万亿 token 上训练，用以检验外推，而不是把外推范围直接测到 7,000 亿参数。[2]
+          文中对比 Kaplan 等人的外推时写到：后者相当于在增加计算时让模型大小增加约 5.5 倍、训练 token 只增加约 1.8 倍；他们自己的结果则是两者按同等比例扩大。[2] 这些倍数是该文对 Kaplan 方案的转述与对照，不应脱离原文的拟合设定单独使用。
+          下游比较（包括 MMLU 上 67.5% 的平均准确率、较 Gopher 提高逾 7 个百分点）是作者报告的评测数字，评估协议与数据集细节以原文为准。[2]
+      holders:
+      - name: Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, and Laurent Sifre
+        identity: >-
+          该文标明的 equal contributions 四位作者，也是通讯作者，邮箱域名为 deepmind.com。版权页标明 © 2023 DeepMind。[2]
+      - name: Elena Buchatskaya, Trevor Cai, Eliza Rutherford, Diego de Las Casas, Lisa Anne Hendricks, Johannes Welbl, Aidan Clark, Tom Hennigan, Eric Noland, Katie Millican, George van den Driessche, Bogdan Damoc, Aurelia Guy, Simon Osindero, Karen Simonyan, Erich Elsen, Jack W. Rae, and Oriol Vinyals
+        identity: >-
+          共同作者。正文与致谢将该工作放在 DeepMind 的研究环境中；本次未在文中逐一核对每位作者的科室头衔，故不以个人职称署名。[2]
+      argument: >-
+        如果损失确实随计算平滑下降，接下来的关键问题就是：同样多的计算，应该用来把模型做得更大，还是用来看更多的数据？Hoffmann 等人认为，当时的主流实践受 Kaplan 等人分配方案和 GPT-3 训练设置的影响，在增加计算时主要增加参数，而把训练 token 数大致留在约 3,000 亿，因而把许多大模型留在了训练不足的区域。[2]
+        他们用三种预测方法得到一致的方向：计算最优的路径上，模型大小和 token 数应差不多同样快地增长。Chinchilla 是对这一预测的一次直接检验——用与 Gopher 相同的计算，把参数从 2,800 亿降到 700 亿，把数据增至 1.4 万亿 token。作者报告，这个更小的模型在大量下游评测上反而更好，推理和微调的计算也更省。[2]
+        这一结果没有取消缩放，它改写的是「把新增计算花在哪里」。它也把「为何损失会按幂律下降」这个问题原封留下：作者提供的是新的经验分配规则和一次大规模验证，而不是新的微观机制。
+      quotes:
+      - text: >-
+          By training over 400 language models ranging from 70 million to over 16 billion parameters on 5 to 500 billion tokens, we find that for compute-optimal training, the model size and the number of training tokens should be scaled equally: for every doubling of model size the number of training tokens should also be doubled.
+        text_zh: >-
+          通过训练四百多个从 7,000 万到超过 160 亿参数、在 50 亿到 5,000 亿 token 上训练的语言模型，我们发现：就计算最优训练而言，模型规模与训练 token 数应当同等扩大——模型每翻倍，训练 token 数也应翻倍。
+        attribution: Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Laurent Sifre, et al., Training Compute-Optimal Large Language Models
+        locator: arXiv:2203.15556（所打开 PDF 页眉为 v1，2022 年 3 月 29 日），首页摘要
+        ref: 2
+      - text: >-
+          Instead, we find that model size and the number of training tokens should be scaled in equal proportions.
+        text_zh: >-
+          相反，我们发现模型大小与训练 token 数应按同等比例扩大。
+        attribution: Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Laurent Sifre, et al., Training Compute-Optimal Large Language Models
+        locator: arXiv:2203.15556，首页引言对照 Kaplan et al. (2020) 的段落
+        ref: 2
+    - position: 当独特数据有限时，把已有语料重复使用到约 4 个 epoch，损失仍可接近使用全新数据的结果；但更多重复会使继续增加计算的收益衰减，最终趋于零
+      consensus_role: 对「只要按计算最优比例继续增加数据即可外推」这一前提的重要限定；结论来自 2023 年的一组受控实验，不是对全部数据重复策略的终局判决
+      evidence:
+        label: 约 400 次训练、参数量至约 90 亿、训练 token 至约 9,000 亿的经验拟合，并提出把重复数据价值递减写进计算最优公式
+        note: >-
+          作者明确把先前工作（包括 Chinchilla）的前提概括为：支持缩放所需的数据被假定是无限的。[3] 他们的实验回答的是独特数据固定时如何分配计算，而不是互联网上究竟还剩多少文本。
+          「最多约 4 个 epoch 时损失差异可忽略、更多重复后收益衰减至零」是在该文实验范围内报告的规律；具体拐点会随数据质量、过滤和任务而变，原文也讨论了加入代码数据等补充办法。[3]
+          本次打开的是 arXiv v5（2025 年 6 月 28 日）及 NeurIPS 2023 正式 PDF，二者首页均标明为第 37 届 NeurIPS。摘句依据这两份全文中一致的摘要与结论表述。
+      holders:
+      - name: Niklas Muennighoff, Alexander M. Rush, Teven Le Scao, Aleksandra Piktus, Nouamane Tazi, Thomas Wolf, and Colin Raffel
+        identity: >-
+          arXiv:2305.16264v5 / NeurIPS 2023 论文作者，首页脚注署名为 Hugging Face。[3]
+      - name: Boaz Barak
+        identity: 同一论文作者，首页脚注署名为 Harvard University。[3]
+      - name: Sampo Pyysalo
+        identity: 同一论文作者，首页脚注署名为 University of Turku。[3]
+      argument: >-
+        若计算最优真的要求数据和模型一起增长，那么可预见的限制之一就是：高质量独特文本可能无法无限增加。Muennighoff 等人把问题改写成：在独特数据固定时，把额外计算用于更多参数还是更多 epoch，以及重复到何时仍然值得。[3]
+        他们的主要经验结论并不戏剧化：重复几个 epoch 并不等于浪费；在他们的设置里，到大约 4 个 epoch 之前，损失几乎可以赶上使用同等数量独特数据的训练。但重复不能无限地代替新数据——再增加 epoch，新增计算的回报会越来越小，终至接近零。[3]
+        这一点把缩放从「一条可以沿算力轴无限延长的幂律」改回「一条在数据约束下会弯曲的经验曲线」。它没有解释幂律从何而来，但说明了这条经验规则在何种资源条件下不再按原来的方式外推。
+      quotes:
+      - text: >-
+          We find that with constrained data for a fixed compute budget, training with up to 4 epochs of repeated data yields negligible changes to loss compared to having unique data. However, with more repetition, the value of adding compute eventually decays to zero.
+        text_zh: >-
+          我们发现，在数据受约束且计算预算固定时，用重复数据训练到最多 4 个 epoch，损失与拥有独特数据相比变化可以忽略。然而，随着更多重复，继续增加计算的价值最终会衰减到零。
+        attribution: Niklas Muennighoff, Alexander M. Rush, Boaz Barak, et al., Scaling Data-Constrained Language Models
+        locator: arXiv:2305.16264v5 与 NeurIPS 2023 正式 PDF，第 1 页摘要（两份文本此处一致）
+        ref: 3
+    open_parts: >-
+      现有文献清楚记录的是经验规律及其边界条件，而不是「扩大规模为何会提升性能」的机制理论。Kaplan 等人已写明，他们希望有一种能导出这些关系、并系统说明其限度的理论框架，但该文本身并不提供这一推导。[1]
+      计算最优分配对数据分布、训练日程、重复使用和下游指标是否普遍成立，仍随实验设置而修正：Chinchilla 改写了 2020 年的分配，数据约束工作又给「继续增加 token」加上了重复收益递减。[2][3]
+      损失的平滑下降是否对应下游能力的平滑提升，Kaplan 等人只作为需要另查的问题提出，并提醒「多即不同」；本次没有打开专门讨论涌现能力或其是否为度量假象的论文，故不把涌现写成已核对的结论。
+      同样，关于互联网高质量文本何时耗尽、合成数据能否替代独特数据，也不在本次打开的三篇论文的直接测量范围之内。
+    references:
+    - id: 1
+      citation: >-
+        Kaplan, J., McCandlish, S., Henighan, T., Brown, T. B., Chess, B., Child, R., Gray, S., Radford, A., Wu, J., & Amodei, D. (2020). Scaling laws for neural language models. arXiv:2001.08361v1. 本次打开并据以摘句的 PDF：https://arxiv.org/pdf/2001.08361
+      url: https://arxiv.org/pdf/2001.08361
+    - id: 2
+      citation: >-
+        Hoffmann, J., Borgeaud, S., Mensch, A., Buchatskaya, E., Cai, T., Rutherford, E., de Las Casas, D., Hendricks, L. A., Welbl, J., Clark, A., Hennigan, T., Noland, E., Millican, K., van den Driessche, G., Damoc, B., Guy, A., Osindero, S., Simonyan, K., Elsen, E., Rae, J. W., Vinyals, O., & Sifre, L. (2022). Training compute-optimal large language models. arXiv:2203.15556. 所打开 PDF 页眉为 v1（2022 年 3 月 29 日），版权页标明 © 2023 DeepMind。本次打开并据以摘句的 PDF：https://arxiv.org/pdf/2203.15556
+      url: https://arxiv.org/pdf/2203.15556
+    - id: 3
+      citation: >-
+        Muennighoff, N., Rush, A. M., Barak, B., Le Scao, T., Piktus, A., Tazi, N., Pyysalo, S., Wolf, T., & Raffel, C. (2023). Scaling data-constrained language models. In Advances in Neural Information Processing Systems 36 (NeurIPS 2023). 本次打开 NeurIPS 论文页 https://papers.nips.cc/paper_files/paper/2023/hash/9d89448b63ce1e2e8dc7af72c984c196-Abstract-Conference.html 与正式 PDF，并据以核对摘要；摘句同时对照 arXiv:2305.16264v5（2025 年 6 月 28 日），https://arxiv.org/pdf/2305.16264
+      url: https://arxiv.org/pdf/2305.16264
