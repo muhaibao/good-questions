@@ -1,0 +1,932 @@
+- id: 2026-12-03-ai-emergent
+  date: '2026-12-03'
+  category: ai
+  title_zh: 大语言模型是否具有「涌现能力」？
+  title_en: Do large language models have emergent abilities?
+  commentary: 规模扩大时，有些任务上的表现看起来会从接近随机一下子变得很好。这究竟是模型行为的突然质变，还是特定评分方式制造出的视觉效果，把「能力是否涌现」从一句口号变成了可以检验的方法学争论。
+  source_name: Transactions on Machine Learning Research — Wei et al. (2022)
+  source_url: https://arxiv.org/abs/2206.07682
+  author: Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Borgeaud, Dani Yogatama,
+    Maarten Bosma, Denny Zhou, Donald Metzler, Ed H. Chi, Tatsunori Hashimoto, Oriol Vinyals, Percy Liang,
+    Jeff Dean, and William Fedus
+  source_type: curated
+  tags:
+  - 涌现能力
+  - 大语言模型
+  - 缩放
+  - 评测指标
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-03'
+    consensus:
+      label: 较大模型在某些下游任务上可以显著优于较小模型，这一点很少有人否认；但这些能力是否构成不可由小模型表现外推的「突然质变」，则已是实质性争论
+      note: 本题以 Jason Wei 等人 2022 年 8 月发表于 Transactions on Machine Learning Research 的综述 “Emergent Abilities
+        of Large Language Models” 为一手起点。本次打开并核对的是 arXiv:2206.07682v2（2022 年 10 月 26 日），页码按该 PDF。作者单位按文首标注为
+        Google Research、Stanford University、UNC Chapel Hill 与 DeepMind。[1] 对立的方法学批评以 Rylan Schaeffer、Brando
+        Miranda 与 Sanmi Koyejo 2023 年 5 月 22 日的 arXiv:2304.15004v2 为准；三人署名为斯坦福大学计算机科学，文首仍标明 “Preprint.
+        Under review.” 本次未打开其后可能的会议正式版，故不使用会议论文的页码。[2]
+    summary: Wei 等人把大语言模型的「涌现能力」收成一个可操作的定义：一种能力在较小模型中不存在，却在较大模型中出现，因而不能只靠外推较小模型的表现来预测。[1] 他们把更一般的「涌现」追溯到
+      Philip Anderson 1972 年论文 “More Is Different” 的思路，并采用 “定量变化导致行为的质变” 这一概括。[1] 在该定义下，他们汇编了少样本提示（few-shot
+      prompting）以及思维链等增强提示策略中的例子：在以训练计算量或参数量为横轴的缩放曲线上，一些任务会长期停留在随机水平，直到某个尺度之后才明显超过随机。[1] 作者同时写明，涌现并非某种能力的不变属性，它会随数据质量、训练是否充分等因素而变化，论文的目标也不是宣称存在一个普遍的尺度阈值。[1]
+      Schaeffer 等人则把「锐度」（看起来瞬间从无到有）和「不可预测性」（转变发生在事先看不到的尺度）当作该主张最引人注意的两点，并给出替代说明：当研究者选用对逐 token 错误率作非线性或间断变换的指标时，平滑的进步也可以看起来像突然涌现；改用线性或连续指标，或改进统计，许多表观涌现会消失。[2]
+      他们还报告，在对 BIG-Bench 上手注任务–指标–模型族三元组的分析中，超过 92% 被主张的涌现出现在 Multiple Choice Grade 与 Exact String Match
+      这两种指标下，前者是间断的，后者是非线性的。[2] 因此，当前比较稳妥的说法是：规模与某些任务上的成功相关，已被多次观察到；把这些成功理解为「不可预测的能力突变」，则取决于指标选择，不能当成已经结案的模型定律。
+    definitions:
+    - term: 涌现能力（emergent abilities of large language models）
+      text: Wei 等人的操作性定义：一种能力在较小规模模型中不存在，却在较大规模模型中出现，因而不能通过对较小模型表现改进的简单外推来预测。[1] Schaeffer 等人在引用这一定义时，进一步把争论焦点收在「锐度」与「不可预测性」两点上。[2]
+    - term: 涌现（emergence，一般用法）
+      text: Wei 等人采用的一般表述是：系统中的定量变化导致行为的质变；他们写明此表述改编自 Steinhardt (2022)，并植根于 Anderson 1972 年的 “More Is
+        Different”。[1] 这是对一个更古老概念的工作定义，不是一条已证明的物理定理。
+    - term: 非线性或间断指标（nonlinear or discontinuous metrics）
+      text: Schaeffer 等人用来解释表观涌现的关键概念：若评价指标对模型的逐 token 错误率作非线性或间断变换（例如只有选中正确选项才记 1 分的 Multiple Choice
+        Grade，或要求字符串完全匹配的 Exact String Match），即使底层错误率随尺度平滑下降，曲线也可能看起来像突然跃迁。[2]
+    milestones:
+    - year: '2022'
+      name: Wei 等人在 TMLR 发表关于大语言模型涌现能力的综述
+      explanation: Transactions on Machine Learning Research，2022 年 8 月。文首作者单位为 Google Research、Stanford
+        University、UNC Chapel Hill 与 DeepMind。本次核对 arXiv:2206.07682v2。[1]
+    - year: '2023'
+      name: Schaeffer、Miranda 与 Koyejo 提出「涌现或为度量幻象」的替代说明
+      explanation: arXiv:2304.15004v2，2023 年 5 月 22 日，署名为斯坦福大学计算机科学。文中以 InstructGPT/GPT-3、BIG-Bench 元分析以及视觉任务上的指标操纵来检验其预测。[2]
+    views:
+    - position: 某些下游能力会在较小模型上接近随机，而在较大模型上明显出现，因而不能由较小模型的缩放曲线直接外推
+      consensus_role: 提出「涌现能力」操作性定义并汇编例证的原初立场；它描述的是特定任务与评测设置下的缩放形态，而不是一条关于一切能力的普遍定律
+      evidence:
+        label: 对先前工作中少样本提示与增强提示例子的综述，而非一项新的统一实验
+        note: Wei 等人在文中给出少样本提示下的涌现定义，并以跨五个模型家族的八个例子（其图 2）作为图示：在达到某一尺度前表现为随机，此后显著高于随机。[1] 这些点各自来自先前文献中的模型，而不是作者对同一训练运行做的单一受控实验。作者也强调，涌现依赖数据与训练是否充分，并不声称某个固定计算量或参数量是普遍阈值。[1]
+      holders:
+      - name: Jason Wei
+        identity: 2022 年 TMLR 综述的第一作者，文首邮箱与单位标注为 Google Research（jasonwei@google.com）。[1]
+      - name: Yi Tay, William Fedus 等共同作者
+        identity: 同一篇综述的共同作者。文首把作者分别归入 Google Research、Stanford University、UNC Chapel Hill 与 DeepMind
+          四类单位；例如 Rishi Bommasani、Tatsunori Hashimoto 与 Percy Liang 标注为斯坦福，Colin Raffel 标注为 UNC Chapel
+          Hill，Sebastian Borgeaud、Dani Yogatama 与 Oriol Vinyals 标注为 DeepMind。[1]
+      argument: 如果一条能力的缩放曲线在小尺度上一直贴着随机基线，那么只根据这些小模型去外推一条平滑的改进曲线，并不能预见到它后来会突然变得可用。Wei 等人正是在这个意义上把「涌现」和已经相当规律的损失缩放定律对照起来：后者在很宽的计算量范围内可以方法性地预测，而某些下游任务则不然。[1]
+        这并不自动等于模型内部发生了某种类似于相变的新机制，但它确实提出了一个需要解释的现象：为什么换一种任务或提示方式，曲线形态会与损失的平滑下降如此不同。后文把思维链等策略也放入同一框架，表明「涌现」被用来描述一类评测现象，而不是单一基准上的一个数字。[1]
+      quotes:
+      - text: We consider an ability to be emergent if it is not present in smaller models but is present
+          in larger models. Thus, emergent abilities cannot be predicted simply by extrapolating the performance
+          of smaller models.
+        text_zh: 我们认为，一种能力若在较小模型中不存在、却在较大模型中存在，便是涌现的。因此，涌现能力不能只通过外推较小模型的表现来预测。
+        attribution: Jason Wei et al., Emergent Abilities of Large Language Models
+        locator: arXiv:2206.07682v2，第 1 页，摘要
+        ref: 1
+      - text: An ability is emergent if it is not present in smaller models but is present in larger models.
+        text_zh: 一种能力若在较小模型中不存在、却在较大模型中存在，便是涌现的。
+        attribution: Jason Wei et al., Emergent Abilities of Large Language Models
+        locator: arXiv:2206.07682v2，第 2 页，第 2 节定义
+        ref: 1
+    - position: 许多被报告的「突然涌现」，主要来自非线性或间断的评价指标，而不是模型输出随尺度发生了不可预测的根本转变
+      consensus_role: 对该主张最重要的方法学批评之一；它削弱的是「锐而不可预测」这一读法，并不否认较大模型可以在同一任务上得到更高的分数
+      evidence:
+        label: 对 InstructGPT/GPT-3 家族的预测检验、对 BIG-Bench 涌现标注的元分析，以及在视觉任务上通过改换指标「制造」表观涌现
+        note: 关于「超过 92%」这一数字，作者依据的是对先前手注的任务–指标–模型族三元组的再分析：涌现只出现在 4/39 种指标下，其中两种指标（Multiple Choice Grade
+          与 Exact String Match）占了被主张涌现的 92% 以上。[2] 这不是对所有可能任务的穷尽普查。作者开篇把怀疑对象明确限制为「作为模型尺度函数的、尖锐且不可预测的输出变化」，而不是一切形式的能力增长。[2]
+          本次打开的是预印本，不是已经分页的会议正式文本。
+      holders:
+      - name: Rylan Schaeffer, Brando Miranda, and Sanmi Koyejo
+        identity: arXiv:2304.15004v2 的三位作者，文首单位一律写作 Computer Science, Stanford University。[2]
+      argument: 即便模型的逐 token 错误率随着尺度平滑下降，只要评分规则是「整题全对才给分」或「必须与标准答案字符串完全一致」，小的进步就不会显示在曲线上，直到错误率低到跨过那条硬阈值。这时曲线会看起来像突然折起。Schaeffer
+        等人的策略是把指标本身当作自变量：同一组模型输出，换连续或线性的计分，涌现形态往往消失；反过来，在并非语言模型的视觉网络上，也可以靠改指标制造出从未被这样报告过的「涌现」。[2] 若这一说明成立，那么需要解释的就不再是「何种神秘能力在某一秘密尺度上突然具备」，而首先是「我们是否在用一种会把平滑进步画成跳跃的尺子」。它并不排除将来在连续指标下仍可能看到真正突然的变化，但把举证责任推回给主张涌现是模型行为根本转变的一方。[2]
+      quotes:
+      - text: Specifically, nonlinear or discontinuous metrics produce apparent emergent abilities, whereas
+          linear or continuous metrics produce smooth, continuous, predictable changes in model performance.
+        text_zh: 具体而言，非线性或间断的指标会产生表面上的涌现能力，而线性或连续的指标则产生平滑、连续、可预测的模型性能变化。
+        attribution: Rylan Schaeffer, Brando Miranda, and Sanmi Koyejo, Are Emergent Abilities of Large
+          Language Models a Mirage?
+        locator: arXiv:2304.15004v2，第 1 页，摘要
+        ref: 2
+      - text: Via all three analyses, we provide evidence that alleged emergent abilities evaporate with
+          different metrics or with better statistics, and may not be a fundamental property of scaling
+          AI models.
+        text_zh: 通过全部三项分析，我们提供的证据表明：被主张的涌现能力会随着改换指标或改进统计而消失，并且可能并不是规模化人工智能模型的一项根本属性。
+        attribution: Rylan Schaeffer, Brando Miranda, and Sanmi Koyejo, Are Emergent Abilities of Large
+          Language Models a Mirage?
+        locator: arXiv:2304.15004v2，第 1 页，摘要末句
+        ref: 2
+    open_parts: 第一，Wei 等人汇编的是既有评测曲线，没有在同一受控训练过程里系统分离「指标」与「内部计算」；Schaeffer 等人则主要固定模型输出、改变指标。两边都还没有一种被普遍接受的、与指标无关的「能力突变」判据。[1][2]
+      第二，即便某些曲线在连续指标下变平滑，仍可能存在其他任务或更大规模上的非线性；本次没有把 2023 年之后的后续评测或反批评逐篇打开，故不把争论写成已经结束。第三，把「不可预测的能力出现」直接延伸到危险能力或安全风险，是
+      Schaeffer 等人提到的一种关切，但那是规范与预测问题，超出了两篇论文已经检验的范围。[2]
+    references:
+    - id: 1
+      citation: Wei, J., Tay, Y., Bommasani, R., Raffel, C., Zoph, B., Borgeaud, S., Yogatama, D., Bosma,
+        M., Zhou, D., Metzler, D., Chi, E. H., Hashimoto, T., Vinyals, O., Liang, P., Dean, J., & Fedus,
+        W. (2022). Emergent abilities of large language models. Transactions on Machine Learning Research.
+        本次打开并核对的是 arXiv:2206.07682v2（2022 年 10 月 26 日），页码按该 PDF。https://arxiv.org/abs/2206.07682
+      url: https://arxiv.org/abs/2206.07682
+    - id: 2
+      citation: Schaeffer, R., Miranda, B., & Koyejo, S. (2023). Are emergent abilities of large language
+        models a mirage? arXiv:2304.15004v2. 本次打开并核对的是 2023 年 5 月 22 日版本，文首仍标注为预印本；页码按该 PDF。https://arxiv.org/abs/2304.15004
+      url: https://arxiv.org/abs/2304.15004
+- id: 2026-12-03-ai-parrots
+  date: '2026-12-03'
+  category: ai
+  title_zh: 大语言模型只是「随机鹦鹉」吗？
+  title_en: Are large language models just stochastic parrots?
+  commentary: 模型可以写出流畅、甚至像样的句子，并不等于它在传达自己所理解的意思。Bender 等人用「随机鹦鹉」把这一点说死：训练数据里只有形式，没有与形式配对的意义；真正要问的是，我们是否把流畅误认成了理解。
+  source_name: FAccT ’21 — Bender, Gebru, McMillan-Major & Shmitchell (2021)
+  source_url: https://dl.acm.org/doi/10.1145/3442188.3445922
+  author: Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, and Shmargaret Shmitchell
+  source_type: curated
+  tags:
+  - 随机鹦鹉
+  - 语言模型
+  - 意义
+  - 数据偏见
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-03'
+    consensus:
+      label: 该文提出的是一个关于语言模型训练目标与意义的理论判断，并附带关于环境成本、数据偏见与误用风险的论证；它不是一项已经判定「模型毫无语言能力」或「模型已经理解语言」的实验结论，学界对其比喻的力度存在明显分歧
+      note: '本题以 Emily M. Bender、Timnit Gebru、Angelina McMillan-Major 与 Shmargaret Shmitchell 2021 年 FAccT
+        论文 “On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?” 为一手文献。会议于 2021 年 3
+        月 3–10 日以线上形式举行，论文 DOI 为 10.1145/3442188.3445922，ACM 著录为 14 页，正文页码自 610 页起。文首标明 Bender 与 Gebru
+        为共同第一作者；单位分别为 University of Washington（Bender、McMillan-Major）、Black in AI（Gebru）以及 “The Aether”（Shmitchell）。[1]
+        本次打开并核对的是该文 PDF，引语页码按会议论文印刷页码。'
+    summary: Bender 等人并不是否认大语言模型能在基准上取得高分，而是追问：在只预测文本形式的训练制度下，这些高分是否被过度解读成了「理解」。他们把语言看作形式与意义的配对，并主张语言模型的训练数据「只有形式」，因而模型并不具有对意义的获取途径；由此，关于模型能力的声称必须被小心地限定。[1]
+      在第 6 节，他们把语言模型概括为：按照从海量训练数据中观察到的组合概率，把语言形式的序列胡乱拼接起来，却不指向意义——一只「随机鹦鹉」。[1] 同一节还强调，模型生成的文本并不奠基于交际意图、世界模型或对读者心智状态的模型，因为训练数据从未包含与听者分享思想，机器也没有这种能力。[1]
+      论文同时还讨论了不断做大模型所伴随的环境与财务成本、从互联网收集的训练数据对主导性观点的再现，以及人类对话者倾向把意义投射到本无意义之处，从而把合成文本误认为有含义。[1] 这些主张的强度并不相同：关于训练目标是形式分布、输出可以被人读成话语，是较少争议的观察；把由此推出「模型完全没有意义、只是鹦鹉」，则是一种需要论证的哲学与语言学判断，而不是已经由某一基准裁决的事实。
+    definitions:
+    - term: 随机鹦鹉（stochastic parrot）
+      text: Bender 等人在第 6 节给出的比喻：语言模型是一个系统，它把在海量训练数据中观察过的语言形式序列，依照关于它们如何组合的概率信息胡乱拼接起来，却不指向意义。[1] 这个词后来常被单独拿出使用，但原文是嵌在对危害与风险的讨论里，而不是一篇只讨论隐喻的短评。
+    - term: 形式与意义（form and meaning）
+      text: 文中引用 Bender 与 Koller 的理论观点：语言是形式与意义的配对（符号系统）；但语言模型的训练数据只有形式，因此模型并不具有对意义的获取途径，关于能力的声称必须仔细限定。[1]
+    - term: 交际意图（communicative intent）
+      text: 作者用来对照人类交际的概念：人类交流发生在共享共同地、并彼此知晓这一共享的个体之间，他们有要传达的交际意图，并在交流中为对方建模心智状态。作者认为语言模型的生成并不奠基于这类意图。[1]
+    milestones:
+    - year: '2021'
+      name: Bender、Gebru、McMillan-Major 与 Shmitchell 在 FAccT 发表「随机鹦鹉」一文
+      explanation: Conference on Fairness, Accountability, and Transparency (FAccT ’21)，2021 年 3 月 3–10
+        日，Virtual Event, Canada。ACM，纽约，14 页，DOI 10.1145/3442188.3445922。Bender 与 Gebru 为共同第一作者。[1]
+    views:
+    - position: 语言模型在训练中只接触形式而不接触意义，其流畅输出不应被当成已获得自然语言理解或交际意图的证据
+      consensus_role: 该文的核心理论立场；它约束的是对模型能力的解释，而不是否认基准分数可以上升
+      evidence:
+        label: 概念论证，辅以对当时已有的偏见、毒性与误用案例的文献综述，而不是一项新的对照实验
+        note: 「训练数据只有形式」是对语言模型目标函数与输入的理论刻画，其说服力取决于读者是否接受「意义必须来自形式之外的接地」。文中对偏见、过滤伤害边缘群体话语、环境成本的讨论，属于风险论证，即便有人不同意「鹦鹉」这一总括判断，这些经验性关切仍可单独成立。[1]
+          论文没有提供一项直接测量「模型是否具有意义」的新实验。
+      holders:
+      - name: Emily M. Bender
+        identity: 共同第一作者。文首单位为 University of Washington, Seattle, WA, USA，邮箱 ebender@uw.edu。[1]
+      - name: Timnit Gebru
+        identity: 共同第一作者。文首单位为 Black in AI, Palo Alto, CA, USA，邮箱 timnit@blackinai.org。[1]
+      - name: Angelina McMillan-Major and Shmargaret Shmitchell
+        identity: 共同作者。McMillan-Major 文首单位为 University of Washington；Shmitchell 文首单位写作 The Aether。[1]
+      argument: 如果一种系统只被训练去预测「下面一个形式是什么」，那么它尽可以学会局部的统计规律，并在测试集上表现得像是在做摘要、问答或翻译。但把这些表现读成「系统理解了所谈之事」，还需要额外的一步：说明意义是如何进入系统的。Bender
+        等人拒绝跨过这一步。他们担心的不只是哲学标签，还有实践后果：人类对话者习惯在语句背后补上一个有意图的说话者，于是更容易把合成文本当成某人对世界的主张，从而放大偏见、虚假或侮辱性话语的危害。[1]
+        「随机鹦鹉」因此既是对模型的描述，也是对评价实践的警告：不要让流畅度代替对接地与责任的说明。
+      quotes:
+      - text: 'an LM is a system for haphazardly stitching together sequences of linguistic forms it has
+          observed in its vast training data, according to probabilistic information about how they combine,
+          but without any reference to meaning: a stochastic parrot.'
+        text_zh: 语言模型是这样一个系统：它把在海量训练数据中观察过的语言形式序列，依照关于它们如何组合的概率信息胡乱拼接起来，却不指向意义——一只随机鹦鹉。
+        attribution: Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, and Shmargaret Shmitchell,
+          On the Dangers of Stochastic Parrots
+        locator: FAccT ’21，第 616 页，第 6 节
+        ref: 1
+      - text: Text generated by an LM is not grounded in communicative intent, any model of the world,
+          or any model of the reader’s state of mind. It can’t have been, because the training data never
+          included sharing thoughts with a listener, nor does the machine have the ability to do that.
+        text_zh: 语言模型生成的文本，并不奠基于交际意图、任何世界模型，或任何关于读者心智状态的模型。它也不可能如此奠基，因为训练数据从未包含与听者分享思想，这台机器也没有那样做的能力。
+        attribution: Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, and Shmargaret Shmitchell,
+          On the Dangers of Stochastic Parrots
+        locator: FAccT ’21，第 616 页附近，第 6 节（本次按所打开 PDF 的连续文本核对）
+        ref: 1
+    - position: 即便同意应谨慎对待「理解」一词，也不能从「训练目标是预测形式」直接推出模型对下游的意义敏感任务只有幻觉式的成功
+      consensus_role: 对该文最常见的限定读法：接受其风险警告，但拒绝把「随机鹦鹉」当成对一切能力声称的一票否决
+      evidence:
+        label: 概念性反驳，而不是本次另外打开的一篇对等实验论文
+        note: Bender 等人自己已经写到，关于 BERT、GPT-3 一类模型究竟从无监督语言建模中学到了何种语言结构，存在「BERTology」式的经验问题；他们同时认为，就语言技术工作而言，尚不清楚把大量精力用于在理解测试上「刷分」是否正当。[1]
+          本次没有再打开一篇专门反驳「随机鹦鹉」的对等长文来逐句核对，因此这一立场只作为对该文推理跨度的限定来陈述，不冒充已核对的某一反对者原文。
+      holders:
+      - name: （对该文推理跨度的限定，而非某一篇已核对的对等反驳论文的代表人物）
+        identity: 本次未把任何一篇专门反驳「随机鹦鹉」的论文作为一手文献打开，故不列出具体反对者姓名。下面的论证只用于划清原论文已经证明的与尚未证明的界限。[1]
+      argument: 「训练数据是形式序列」是对输入的正确描述，但它并不自动回答：从形式的统计规律里，是否能够恢复出对下游任务有用的结构，以及这些结构与人类所谈的「意义」重叠到什么程度。即便一个人接受意义必须接地，仍然可以主张：模型在问答、推理或翻译上的系统成功，需要一种比「纯属幻觉」更细的说明。Bender
+        等人要求「能力声称必须仔细限定」，这一点与要求「先有一套关于意义的理论，否则一切成功都不作数」，并不是同一强度的命题。[1] 更稳妥的读法是把「随机鹦鹉」视为对过度拟人化的纠正，而不是对模型内部学到了什么的最终清单。与此同时，文中关于数据偏见、过滤伤害和把合成话语误认为有责任主体的警告，并不依赖于人们是否接受这个比喻的最强形式。[1]
+      quotes:
+      - text: Furthermore, the tendency of human interlocutors to impute meaning where there is none can
+          mislead both NLP researchers and the general public into taking synthetic text as meaningful.
+        text_zh: 此外，人类对话者倾向于在本无意义之处赋予意义，这可能误导自然语言处理研究者和公众，把合成文本当成有含义的。
+        attribution: Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, and Shmargaret Shmitchell,
+          On the Dangers of Stochastic Parrots
+        locator: FAccT ’21，约第 611–612 页，引言部分对风险的概述（两栏排版；词句按所打开 PDF 的文本层核对）
+        ref: 1
+    open_parts: 第一，「意义」本身在哲学与语言学里就没有唯一标准，因而「模型有没有意义」很难被单一基准判决；原论文提供的是一种理论限定，不是一项判决性实验。[1] 第二，2021 年之后出现了更大规模的多模态与工具使用模型，它们是否改变了「训练数据只有形式」这一前提，需要打开相应的一手文献才能判断，本次不外推。第三，文中关于环境成本、数据文档债与双重用途的政策建议，属于规范讨论，其「应该把研究资源投向何处」并不由技术描述单独决定。[1]
+    references:
+    - id: 1
+      citation: 'Bender, E. M., Gebru, T., McMillan-Major, A., & Shmitchell, S. (2021). On the dangers
+        of stochastic parrots: Can language models be too big? In Proceedings of the 2021 ACM Conference
+        on Fairness, Accountability, and Transparency (FAccT ’21) (pp. 610–623). ACM. https://doi.org/10.1145/3442188.3445922
+        本次打开并核对该 PDF，正文印刷页码自 610 页起。'
+      url: https://dl.acm.org/doi/10.1145/3442188.3445922
+- id: 2026-12-03-biz-remote
+  date: '2026-12-03'
+  category: business
+  title_zh: 远程工作对谁更有利？
+  title_en: Who benefits from remote work?
+  commentary: 把「远程好不好」当成一个平均数，会把完全不同的岗位、企业阶段和选择效应搅在一起。能核对的证据，分别来自一家企业里的随机实验，以及后来按企业生命周期比较生产率的研究；它们回答的不是同一句口号。
+  source_name: NBER Working Paper 36067 — Gupta, Gupta & Simintzi (2026)
+  source_url: https://www.nber.org/papers/w36067
+  author: Abhinav Gupta, Arpit Gupta, and Elena Simintzi
+  source_type: curated
+  tags:
+  - 远程工作
+  - 生产率
+  - 创业企业
+  - 工作组织
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-03'
+    consensus:
+      label: 远程工作的效果显然是异质的，不能用一个正负号概括；在可核对的因果证据里，对可计量产出的特定岗位，居家工作可以提高个人产出，但晋升与社交成本仍存在；至于「创业企业比成熟企业更受益」，目前主要依据一篇
+        2026 年 11 月的工作论文，尚未构成与随机实验同等强度的定论
+      note: 近期讨论的直接由头，是 Abhinav Gupta、Arpit Gupta 与 Elena Simintzi 的 NBER Working Paper 36067，题为 “Who
+        Benefits from Remote Work?”，标注时间为 2026 年 11 月。作者单位按文首：Abhinav Gupta，University of North Carolina
+        at Chapel Hill；Arpit Gupta，New York University and NBER；Elena Simintzi，University of North Carolina
+        at Chapel Hill，Kenan-Flagler Business School，and CEPR and ECGI。[1] 这是工作论文，不是已经完成同行评议的期刊定稿，证据强度需按此理解。作为对照，本次同时打开
+        Nicholas Bloom、James Liang、John Roberts 与 Zhichun Jenny Ying 2015 年发表于 The Quarterly Journal of
+        Economics 第 130 卷的随机实验（第 165–218 页，doi:10.1093/qje/qju032）。Liang 在文中的身份可逐字核对：携程联合创始人，实验期间为非执行董事长，之后回到公司任
+        CEO；撰文期间他是斯坦福大学商学院博士生。其余三位作者的具体任职单位，在本次打开的抽印本首页未单独列出，故不臆补头衔。[2]
+    summary: 「谁从远程工作中受益」至少要分成三层。第一层是员工个人：在 Bloom 等人对携程上海呼叫中心的九个月随机实验里，自愿参加、并被随机分配在家工作的员工，业绩提高了 13%，其中
+      9 个百分点来自每个班次实际工作分钟数增加（休息、请假和病假减少），4 个百分点来自每分钟接听量提高（作者归因为更安静、更方便的环境）；满意度上升，离职率减半，但在控制业绩之后的晋升率下降。[2]
+      实验结束后公司推广自选，超过一半的人更换了选择，居家工作的业绩增益几乎翻倍至 22%，作者把这一点读成学习与选择效应。[2] 第二层是企业类型。Gupta、Gupta 与 Simintzi 用疫情前职业远程适宜度构造工具变量，比较不同生命周期阶段的企业。他们以
+      GitHub 提交作为程序员生产率的代理，报告：在从完全坐班转为完全灵活的范围内，远程创业企业的员工生产率秩相对远程成熟企业上升 12 个百分点（百分位），而 2020 年后转为远程的成熟企业，员工生产率秩下降
+      9 个百分点；平均效应接近零且不显著。[1] 作者提出两个机制：劳动力市场扩展（远程创业企业招聘率更高，可突破地理限制）以及股权激励对远程员工的对齐。[1] 第三层是外推限制。呼叫中心实验针对的是产出可计量、绩效薪酬比例高的岗位；Gupta
+      等人的主结果依赖代码提交秩、工具变量与企业年龄划分，并且仍是工作论文。两篇文献可以一起说明「效果是异质的」，但不能把任何一组数字写成对一切办公室工作的普遍答案。
+    definitions:
+    - term: 工作从家（working from home, WFH）
+      text: Bloom 等人在标题和开篇使用的用语，并注明也称 telecommuting 或 telework。他们的实验把工作地点作为唯一系统差异：居家组每周四天在家、一天到岗，从而把「在哪工作」与弹性工时等其他安排分开。[2]
+    - term: 生产率秩（productivity rank）
+      text: Gupta 等人在基线分析中，用 GitHub 提交来代理程序员生产率，并把结果表述为百分位秩的变化（满分为一百）。因此他们的「十二个百分点和九个百分点」首先是秩的移动，而不是已经换成美元或专利数的产出弹性。[1]
+    milestones:
+    - year: '2015'
+      name: Bloom、Liang、Roberts 与 Ying 发表携程呼叫中心的 WFH 随机实验
+      explanation: The Quarterly Journal of Economics，第 130 卷，第 165–218 页，2014 年 11 月 20 日 Advance Access。实验在约
+        16,000 名员工的纳斯达克上市公司携程进行，对象是自愿报名的呼叫中心员工，随机分配居家或在办公室工作九个月。[2]
+    - year: '2026'
+      name: Gupta、Gupta 与 Simintzi 发表关于「谁从远程工作受益」的 NBER 工作论文
+      explanation: NBER Working Paper 36067，2026 年 11 月。用职业远程适宜度作为工具变量，比较创业企业与成熟企业。[1]
+    views:
+    - position: 在产出可计量的特定岗位上，居家工作可以提高个人业绩并降低离职，但可能以晋升机会和社交接触为代价；允许事后自选会进一步放大增益
+      consensus_role: 来自大型企业内部随机实验的因果证据，外推范围受岗位类型限制
+      evidence:
+        label: 携程上海呼叫中心九个月随机对照实验，及随后的全员推广与再选择
+        note: 合格并自愿报名者约 249 人进入实验（约 503 人有兴趣）。作者比较了上海对照组与未参与实验的南通呼叫中心，认为未见因「抽签失败」而全面懈怠。质量指标没有变差。作者提醒：对象是较低薪酬、约一半报酬来自绩效的呼叫中心岗位，对业绩的直接含义限于这类工作。[2]
+          James Liang 与公司的关系已在文中披露，实验未接受携程资助，结果与论文未经任何人预先审查，并获得斯坦福大学 IRB 批准。[2]
+      holders:
+      - name: Nicholas Bloom, James Liang, John Roberts, and Zhichun Jenny Ying
+        identity: 2015 年 QJE 论文的四位作者。文中可逐字核对的是：James Liang 为携程联合创始人，实验期间任非执行董事长，之后回到公司任 CEO；撰文期间为斯坦福大学商学院博士生。实验获得斯坦福大学
+          IRB 批准。其余作者的院系头衔在本次打开的抽印本中未单独印出，故不臆补。[2]
+      argument: 如果人们担心的是「在家会偷懒」，那么这篇实验给出的，是一个相反方向的、可核对的平均数：至少在这家公司的呼叫中心里，自愿且随机分配的居家组工作得更久、每分钟接听更多，离职更少。[2]
+        与此同时，控制业绩后的晋升变少，以及后来有人因孤独而回到办公室，说明「受益」并不是单纯的产量故事。推广阶段超过一半的人改变选择、增益升至 22%，进一步表明：把居家当成强制安排，和把居家当成可学习、可退出的选项，效果会不一样。[2]
+        它不能回答研发团队、管理层或需要密集当面协作的工作是否同样如此。
+      quotes:
+      - text: Home working led to a 13% performance increase, of which 9% was from working more minutes
+          per shift (fewer breaks and sick days) and 4% from more calls per minute (attributed to a quieter
+          and more convenient working environment). Home workers also reported improved work satisfaction,
+          and their attrition rate halved, but their promotion rate conditional on performance fell.
+        text_zh: 居家工作带来了 13% 的业绩提高，其中 9% 来自每个班次工作分钟数增加（休息和病假减少），4% 来自每分钟接听量提高（被归因于更安静、更方便的工作环境）。居家员工也报告了更高的工作满意度，其离职率减半，但在控制业绩之后的晋升率下降。
+        attribution: Nicholas Bloom, James Liang, John Roberts, and Zhichun Jenny Ying, Does Working from
+          Home Work?
+        locator: The Quarterly Journal of Economics 130 (2015), 第 165 页，摘要
+        ref: 2
+      - text: Interestingly, over half of them switched, which led to the gains from WFH almost doubling
+          to 22%. This highlights the benefits of learning and selection effects when adopting modern
+          management practices like WFH.
+        text_zh: 有意思的是，他们当中超过一半的人更换了选择，这使得居家工作的增益几乎翻倍，达到 22%。这凸显了在采用像居家工作这样的现代管理实践时，学习与选择效应的好处。
+        attribution: Nicholas Bloom, James Liang, John Roberts, and Zhichun Jenny Ying, Does Working from
+          Home Work?
+        locator: The Quarterly Journal of Economics 130 (2015), 第 165 页，摘要
+        ref: 2
+    - position: 远程工作的生产率回报在创业企业高于成熟企业：前者可借此扩大招聘与激励对齐，后者在采用远程实践时面临困难
+      consensus_role: 一篇 2026 年工作论文的核心经验主张；与上一观点互补，但识别策略、样本与指标都不同，且尚未经过期刊同行评议
+      evidence:
+        label: 基于疫情前职业远程适宜度的工具变量设计，主结果使用程序员的 GitHub 提交秩
+        note: 作者报告，在包含 firm × individual 固定效应的基线 IV 设定中，成熟企业转为远程对应员工秩下降 9 个百分点，远程创业企业则相对上升 12 个百分点；Remote
+          变量从 0（完全坐班）到 1（完全灵活），系数被解释为这一整段转变的效应。[1] 他们还考察专利市场价值（在通常更成熟的上市公司中，转为远程后下降）以及创业企业估值/风险投资（远程私营企业融资更多）。这些都不是随机实验。工具变量依赖「职业构成预先决定远程可行性」这一排除限制，若疫情冲击还通过其他与职业相关的渠道影响产出，估计会偏。[1]
+          主指标是提交秩，不是每小时增加值。
+      holders:
+      - name: Abhinav Gupta
+        identity: NBER Working Paper 36067 的第一作者，文首单位为 University of North Carolina at Chapel Hill，邮箱
+          abhinav_gupta@kenan-flagler.unc.edu。[1]
+      - name: Arpit Gupta
+        identity: 共同作者，文首单位为 New York University and NBER，邮箱 arpit.gupta@stern.nyu.edu。[1]
+      - name: Elena Simintzi
+        identity: 共同作者，文首单位为 University of North Carolina at Chapel Hill, Kenan-Flagler Business School,
+          and CEPR and ECGI。[1]
+      argument: 若远程工作只是「所有企业同等受益或同等受损」，那么按企业年龄分组不应看到符号相反的结果。Gupta 等人把这一差异读成组织差异：年轻企业更受地理招聘约束，也更常使用股权来对齐激励，远程反而有助于它们扩大劳动市场；成熟企业则在协调、留任与组织惯例上更难把远程做成增产安排，这与后来一些大公司推动回办公室的做法相一致。[1]
+        即便接受估计的内部效度，它回答的仍是「对以可观察代码产出衡量的那类员工、在这次疫情转变中」，而不是「所有白领远程都对创业公司有利」。把工作论文里的点估计当成政策公式，还为时过早。
+      quotes:
+      - text: We examine how remote work affects productivity and employment outcomes for firms at different
+          stages of their lifecycle. Using an instrumental variables design based on pre-pandemic occupational
+          remote work suitability, we find the productivity benefits of remote work are higher for startups
+          than established firms.
+        text_zh: 我们考察远程工作如何影响处于不同生命周期阶段的企业的生产率与就业结果。利用基于疫情前职业远程工作适宜度的工具变量设计，我们发现远程工作的生产率收益对创业企业高于成熟企业。
+        attribution: Abhinav Gupta, Arpit Gupta, and Elena Simintzi, Who Benefits from Remote Work?
+        locator: NBER Working Paper 36067，2026 年 11 月，摘要
+        ref: 1
+      - text: A programmer working at a remote startup experiences a statistically significant increase
+          in productivity rank of twelve percentage points (out of one hundred) relative to remote established
+          firms. By contrast, the estimate for a programmer at an established firm that goes remote after
+          2020 sees a decline in productivity of nine percentage points in rank.
+        text_zh: 在远程创业企业工作的程序员，其生产率秩相对远程成熟企业有统计显著的 12 个百分点（满分为一百）上升。相比之下，对 2020 年后转为远程的成熟企业中的程序员，估计则是生产率秩下降
+          9 个百分点。
+        attribution: Abhinav Gupta, Arpit Gupta, and Elena Simintzi, Who Benefits from Remote Work?
+        locator: NBER Working Paper 36067，正文第 3 页（PDF 第 5 页）
+        ref: 1
+    open_parts: 第一，Bloom 等人自己写明，结果主要适用于产出可测、绩效薪酬比重高的岗位，不能直接搬到管理、设计或高度协作的工作。[2] 第二，Gupta 等人的论文仍是 2026 年
+      11 月的工作论文，主指标是 GitHub 提交秩，识别依赖工具变量；点估计在正式发表前仍可能修订。[1] 第三，两篇文献都较少直接测量客户、家庭成员或城市商业区等第三方的损益。第四，「谁受益」还取决于是否自愿、通勤距离、居住条件与晋升制度，这些在两文中或被部分讨论，或仍待在其他样本中检验。
+    references:
+    - id: 1
+      citation: Gupta, A., Gupta, A., & Simintzi, E. (2026). Who benefits from remote work? (NBER Working
+        Paper No. 36067). National Bureau of Economic Research. https://www.nber.org/papers/w36067 本次打开并核对的是该工作论文
+        PDF，页码按该 PDF。此为工作论文，不是已经完成同行评议的期刊版本。
+      url: https://www.nber.org/papers/w36067
+    - id: 2
+      citation: Bloom, N., Liang, J., Roberts, J., & Ying, Z. J. (2015). Does working from home work?
+        Evidence from a Chinese experiment. The Quarterly Journal of Economics, 130(1), 165–218. https://doi.org/10.1093/qje/qju032
+        本次打开并核对的 PDF 页码与期刊页码 165–218 一致。
+      url: https://houdekpetr.cz/%21data/public_html/papers/Bloom%20et%20al%202015.pdf
+- id: 2026-12-03-biz-lemons
+  date: '2026-12-03'
+  category: business
+  title_zh: 「柠檬市场」为什么会把好商品挤出去？
+  title_en: Why do lemons drive good products out of the market?
+  commentary: 买的人看不出成色、卖的人却知道：价格就会按平均质量来开。于是好东西不愿拿出来卖，平均质量进一步下降。Akerlof 用二手车把信息不对称写成可以让市场缩小甚至消失的机制，而不是一句「买卖有风险」的提醒。
+  source_name: The Quarterly Journal of Economics — Akerlof (1970)
+  source_url: https://pims.math.ca/files/Akerlof1970.pdf
+  author: George A. Akerlof
+  source_type: curated
+  tags:
+  - 柠檬市场
+  - 信息不对称
+  - 逆向选择
+  - 市场失灵
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-03'
+    consensus:
+      label: 在卖方比买方更清楚质量、而价格只能反映平均质量的条件下，较差商品会把较好商品挤出交易，这一逆向选择逻辑已成为信息经济学的标准出发点；市场是否真的会完全消失，则取决于担保、品牌、执照等抵消性制度，原文本身就把这些制度写进了后半部分
+      note: '本题以 George A. Akerlof 1970 年 8 月发表于 The Quarterly Journal of Economics 第 84 卷第 3 期（第 488–500
+        页）的 “The Market for ‘Lemons’: Quality Uncertainty and the Market Mechanism” 为一手文献。文末署名单位为 University
+        of California, Berkeley 与 Indian Statistical Institute — Planning Unit, New Delhi；作者并感谢印度统计学院与福特基金会的资助。[1]
+        本次打开并核对的是 JSTOR 扫描本。部分行因两端对齐出现单词粘连，引语在核对语义后按正常分词写出，不增删字词。'
+    summary: Akerlof 要处理的，是质量参差而又不确定的市场。若买方只能依靠某种市场统计量来判断待购商品的质量，卖方就有动机出售较差的货色，因为优质带来的回报主要归到「整个被统计的群体」，而不是归到愿意提供优质的那个卖方；结果是平均质量下降，市场规模也往往缩小。[1]
+      二手车被当作便于理解的「指头操练」，而不是因为这个市场特别重要或特别真实。[1] 在这个例子里，新车与二手车、好车与坏车（美国口语中的 lemons）交叉成四种。买新车时，买主只知道好车的比例，一旦持有一段时间，车主对自家车的成色会形成比市场更准的判断，信息不对称于是出现。由于买主仍无法区分好车与坏车，它们只能卖同一价格；好车车主既得不到车子的真实价值，甚至得不到一辆新车的期望价值，于是被「锁住」。Akerlof
+      说，格雷欣法则以一种修正的形式再现：成交的多半是「柠檬」，好车可能根本不拿出来交易，「坏车倾向于把好车挤出去」。[1] 后文把同一逻辑用到保险（年龄上升时，越确定自己会索赔的人越愿意投保，平均风险恶化，可能在任何价格都卖不出去）、劳动市场、发展中经济里的诚实成本，以及品牌、担保等抵消性制度。[1]
+      因此，这篇论文既给出了市场可能失灵的机制，也指出私人或公共制度何以会被发明出来减缓这一失灵；把「柠檬市场」读成「这类市场注定消失」，并不符合原文的完整结构。
+    definitions:
+    - term: 柠檬（lemon）
+      text: Akerlof 在汽车例子中的用语：美国口语里对坏车的称呼。新车或二手车都可能是好车或柠檬。[1]
+    - term: 信息不对称（asymmetry in available information）
+      text: 原文在汽车例子中的表述：车主在持有一段时间后，对这辆车是否为柠檬的估计比最初的市场比例更准确，于是「卖方现在比买方更了解一辆车的质量」。[1] 后来文献常把这一情形称为逆向选择的信息条件。
+    - term: 逆向选择（adverse selection）
+      text: Akerlof 在保险一节使用并引用当时保险教科书的用语：当投保或退保的决定与隐藏的风险相关时，留下来的风险会差于公司定价时所假定的平均水平，严重时可能在任何价格都无法成交。他写明这与二手车例子是严格类似的。[1]
+    milestones:
+    - year: '1970'
+      name: Akerlof 发表《柠檬市场》
+      explanation: The Quarterly Journal of Economics，第 84 卷第 3 期，第 488–500 页。文末单位为加州大学伯克利分校与印度统计学院德里规划单位。[1]
+        该文后来成为信息不对称与逆向选择文献的经典起点；Akerlof 并于 2001 年与 Spence、Stiglitz 共同获得诺贝尔经济学奖。获奖本身不是本文论证的一部分，仅作年代上的后记。
+    views:
+    - position: 当买方只能按平均质量出价、卖方却知道单件成色时，较差商品会把较好商品挤出市场，平均质量与成交量都可能下降，极端情况下市场可以完全消失
+      consensus_role: 原文的核心理论主张，也是后来信息经济学教科书中的标准机制
+      evidence:
+        label: 以二手车为说明的理论模型，并辅以保险等应用；不是对某一二手车市场的计量估计
+        note: 作者自己强调，汽车市场的选择是为了具体和易于理解，而非因其重要性或现实主义。[1] 保险一节引用了当时教科书对高龄保单逆向选择的陈述，以及一项 1956 年家庭调查中保险覆盖率随年龄下降的数字，用来说明「价格上升并不能自动出清风险」。这些是应用性例证，不是对模型参数的估计。[1]
+      holders:
+      - name: George A. Akerlof
+        identity: 1970 年该文的唯一作者。文末署名单位为 University of California, Berkeley 与 Indian Statistical Institute
+          — Planning Unit, New Delhi。[1]
+      argument: 关键不是「有的货好、有的货坏」，而是评价所依据的统计量无法识别到单件。好车卖方若不能把自己和柠檬分开，就无法收回好车应得的价格，于是退出；退出又使买主面对的平均质量更差，愿意出的价格更低，进一步把次好的车挤走。这是一个可以自我加强的过程，所以市场缩小并不是对「有风险」的轻微折扣，而可能是质量分布本身被交易选择改写了。[1]
+        保险的例子把同一逻辑换成：越确定自己会索赔的人越愿意在高价上投保，于是提高价格并不能恢复均衡。
+      quotes:
+      - text: There are many markets in which buyers use some market statistic to judge the quality of
+          prospective purchases. In this case there is incentive for sellers to market poor quality merchandise,
+          since the returns for good quality accrue mainly to the entire group whose statistic is affected
+          rather than to the individual seller. As a result there tends to be a reduction in the average
+          quality of goods and also in the size of the market.
+        text_zh: 在许多市场中，买方用某种市场统计量来判断待购商品的质量。在这种情况下，卖方有动机出售质量较差的商品，因为优质带来的回报主要归属于其统计量受到影响的整个群体，而不是归属于个别卖方。结果往往是商品平均质量下降，市场规模也下降。
+        attribution: George A. Akerlof, The Market for “Lemons”
+        locator: The Quarterly Journal of Economics 84(3), 1970, 第 488 页，引言
+        ref: 1
+      - text: Gresham’s law has made a modified reappearance. For most cars traded will be the “lemons,”
+          and good cars may not be traded at all. The “bad” cars tend to drive out the good
+        text_zh: 格雷欣法则以一种修正的形式再现。因为成交的汽车大多会是「柠檬」，好车可能根本不会被拿来交易。「坏」车倾向于把好车挤出去。
+        attribution: George A. Akerlof, The Market for “Lemons”
+        locator: The Quarterly Journal of Economics 84(3), 1970, 第 489 页
+        ref: 1
+    - position: 担保、品牌、执照等制度可以减轻质量不确定性，因此「柠檬」机制说明的是无摩擦市场可能失灵，而不是一切质量参差的交易都注定无法进行
+      consensus_role: 原文后半部分的必要补充，常被只记住「市场崩溃」的转述所省略
+      evidence:
+        label: 原文第 IV 节对抵消性制度的讨论，属于机制性说明而非对某一制度效果的因果估计
+        note: 本次对该节作了核对，但重点引语放在开篇机制与汽车例子，以避免把未完整展开的制度细节写成已经量化的政策结论。作者在引言里已预告：私人制度可能出现以获取各方潜在的福利改进，但这些制度就其性质而言是非原子式的，也可能带来权力集中及其自身的不良后果。[1]
+      holders:
+      - name: George A. Akerlof
+        identity: 同一篇论文的第 IV 节（“Counteracting institutions”，起始于第 499 页）讨论担保、品牌等安排。[1]
+      argument: 如果买主能够通过担保把风险部分转回卖方，或通过品牌、连锁和执照获得关于平均质量的额外信息，那么「只能按一个平均价成交」这一条件就会被削弱，好商品的卖方也就有了把自己区分出来的手段。Akerlof
+        把这些安排看作对潜在福利损失的制度回应，而不是对模型的否定。[1] 这也解释了为什么现实中的二手车市场、保险市场和劳动力市场仍然存在：我们看到的往往是带有中介、评级、强制披露或保证的市场，而不是模型里那个完全无制度的基准情形。真正的经验问题于是变成：这些制度在多大程度上恢复了交易，又带来了哪些新的扭曲——而这已经超出
+        1970 年这篇短文所要估计的范围。
+      quotes:
+      - text: It should also be perceived that in these markets social and private returns differ, and
+          therefore, in some cases, governmental intervention may increase the welfare of all parties.
+          Or private institutions may arise to take advantage of the potential increases in welfare which
+          can accrue to all parties. By nature, however, these institutions are nonatomistic, and therefore
+          concentrations of power—with ill consequences of their own—can develop.
+        text_zh: 还应当看到，在这些市场中社会回报与私人回报是不同的，因此在某些情况下，政府干预可能增加各方的福利。或者，私人制度也可能出现，以利用可以归于各方的潜在福利改进。然而就其性质而言，这些制度是非原子式的，因此权力的集中——及其自身的不良后果——可能发展出来。
+        attribution: George A. Akerlof, The Market for “Lemons”
+        locator: The Quarterly Journal of Economics 84(3), 1970, 第 488 页，引言
+        ref: 1
+    open_parts: 第一，原文是理论模型加说明性应用，并不估计某一个二手车或保险市场中「被挤出」的数量。[1] 第二，后来关于担保、检测、声誉与互联网平台如何改变信息不对称的经验研究，本次没有作为一手文献打开，故不把
+      1970 年以后的计量结论写进正文。第三，格雷欣法则的类比是启发式的：货币史上「劣币驱逐良币」另有制度条件，不能把这句话当成已证明的历史定律。
+    references:
+    - id: 1
+      citation: 'Akerlof, G. A. (1970). The market for “lemons”: Quality uncertainty and the market mechanism.
+        The Quarterly Journal of Economics, 84(3), 488–500. https://doi.org/10.2307/1879431 本次打开并核对的是
+        JSTOR 扫描 PDF：https://pims.math.ca/files/Akerlof1970.pdf ，页码按期刊 488–500 页。'
+      url: https://pims.math.ca/files/Akerlof1970.pdf
+- id: 2026-12-03-sci-dark-energy
+  date: '2026-12-03'
+  category: science
+  title_zh: 暗能量是什么？
+  title_en: What is dark energy?
+  commentary: 二十世纪末，两组用 Ia 型超新星测距的团队发现：宇宙不但在膨胀，而且膨胀在加速。要把这写进标准宇宙学，需要一种等效于正宇宙学常数（或更一般的暗能量）的成分；至于它在物理学上究竟是什么，则仍是未解的问题。
+  source_name: The Astronomical Journal — Riess et al. (1998)
+  source_url: https://arxiv.org/abs/astro-ph/9805201
+  author: Adam G. Riess, Alexei V. Filippenko, Brian P. Schmidt, and the High-Z Supernova Search Team
+  source_type: curated
+  tags:
+  - 暗能量
+  - 宇宙学常数
+  - 超新星
+  - 加速膨胀
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-03'
+    consensus:
+      label: 宇宙的膨胀目前正在加速，并且在标准宇宙学框架内需要一种表现为负压强、在能量收支中占主导地位的成分（常称为暗能量或宇宙学常数），这一点在观测宇宙学中已是广泛共识；这种成分的物理本质则尚未确定
+      note: 本题以高红移超新星搜寻团队 1998 年的论文为一手起点：Adam G. Riess 等人， “Observational Evidence from Supernovae for
+        an Accelerating Universe and a Cosmological Constant”，后刊于 The Astronomical Journal 第 116 卷，第 1009–1038
+        页。本次打开并核对的是 arXiv:astro-ph/9805201v1（1998 年 5 月 15 日），文首写明 To Appear in the Astronomical Journal；第一作者当时单位为加州大学伯克利分校天文系。[1]
+        独立的超新星宇宙学项目（Supernova Cosmology Project）由 Saul Perlmutter 等人在 1999 年发表 “Measurements of Ω and
+        Λ from 42 High-Redshift Supernovae”，The Astrophysical Journal 第 517 卷，第 565–586 页；本次打开并核对的是 arXiv:astro-ph/9812133v1（1998
+        年 12 月 8 日），通讯单位为劳伦斯伯克利国家实验室。[2] 两组成果是 2011 年诺贝尔物理学奖的观测基础；奖项本身只作为年代后记，不代替对论文的核对。
+    summary: 在弗里德曼宇宙学里，膨胀是加速还是减速，取决于物质密度与可能存在的宇宙学常数（或更一般的真空能量）如何竞争。Ia 型超新星被当作可标准化的「标准烛光」：利用亮度与光变曲线形状的关系估计光度距离，再与红移比较。Riess
+      等人报告了 10 颗红移在 0.16 到 0.62 之间的 Ia 型超新星的光谱与测光，并与该团队先前的高红移样本以及 34 颗近邻超新星合并。他们发现，这些高红移超新星的距离平均比一个低物质密度（Ω_M
+      = 0.2）、没有宇宙学常数的宇宙所预期的远 10% 到 15%。不同的光变曲线拟合方法、子样本和先验，都一致偏向永远膨胀、且宇宙学常数为正（Ω_Λ > 0）、当前减速参数为负（q_0 < 0）的模型；在只限制
+      Ω_M ≥ 0 时，光谱确认的样本与 q_0 < 0 在 2.8σ 意义上统计一致。[1] Perlmutter 等人分析了超新星宇宙学项目发现的 42 颗高红移 Ia 型超新星（红移 0.18
+      到 0.83），并与 Calán/Tololo 低红移样本联合拟合。在平坦宇宙（Ω_M + Ω_Λ = 1）中，他们得到 Ω_M ≈ 0.28；数据与 Λ = 0 的平坦宇宙强烈不符，并报告在计入已识别的系统误差后，P(Λ
+      > 0) = 99%。[2] 两组互相独立的观测，把「加速膨胀」从一种可能性推进成必须认真对待的经验结果。此后，「暗能量」成为对这种等效负压成分的通称。需要分开的是：加速这一观测事实，与「它就是爱因斯坦的宇宙学常数」「它是某种随时间变化的场」或「它标志着对广义相对论的修正」这些物理解释。后一步至今没有定论。
+    definitions:
+    - term: 宇宙学常数（cosmological constant, Λ 或 Ω_Λ）
+      text: 在这些论文的用法里，指真空能量密度所对应的宇宙学参数。正的 Ω_Λ 会使膨胀在晚期加速。Riess 等人把它与减速参数 q_0、物质密度 Ω_M 一起作为拟合对象。[1]
+    - term: 减速参数（deceleration parameter, q_0）
+      text: 描述当前膨胀是在减速还是加速的参数。q_0 < 0 表示当前加速。Riess 等人把「q_0 < 0」与「Ω_Λ > 0」并列为数据所偏向的结论。[1]
+    - term: 暗能量（dark energy）
+      text: 后来对导致加速膨胀的未知成分的通称。1998–1999 年的这两篇发现论文主要使用「宇宙学常数 / Λ / 真空能量密度」的语言；「暗能量」是随后广泛采用的更一般标签，用来容纳常数以及可能随时间变化的解释。它首先是对观测所需成分的命名，而不是一个已经完成的微观物理理论。
+    milestones:
+    - year: '1998'
+      name: 高红移超新星搜寻团队报告加速膨胀的观测证据
+      explanation: 'Riess 等人，后刊于 The Astronomical Journal 116: 1009–1038。文中使用 16 颗高红移与 34 颗近邻 Ia 型超新星。[1]'
+    - year: '1999'
+      name: 超新星宇宙学项目发表 42 颗高红移超新星对 Ω 与 Λ 的测量
+      explanation: 'Perlmutter 等人，The Astrophysical Journal 517: 565–586。在平坦宇宙中给出 Ω_M ≈ 0.28，并报告 P(Λ >
+        0) = 99%（含已识别系统误差）。[2]'
+    views:
+    - position: Ia 型超新星的距离–红移关系表明，当前宇宙在加速膨胀，标准解释需要正的宇宙学常数（或等效的暗能量）
+      consensus_role: 观测宇宙学中的主流结论，建立在两组独立团队的超新星测量之上，并被后来的其他探针所加强；本次以后两篇发现论文为核对范围
+      evidence:
+        label: 两组独立的高红移 Ia 型超新星测距，采用不同的样本构造与拟合细节，但方向一致
+        note: Riess 等人强调，不同拟合方法与子样本都偏向 Ω_Λ > 0 且 q_0 < 0；在最小先验下，与加速的一致性为 2.8σ，这是强提示而不是极端的「发现阈值」修辞所能替代的。[1]
+          Perlmutter 等人给出平坦宇宙中的 Ω_M 及 P(Λ > 0)=99%，并讨论了主星系红化、马姆奎斯特偏差和光变宽度–光度关系是否使用等系统检验，声称结论对此稳健。[2] 两文都依赖
+          Ia 型超新星可作为标准化烛光这一前提；若高红移与低红移超新星存在未被改正的演化差异，解释需要修改。后来的重子声波振荡、宇宙微波背景等探针本次未作为一手文献打开，故只在共识层面提示它们后来支持了同一幅图像，不引用未核对的具体数字。
+      holders:
+      - name: Adam G. Riess and the High-Z Supernova Search Team
+        identity: 1998 年论文的第一作者 Riess 当时署名为加州大学伯克利分校天文系（Department of Astronomy, University of California,
+          Berkeley）。合作者包括 Alexei V. Filippenko（同单位）以及 Brian P. Schmidt 等，分属 CfA、华盛顿大学、空间望远镜科学研究所、欧洲南方天文台、Cerro
+          Tololo、澳国立山流天文台等。[1]
+      - name: Saul Perlmutter and the Supernova Cosmology Project
+        identity: 1999 年论文的第一作者 Perlmutter 及多位合作者的通讯单位为劳伦斯伯克利国家实验室的 Institute for Nuclear and Particle
+          Astrophysics（加州伯克利）。合作者分属欧洲南方天文台、剑桥天文研究所、巴塞罗那大学、耶鲁、英澳天文台、伯克利天文系、STScI 等。[2]
+      argument: 如果宇宙只有普通物质与暗物质、没有相当于正 Λ 的成分，膨胀应在引力下减速，高红移超新星不应显得像现在观测到的那样「太远、太暗」。两组团队在不同样本上看到了同一方向的偏离，因而「需要一种推动加速的成分」成为标准宇宙学必须消化的事实。[1][2]
+        把这一成分称为宇宙学常数还是更宽泛的暗能量，已经是下一步的理论选择：前者对应不随时间变化的真空能量密度，后者允许其他状态方程。观测到加速，并不等于已经知道这个成分是什么。
+      quotes:
+      - text: The distances of the high-redshift SNe Ia are, on average, 10% to 15% farther than expected
+          in a low mass density (ΩM = 0.2) Universe without a cosmological constant. Different light curve
+          fitting methods, SN Ia subsamples, and prior constraints unanimously favor eternally expanding
+          models with positive cosmological constant (i.e., ΩΛ > 0) and a current acceleration of the
+          expansion (i.e., q0 < 0).
+        text_zh: 这些高红移 Ia 型超新星的距离，平均比一个低物质密度（Ω_M = 0.2）、没有宇宙学常数的宇宙所预期的远 10% 到 15%。不同的光变曲线拟合方法、Ia 型超新星子样本以及先验约束，都一致偏向具有正宇宙学常数（即
+          Ω_Λ > 0）、并且当前膨胀在加速（即 q_0 < 0）的永恒膨胀模型。
+        attribution: Adam G. Riess et al., Observational Evidence from Supernovae for an Accelerating
+          Universe and a Cosmological Constant
+        locator: arXiv:astro-ph/9805201v1，摘要（后刊于 The Astronomical Journal 116, 1998）
+        ref: 1
+      - text: 'The data are strongly inconsistent with a Λ = 0 flat cosmology, the simplest inflationary
+          universe model. An open, Λ = 0 cosmology also does not fit the data well: the data indicate
+          that the cosmological constant is non-zero and positive, with a confidence of P(Λ > 0) = 99%,
+          including the identified systematic uncertainties.'
+        text_zh: 数据与 Λ = 0 的平坦宇宙（最简单的暴胀宇宙模型）强烈不符。一个开放的、Λ = 0 的宇宙也拟合得不好：数据表明宇宙学常数非零且为正，在计入已识别的系统不确定度后，置信度为
+          P(Λ > 0) = 99%。
+        attribution: S. Perlmutter et al., Measurements of Ω and Λ from 42 High-Redshift Supernovae
+        locator: arXiv:astro-ph/9812133v1，摘要（后刊于 The Astrophysical Journal 517, 1999）
+        ref: 2
+    - position: 加速膨胀所需的这种成分，其微观物理本质仍然未知：它可能是常数真空能，也可能是随时间变化的场，或是对引力理论的修正
+      consensus_role: 在承认观测结论的前提下，对「暗能量是什么」的开放态度；不是对加速本身的否认
+      evidence:
+        label: 发现论文把 Λ 作为拟合参数引入，并没有提供一种已证实的粒子物理或引力机制
+        note: 两篇论文的任务是约束 Ω_M、Ω_Λ 或 q_0，而不是完成对真空能量的微观推导。[1][2] 爱因斯坦宇宙学常数与粒子物理中真空零点能的巨大数额不相称，是后来常被提起的「宇宙学常数问题」；本次没有打开
+          Weinberg 1989 年的综述原文，故不引用其具体估计，只标明这是解释层面的未决问题。
+      holders:
+      - name: （解释层面的未决问题，而非某一篇已核对论文中的单一「反对加速」立场）
+        identity: 加速膨胀的发现论文并不自命已经给出暗能量的微观理论。下列说明用于划清「观测到加速」与「已经知道它是什么」的界限。[1][2]
+      argument: 「暗能量」首先是一个记账名称：为了在广义相对论的标准宇宙学里同时容纳加速膨胀和物质密度测量，必须有一项等效负压的能量成分。名称容易让人以为已经找到了一种新物质，实际上它只是把未知数写到了方程式的一侧。常数
+        Λ、动力学标量场，以及对大尺度引力定律的修正，会给出不同的状态方程演化，因而在原则上可以被更高精度的距离–红移与结构增长测量所区分。直到这些区分完成之前，把暗能量说成已经鉴定的实体，是把命名当成了解释。
+      quotes: []
+    open_parts: 第一，Ia 型超新星的标准化是否在高红移处仍然成立，是两文已经讨论、但仍需持续检验的系统误差来源。[1][2] 第二，暗能量究竟是常数、动力学场还是修正引力，不能由 1998–1999
+      年的发现论文单独判定；后来的 Planck、BAO、弱引力透镜和更大规模超新星巡天，本次未作为一手文献打开，故不引用其具体参数表。第三，真空能量的理论估计与观测所需数值之间的巨大差距（宇宙学常数问题），需要打开相应的理论综述才能准确陈述，本次不强行补写数字。
+    references:
+    - id: 1
+      citation: Riess, A. G., Filippenko, A. V., Challis, P., Clocchiatti, A., Diercks, A., Garnavich,
+        P. M., Gilliland, R. L., Hogan, C. J., Jha, S., Kirshner, R. P., Leibundgut, B., Phillips, M.
+        M., Reiss, D., Schmidt, B. P., Schommer, R. A., Smith, R. C., Spyromilio, J., Stubbs, C., Suntzeff,
+        N. B., & Tonry, J. (1998). Observational evidence from supernovae for an accelerating universe
+        and a cosmological constant. The Astronomical Journal, 116, 1009–1038. 本次打开并核对的是 arXiv:astro-ph/9805201v1，页码按该预印本；摘要中的数值与陈述以该
+        PDF 为准。https://arxiv.org/abs/astro-ph/9805201
+      url: https://arxiv.org/abs/astro-ph/9805201
+    - id: 2
+      citation: Perlmutter, S., Aldering, G., Goldhaber, G., Knop, R. A., Nugent, P., Castro, P. G., Deustua,
+        S., Fabbro, S., Goobar, A., Groom, D. E., Hook, I. M., Kim, A. G., Kim, M. Y., Lee, J. C., Nunes,
+        N. J., Pain, R., Pennypacker, C. R., Quimby, R., Lidman, C., Ellis, R. S., Irwin, M., McMahon,
+        R. G., Ruiz-Lapuente, P., Walton, N., Schaefer, B., Boyle, B. J., Filippenko, A. V., Matheson,
+        T., Fruchter, A. S., Panagia, N., Newberg, H. J. M., & Couch, W. J. (1999). Measurements of Ω
+        and Λ from 42 high-redshift supernovae. The Astrophysical Journal, 517, 565–586. 本次打开并核对的是 arXiv:astro-ph/9812133v1。https://arxiv.org/abs/astro-ph/9812133
+      url: https://arxiv.org/abs/astro-ph/9812133
+- id: 2026-12-03-phil-identity
+  date: '2026-12-03'
+  category: philosophy
+  title_zh: 人如何在时间中保持为同一个人？
+  title_en: How do we persist as the same person over time?
+  commentary: 昨天的你和今天的你，凭什么算同一个人？是因为记得那些经历，还是因为还是同一个生物体？把「我是谁」的性格问题，和「什么时候我还存在」的持续问题分开，这道题才不会滑进自我感觉的描述里。
+  source_name: Stanford Encyclopedia of Philosophy — Olson, “Personal Identity”
+  source_url: https://plato.stanford.edu/entries/identity-personal/
+  author: Eric T. Olson
+  source_type: curated
+  tags:
+  - 人格同一性
+  - 心理连续
+  - 动物主义
+  - 持续问题
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-03'
+    consensus:
+      label: 「人格同一性」并不是一个单一问题；关于我们如何在时间中持续存在，心理连续说与动物主义（我们是生物有机体）等是持续对立的主要立场，没有已经关闭争论的共识答案
+      note: 本题以斯坦福哲学百科词条 “Personal Identity” 为综述起点。作者为 Eric T. Olson，词条于 2002 年 8 月 20 日首发，2023 年 6 月
+        30 日作实质性修订；版权页给出的联系邮箱为 e.olson@shef.ac.uk，按该页可核对作者与谢菲尔德大学（University of Sheffield）域名相关。[1] 词条是经过编审的权威综述，但不是某一本专著的原文；对洛克、帕菲特等人的具体论点，本次只在该词条已陈述的范围内转述，不从本次未打开的
+        Reasons and Persons 或洛克原书摘句。
+    summary: Olson 开篇就提醒：不存在一个单一的「人格同一性问题」，而是一组至多松散相连、且并不总被区分开的问题。[1] 日常说的「个人身份」往往指那些我特别认同、用来「定义我是怎样一个人」的性质，它可以改变，也不等于形而上学意义上的「我还是不是同一个存在者」。与本题直接相关的，是持续问题（persistence
+      question）：过去或未来的哪一个存在者与我是同一个？主要竞争答案大致分成两路。一路把持续性放在心理连续上：记忆、信念、性格与意图的适当联系，使不同时刻的人成为同一个人；这一思路常被追溯到洛克，并在二十世纪由帕菲特等人以分裂（fission）思想实验剧烈推进——若心理连续可以同时对两个后来者成立，那么「同一性」本身可能并不是我们最在乎的那种关系。[1]
+      另一路是动物主义或更广义的「粗糙物理」观点：我们是人类有机体，持续性主要跟随生命或身体的连续性，而不是记忆的连续性；一个暂时不可逆地失去意识的人，或尚未形成稳固记忆的婴儿，仍然可以是同一个动物。[1]
+      两路都会碰到对方的反例：单纯的心理标准似乎让我们在严重痴呆或植物状态中的地位变得可疑，也会在「分裂成两个心理连续者」时陷入计数困难；单纯的生物标准则让许多人觉得，与「我最在乎的那个主体」相关的，偏偏是心理而非代谢。Olson
+      还讨论了「太多思想者」异议等进一步的技术困难。把这道题当成已经由常识或神经科学单独裁决，是把不同层次的问题叠在了一起。
+    definitions:
+    - term: 持续问题（the persistence question）
+      text: 过去或未来哪一个存在者与我是同一的？Olson 把词条的主要篇幅放在我们如何穿越时间而持续存在，并把它与「我是什么样的存在者」以及日常的自我认同描述区分开。[1]
+    - term: 心理连续（psychological continuity）
+      text: 以记忆、心理状态与性格的适当因果联系作为穿越时间保持为同一个人的标准。词条将此类观点单列一节讨论，并指出其与分裂案例的紧张关系。[1]
+    - term: 动物主义（animalism）
+      text: 认为我们在根本上是生物有机体；我们的持续存在跟随这个动物的持续存在。Olson 把 van Inwagen 以及他自己 1997、2003 年的工作列为这一立场的代表文献。[1]
+        本次没有打开这些专著，故只依据词条中的归类来介绍，不从中摘句。
+    milestones:
+    - year: 1689/1694
+      name: 洛克在《人类理解论》中把人格同一性与意识/记忆联系起来
+      explanation: 这是心理连续思路的经典源头。本次未打开洛克原书核对该章原文，故不摘句；其在当代讨论中的位置依据 Olson 词条的综述。[1]
+    - year: '1984'
+      name: 帕菲特《理与人》把分裂案例推到人格同一性争论的中心
+      explanation: Reasons and Persons 对心理连续、复制与分裂的讨论，使「同一性是否就是我们最在乎的东西」成为后续争论的标准题目。本次未打开该书，故不引用原文。[1]
+    - year: 2002/2023
+      name: Olson 为《斯坦福哲学百科》撰写并修订 “Personal Identity” 词条
+      explanation: 2002 年 8 月 20 日首发，2023 年 6 月 30 日实质性修订，是本次直接打开并核对的综述文本。[1]
+    views:
+    - position: 使我们在时间中保持为同一个人的，是记忆、意识或其他心理状态的适当连续，而不是单纯的生物体连续
+      consensus_role: 近代以来极有影响的一派，常被追溯到洛克，并在帕菲特等地被激进化；它面对分裂案例与严重心理中断时的压力，是争论至今仍在的原因之一
+      evidence:
+        label: 思想实验与概念分析的传统，而不是一项已经判决该问题的实证研究
+        note: 词条把心理连续观点单列为主要选项之一，并专节处理分裂。本次对洛克与帕菲特只依据该综述转述，不假装已经核对他们的原书页码。[1] 心理连续说的吸引力很大程度上来自我们对「失去所有记忆是否还是我」的直觉，这些直觉本身也有分歧。
+      holders:
+      - name: John Locke（在后来传统中的位置）
+        identity: 十七世纪哲学家，《人类理解论》的作者。其人格同一性章节被当代讨论视为心理标准的主要来源。本次未打开该章原文，身份与归类依据 Olson 词条及哲学史的通行著录，不从其原书摘句。[1]
+      - name: Derek Parfit（在后来传统中的位置）
+        identity: 《理与人》（1984）的作者，以分裂与「同一性并非最重要之事」的论证著称。本次未打开该书，不摘句；其在争论中的位置依据 Olson 词条的综述结构。[1]
+      argument: 假如一个人的大脑中的记忆与性格被完全转移到另一个身体，许多人的第一反应是：我跟着心理走，而不是留在原来的那具躯体里。心理连续说把这种直觉写成标准：重要的是意识生活的因果与内容上的衔接。它能够解释，为什么我们会把失忆、复制或「传送」想成与「我还在不在」有关的事件。困难在于，心理连续可以一对多：若两个后来者都与我心理连续，同一性的逻辑（一对一）就无法同时满足；若坚持只有同一性才重要，似乎必须人为地否认其中一个后来者是我。帕菲特一路的激进读法，是承认这时「我还在」可能并没有唯一答案，真正重要的是心理连续本身。[1]
+        这一步已经超出了「给出一个同一性标准」的原初任务，也正是争论最激烈的地方。
+      quotes:
+      - text: There is no single problem of personal identity, but rather a wide range of questions that
+          are at best loosely connected and not always distinguished.
+        text_zh: 并不存在一个单一的人格同一性问题，而只是一组至多松散相连、并且并不总被区分开来的问题。
+        attribution: Eric T. Olson, Personal Identity
+        locator: Stanford Encyclopedia of Philosophy，词条第 1 节开篇；2023 年 6 月 30 日修订本
+        ref: 1
+    - position: 我们是人类有机体，穿越时间的持续性首先跟随这个动物的生命连续，而不是跟随记忆或人格特质的连续
+      consensus_role: 当代形而上学中与心理连续说正面竞争的主要立场之一；Olson 本人是其重要辩护者，词条对此有明确介绍
+      evidence:
+        label: 概念论证，包括对「太多思想者」等异议的讨论；不是新的生物学发现
+        note: 动物主义的代表文献在词条中被列为 van Inwagen 1990 以及 Olson 1997、2003 等，本次均未打开这些原书，故只转述词条中对该立场的刻画，不从其专著摘句。[1]
+          该立场的经验直觉来源是：一个暂时昏迷的人仍然是昨天的那个人，尽管心理活动中断。
+      holders:
+      - name: Eric T. Olson
+        identity: 本词条作者。版权页联系邮箱为谢菲尔德大学域名（shef.ac.uk）。词条在「我们是什么」的选项中，把「我们是生物有机体（动物主义）」列为首项，并指向他自己 1997、2003
+          年的工作。[1]
+      argument: 若我们在最基本的意义上是智人这个物种的有机体，那么有机体何时开始、何时结束，就大致规定了我们何时开始、何时结束。记忆的获得或丧失，改变的是这个动物的心理状态，而不必然制造出另一个存在者。这一观点的代价是：它必须解释，为什么在大脑移植等思想实验里，许多人更愿意跟着大脑走；以及，为什么在同一位置上似乎既有一个动物、又有一个「人格」，却没有两套思想——这就是「太多思想者」异议所加压的地方。[1]
+        动物主义并不是否认心理生活重要，而是拒绝把心理连续写成同一性的必要条件。
+      quotes: []
+    open_parts: 第一，持续问题与「我本质上是什么」「何种变化在伦理上算作死亡」并不是同一个问题，混用会让表面的共识很快破裂。[1] 第二，分裂、传送、大脑移植都是思想实验，它们测试的是概念承诺，不能被当前神经科学的某一项发现直接宣判。第三，本次没有打开洛克《人类理解论》第
+      27 章或帕菲特《理与人》的原文，因此对两人的陈述止于综述层面的转述，不使用未核对的原文引语。第四，印度佛教哲学等传统中也有丰富的讨论，词条本身指向相关条目，本次未展开。
+    references:
+    - id: 1
+      citation: Olson, E. T. (2023). Personal identity. In E. N. Zalta & U. Nodelmann (Eds.), The Stanford
+        Encyclopedia of Philosophy (substantive revision June 30, 2023; first published August 20, 2002).
+        https://plato.stanford.edu/entries/identity-personal/ 本次打开并核对该页面。
+      url: https://plato.stanford.edu/entries/identity-personal/
+- id: 2026-12-03-phil-simulation
+  date: '2026-12-03'
+  category: philosophy
+  title_zh: 我们是否可能生活在计算机模拟之中？
+  title_en: Are we living in a computer simulation?
+  commentary: 这不是一句科幻台词，而是一个条件性的三难推理：只要你相信后代很可能大量模拟他们的祖先，你就很难同时坚持「我们几乎肯定不在模拟里」。Bostrom 要迫使的是这个逻辑关系，而不是出示一张「我们在缸中」的证明。
+  source_name: The Philosophical Quarterly — Bostrom (2003)
+  source_url: https://www.simulation-argument.com/simulation.pdf
+  author: Nick Bostrom
+  source_type: curated
+  tags:
+  - 模拟论证
+  - 祖先模拟
+  - 意识
+  - 未来文明
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-03'
+    consensus:
+      label: Bostrom 的模拟论证是被广泛讨论的条件性三难推理，不是已经证明我们生活在模拟之中的经验结论；其前提（意识可在适当精细的计算中实现、后人类文明的计算能力与动机等）每一项都有实质性争议
+      note: 本题以 Nick Bostrom 2003 年发表于 The Philosophical Quarterly 第 53 卷第 211 期（第 243–255 页）的 “Are You
+        Living in a Computer Simulation?” 为一手文献（文首注明第一版为 2001 年）。本次打开并核对的是作者提供的 PDF：https://www.simulation-argument.com/simulation.pdf
+        ，页码按该 14 页 PDF（第 1 页为论文首页）。该 PDF 文首未单独印出作者任职单位，故不臆补机构头衔。[1]
+    summary: Bostrom 主张，下列三个命题至少有一个为真：（1）人类物种很可能在到达「后人类」阶段之前灭绝；（2）任何后人类文明都极不可能运行大量关于其演化历史（或其变体）的模拟；（3）我们几乎肯定生活在一场计算机模拟之中。[1]
+      由此可以推出：除非我们当前就生活在模拟里，否则就不该相信我们将来很有可能成为会运行大量祖先模拟的后人类。[1] 论证的直觉是：若计算能力足够，后人类可以运行极多足够精细、因而其中的人也会有意识的祖先模拟，那么「像我们这样的心灵」大多数会属于被模拟者，而不是属于原始的生物种族；在缺乏把自己标示为「底层」的特殊信息时，我们应把自己算进那个更大的集合里。[1]
+      这不是对实验室里某台计算机的观测报告，而是一个关于概率、自我定位与技术可能性的哲学论证。它留下了至少三条出路：否认后人类阶段会到来，否认他们会（或能）运行大量有意识的祖先模拟，或者接受我们很可能在模拟之中。哪一条成立，不能由这篇论文单独判定。
+    definitions:
+    - term: 祖先模拟（ancestor-simulations）
+      text: Bostrom 所说的、后人类对其演化历史或类似历史所做的精细模拟，其中被模拟的人若模拟足够细密、并且某种在心灵哲学中相当流行的立场为真，就会是有意识的。[1]
+    - term: 后人类阶段（posthuman stage）
+      text: 文中指人类文明在计算能力与技术控制上远超当前水平的阶段。Bostrom 并不需要详细描绘其社会制度，只要它拥有运行大量精细模拟的资源。[1]
+    milestones:
+    - year: 2001/2003
+      name: Bostrom 提出模拟论证并以期刊论文形式发表
+      explanation: 第一版 2001 年；期刊发表于 The Philosophical Quarterly 53(211), 243–255（2003）。[1]
+    views:
+    - position: 三个命题至少有一个为真：我们很可能在成为后人类之前灭绝，或后人类几乎不会大量模拟祖先，或我们几乎肯定已经生活在模拟之中
+      consensus_role: 原论文的核心结论；它是条件性的三难，而不是单独断言第三个分支为真
+      evidence:
+        label: 哲学论证，依赖关于意识的计算实现、自我定位的无差别原则，以及对未来计算资源的设想，没有直接的经验判决
+        note: Bostrom 自己把基本想法写在引言：若大多数「像我们这样的心灵」属于被模拟者，而我们没有特殊理由认为自己属于原始生物，就应倾向于认为自己在模拟之中；因此，若我们不这么认为，就不能同时坚信后代会运行大量这类模拟。[1]
+          论证对「足够精细的模拟会产生意识」采取了一种在心灵哲学中相当流行、但绝非没有对手的立场。对后人类动机关于「会不会运行祖先模拟」，文中也只是把它作为三难的一个分支，而不是已经调查过的事实。
+      holders:
+      - name: Nick Bostrom
+        identity: 2003 年该文的唯一作者。本次打开的作者 PDF 文首未印出任职单位，故不臆补机构头衔。[1]
+      argument: 关键步骤不是「将来会有很强的计算机」，而是计数与自我定位。一旦有意识的模拟人数量远超原始生物人，一个随机抽取的、具有我们这类证据的观察者，更可能是模拟人。要想拒绝「我们几乎肯定在模拟中」，就得切断这个计数：或者这样的模拟几乎不会发生（灭绝，或有动机/伦理/资源上的禁止），或者模拟不会产生真正的意识。三难把这些出路摊开，使人不能一面憧憬「我们的后代会模拟历史」，一面又确信自己处在底层现实里。[1]
+      quotes:
+      - text: 'This paper argues that at least one of the following propositions is true: (1) the human
+          species is very likely to go extinct before reaching a “posthuman” stage; (2) any posthuman
+          civilization is extremely unlikely to run a significant number of simulations of their evolutionary
+          history (or variations thereof); (3) we are almost certainly living in a computer simulation.'
+        text_zh: 本文主张，下列命题中至少有一个为真：（1）人类物种很可能在到达「后人类」阶段之前灭绝；（2）任何后人类文明都极不可能运行大量关于其演化历史（或其变体）的模拟；（3）我们几乎肯定生活在一场计算机模拟之中。
+        attribution: Nick Bostrom, Are You Living in a Computer Simulation?
+        locator: The Philosophical Quarterly 53(211), 2003，作者 PDF 第 1 页，摘要/开篇
+        ref: 1
+      - text: It follows that the belief that there is a significant chance that we will one day become
+          posthumans who run ancestor-simulations is false, unless we are currently living in a simulation.
+        text_zh: 由此可以推出：认为我们将来有相当机会成为会运行祖先模拟的后人类，这一信念是假的，除非我们当前就生活在模拟之中。
+        attribution: Nick Bostrom, Are You Living in a Computer Simulation?
+        locator: The Philosophical Quarterly 53(211), 2003，作者 PDF 第 1 页，摘要/开篇
+        ref: 1
+    - position: 即使接受推理的形式，仍可合理地否定其某个前提，例如否认模拟会产生意识，或否认无差别的自我定位适用于此
+      consensus_role: 对该论证最常见的哲学阻力；它们针对的是前提，而不是指摘三难的形式无效
+      evidence:
+        label: 对前提的概念批评；本次没有另外打开一篇对等的长篇反驳论文作为一手摘句来源
+        note: Bostrom 自己已经把意识的实现条件写成「一种在心灵哲学中相当广泛被接受的立场」，这等于承认其并非无人争议。[1] 关于自我定位应当按何种参考类来计算，是人类原理与睡眠美人一类问题中的已知难点。本次不把未打开的批评文献写成已核对引语，只标明论证的已知受力点。
+      holders:
+      - name: （针对前提的常见异议，而非某一篇本次已核对的对等反驳文的署名立场）
+        identity: 本次以 Bostrom 原文为核对范围，不列举未打开文献中的批评者姓名。[1]
+      argument: 如果意识要求某种不能被经典计算实现的物理过程，那么「精细模拟出的祖先」就只是没有内心生活的傀儡，计数论证无从开始。如果自我定位不应当把我们与所有可能的模拟观察者放进同一个无差别的抽签箱——例如，因为模拟的先验或嵌套结构会改变概率——那么「几乎肯定」这一强结论也会被削弱。此外，后人类也许有能力却没有动机去运行大量痛苦与平庸并存的祖先模拟。这些否定并不嘲笑该论证，而是选择三难中的（1）或（2），或改写其概率前提。它们说明：模拟论证改变的是「哪些信念可以同时成立」，而不是已经为我们测量了所处的本体论层级。
+      quotes: []
+    open_parts: 第一，意识能否被计算实现，是心灵哲学中独立的大问题，本论证把它当作前提而不是证明对象。[1] 第二，嵌套模拟、模拟者的动机、以及何时会终止一场模拟，都会改变对（2）（3）的赋值，Bostrom
+      在文末也提到，若对后人类动机与资源约束有更多了解，该假说的经验含义会更丰富；这些仍是开放的。[1] 第三，把该论证与流行文化中的「世界是虚拟的」混为一谈，会忽略它实际上是一个关于信念一致性的三难。
+    references:
+    - id: 1
+      citation: Bostrom, N. (2003). Are you living in a computer simulation? The Philosophical Quarterly,
+        53(211), 243–255. 文首注明第一版为 2001 年。本次打开并核对的作者 PDF：https://www.simulation-argument.com/simulation.pdf
+        ，页码按该 PDF。
+      url: https://www.simulation-argument.com/simulation.pdf
+- id: 2026-12-03-psych-false-memory
+  date: '2026-12-03'
+  category: psychology
+  title_zh: 虚假记忆是怎样形成的？
+  title_en: How are false memories formed?
+  commentary: 记忆不只是把过去的录像重放一遍。误导性的事后信息可以改写人们对亲眼所见的报告，亲友提供的叙事甚至能让人「记得」从未发生过的童年事件。关键不是「记忆会出错」这句空话，而是错误可以完整到像一段亲身经历。
+  source_name: Psychiatric Annals — Loftus & Pickrell (1995)
+  source_url: https://www.myptsd.com/gallery/-pdf/1-96.pdf
+  author: Elizabeth F. Loftus and Jacqueline E. Pickrell
+  source_type: curated
+  tags:
+  - 虚假记忆
+  - 误导信息
+  - 目击证词
+  - 记忆可塑性
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-03'
+    consensus:
+      label: 误导性的事后信息可以改变人们对亲眼经历的报告，并且在一定条件下可以植入关于从未发生事件的完整或部分虚假记忆，这一现象有实验支持；但效应的比例、机制（原记忆被覆盖还是与新信息共存）以及向治疗室和法庭的外推，仍有重要限定
+      note: '本题以 Elizabeth F. Loftus 与 Jacqueline E. Pickrell 1995 年 “The Formation of False Memories”
+        为一手起点，刊于 Psychiatric Annals 第 25 卷，第 720–725 页。[1] 本次打开并核对的是一份写明 “close to the final version that
+        was published” 的手稿副本，文首给出上述著录，并列出 Loftus 当时的单位为 University of Washington Psychology Department。因不是期刊排版定稿，引语按该手稿核对，不以臆测的刊出页码定位。[1]
+        作为补充，本次打开 Loftus 2003 年发表于 Nature Reviews Neuroscience 第 4 卷（3 月号）的 “Our changeable memories:
+        legal and practical implications”；页脚可核对 VOLUME 4、MARCH 2003，文中链接指向加州大学尔湾分校的主页，表明作者当时已与 UCI 相关。[2]'
+    summary: Loftus 与 Pickrell 把两条研究线索接在一起。第一条是已经大量存在的误导信息传统：被试先观看复杂事件，随后一半人得到关于该事件的错误事后信息，回忆时往往把新信息纳入报告，例如把蓝色车辆记成白色，或「记得」现场并不存在的谷仓；有些实验中，接受与未接受误导信息的成绩差距可高达
+      30% 或 40%。[1] 第二条是更强的问题：能否植入一件从未发生过的完整事件？他们先描述了个案 Chris：一名 14 岁男孩在亲友提供的三件真事之外，被加入「五岁时在购物中心走失」的假事件，几天内细节逐渐丰富，并在清晰度评分上给了假记忆次高的
+      8 分（1 到 11 分量表）。[1] 随后的正式研究请 24 名被试（3 男 21 女，年龄 18 到 53 岁）回忆由亲友提供的四件童年事件，其中三件为真、一件为研究者编造的「在商场或其他公共场所走失」。24
+      人对 72 件真事中的 49 件（68%）能够记得一些内容；在最初的小册子阶段，24 人中有 7 人「完全或部分记得」假事件（29%），到第一次访谈时一人撤回，余下 6/24（25%），第二次访谈保持同一比例。描述真记忆的平均字数多于假记忆（在最初产生完整或部分假记忆的那部分人中，为
+      138.0 对 49.9）；75% 的被试始终抵抗了「曾经走失」的暗示。接受假事件者对假记忆的清晰度评分也低于真记忆，尽管部分人的清晰度在两次访谈间有所上升。[1] 作者并没有声称这就是可被误导者的普遍比例。这些结果说明：虚假记忆可以被建议性叙事培养出来，但即使在实验室的温和程序里，多数人仍会拒绝，且假记忆往往在丰富性和清晰度上弱于真记忆。
+    definitions:
+    - term: 虚假记忆（false memory）
+      text: 对从未发生、或并非以所记得的方式发生的事件的记忆报告。Loftus 与 Pickrell 的购物中心研究，针对的是植入一件完整的、关于童年走失的假事件，而不只是改写某一细节。[1]
+    - term: 误导信息效应（misinformation effect / misleading post-event information）
+      text: 在目击事件之后接受的错误信息，被纳入随后的回忆。Loftus 与 Pickrell 回顾说，新的事后信息常补充或改写原回忆，而当事人未必察觉其影响。[1]
+    milestones:
+    - year: '1995'
+      name: Loftus 与 Pickrell 发表购物中心虚假记忆研究
+      explanation: Psychiatric Annals，第 25 卷，第 720–725 页。样本为 24 名完成全部阶段的被试。[1]
+    - year: '2003'
+      name: Loftus 综述记忆的可塑性及其法律与实践含义
+      explanation: Nature Reviews Neuroscience，第 4 卷，2003 年 3 月。把实验室发现与错误定罪、暗示性询问等实践问题联系起来。[2]
+    views:
+    - position: 事后的误导信息可以进入人们对真实事件的报告，并且在亲友叙事等条件下，一部分人会形成对从未发生事件的完整或部分记忆
+      consensus_role: 有实验支持的主流描述；核心是记忆报告可被建议塑造，而不是「所有记忆都不可靠」
+      evidence:
+        label: 既有的误导信息实验传统，加上 n = 24 的购物中心植入研究及先前的个案
+        note: 正式研究样本量小（24 人，且 21 人为女性），被试由华盛顿大学学生招募的亲友对组成，外推有限。作者明确表示，他们不对「有多大比例的人可能以这种方式被误导」作出声称。[1]
+          「记得」包含完全与部分记忆。个案 Chris 的程序与正式研究并不完全相同，不能把 8 分的清晰度当成平均效应。2003 年综述把这类发现放到法律实践中讨论，但具体错案数字依赖其他来源，需单独核对。[2]
+      holders:
+      - name: Elizabeth F. Loftus
+        identity: 1995 年论文的第一作者，手稿所列单位为 University of Washington Psychology Department（西雅图）。2003 年综述署名
+          Elizabeth Loftus，文中主页指向加州大学尔湾分校。[1][2]
+      - name: Jacqueline E. Pickrell
+        identity: 1995 年论文的第二作者。[1] 手稿文首以 Loftus 的华盛顿大学通信地址为联系方式，未另行列出 Pickrell 的单位，故不臆补。
+      argument: 若记忆只是对原初知觉的忠实回放，那么「事后听说的细节」不应系统性地出现在报告里，更不应出现一整段从未发生的童年叙事。实验表明这两种事情都会发生，而且当事人可以伴随情绪、细节和一定的清晰度。[1]
+        与此同时，同一研究也表明这不是魔法：大多数被试顶住了暗示，假记忆的叙述更短、清晰度更低。因此，负责任的结论是记忆具有建设性、可被社会提示塑造，而不是「目击或回忆在法庭上一律没有价值」。
+      quotes:
+      - text: In the booklet, 7 of the 24 subjects “remembered” the false event, either fully or partially.
+          … During the first interview, one subject decided she did not remember, leaving 6 of the 24
+          (25%) claiming to remember, fully or partially. This same percentage held for the second interview.
+        text_zh: 在小册子阶段，24 名被试中有 7 人「完全或部分记得」这一虚假事件。……在第一次访谈中，一名被试认定自己并不记得，于是剩下 24 人中的 6 人（25%）声称完全或部分记得。这一比例在第二次访谈中保持不变。
+        attribution: Elizabeth F. Loftus and Jacqueline E. Pickrell, The Formation of False Memories
+        locator: 接近刊出文本的手稿 “Results” 一节；刊出著录为 Psychiatric Annals 25 (1995), 720–725
+        ref: 1
+      - text: Thus, 75% resisted the suggestion about being lost, and they continued to resist during
+          the second interview.
+        text_zh: 因此，75% 的人抵抗了关于曾经走失的暗示，并且在第二次访谈中继续抵抗。
+        attribution: Elizabeth F. Loftus and Jacqueline E. Pickrell, The Formation of False Memories
+        locator: 同一手稿 “Results” 一节
+        ref: 1
+    - position: 实验室里能够植入某些虚假记忆，并不等于已经阐明其神经机制，也不等于可以直接估计法庭或心理治疗中虚假记忆的发生率
+      consensus_role: 必要的方法学与外推限定，与上一观点兼容
+      evidence:
+        label: 原研究的样本与程序限制，以及作者自己对发生率不作声称的表态
+        note: 购物中心事件被设计成「可能发生」的温和事件，并由亲友参与建构，这与来自陌生提问者或强烈重复暗示的情境不同，效应既可能被高估也可能被低估。[1] 关于机制，1995 年文中讨论了图式与熟悉感的错误归属等候选说明，但并不是已经判决的神经科学模型。2003
+          年文章把可塑性与法律实践相连，其中关于错案数量的估计来自其他作者，本次不把未独立打开的二手数字当作 Loftus 自己的测量。[2]
+      holders:
+      - name: Elizabeth F. Loftus and Jacqueline E. Pickrell
+        identity: 1995 年论文在结果讨论中自己划出的界限：不对可被误导的人口比例作普遍声称。[1]
+      argument: 能在控制条件下让四分之一的被试部分接受一个温和的假事件，说明机制存在；但要把这个比例搬到性虐待追忆、审讯或治疗性催眠，还需要证明那些情境中的暗示强度、权威关系和重复次数与实验室程序可比较。反过来，也不能因为
+        75% 的人抵抗了，就断言真实世界里的暗示是无害的。1995 年研究的价值，在于把「整段事件都可以被种植」从轶事推进到可重复的程序，而不是给出一个普遍的风险系数。
+      quotes: []
+    open_parts: 第一，原记忆是被覆盖、被抑制，还是与新信息共存，是误导信息文献中的长期机制争论，1995 年这篇短文并未结束它。[1] 第二，何种人格、年龄或暗示程序会提高植入成功率，需要更大、更多样的样本。第三，本次打开的
+      1995 年文本是接近刊出稿的手稿，而非期刊排版 PDF；若个别用词与刊出本有出入，应以刊出本为准。第四，把实验室发现用于具体案件，还涉及伦理与法律标准，超出本文能裁定的范围。[2]
+    references:
+    - id: 1
+      citation: Loftus, E. F., & Pickrell, J. E. (1995). The formation of false memories. Psychiatric
+        Annals, 25, 720–725. 本次打开并核对的是写明接近刊出定稿的手稿副本（文首给出上述著录），不是期刊排版 PDF。
+      url: https://www.myptsd.com/gallery/-pdf/1-96.pdf
+    - id: 2
+      citation: 'Loftus, E. F. (2003). Our changeable memories: Legal and practical implications. Nature
+        Reviews Neuroscience, 4, 231–234 或该文在 2003 年 3 月号中的对应页码（本次打开的 PDF 页脚为 VOLUME 4，MARCH 2003，并可见第
+        234 页页码）。https://www.nature.com/articles/nrn1054'
+      url: https://staff.washington.edu/eloftus/2003Nature.pdf
+- id: 2026-12-03-psych-flynn
+  date: '2026-12-03'
+  category: psychology
+  title_zh: 为什么后代的智商测验分数高于前代？（弗林效应）
+  title_en: Why have IQ scores risen across generations? (The Flynn effect)
+  commentary: 如果把智商测验的分数直接当成「智力本身」，二十世纪多国出现的大幅代际上升就显得像基因突变。弗林把这组数据收成一个必须解释的事实：测验分在涨，而且涨幅大到迫使我们追问测验到底量到了什么。
+  source_name: Psychological Bulletin — Flynn (1987)
+  source_url: https://bootcampmilitaryfitnessinstitute.com/wp-content/uploads/2014/01/massive-iq-gains-in-14-nations-what-iq-tests-teally-measure-flynn-1987.pdf
+  author: James R. Flynn
+  source_type: curated
+  tags:
+  - 弗林效应
+  - 智商
+  - 智力测验
+  - 环境因素
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-03'
+    consensus:
+      label: 二十世纪许多国家的智商测验分数出现了可观的代际上升，这一现象已被反复记录；对其原因没有单一共识，而部分国家在晚期队列中出现停滞或逆转，使「只是基因在变」或「测验分就是智力本身」都更难成立
+      note: '本题以 James R. Flynn 1987 年发表于 Psychological Bulletin 第 101 卷第 2 期（第 171–191 页）的 “Massive IQ
+        Gains in 14 Nations: What IQ Tests Really Measure” 为一手起点。作者当时署名为新西兰奥塔哥大学政治研究系（Department of Political
+        Studies, University of Otago, Dunedin）。[1] 关于上升在部分国家的逆转及其家族内模式，本次打开 Bernt Bratsberg 与 Ole Rogeberg
+        2018 年发表于 PNAS 的 “Flynn effect and its reversal are both environmentally caused”。作者单位为挪威奥斯陆的 Ragnar
+        Frisch Centre for Economic Research；该文由 Richard E. Nisbett 编辑，2018 年 5 月 14 日接受。[2]'
+    summary: Flynn 汇总了 14 个国家的数据，报告一代之内智商分数的增益从 5 分到 25 分不等。一些最大的增益出现在文化负载较低的测验和流体智力测验上。挪威的数据表明，一个国家可以在文化负载较低的测验上显著上升，同时在其他测验上下降。荷兰的数据则被他读成：存在未知的环境因素，其强度足以解释
+      20 分增益中的 15 分。[1] 最拟合这些结果的假说，在他看来是：智商测验测量的并不是「智力本身」，而是一种与智力只有弱因果联系的相关物；这一假说也被用来理解美国智商分数上升与学术能力测验（SAT）分数下降同时出现的组合。[1]
+      数十年后，若干工业国家报告了弗林效应的减速或逆转。Bratsberg 与 Rogeberg 使用挪威兵役行政登记与认知分数，覆盖 1962–1991 年出生队列，表明所观察到的弗林效应、其转折点以及随后的下降，都可以从家族内变异中完整重建；在控制兄弟姐妹共享的因素之后，他们没有找到支持那些把下降主要归于基因、或只在家族之间变化的环境因素的证据。[2]
+      把两篇论文合在一起看：代际分数变化是真实的、往往很大，并且至少在挪威的上升与回落都可以在同一家庭的兄弟姐妹之间看到，这强烈指向某种随世代变化的环境，而不是家庭间基因组成的简单替换。至于究竟是哪一种环境——教育、营养、疾病、测验经验、家庭规模还是认知环境的抽象化——1987
+      年的论文没有给出已证实的单一答案，2018 年的论文也主要是否定若干「家族间」假说，而不是完成正向鉴定。
+    definitions:
+    - term: 弗林效应（Flynn effect）
+      text: 后来对代际智商测验分数上升这一现象的通称。Flynn 1987 年论文的标题尚未使用这一专名，但报告的正是 14 国的大规模 IQ 增益。[1] Bratsberg 与 Rogeberg
+        在 2018 年的摘要中直接使用 “Flynn effect”，并把若干国家近年的减速或逆转称为对其的 reversal。[2]
+    - term: 文化负载较低的测验（culturally reduced tests）
+      text: Flynn 采用的评价标准之一，并以瑞文渐进矩阵（Ravens Progressive Matrices）为例，以区别于项目内容更容易在代际之间被直接习得的测验。[1]
+    milestones:
+    - year: '1987'
+      name: Flynn 发表 14 国大规模 IQ 增益的综合分析
+      explanation: Psychological Bulletin，101(2)，171–191。作者单位为 University of Otago。荷兰、比利时与挪威的数据被他评为最符合样本完整、测验连续等标准。[1]
+    - year: '2018'
+      name: Bratsberg 与 Rogeberg 表明挪威的弗林效应及其逆转均可在家族内再现
+      explanation: Proceedings of the National Academy of Sciences，利用 1962–1991 年出生队列的兵役认知分数与行政登记数据。[2]
+    views:
+    - position: 多国智商测验分数在一代之内可以上升 5 到 25 分，最大增益往往出现在文化负载较低的测验上，这更像强环境因素作用于测验所测的相关物，而不是「智力本质」的同样幅度的生物飞跃
+      consensus_role: 对现象的经典经验描述，以及 Flynn 本人当时偏好的解释性假说；上升本身已被广泛接受，把测验分等同于智力本身则没有同样的共识
+      evidence:
+        label: 对 14 国既有研究与军方大规模测验的综合，质量最高的数据集中在荷兰、比利时与挪威
+        note: Flynn 说明自己联系了 35 个国家的 165 位学者，并尽量采用征兵普查一类综合样本、保持测验不变、关注文化负载较低的测验和已达成绩高峰的受试者。[1] 各国增益幅度并不相同。他关于「测验不测智力、只测一种弱相关物」的判断，是对整个结果模式的解释，而不是一个已单独证实的测量学定理。美国
+          IQ 上升与 SAT 下降的并存，被他用作该假说可以说明的现象，而不是对该假说的独立判决。
+      holders:
+      - name: James R. Flynn
+        identity: 1987 年论文的唯一作者，当时署名为 Department of Political Studies, University of Otago, Dunedin, New
+          Zealand。[1]
+      argument: 若把智商分数的每一分都读成「一般智力」的同等变化，那么一代之内 15 到 20 分的上升就要求一种快得不像话的生物或优生学过程，同时又很难与某些学业测验的不同趋势并存。Flynn
+        指出，连瑞文这种被当作文化负载较低的工具也出现大增益，尤其不易用「题目被学校直接教过」轻轻带过；荷兰数据里那 15 分被归给未知环境因素，更是把解释负担放到了尚未鉴定的环境上。[1] 他的积极主张是：测验抓住了一种与智力相关、但因果联系较弱的表现，因而环境可以大幅度推动分数，却不必以同样幅度推动「智力本身」。即便有人不接受这最后一步，仍然必须解释：分数确实涨了，而且涨幅很大。
+      quotes:
+      - text: Data from 14 nations reveal IQ gains ranging from 5 to 25 points in a single generation.
+          Some of the largest gains occur on culturally reduced tests and tests of fluid intelligence.
+          The Norwegian data show that a nation can make significant gains on a culturally reduced test
+          while suffering losses on other tests. The Dutch data prove the existence of unknown environmental
+          factors so potent that they account for 15 of the 20 points gained.
+        text_zh: 来自 14 个国家的数据显示，智商增益在一代之内从 5 分到 25 分不等。一些最大的增益出现在文化负载较低的测验和流体智力测验上。挪威的数据表明，一个国家可以在文化负载较低的测验上取得显著增益，同时在其他测验上受损。荷兰的数据证明，存在未知的环境因素，其作用强大到足以解释所获得的
+          20 分中的 15 分。
+        attribution: James R. Flynn, Massive IQ Gains in 14 Nations
+        locator: Psychological Bulletin 101(2), 1987, 第 171 页，摘要
+        ref: 1
+      - text: The hypothesis that best fits the results is that IQ tests do not measure intelligence but
+          rather a correlate with a weak causal link to intelligence.
+        text_zh: 最拟合这些结果的假说是：智商测验测量的并不是智力，而是一种与智力只有弱因果联系的相关物。
+        attribution: James R. Flynn, Massive IQ Gains in 14 Nations
+        locator: Psychological Bulletin 101(2), 1987, 第 171 页，摘要
+        ref: 1
+    - position: 至少在挪威，弗林效应的上升、转折与随后下降都可以在家族内部看到，因此更宜归因于随世代变化、且在兄弟姐妹之间也不同的环境，而不是家族间基因组成的改变
+      consensus_role: 对「逆转主要是遗传/优生学」假说的有力否定，但仅直接适用于所研究的挪威队列与所用的认知测量
+      evidence:
+        label: 覆盖 1962–1991 年出生队列的挪威兵役认知分数与行政登记，利用兄弟姐妹比较控制家族共享因素
+        note: 作者把先前关于「负向智力–生育梯度在弗林效应封顶后显露」的遗传解释，作为需要检验的假说之一，并报告家族内模式已足以重建上升与下降。[2] 这并不能自动排除一切遗传解释（例如只在家族内起作用的表观遗传假说），但它打击的是「家庭之间基因质量在变」这一类突出的衰退叙事。挪威兵役样本以男性为主，外推到其他国家、女性或其他测验时需要谨慎。
+      holders:
+      - name: Bernt Bratsberg and Ole Rogeberg
+        identity: 2018 年 PNAS 论文的两位作者，单位为 Ragnar Frisch Centre for Economic Research, 0349 Oslo, Norway。通讯作者为
+          Rogeberg。[2]
+      argument: 如果分数的代际上升只来自某些家族整体变得「更好」，而下降来自另一些家族的基因或共享环境变差，那么把家族固定住之后，兄弟姐妹之间不应再出现同样的上升与回落。挪威的数据显示，这些曲线可以在家族内被重建，于是解释必须落到那些连兄弟姐妹都会经历不同的、随出生年份变化的环境上——例如不同的教育暴露、营养、疾病或更广泛的认知环境。[2]
+        它并不告诉我们应该偏爱哪一种具体环境假说，但大大缩小了候选集合，并把「逆转证明智力在遗传上衰退」这类简单故事降了级。
+      quotes:
+      - text: Using administrative register data and cognitive ability scores from military conscription
+          data covering three decades of Norwegian birth cohorts (1962–1991), we show that the observed
+          Flynn effect, its turning point, and subsequent decline can all be fully recovered from within-family
+          variation. The analysis controls for all factors shared by siblings and finds no evidence for
+          prominent causal hypotheses of the decline implicating genes and environmental factors that
+          vary between, but not within, families.
+        text_zh: 利用行政登记数据以及覆盖挪威三个十年出生队列（1962–1991）的兵役认知能力分数，我们表明：所观察到的弗林效应、其转折点以及随后的下降，都可以从家族内变异中完整重建。该分析控制了兄弟姐妹共享的所有因素，并且没有找到证据支持那些把下降归因于基因、以及只在家族之间（而非家族之内）变化的环境因素的突出因果假说。
+        attribution: Bernt Bratsberg and Ole Rogeberg, Flynn effect and its reversal are both environmentally
+          caused
+        locator: PNAS（2018）摘要
+        ref: 2
+    open_parts: 第一，导致上升与导致逆转的具体环境因素仍未被鉴定；「未知但强大的环境」是 Flynn 自己的措辞，不是已经完成的因果清单。[1][2] 第二，挪威男性兵役数据对其他社会与测验的外推有限。第三，测验分、学校成绩与「一般智力」构想之间的关系，本身仍是心理测量学中的争论，不能被任何一篇代际研究单独关闭。第四，本次打开的
+      Flynn 1987 年文本来自一份可核对的完整 PDF 副本，不是 APA 官方排版页面，但文首的期刊著录（Vol. 101, No. 2, 171–191）与摘要内容已核对。
+    references:
+    - id: 1
+      citation: 'Flynn, J. R. (1987). Massive IQ gains in 14 nations: What IQ tests really measure. Psychological
+        Bulletin, 101(2), 171–191. https://doi.org/10.1037/0033-2909.101.2.171 本次打开并核对的完整 PDF：https://bootcampmilitaryfitnessinstitute.com/wp-content/uploads/2014/01/massive-iq-gains-in-14-nations-what-iq-tests-teally-measure-flynn-1987.pdf'
+      url: https://bootcampmilitaryfitnessinstitute.com/wp-content/uploads/2014/01/massive-iq-gains-in-14-nations-what-iq-tests-teally-measure-flynn-1987.pdf
+    - id: 2
+      citation: Bratsberg, B., & Rogeberg, O. (2018). Flynn effect and its reversal are both environmentally
+        caused. Proceedings of the National Academy of Sciences, 115(26), 6674–6678. https://doi.org/10.1073/pnas.1718793115
+        本次打开并核对的 PDF 来自该文的开放获取副本。
+      url: https://www.pnas.org/doi/10.1073/pnas.1718793115
