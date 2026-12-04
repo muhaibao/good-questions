@@ -1,0 +1,140 @@
+- id: 2026-12-05-psych-confirm
+  date: '2026-12-05'
+  category: psychology
+  title_zh: 人们为什么更愿意寻找能证实自己已有看法的信息？（确认偏误）
+  title_en: Why do people seek information that confirms what they already believe? (Confirmation bias)
+  commentary: >-
+    若推理常被用来捍卫而非检验信念，那「更多信息」本身就不保证更接近真相。这个问题连接实验室推理任务与公共争论中的各说各话。
+  source_name: 'Nickerson, “Confirmation Bias: A Ubiquitous Phenomenon in Many Guises”, Review of General Psychology 1998'
+  source_url: https://pages.ucsd.edu/~mckenzie/nickersonConfirmationBias.pdf
+  author: Raymond S. Nickerson
+  source_type: curated
+  tags:
+  - 确认偏误
+  - 推理
+  - 认知偏误
+  - 沃森
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-05'
+    consensus:
+      label: >-
+        在假设检验与证据搜寻的实验室传统中，人们常表现出偏爱与已有假设一致的证据、并较少主动寻求否证——这一现象被广泛讨论并称为确认偏误；但「确认偏误」涵盖多种机制，且正向检验策略并不在一切条件下都等于非理性，标签不宜不加区分地套用
+      note: >-
+        本题主文献为 Raymond S. Nickerson 1998 年发表于 Review of General Psychology 第 2 卷第 2 期第 175–220 页的综述；作者署名为 Tufts University。任务给定的 psy2.ucsd.edu URL 本次 TLS 失败；全文由同路径镜像 https://pages.ucsd.edu/~mckenzie/nickersonConfirmationBias.pdf 打开并核对（PDF 46 页）。[1]
+        经典实验打开 P. C. Wason 1960 年 “On the failure to eliminate hypotheses in a conceptual task,” Quarterly Journal of Experimental Psychology 12(3): 129–140（作者署 Medical Research Council Industrial Psychology Research Group, University College, London）；MIT 托管 PDF 已打开。[2]
+        Nickerson 同时综述了选择任务、社会判断中的证据加权，以及 Klayman 与 Ha（1987）的正向检验策略解释；Klayman & Ha 原文本次未单独打开，相关论点仅按 Nickerson 的转述与评论来写，并标明转述关系。[1]
+    summary: >-
+      Nickerson 把心理学文献中通常所谓的确认偏误，概括为以偏袒既有信念、预期或手头假设的方式去寻求或解释证据；他强调自己关心的多半是不自觉的选择性，而不是律师式的故意一面之词。[1]
+      在规则发现传统里，Wason（1960）的 2-4-6 任务要求被试发现实验者心中的三元组规则：种子例子是 2-4-6，正确规则是「三个递增的数」，但被试常猜想更窄的规则（如依次偶数）并主要生成自己认为符合该猜想的例子。Wason 报告：29 名被试中，6 人在未曾给出错误结论的情况下达到正确结论，13 人曾给出一个错误结论，9 人给出两个或更多错误结论，1 人未给出任何结论；多次给出错误结论者表现为不能或不愿检验自己的假设。[2]
+      Nickerson 指出，可把这类结果看成正向检验策略的表现：人们用自己认为具有假设属性的例子来做检验（他转述 Klayman & Ha, 1987）。当假设规则的实例集是正确规则实例集的真子集时，只做正向检验往往发现不了错误；在相反的集合关系下，正向检验却可能碰巧提供否证信息。因此，「只找能证实的例子」有时是默认启发式的过度使用，而不必在每一次上都等于有动机的自我欺骗。[1]
+      另一条线索是动机性确认：在已有立场或愿望介入时，人们更可能去搜集、加权重支持性证据并贬低反证。Nickerson 区分有动机与无动机的形式，并引用包括 Bacon 在内的思想史观察；但他也提醒，确认偏误一词在文献中覆盖多种具体现象，需要分清是搜寻、解释还是记忆与加权上的偏向。[1]
+    definitions:
+    - term: 确认偏误（confirmation bias）
+      text: >-
+        按 Nickerson 的用法：以偏袒既有信念、预期或手头假设的方式去寻求或解释证据；作为属概念，它统摄若干更具体的、对假设或信念的不当撑腰。[1]
+        对一般读者而言，就是更愿意看到「我是对的」的信息，并容易把暧昧信息读成支持自己。
+    - term: 正向检验策略（positive-test strategy）
+      text: >-
+        Nickerson 转述 Klayman 与 Ha（1987）：用「假设事件被预期发生的条件」或「已知发生的实例」来检验假设——即挑选自己认为符合假设的例子来问「是不是这样」。它不等于在逻辑上故意逃避否证，但在某些集合关系下会系统性地发现不了错误规则。[1]
+        通俗地说：你老是拿「我觉得算数的例子」去问，而很少拿「我觉得不算数的例子」去撞墙。
+    - term: 枚举归纳／排除归纳（enumerative vs eliminative induction）
+      text: >-
+        Wason（1960）开篇把问题写成：聪明人在简单概念任务里，是主要只寻求确认证据（枚举归纳），还是同时寻求确认与否证证据（排除归纳）；实验被设计成「只靠确认证据几乎必错」，因为正确概念被许多更醒目的概念所蕴含，且可能实例的宇宙是无限的。[2]
+    milestones:
+    - year: '1960'
+      name: Wason 发表 2-4-6 规则发现实验
+      explanation: >-
+        Quarterly Journal of Experimental Psychology, 12(3), 129–140。把「未能排除假设」写成可观察的实验室现象，并讨论其与科学思维的关联。[2]
+    - year: '1966/1968'
+      name: Wason 选择任务进入推理研究
+      explanation: >-
+        Nickerson 综述把四卡片选择任务作为形式推理中确认偏误讨论的核心范式之一，并引用 Wason 1968 等；本次未打开选择任务原始论文全文，细节仅按 Nickerson 的转述使用，不从记忆补写未核数据。[1]
+    - year: '1998'
+      name: Nickerson 发表确认偏误综述
+      explanation: >-
+        Review of General Psychology, 2(2), 175–220。系统梳理该标签下的多种现象、解释与效用问题。[1]
+    views:
+    - position: >-
+        人们在检验假设时，常常寻求或过度加权与已有信念／手头假设一致的证据，而较少自发地寻求否证；这种偏向足够普遍，足以成为人类推理误差讨论中的核心候选
+      consensus_role: >-
+        认知心理学与推理研究中的主流描述性概括（Nickerson 综述所代表的文献共识方向）；具体效应大小随任务而异
+      evidence:
+        label: 权威综述 + 经典实验室实验；不是单一效应量的元分析结算
+        note: >-
+          Nickerson 开篇即把确认偏误写成人类推理文献中最广为人知、最被广泛接受的推断误差概念之一，并引用 Evans（1989）的类似判断；综述覆盖规则发现、选择任务、社会判断等。[1]
+          Wason（1960）提供早期实验演示：在 n=29 的智能年轻成人样本上，多数被试至少宣布过错误规则，且多次错误者显得不能或不愿检验假设。[2]
+          这支持「偏爱确认性检验」的存在性，但 1960 年样本小、任务特殊，不能直接外推为一切公共争论中的唯一机制。
+      holders:
+      - name: Raymond S. Nickerson
+        identity: >-
+          1998 年综述作者，署名为 Tufts University，Department of Psychology（文内通信地址）。[1]
+      - name: P. C. Wason
+        identity: >-
+          1960 年论文作者，署名为 Medical Research Council Industrial Psychology Research Group, University College, London。[2]
+      argument: >-
+        若推理的默认动作是「找更多能说得通的例子」，而正确规则往往比最初猜想更宽，那么确认性抽样会让人反复得到「对了」的反馈，却永远撞不到反例——Wason 的任务正是把这种结构做进实验室。[2]
+        Nickerson 进一步把同类偏向连到更广的寻求与解释证据方式：不自觉的选择性本身，就可以在个体、群体与国家之间制造大量各说各话，即便没有人在故意造假。[1]
+      quotes:
+      - text: >-
+          Confirmation bias, as the term is typically used in the psychological literature, connotes the seeking or interpreting of evidence in ways that are partial to existing beliefs, expectations, or a hypothesis in hand.
+        text_zh: 在心理学文献的通常用法中，确认偏误指的是：以偏袒既有信念、预期或手头假设的方式去寻求或解释证据。
+        attribution: "Raymond S. Nickerson, “Confirmation Bias: A Ubiquitous Phenomenon in Many Guises,” Review of General Psychology, 1998"
+        locator: 'abstract, p. 175 (PDF text layer)'
+        ref: 1
+      - text: >-
+          Six out of 29 subjects reached the correct conclusion without previous incorrect ones, 13 reached one incorrect conclusion, nine reached two or more incorrect conclusions, and one reached no conclusion. The results showed that those subjects, who reached two or more incorrect conclusions, were unable, or unwilling to test their hypotheses.
+        text_zh: 29 名被试中，6 人在未曾给出错误结论的情况下达到正确结论，13 人达到一个错误结论，9 人达到两个或更多错误结论，1 人未达任何结论。结果表明，那些达到两个或更多错误结论的被试不能、或不愿检验自己的假设。
+        attribution: 'P. C. Wason, “On the failure to eliminate hypotheses in a conceptual task,” 1960'
+        locator: "abstract (opened MIT-hosted PDF of QJEPS 12:129–140)"
+        ref: 2
+    - position: >-
+        许多「确认」现象可理解为默认的正向检验策略：人们用自己认为符合假设的例子来检验；该策略在一些现实条件下有效，但人们往往过度依赖它，且在假设实例集为正确规则真子集时特别容易失败
+      consensus_role: >-
+        对「一律斥为非理性确认偏误」的重要修正性解释；要求区分逻辑否证策略与启发式的信息搜寻
+      evidence:
+        label: '综述对 Klayman & Ha（1987）的转述与评论；Klayman & Ha 原文未打开'
+        note: >-
+          Nickerson 专节 “Positive-Test Strategy or Positivity Bias” 转述：正向检验是考虑假设事件被预期发生的条件，或检查已知发生实例是否具备假设条件；其有效性取决于假设规则与正确规则的集合关系；若干研究者主张不宜把正向检验必然视为有偏搜集，因为它并不排除否定答案。[1]
+          Nickerson 也写到：人们一般选择与自己相信为正确的规则一致的测验项，很少带着否证意图去选题；并把 Wason（1960）的 triplets 结果视为正向检验策略的表现。[1]
+          由于未打开 Klayman & Ha 原文，此处不引用其未核页码或未核原句。
+      holders:
+      - name: Raymond S. Nickerson
+        identity: >-
+          在 1998 年综述中转述并评论 Klayman 与 Ha（1987）的正向检验策略框架。[1]
+      argument: >-
+        「为什么找能证实的信息」不必总写成「因为想自欺」。更弱、也更常成立的描述是：检验假设时，人默认去碰「若我是对的、就会是这样」的例子。当世界结构让这类例子也能带来否定反馈时，策略并不糟；当正确规则更宽、你的猜想更窄时，你就会在一片「确认」里迷路——这正是 2-4-6 任务的结构教训。[1][2]
+        因此，政策与教育上更有用的问题也许是：如何提示人们去考虑替代假设、或去抽「我认为不符合」的例子，而不是只道德指责「你有确认偏误」。
+      quotes:
+      - text: >-
+          One could view the results that Wason (1960) originally obtained with the number-triplet task, which constituted the point of departure for much of the subsequent work on confirmation bias, as a manifestation of the positive-test strategy, according to which one tests cases one thinks likely to have the hypothesized property (Klayman & Ha, 1987).
+        text_zh: 可以把 Wason（1960）在数字三元组任务上最初得到的、并成为此后大量确认偏误研究出发点的结果，看成正向检验策略的一种表现：按照该策略，人们去检验自己认为很可能具有假设属性的例子（Klayman & Ha, 1987）。
+        attribution: 'Raymond S. Nickerson, 1998'
+        locator: p. 201 region (PDF text layer; page header “CONFIRMATION BIAS 201”)
+        ref: 1
+    - position: >-
+        「确认偏误」标签涵盖故意的案件构建与不自觉的选择性等多种现象；若把一切与己方一致的证据搜寻都叫确认偏误，会削弱概念的判别力，也忽略有动机与无动机形式的差别
+      consensus_role: >-
+        综述作者的概念澄清与审慎评论；提醒下游讨论不要把标签用成万能归因
+      evidence:
+        label: 同一篇综述中的概念区分；非独立的计量研究
+        note: >-
+          Nickerson 开篇区分公正评估证据与为已有结论构建案件，并区分有意识的片面构建与不自觉的塑形；他写明本文与心理学家通常用法更接近后者。[1]
+          他也讨论效用／无效用问题，并指出该偏向看起来足够强、足够普遍，以至于可能解释大量争端——这是修辞强度很高的综述判断，不是新的因果识别。
+      holders:
+      - name: Raymond S. Nickerson
+        identity: >-
+          同上，Tufts University。[1]
+      argument: >-
+        律师的工作就是确认某一立场；科学家与公民若在不自知时做了类似的选择性，才是 Nickerson 意义上的确认偏误。公共争论里「各看各的信息源」可能混杂着动机性推理、正向检验启发式、以及纯粹的暴露结构（算法推荐、社群分隔）。把所有这些都收成同一个道德化标签，既不精确，也帮不上设计「如何让否证更容易被碰到」的制度问题。[1]
+    open_parts: >-
+      确认偏误与动机性推理、信念回音室、贝叶斯理性模型之间的边界仍在争论；选择任务上内容效应与社会交换解释等大量后续文献本次仅部分经 Nickerson 转述。Klayman & Ha（1987）与 Wason 选择任务原文未打开，精细实验数字以已打开的 Wason（1960）与 Nickerson（1998）为准。
+    references:
+    - id: 1
+      citation: >-
+        Nickerson, Raymond S. “Confirmation Bias: A Ubiquitous Phenomenon in Many Guises.” Review of General Psychology 2, no. 2 (1998): 175–220. Opened via https://pages.ucsd.edu/~mckenzie/nickersonConfirmationBias.pdf (the task URL https://psy2.ucsd.edu/~mckenzie/nickersonConfirmationBias.pdf failed TLS in this run). Author affiliation on the paper: Tufts University.
+      url: https://pages.ucsd.edu/~mckenzie/nickersonConfirmationBias.pdf
+    - id: 2
+      citation: >-
+        Wason, P. C. “On the Failure to Eliminate Hypotheses in a Conceptual Task.” The Quarterly Journal of Experimental Psychology 12, no. 3 (1960): 129–140. https://doi.org/10.1080/17470216008416717 . Opened PDF: https://web.mit.edu/curhan/www/docs/Articles/biases/12_Quarterly_J_Experimental_Psychology_129_(Wason).pdf
+      url: https://web.mit.edu/curhan/www/docs/Articles/biases/12_Quarterly_J_Experimental_Psychology_129_(Wason).pdf

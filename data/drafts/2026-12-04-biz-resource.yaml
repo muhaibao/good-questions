@@ -1,0 +1,130 @@
+- id: 2026-12-04-biz-resource
+  date: '2026-12-04'
+  category: business
+  title_zh: 资源丰富的国家为什么常常增长更慢？（资源诅咒）
+  title_en: Why do resource-rich countries often grow more slowly? (The resource curse)
+  commentary: >-
+    自然资源本应提高财富和进口能力，可是跨国比较里却常看到资源更丰的经济体增长更慢。把这一现象写成待检验的经验规律，并追问它是通过贸易政策、官僚质量还是「可掠夺性」与制度组合起作用，才能避免把「资源诅咒」当成普遍定律。
+  source_name: NBER Working Paper 5398 — Sachs & Warner (1995)
+  source_url: https://www.nber.org/system/files/working_papers/w5398/w5398.pdf
+  author: Jeffrey D. Sachs and Andrew M. Warner
+  source_type: curated
+  tags:
+  - 资源诅咒
+  - 经济增长
+  - 自然资源
+  - 发展
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-04'
+    consensus:
+      label: >-
+        在 Sachs 与 Warner 1995 年工作论文的样本和设定中，自然资源出口相对 GDP 的高比重与此后较慢的增长显著负相关，并且在加入若干常用控制变量后仍然存在；这被他们写成过去二十年里一项统计显著、反向且稳健的关联，而不是一条对一切时代和一切资源的普遍定律。后来的研究在同一经验传统内部提出了重要限定：资源是祸是福，可能取决于制度是「对掠夺者友好」还是「对生产者友好」
+      note: >-
+        本题以本次打开的 Jeffrey D. Sachs 与 Andrew M. Warner,《Natural Resource Abundance and Economic Growth》, NBER Working Paper 5398（1995年12月）为出发点。封面说明这是他们 1995 年 1 月哈佛国际发展研究所（HIID）论文的大幅修订稿；摘要页署名为哈佛国际发展研究所（One Eliot Street, Cambridge, MA 02138），Sachs 并署 NBER。[1]
+        对该发现的限定，使用本次打开的 Halvor Mehlum、Karl Moene 与 Ragnar Torvik,《Institutions and the Resource Curse》, The Economic Journal 第 116 卷（2006年1月），第1–20页。文末作者单位按署名顺序为：University of Oslo and International Peace Research Institute, Oslo；University of Oslo and International Peace Research Institute, Oslo；Norwegian University of Science and Technology。[2]
+        解答的第二条路线，以直接建立在 Sachs 与 Warner 回归之上、并明确提出反对意见的 Mehlum 等人论文为准。
+    summary: >-
+      Sachs 与 Warner 要解释的，是他们所谓现代经济增长中一个令人惊讶的特征：自然资源丰裕的经济体，往往比资源稀缺的经济体增长更慢。[1] 在摘要中，他们报告：1971 年（基年）自然资源出口占 GDP 比率较高的经济体，在此后 1971–89 年期间往往增长率较低；这一负向关系在控制初始人均收入、贸易政策、政府效率、投资率等他们视为对增长重要的变量之后仍然成立。[1] 正文开头的图示，则把 97 个发展中国家 1970–89 年的年增长率与 1970 年以农业、矿产和燃料定义的资源类出口占 GDP 比重相对照，并同样写到高资源出口比重平均伴随着更低增长。[1] 文中 1970 与 1971、样本口径的表述并不完全同一，因此应按照各处印刷文字分别理解，而不是把它们合并成一个未经说明的单一数字。
+      他们强调，这首先是一项有待解释的经验规律。资源会提高财富和进口购买力，许多产油国也曾希望用石油收入为多样化投资和「大推进」融资；在运输成本很高的时代，煤铁就近甚至曾是发展本国钢铁业的必要条件。[1] 因此，「容易得来的财富难道是一种诅咒吗？」才成为问题。[1] 他们回顾了 Auty、Gelb 的案例研究，以及 Lane 与 Tornell 关于寻租的形式化模型，但在自己的经验部分，更突出一条带有荷兰病色彩的经济通道：资源丰裕会挤压制造业，并通过对开放政策的影响把增长进一步压低；他们估计，经由开放的间接效应是各条间接通道中最大的，而经由官僚质量的间接效应则较弱。[1] 他们自己把结论写成：在控制了大量其他研究所强调的变量之后，资源强度与增长之间存在统计显著、反向且稳健的关联；同时又警告，这并不构成应补贴或保护非资源部门的政策依据，因为数据是高度加总的，福利含义也可能与增长含义不同。[1]
+      Mehlum、Moene 与 Torvik 接受资源丰裕国家平均增长更慢这一出发点，但拒绝把它写成无条件的诅咒。[2] 他们指出，增长失败者中确实有尼日利亚、赞比亚、塞拉利昂、安哥拉、沙特阿拉伯和委内瑞拉这类资源丰裕国家，但博茨瓦纳、加拿大、澳大利亚和挪威同样资源丰富却是增长赢家。[2] 他们的核心主张是：更多自然资源在「对掠夺者友好」的制度下会压低总收入，在「对生产者友好」的制度下则会提高收入；在他们扩展 Sachs 与 Warner 的增长回归后，交互项显著为正，资源诅咒在制度质量足够高的国家不再成立。[2] 他们把这一结果，明确写成与 Sachs 与 Warner「制度并不起决定作用」的说法相对立，也与把诅咒主要归因于无条件挤出贸易品部门的荷兰病解释相对立。[2] 因此，今天更审慎的表述是：1995 年那篇工作论文所记录的，是特定时期、特定度量下的负向关联及其候选机制；后来在同一传统中的检验表明，这一关联可能依制度质量而改变，而不是一条对所有资源丰裕国家都成立的定律。
+    definitions:
+    - term: 资源诅咒（resource curse / curse to easy riches）
+      text: >-
+        Sachs 与 Warner 用来追问的现象：资源丰裕（在他们的首选度量中，主要是初级产品出口相对 GDP 的比重）与此后较慢的经济增长相伴随。他们在导论中把它写成「对容易得来的财富的诅咒吗？」，并在结论中把自己的贡献概括为记录了过去二十年里资源强度与增长之间统计显著、反向且稳健的关联。[1] 这是一项在其样本和设定中得到的经验规律，不是对一切资源、一切时期的普遍定律。
+    - term: 初级产品出口强度（SXP）
+      text: >-
+        该文首选的资源依赖度量：初级产品出口相对 GDP 的比率。正文第 8 页先把首选度量写成 1970 年的这一比率，紧接着又把回归 1 中的 SXP 称为 1971 年初级出口占 GDP 的份额；表 1 的标题则是「增长（1970–89）与初级资源强度（1971）的偏相关」。[1] 引用其系数时，应标明对应的回归设定，而不把不同表述下的年份混写成一个未经说明的基年。
+    - term: 荷兰病（Dutch disease）
+      text: >-
+        该文附录与正文中的机制：经济分为可贸易的资源部门、可贸易的（非资源）制造部门，以及不可贸易部门。更大的资源禀赋会提高对不可贸易品的需求，从而把劳动和资本从制造业拉开；若制造业具有生产外部性或学习效应，这种收缩就可能成为「真正的病」，导致社会无效率的增长下降。[1] 作者认为，把他们的模型与动态荷兰病相联系，只得到「适度」的经验支持，且间接效应中经由开放的通道最为重要。[1]
+    - term: 对掠夺者友好 / 对生产者友好的制度（grabber-friendly / producer-friendly institutions）
+      text: >-
+        Mehlum、Moene 与 Torvik 用来区分制度质量的一对概念。对掠夺者友好的制度下，寻租与生产相互竞争，法治薄弱、征用风险高、官僚失灵和腐败有利于掠夺者；对生产者友好的制度则使生产比掠夺更有吸引力。[2] 他们的制度质量指数是五项政治风险指标的未加权平均，从 0 到 1，1 表示最大限度对生产者友好。[2]
+    milestones:
+    - year: '1995'
+      name: Sachs 与 Warner 发表 NBER 工作论文，用跨国回归记录资源出口强度与随后增长的负向关联
+      explanation: >-
+        NBER Working Paper 5398，1995年12月。作者当时均署名为哈佛国际发展研究所，Sachs 并署 NBER。封面注明这是 1995 年 1 月 HIID 论文的大幅修订稿。文中也提到 Auty（1990）与 Gelb（1988）等更早的案例研究，但本次以这篇被打开的工作论文为经验起点。[1]
+    - year: '2006'
+      name: Mehlum、Moene 与 Torvik 引入制度与资源的交互项，主张诅咒取决于制度质量
+      explanation: >-
+        The Economic Journal 第 116 卷（2006年1月），第1–20页。他们使用并扩展 Sachs 与 Warner 的数据与方法，报告交互项显著为正，并估计制度质量高于约 0.93 的国家不再呈现资源诅咒。[2]
+    views:
+    - position: 在 Sachs 与 Warner 的样本和设定中，初级资源强度与 1970–89 年增长之间存在统计显著、反向且在多种控制后仍然存在的关联；他们把最重要的间接通道主要指向贸易开放，而对经由官僚质量的通道只给予较弱证据
+      consensus_role: 该问题上最有影响的早期跨国经验出发点；其强度限于作者使用的时期、度量、样本处理与回归设定
+      evidence:
+        label: 一篇 1995 年的 NBER 工作论文中的横截面增长回归，辅以对荷兰病机制的形式化讨论；不是对因果识别策略的最终裁决
+        note: >-
+          在只加入初始收入（LGDP70）与 SXP 的回归 1.1 中，SXP 系数为 -6.920（t = -3.280），样本量为 95；他们计算，1971 年 SXP 的跨国均值为 0.1282、标准差为 0.1344，因此一个标准差的提高大约对应人均年增长下降 0.93 个百分点（-6.920×0.1344）。[1] 加入开放（SOPEN）、投资率、官僚质量等变量后，SXP 仍然显著，例如回归 1.2 中系数为 -4.687（t = -2.568），样本量为 89；在加入亚洲、撒哈拉以南非洲和拉美地区虚拟变量的方程（1.7）中，资源系数约为 -5.617，撒哈拉以南非洲虚拟变量为 -2.14。[1] 表 1 回归从样本中去掉了阿曼、沙特阿拉伯，以及被诊断为高杠杆的特立尼达和多巴哥；巴林、伊拉克、科威特和阿联酋因缺少完整 1970–89 年 GDP 数据而未进入样本。作者强调，这些省略若有影响，会把所测到的负向效应推向更小而不是更大。[1] 他们自己把表 1 写成探索性回归，对结构性解释持一定保留；在路径分析中，经由开放的间接效应被他们认为是唯一在数量上重要的间接通道，经由官僚质量的间接效应则很小，且资源强度与较差官僚质量之间只有弱证据（回归 4.3 中相应 t 值仅为 -1.7）。[1] 直接效应被估计为大于各间接效应之和。[1]
+      holders:
+      - name: Jeffrey D. Sachs
+        identity: 该工作论文摘要页署名为哈佛国际发展研究所（Harvard Institute for International Development, One Eliot Street, Cambridge, MA 02138）与 NBER。[1]
+      - name: Andrew M. Warner
+        identity: 该工作论文摘要页署名为哈佛国际发展研究所，同一地址。[1]
+      argument: >-
+        作者要说明的不是「资源在任何意义上都有害」，而是：在他们考察的这二十多年里，用初级出口相对 GDP（以及若干替代度量）来衡量的资源强度，与随后较慢的增长显著相关，而且这一关联不能被初始收入、开放、投资、官僚质量、贸易条件波动或不平等完全吸收。[1] 在发展中国家中，他们只找到两个既处于 SXP 最高四分位、又在 1970–92 年维持人均年增长至少 2% 的例子——马来西亚和毛里求斯（博茨瓦纳可能也可计入，但缺少 SXP 观察）；最高四分位共有 18 个发展中国家。他们还强调，这两个例外都极为开放，增长靠的是制造业出口而非资源主导的增长。[1]
+        机制方面，他们认真讨论了寻租和政治极化，但在自己的估计里，更强调资源丰裕如何挤压制造业，并通过对开放的 U 形关系影响贸易政策：对样本中绝大多数处于 U 形左侧的国家，更高的 SXP 倾向于降低开放，而开放又与增长强正相关。[1] 他们估计，SXP 提高一个标准差经由开放对年增长的影响略小于半个百分点；把表 7 中所有涉及开放的效应加总，则约为 -0.65 个百分点。[1] 与此同时，他们明确反对把结果读成「应当补贴或保护非资源部门」的政策处方：加总证据远非定论，更基本的政策（尤其是开放贸易）可能更重要，而且资源对消费福利的含义不必与对 GDP 增长的含义相同。[1]
+      quotes:
+      - text: >-
+          In our view, this paper has documented a statistically significant, inverse, and robust association
+          between natural resource intensity and growth over the past twenty years.
+        text_zh: 在我们看来，本文记录了过去二十年里自然资源强度与增长之间一项统计显著、反向且稳健的关联。
+        attribution: Jeffrey D. Sachs and Andrew M. Warner, Natural Resource Abundance and Economic Growth
+        locator: NBER Working Paper 5398, 1995年12月，第21页，第4节开头
+        ref: 1
+      - text: >-
+          Our main conclusion is that the estimated direct effect of SXP on growth is about twice as large
+          as all the indirect effects combined. Moreover, of these indirect effects, our estimates indicate that the
+          indirect effect operating through openness is by far the largest.
+        text_zh: 我们的主要结论是：SXP 对增长的估计直接效应大约相当于全部间接效应之和的两倍。而且，在这些间接效应中，我们的估计表明经由开放起作用的间接效应远大于其他通道。
+        attribution: Jeffrey D. Sachs and Andrew M. Warner, Natural Resource Abundance and Economic Growth
+        locator: NBER Working Paper 5398, 1995年12月，第21页，第3节末
+        ref: 1
+    - position: 资源丰裕是祸是福，取决于制度质量：在对掠夺者友好的制度下更多资源会伤害增长，在对生产者友好的制度下则可以帮助国家利用资源；因此不应把诅咒写成无条件的负向定律
+      consensus_role: 对 Sachs–Warner 发现最直接、且使用其数据传统的重要限定；主张制度具有决定性作用
+      evidence:
+        label: 一篇 2006 年经同行评审的理论加回归论文，在 Sachs 与 Warner 的增长方程中加入资源与制度的交互项
+        note: >-
+          作者使用 87 个国家、1965–1990 年平均人均实际 GDP 增长，资源丰裕度为 1970 年初级出口占 GNP 的份额，制度质量为五项政治风险指标的未加权平均（0 到 1）。回归 4 中资源丰裕度系数为 -14.34，交互项为 15.4（t = 2.40），交互项 p 值为 0.019；隐含的边际效应为 -14.34 + 15.40×制度质量，因此制度质量高于 14.34/15.40 = 0.93 的国家不再呈现资源诅咒。附录显示，87 国中有 15 国达到这一阈值；在同时进入「自然资本财富前八」与「人均收入前十五」的国家里，美国、加拿大、挪威和澳大利亚高于该阈值，爱尔兰为 0.83，接近阈值。[2] 用矿产丰裕度（1971 年矿产生产占 GNP 份额）替代、剔除非洲国家、或加入中学入学率与族群/语言分裂变量后，符号保持稳定。[2] 他们也提醒：制度本身可能对资源内生，不过他们称资源与制度的相关性较弱；增长回归在控制初始收入后，也不应被读成简单的水平回归伪结果。[2] 这些估计仍然是跨国横截面，识别并不自动等于因果。
+      holders:
+      - name: Halvor Mehlum
+        identity: 该文文末按署名顺序列出的单位为 University of Oslo and International Peace Research Institute, Oslo。[2]
+      - name: Karl Moene
+        identity: 该文文末列出的单位同样为 University of Oslo and International Peace Research Institute, Oslo。[2]
+      - name: Ragnar Torvik
+        identity: 该文文末列出的单位为 Norwegian University of Science and Technology。[2]
+      argument: >-
+        这条路线的要点，不是否认 Sachs 与 Warner 所记录的平均负向关联，而是追问这一关联是否对所有制度环境都成立。[2] 作者指出，Sachs 与 Warner 曾以资源对制度质量「至多只有弱影响」为由，淡化某一种寻租机制，但并未检验「足够好的制度可以完全消除诅咒」这一假设。[2] 在他们的模型里，企业家在生产与掠夺之间选择，制度参数决定资源租金有多少流向生产者而非掠夺者；当制度足够对生产者友好时，经济可以停留在生产均衡，资源反而提高收入。[2]
+        经验上，他们先复制了资源丰裕度、开放和条件收敛的基本结果，再加入交互项；交互项显著为正，意味着资源的增长效应随制度改善而减弱，并在高制度质量处由负转正。[2] 他们还论证，若诅咒只是无条件地挤出贸易品部门，便很难解释它为何与法治等制度指标如此紧密相关；用法治替代综合制度指数后，结论仍然成立。[2] 因此，把「资源诅咒」读成「有资源就会慢」，忽略了原文传统内部已经出现的限定：危险的是弱制度与资源丰裕的组合。
+      quotes:
+      - text: >-
+          More natural resources push aggregate income down, when institutions are
+          grabber friendly, while more resources raise income, when institutions are producer
+          friendly.
+        text_zh: 当制度对掠夺者友好时，更多自然资源会压低总收入；当制度对生产者友好时，更多资源则会提高收入。
+        attribution: Halvor Mehlum, Karl Moene and Ragnar Torvik, Institutions and the Resource Curse
+        locator: The Economic Journal 116 (January 2006), 第1页，摘要
+        ref: 2
+      - text: >-
+          These results contrast the claims of Sachs and Warner that institutions are not
+          decisive for the resource curse.
+        text_zh: 这些结果，与 Sachs 和 Warner 关于制度对资源诅咒并不起决定作用的说法相对立。
+        attribution: Halvor Mehlum, Karl Moene and Ragnar Torvik, Institutions and the Resource Curse
+        locator: The Economic Journal 116 (January 2006), 第16页，第3节结论段
+        ref: 2
+    open_parts: >-
+      Sachs 与 Warner 自己把表 1 写成探索性回归，并承认加总证据远非定论；他们对官僚质量、投资率和某些矿产度量的结果也指出了样本变化（例如是否包含博茨瓦纳、阿曼或沙特）带来的脆弱之处。[1] 文中基年有时作 1970、有时作 1971，首选度量与个别回归说明并不完全一致，复制时需要逐表核对。
+      Mehlum 等人的限定依赖于制度指数的构造、交互项的线性设定，以及制度相对于资源可以被视为足够外生的假设；他们自己也提到资源可能诱使政治家破坏制度，尽管他们认为两者相关性较弱。[2] 「资源诅咒」是否在更晚的时期、用储量或自然资本而非出口占 GDP 的度量、或在面板与工具变量设定中仍然成立，需要打开那些后来的复制与批评才能判断；本文不以未在正文中引证的后续综述来填补这一空白。更不应把 1970 年代至 1980 年代的跨国关联，外推成对当代资源政策的直接处方；这一点，Sachs 与 Warner 在第 23 页已经预先警告过。[1]
+    references:
+    - id: 1
+      citation: >-
+        Sachs, J. D., & Warner, A. M. (1995). Natural resource abundance and economic growth
+        (NBER Working Paper No. 5398). National Bureau of Economic Research.
+        https://doi.org/10.3386/w5398
+      url: https://www.nber.org/system/files/working_papers/w5398/w5398.pdf
+    - id: 2
+      citation: >-
+        Mehlum, H., Moene, K., & Torvik, R. (2006). Institutions and the resource curse. The
+        Economic Journal, 116(508), 1–20.
+      url: https://msuweb.montclair.edu/~lebelp/ResourceCurseEcJournal200601.pdf

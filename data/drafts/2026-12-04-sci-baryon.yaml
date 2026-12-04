@@ -1,0 +1,162 @@
+- id: 2026-12-04-sci-baryon
+  date: '2026-12-04'
+  category: science
+  title_zh: 宇宙中的反物质到哪里去了？
+  title_en: Where did all the antimatter go? (The baryon asymmetry of the universe)
+  commentary: 可观测宇宙几乎全由物质构成，这一点已经比较清楚；真正困难的是解释，若早期曾有近乎等量的粒子与反粒子，为何没有成对湮灭到只剩辐射。问题因此从现象记录转向重子不对称如何产生。
+  source_name: Canetti, Drewes & Shaposhnikov, “Matter and antimatter in the universe”, New Journal of Physics 14 (2012) 095012
+  source_url: https://iopscience.iop.org/article/10.1088/1367-2630/14/9/095012/pdf
+  author: Laurent Canetti, Marco Drewes, and Mikhail Shaposhnikov
+  source_type: curated
+  tags:
+  - 重子不对称
+  - 反物质
+  - 重子生成
+  - 萨哈罗夫条件
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-04'
+    consensus:
+      label: 可观测宇宙几乎不含重子反物质、早期曾有约 10⁻¹⁰ 量级的物质–反物质不对称，这一点有独立观测支持；不对称如何在粒子物理中动力学地产生，则没有已被唯一确定的机制，标准模型被广泛认为不足以完成这件事
+      note: >-
+        本题以本次打开的 Canetti、Drewes 与 Shaposhnikov 2012 年发表于 New Journal of Physics 的综述为首要来源。该文综合当时的原初核合成（BBN）与宇宙微波背景（CMB）测定，认为重子–光子比 η 一致给出约 10⁻¹⁰ 的量级，并审查了现今宇宙中反物质丰度的观测界限。[1]
+        关于萨哈罗夫提出的重子生成三条件，以及标准模型在原则上满足这些条件、但电弱对称性破缺期间的 CP 破坏与偏离平衡都过小，本文均按该综述的转述与论证来写；本次未能打开 Sakharov 1967 年原文的合法全文，故不从其记忆中摘句。[1]
+        CERN 官方「Antimatter」页面（本次打开的是 2026 年仍在线的版本）从实验机构的角度重述了同一观测事实：宇宙并非空无一物，却几乎找不到那一半反物质，最常见的解释是大爆炸后某种未知机制造成了微小的物质过剩。[2]
+        2012 年综述中的具体 η 数值来自当时所用的数据集（包括 WMAP7 等），后来的观测可能修正末位数字；本次没有打开更新的 CMB 或 BBN 综合分析，故不把更新后的中心值写成已核对事实。
+    summary: >-
+        反物质的存在，是把相对论与量子力学结合起来的直接后果。Canetti 等人回顾：在其被发现时，它曾被视为物质的精确镜像；邻近宇宙中几乎完全没有反物质（宇宙线中的少量除外），一度只能被解释为宇宙一开始就被设定成这样。[1]
+        热大爆炸图景改变了问题的提法。早期宇宙足够热，正反粒子对的产生与湮灭处于热平衡；当冷却等离子体中的粒子能量低到不足以再成对产生时，几乎所有粒子与反粒子都会湮灭，只留下少量物质（按定义如此）。[1]
+        CERN 的官方说明用同一逻辑表述观测反差：若物质与反物质总是成对产生、成对销毁，今天的宇宙要么两者各占一半，要么只剩湮灭后的辐射；实际观测到的却是宇宙并非空的，那「百分之五十的反物质」却无处可寻。[2]
+
+
+        把今天看起来巨大的不对称，换算成早期的重子–光子比 η，得到的是一个很小的数。该综述指出，这一参数可由轻元素丰度与 CMB 温度涨落功率谱两条独立路径测定，两者都一致给出约 10⁻¹⁰ 的量级；文中给出的当时具体拟合值，例如标准 BBN 的 η_SBBN = 5.80 ± 0.27、以及 WMAP7 单独给出的 η_CMB = 6.160^{+0.153}_{-0.156}（均以 10⁻¹⁰ 为单位）。[1]
+        作者并根据星系际介质、宇宙线和星系团等界限，认为现今可观测宇宙极可能不含显著的（重子）反物质。[1]
+        若再假定暴胀会冲掉先前的重子数，则需要在再加热或辐射主导时期动力学地产生不对称，也就是重子生成。[1]
+        综述转述萨哈罗夫提出的三个必要条件：重子数破坏、C 与 CP 破坏，以及偏离热平衡。[1]
+        标准模型原则上可以满足这三条，例如球子过程可以破坏重子数；但该文的判断是，电弱对称性破缺期间的 CP 破坏与偏离平衡都过小，在标准模型内成功实现重子生成极为困难。[1]
+        超出标准模型的方案很多，包括直接在重子部门产生不对称，以及先产生轻子不对称再转移过来的轻子生成，还有电弱重子生成、共振轻子生成、由惰性中微子振荡产生重子数等；作者强调，不对称只由一个可观测量刻画，因而不能单靠它锁定自然界实现的是哪一种模型。[1]
+    definitions:
+    - term: 重子不对称／重子–光子比（baryon asymmetry, η）
+      text: >-
+        该综述把宇宙的重子不对称（BAU）定义为：在反质子从原初等离子体中消失之前，重子数与反重子数之差除以它们的和（或熵）。由于湮灭产物主要是光子，且按文中假定今天可观测宇宙中没有反重子，这一不对称可以用今天的重子–光子比 η 来估计。BBN 与 CMB 两条路径都给出 η ∼ 10⁻¹⁰ 的量级。[1]
+    - term: 重子生成（baryogenesis）
+      text: >-
+        从物质与反物质对称的初始状态出发，动力学地产生物质–反物质不对称的过程。[1]
+        综述指出，暴胀若持续到足以解释空间平坦与 CMB 温度各向同性，会把先前的重子不对称稀释到可忽略，因而重子生成需要发生在再加热或辐射主导时期。[1]
+    - term: 萨哈罗夫条件（Sakharov conditions）
+      text: >-
+        按 Canetti 等人的转述，萨哈罗夫最先表述了成功重子生成的三个必要条件：（i）重子数破坏；（ii）C 与 CP 破坏；（iii）偏离热平衡。[1]
+        直观理由是：没有重子数破坏，系统无法从 B = 0 演化到 B ≠ 0；若 C 或 CP 守恒，每个产生某种不对称的过程都有等概率的共轭过程产生相反符号的不对称；热平衡又是时间平移不变的，可观测量的期望值保持常数，因而要从 B = 0 走到 B ≠ 0，必须偏离平衡。[1]
+        本次未打开 1967 年原文，以上仅依据该综述的转述。
+    - term: 轻子生成（leptogenesis）
+      text: >-
+        一类先在轻子部门产生物质–反物质不对称，再通过标准模型球子过程或超出标准模型的过程，把不对称转移到重子部门的机制。[1]
+        综述把它与「直接在重子部门产生不对称」的模型并列，作为重子生成方案的常见分组之一，而不是已经唯一证实的历史过程。[1]
+    milestones:
+    - year: '1967'
+      name: 萨哈罗夫提出重子生成的三个必要条件
+      explanation: >-
+        Canetti 等人引用的文献是：Sakharov, A. D., Pisma Zh. Eksp. Teor. Fiz. 5 (1967) 32，英译 JETP Lett. 5 (1967) 24，以及 1991 年的 Sov. Phys.—Usp. 转载。[1]
+        本次未能打开这些版本的合法全文，故只把三条件作为该综述中的转述来讨论，不从萨哈罗夫原文摘句。
+    - year: '2012'
+      name: Canetti、Drewes 与 Shaposhnikov 发表关于宇宙中物质与反物质的综述
+      explanation: >-
+        New Journal of Physics 14 (2012) 095012，2012 年 4 月 12 日收稿，2012 年 9 月 17 日发表，共 20 页，开放获取。作者当时署名为：Laurent Canetti 与 Mikhail Shaposhnikov，ITP, EPFL, Lausanne；Marco Drewes 为通讯作者，地址包括 RWTH Aachen 的理论粒子物理与宇宙学研究所，以及慕尼黑工业大学 Physik Department T31。[1]
+        该文系统整理了当时对 η 的 BBN 与 CMB 测定，并评述标准模型内外的重子生成方案。
+    views:
+    - position: 可观测宇宙是重子物质主导的；若早期物质与反物质近乎等量，它们会几乎完全湮灭，只留下辐射。今天看到的物质，是早期一个很小的过剩留下的残存
+      consensus_role: 观测宇宙学与实验机构官方说明中较稳定的事实图景；具体的 η 中心值取决于所用数据集，但 10⁻¹⁰ 的量级在该综述讨论的两条独立路径上是一致的
+      evidence:
+        label: 一篇 2012 年综述对 BBN 与 CMB／大尺度结构测定的综合，以及 CERN 官方页面的定性说明
+        note: >-
+          综述给出的当时数值（均以 10⁻¹⁰ 为单位）包括：该文所引 Steigman (2010) 的标准 BBN 结果 η_SBBN = 5.80 ± 0.27，比 Fields 与 Sarkar (2006) 所引的 95% 置信区间 4.7 < η_SBBN < 6.5 更紧；同一篇 Steigman 文献中，若把有效中微子数也当作自由参数，则 η_BBN = 6.07 ± 0.33；WMAP7（Komatsu 等人，2011）单独给出 η_CMB = 6.160^{+0.153}_{-0.156}，与大尺度结构数据（Percival 等人）和当时一则 H_0 测定（Riess 等人）结合后为 η_CMB/LSS = 6.176 ± 0.148。[1]
+          作者认为，对重子生成而言，这些数字的 O(1) 修正并不十分重要，真正重要的是 BBN 与 CMB 之间的一致，使人们可以可靠地从观测上确定重子不对称的量级。[1]
+          关于现今反物质，该文结合宇宙线、星际介质和星系团碰撞等界限，认为可观测宇宙极可能不含显著反物质；这是对当时数据的综合判断，不是一次新的直接探测。[1]
+          CERN 官方页面把早期过剩表述为「大约每十亿个反粒子多出一个粒子」，这是面向公众的量级说法，不应与综述中以 10⁻¹⁰ 为单位的 η 拟合值混成同一个精确数字。[2]
+          本次未打开 2012 年之后的 Planck 或其他综合分析，故不更新中心值。
+      holders:
+      - name: Laurent Canetti、Marco Drewes、Mikhail Shaposhnikov
+        identity: 该综述作者。发表时 Canetti 与 Shaposhnikov 署名为瑞士洛桑联邦理工学院理论物理研究所（ITP, EPFL）；Drewes 为通讯作者，署名单位为亚琛工业大学理论粒子物理与宇宙学研究所，以及慕尼黑工业大学 Physik Department T31。[1]
+      argument: >-
+        需要分开的是「我们看到了什么」和「它如何产生」。就前者而言，热大爆炸加上正反粒子成对产生与湮灭，会给出一个近乎对称的宇宙应当几乎空无一物的预期；而轻元素丰度与 CMB 声峰各自独立地指向同一个很小的早期过剩。[1]
+        该综述还论证，可观测哈勃体积内把宇宙写成「物质区与反物质区拼贴」或均匀混合，都受到湮灭信号与星系团尺度界限的强烈限制，因而最合理的工作假设是：可观测宇宙的重子不对称到处相同，并且今天几乎没有重子反物质。[1]
+        CERN 的官方表述与这一观测图景一致，并把它称为当代物理学的重大挑战之一；该页面同时说明，实验室里制造并囚禁的反物质数量极其有限，并不足以改写宇宙学上的丰度问题。[2]
+        这一层结论回答的是「反物质到哪里去了」中的现象部分：它并没有在可观测宇宙里成片地留下来，而是在早期几乎完全与物质一道湮灭了，只留下一个约 10⁻¹⁰ 量级的物质残存。
+      quotes:
+      - text: >-
+          When particle energies in the cooling plasma became too small for pair creation, almost all particles and antiparticles were annihilated, with a small amount of matter (by definition) surviving.
+        text_zh: 当冷却等离子体中的粒子能量低到不足以再成对产生时，几乎所有粒子与反粒子都被湮灭，只留下少量物质（按定义如此）残存。
+        attribution: Laurent Canetti, Marco Drewes, and Mikhail Shaposhnikov, Matter and antimatter in the universe
+        locator: New Journal of Physics 14 (2012) 095012，第 1 节 Introduction，第 2 页
+        ref: 1
+      - text: >-
+          Both consistently give values ∼10−10 ; the precise numbers are given in section 3. Thus, today’s huge matter–antimatter asymmetry was actually a tiny number in the past.
+        text_zh: 两者都一致给出约 10⁻¹⁰ 的数值；精确数字见第 3 节。因此，今天看起来巨大的物质–反物质不对称，在过去其实是一个很小的数。
+        attribution: Laurent Canetti, Marco Drewes, and Mikhail Shaposhnikov, Matter and antimatter in the universe
+        locator: New Journal of Physics 14 (2012) 095012，第 1 节，第 3 页。原文在 “values” 与 “∼10^{-10}” 之间未再写出符号 η，但该段讨论的正是 η 的两种独立测定。
+        ref: 1
+      - text: >-
+          However, what we observe is neither of the above. The Universe is clearly not empty, yet the 50% of antimatter is nowhere to be found.
+        text_zh: 然而，我们观测到的并不是上述任何一种情形。宇宙显然不是空的，那百分之五十的反物质却无处可寻。
+        attribution: CERN, official page “Antimatter”
+        locator: https://home.cern/science/physics/antimatter ，栏目 “The matter-antimatter asymmetry problem”，本次打开的在线页面
+        ref: 2
+    - position: 这一很小的早期不对称，需要用满足萨哈罗夫条件的重子生成来解释；标准模型原则上具备这些条件，但其 CP 破坏与电弱时期的偏离平衡都过小，因而需要超出标准模型的物理，而现有方案并未被观测唯一确定
+      consensus_role: 粒子宇宙学中的标准问题化方式；「标准模型不足以完成重子生成」是该综述的明确判断，但「哪一种扩展模型是正确的」没有共识
+      evidence:
+        label: 一篇理论与观测综述中的框架性论证，辅以对标准模型电弱重子生成困难的估计，以及对若干可检验方案的分类
+        note: >-
+          关于萨哈罗夫三条件的表述与直观论证取自该综述第 1 节，不是本次对 1967 年原文的直接核对。[1]
+          关于标准模型，作者写到：它原则上满足全部三条条件，重子数可由球子过程破坏；但「CP 破坏过小以及当时对希格斯粒子质量的界限，使得在标准模型内成功实现重子生成变得极为不可能」，「电弱对称性破缺期间的 CP 破坏与偏离平衡都过小」。[1]
+          在第 4.1 节，他们还给出一个与球子冻结温度相比极为微小的无量纲估计，并说这虽不是不可能性的直接证明，却使标准模型内的重子生成非常困难。[1]
+          对超出标准模型的方案，该文强调大多数模型难以证伪，因为相关能标可以被上推；在可预见的时间内，严格意义上可测定全部参数的流行方案只有电弱重子生成、共振轻子生成，以及由惰性中微子振荡产生重子数。[1]
+          这是 2012 年的评估，不应当被写成此后再无进展，但本次没有打开更新的综述来改写这一分类。
+      holders:
+      - name: Laurent Canetti、Marco Drewes、Mikhail Shaposhnikov
+        identity: 同上。[1]
+      argument: >-
+        一旦接受 η 约为 10⁻¹⁰、且暴胀会抹去先前的重子数，剩下的就是一个理论问题：何种微观物理能在早期宇宙中满足萨哈罗夫条件，并留下正确量级的不对称。[1]
+        标准模型并非完全不具备这些条件，因此困难不在于「缺少一张形式上的清单」，而在于已知的 CP 破坏来源和电弱相变所能提供的偏离平衡都太弱。[1]
+        于是文献转向标准模型的扩展。综述把模型分成直接产生重子不对称的，以及先产生轻子不对称再转移过来的轻子生成；又按「自上而下」（如大统一与超对称）与「自下而上」（在标准模型上添加能同时解释其他反常的最小成分）来分类。[1]
+        热轻子生成把导致重子不对称的 CP 不对称，放在远高于电弱能标的右手中微子冻结与衰变过程中，并常与小中微子质量的解释连在一起；电弱重子生成则试图利用电弱尺度附近的非平衡过程；该文作为实例详细讨论的，是在电弱尺度以下由惰性中微子振荡产生不对称的方案。[1]
+        作者在结论中写得很清楚：许多扩展都能解释重子不对称，但因为它只由一个可观测量刻画，不能单靠它锁定自然界实现的是哪一个模型；它提供的是一条可以用来排除或约束模型的必要条件。[1]
+        因此，不存在本次核过的、已经完成的唯一机制。
+      quotes:
+      - text: >-
+          There are three necessary conditions for successful baryogenesis, which were first formulated by Sakharov [10]6 : (i) baryon number violation, (ii) C and CP violation and (iii) a deviation from thermal equilibrium.
+        text_zh: 成功的重子生成有三个必要条件，它们最先由萨哈罗夫提出：（i）重子数破坏，（ii）C 与 CP 破坏，（iii）偏离热平衡。
+        attribution: Laurent Canetti, Marco Drewes, and Mikhail Shaposhnikov, Matter and antimatter in the universe
+        locator: New Journal of Physics 14 (2012) 095012，第 1 节，第 3 页。原文在 Sakharov [10] 之后有脚注标记 6，并在冒号前有一空格；方括号中的 [10] 指向综述所引的 Sakharov 1967 年文献，本次未打开该文献全文。
+        ref: 1
+      - text: >-
+          The CP violation and deviation from equilibrium during electroweak symmetry breaking are both too small.
+        text_zh: 电弱对称性破缺期间的 CP 破坏与偏离平衡都过小。
+        attribution: Laurent Canetti, Marco Drewes, and Mikhail Shaposhnikov, Matter and antimatter in the universe
+        locator: New Journal of Physics 14 (2012) 095012，第 1 节，第 4 页
+        ref: 1
+      - text: >-
+          This asymmetry cannot be explained within the SM of particle physics and cosmology. It provides, in addition to neutrino oscillations, dark matter and accelerated cosmic expansion, one of the few observational proofs of physics beyond the SM.
+        text_zh: 这一不对称无法在粒子物理与宇宙学的标准模型内得到解释。除了中微子振荡、暗物质和宇宙加速膨胀之外，它还构成超出标准模型之物理的少数观测证据之一。
+        attribution: Laurent Canetti, Marco Drewes, and Mikhail Shaposhnikov, Matter and antimatter in the universe
+        locator: New Journal of Physics 14 (2012) 095012，第 5 节 Conclusions，第 16 页
+        ref: 1
+    open_parts: >-
+        观测上仍有需要更新的细节：2012 年综述使用的是当时的 BBN 汇编与 WMAP7 等数据，后来的 CMB 与轻元素测定可能修正 η 的精确中心值；本次未打开这些更新，故不改写数字。[1]
+        理论上，标准模型为何不足以完成重子生成，该综述已给出明确判断，但哪一种超出标准模型的机制实际发生过，仍未被那个单一的 η 值所锁定。[1]
+        轻子生成、电弱重子生成、由惰性中微子振荡产生重子数以及其他方案，都还依赖各自的新物理参数，其中多数在原则上可以把能标上推以逃避证伪。[1]
+        现今宇宙中是否仍可能存在极稀的反物质痕迹、轻子不对称是否可以远大于重子不对称，也是该综述单独讨论、且约束弱于 η 本身的问题，并没有在本次被写成已经关闭的结论。[1]
+        Sakharov 1967 年原文本次未能打开，三条件的形式论证以综述转述为准，若要对原始措辞做文本批评，还需要合法全文。
+    references:
+    - id: 1
+      citation: >-
+        Canetti, L., Drewes, M., & Shaposhnikov, M. (2012). Matter and antimatter in the universe. New Journal of Physics, 14, 095012.
+        https://doi.org/10.1088/1367-2630/14/9/095012
+        本次打开并据以摘句的官方开放获取 PDF：https://iopscience.iop.org/article/10.1088/1367-2630/14/9/095012/pdf
+        （2012 年 4 月 12 日收稿，2012 年 9 月 17 日发表；共 20 页）。亦打开 arXiv:1204.4186v2，摘要页注明该版本与正式发表文章在参考文献上仅有少量更新：https://arxiv.org/abs/1204.4186
+      url: https://iopscience.iop.org/article/10.1088/1367-2630/14/9/095012/pdf
+    - id: 2
+      citation: >-
+        CERN. (n.d.). Antimatter. CERN official website.
+        https://home.cern/science/physics/antimatter
+        本次打开并核对的是该页面 2026 年 12 月仍在线的版本（HTTP 200；服务器给出的 Last-Modified 为 2026-12-03 12:31:09 GMT）。较早的专题页 https://home.cern/science/physics/matter-antimatter-asymmetry-problem 本次核查为 HTTP 404，故不用作 source_url；其 2026-01-01 的 Wayback 存档亦曾打开，仅作对照，不作为本条引用。
+      url: https://home.cern/science/physics/antimatter

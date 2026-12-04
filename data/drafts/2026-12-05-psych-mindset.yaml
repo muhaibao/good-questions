@@ -1,0 +1,151 @@
+- id: 2026-12-05-psych-mindset
+  date: '2026-12-05'
+  category: psychology
+  title_zh: 「成长型心智」真的能提升学业成绩吗？
+  title_en: Does a growth mindset improve academic achievement?
+  commentary: >-
+    把能力看成可塑，听起来既善意又廉价；真正难的是效应有多大、在什么条件下、能否被大规模干预稳定复制。
+  source_name: Yeager et al., “A national experiment reveals where a growth mindset improves achievement”, Nature 2019
+  source_url: https://www.nature.com/articles/s41586-019-1466-y
+  author: David S. Yeager et al.
+  source_type: curated
+  tags:
+  - 成长型心智
+  - 干预
+  - 可复制性
+  - 教育心理
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-05'
+    consensus:
+      label: >-
+        有正面的大规模、预注册国家样本实验显示：短时在线成长型心智干预可提高美国九年级低成就学生的核心课程 GPA，并提高十年级高等数学选课率，且效应依赖于学校同伴规范等情境；但 2018 年元分析表明，心智与成绩的相关以及干预对成绩的平均效应整体偏弱——不能写成「已证实万能」
+      note: >-
+        正面证据主文献为 Yeager 等 2019 年 Nature 论文（开放获取；DOI 10.1038/s41586-019-1466-y），第一作者 David S. Yeager 署 University of Texas at Austin，末位作者 Carol S. Dweck 署 Stanford University；全文 HTML 与 PDF 均已打开。[1]
+        平均效应与边界条件的审慎证据为 Sisk, Burgoyne, Sun, Butler 与 Macnamara 2018 年 Psychological Science 两篇元分析（29(4):549–571；DOI 10.1177/0956797617739704）；作者单位为 Case Western Reserve University 与 Michigan State University；机构托管 PDF 已打开。[2]
+        Dweck 与 Yeager 2019 年 Perspectives on Psychological Science 回顾文章本次多次尝试打开 PDF 失败（站点挑战／非 PDF 响应），故不从该文取引语；心智定义以 Yeager 等 2019 正文中的操作化表述为准。[1]
+    summary: >-
+      「成长型心智」干预把智力能力教成可因努力、策略与求助而发展，而不是固定不变。Yeager 等在美国全国代表的高中样本中，用时不足一小时的在线干预，检验它能否改善九年级成绩与后续高阶课程选择；分析预注册，并由独立数据处理与盲法贝叶斯分析交叉核对。[1]
+      对先前成绩处于本校中位数及以下的低成就学生（n = 6,320，k = 65 校），干预组核心课程 GPA 平均高 0.10 分（95% CI 0.04–0.16；标准化均值差约 0.11）。数学与科学 GPA 的次要分析得到同样的 B = 0.10。全文队列中，十年级修读高等数学（代数 II 或更高）的可能性提高约 3 个百分点（n = 6,670，k = 41）。作者还报告：干预改变自我报告心智的效应跨校较同质，但 GPA 效应跨校异质，且在同伴规范与干预讯息更一致的学校更易维持成绩效应。[1]
+      另一方面，Sisk 等 2018 年第一项元分析（k = 273，N = 365,915）估计成长型心智与学业成绩的平均相关仅为 r = .10（95% CI [.08, .13]）；第二项元分析（k = 43，N = 57,155）估计干预对成绩的平均标准化均差为 d = 0.08（95% CI [0.02, 0.14]）。作者明确写整体效应弱，但部分结果支持理论中的条件性主张：低社会经济地位或学业高风险学生更可能受益（例如低 SES 子组干预 d = 0.34，但效应量数很少）。[2]
+      把两套证据放在一起：成长型心智不是对所有学生、所有学校都有大而稳的「成绩神药」；更审慎的结论是——短时干预可以在全国尺度上对目标子群产生小到中等、且依赖情境的增益，而跨越全部文献的平均效应仍然偏小。
+    definitions:
+    - term: 成长型心智／固定型心智（growth vs fixed mindset）
+      text: >-
+        在 Yeager 等 2019 的操作化表述中，成长型心智干预针对青少年关于智力本质的信念，使学生把智力能力看成能够随专注努力、尝试新策略与适当求助而成长，而不是固定的；固定型心智则把智力看成固定，并可能把「感到困难、需要努力」解读为缺乏天赋、不太可能成功。[1]
+        对一般读者而言：成长型是「还能练」；固定型是「就这样了」。
+    - term: 心智干预（mind-set intervention）
+      text: >-
+        旨在改变学生对属性可塑性信念、并进而影响学业行为与成绩的标准化讯息或课程模块。Yeager 等评估的是短时、在线、可扩展版本；Sisk 等元分析则汇总各类心智干预对成绩的效应。[1][2]
+    - term: 效应异质性（heterogeneity of treatment effects）
+      text: >-
+        同一干预在不同学校或学生子群中效应大小不同。Yeager 等预见到心智自我报告的改变较同质，而低成就学生 GPA 效应会因学校正式资源与同伴挑战规范等而异质，并对此做了检验。[1]
+    milestones:
+    - year: '2018'
+      name: Sisk 等发表两篇心智—成绩元分析
+      explanation: >-
+        Psychological Science, 29(4), 549–571。报告相关与干预平均效应均弱，并考察 SES、学业风险等调节因素。[2]
+    - year: '2019'
+      name: Yeager 等发表全国代表样本的 Nature 实验
+      explanation: >-
+        Nature, 573, 364–369（开放获取；在线发表 2019-08-07）。在可推广样本上估计短时在线干预的效应及其学校情境调节。[1]
+    views:
+    - position: >-
+        短时在线成长型心智干预可以提升低成就青少年的核心课程成绩，并提高随后高等数学选课率；成绩增益在同伴规范与干预讯息更一致的学校更容易出现
+      consensus_role: >-
+        目前最有力的大规模随机证据之一（预注册、国家代表样本、独立处理与盲法稳健分析）；支持的是「有条件的小效应」，不是普遍大效应
+      evidence:
+        label: 一项全国代表高中样本中的随机干预实验；低成就 GPA 分析 n=6,320
+        note: >-
+          低成就组核心 GPA：B = 0.10 分（95% CI 0.04–0.16），s.e. = 0.03，n = 6,320，k = 65，t = 3.51，P = 0.001，SMD ≈ 0.11。[1]
+          作者把「成绩不良率」（GPA&lt;2.0）映射为政策指标，并估计相对风险降低约 11%（从 46% 到 41% 的模型估计）；这一外推依赖模型与定义，应与主效应分开理解。[1]
+          十年级高等数学选课：提升 3 个百分点（95% CI 0.01–0.04），n = 6,670，k = 41，t = 3.18，P = 0.001，控制组基线约 33%。[1]
+          跨校：心智自我报告效应变异不显著，低成就 GPA 效应变异显著；作者强调学校情境（含同伴挑战规范）的维持作用。[1]
+      holders:
+      - name: David S. Yeager
+        identity: >-
+          2019 年 Nature 论文第一作者，署 University of Texas at Austin。[1]
+      - name: Carol S. Dweck
+        identity: >-
+          同文末位作者，署 Stanford University；成长型心智研究传统的代表学者之一（身份以该文署名单位为准）。[1]
+      argument: >-
+        若心智信念会影响学生是否把困难解读为「能练」还是「没天赋」，那么在升入中学、成绩容易下滑的窗口期，一次可扩展的信念干预就可能改变学习行为；但行为能否变成分数，还取决于学校是否提供可抓住的学习机会，以及同伴是否支持挑战寻求。[1]
+        Yeager 等的贡献，是在「全国可推广」样本上把这句话写成预注册的、带异质性的估计，而不是只在便利样本里报一个平均正效应。
+      quotes:
+      - text: >-
+          Here we show that a short (less than one hour), online growth mindset intervention—which teaches that intellectual abilities can be developed—improved grades among lower-achieving students and increased overall enrolment to advanced mathematics courses in a nationally representative sample of students in secondary education in the United States.
+        text_zh: 我们在此表明：一次短时（不足一小时）、在线的成长型心智干预——教导智力能力可以发展——在美国中等教育阶段具有全国代表性的学生样本中，提高了低成就学生的成绩，并提高了总体的高等数学课程选修率。
+        attribution: David S. Yeager et al., Nature, 2019
+        locator: Abstract
+        ref: 1
+      - text: >-
+          In line with our first major prediction, lower-achieving adolescents earned higher GPAs in core classes at the end of the ninth grade when assigned to the growth mindset intervention, B = 0.10 grade points (95% confidence interval = 0.04, 0.16), s.e. = 0.03, n = 6,320, k = 65, t = 3.51, P = 0.001, standardized mean difference effect size of 0.11, relative to comparable students in the control condition.
+        text_zh: 与我们的首要预测一致：被分配到成长型心智干预的低成就青少年，在九年级结束时核心课程 GPA 更高，B = 0.10 分（95% 置信区间 0.04, 0.16），s.e. = 0.03，n = 6,320，k = 65，t = 3.51，P = 0.001，标准化均值差效应量为 0.11，相对于对照组中可比的学生。
+        attribution: Yeager et al., 2019
+        locator: section “Average effects on core course GPAs”
+        ref: 1
+    - position: >-
+        综观已发表与未发表文献，心智与成绩的相关以及心智干预对成绩的平均效应都偏弱；理论更可能在特定高风险／低 SES 子群中得到有限支持，而不是对一般学生普遍产生大效应
+      consensus_role: >-
+        元分析层面的审慎结论；用来校准「全国实验报了正效应」之后的期望值
+      evidence:
+        label: 两项元分析（相关 k=273；干预 k=43）；作者报告整体弱效应与高异质性
+        note: >-
+          相关：平均 r = .10，95% CI [.08, .13]；若假定心智测量信度 .80，校正后约 r = .12。273 个效应量中 58% 与零无显著差异，6% 显著为负，37% 显著为正；I² ≈ 96%，异质性很大。[2]
+          干预：平均 d = 0.08，95% CI [0.02, 0.14]，p = .010；中等异质性 I² ≈ 43%。调节分析中，低 SES（仅 7 个效应量）d = 0.34；高风险子组在某些设定下出现边界显著的更大效应，但低／中风险子组不显著。[2]
+          摘要明确写 Overall effects were weak for both meta-analyses。[2]
+      holders:
+      - name: Victoria F. Sisk
+        identity: >-
+          2018 年 Psychological Science 论文第一作者，署 Department of Psychological Sciences, Case Western Reserve University。[2]
+      - name: Brooke N. Macnamara
+        identity: >-
+          通信作者，署 Case Western Reserve University（文内通信地址）。[2]
+      - name: Alexander P. Burgoyne
+        identity: >-
+          共同作者，署 Department of Psychology, Michigan State University。[2]
+      argument: >-
+        即便存在机制上说得通的信念—动机—成绩路径，真实教育现场仍充满课程、家庭、同伴与测量噪声；把大量研究平均起来，信号就会变小。Sisk 等的结果并不「否证」Yeager 等的国家实验，而是提醒：从「某次设计良好的干预在目标子群与匹配情境中有效」推到「心智干预普遍能提升学业成绩」，中间隔着效应异质性与发表／实施差异。[2][1]
+      quotes:
+      - text: >-
+          Overall effects were weak for both meta-analyses. However, some results supported specific tenets of the theory, namely, that students with low socioeconomic status or who are academically at risk might benefit from mind-set interventions.
+        text_zh: 两项元分析的总体效应都偏弱。不过，部分结果支持该理论的某些具体主张，即社会经济地位低或学业处于风险中的学生，有可能从心智干预中获益。
+        attribution: Victoria F. Sisk et al., Psychological Science, 2018
+        locator: Abstract
+        ref: 2
+      - text: >-
+          The meta-analytic average standardized mean difference (i.e., the average of various population effects) in academic achievement between students receiving a growth-mind-set intervention and students in control groups is d = 0.08, 95% CI = [0.02, 0.14], p = .010.
+        text_zh: 接受成长型心智干预的学生与对照组学生在学业成绩上的元分析平均标准化均差（即各总体效应的平均）为 d = 0.08，95% CI = [0.02, 0.14]，p = .010。
+        attribution: Sisk et al., 2018
+        locator: Meta-Analysis 2 results section (opened PDF text)
+        ref: 2
+    - position: >-
+        关键问题应从「是否有效」细化为「对谁、在什么学校情境下、多大幅度」；平均弱效应与国家样本中的局部正效应可以同时成立
+      consensus_role: >-
+        把 Yeager 与 Sisk 两线证据合成后的方法论立场；避免在「神药」与「全假」之间二选一
+      evidence:
+        label: 对已打开的国家实验与元分析的综合解读；不是第三项独立研究
+        note: >-
+          Yeager 等主动以异质性与同伴规范调节作为研究目标，并警告许多初期有效的干预在扩大时平均效应变弱。[1]
+          Sisk 等则提供文献平均图像与调节线索，但部分关键子组效应量数量很少，估计不稳定。[2]
+      holders:
+      - name: David S. Yeager et al.
+        identity: >-
+          在 2019 年 Nature 文中把「异质性／情境机制」写成与主效应并列的科学目标。[1]
+      - name: Sisk et al.
+        identity: >-
+          在 2018 年元分析中同时估计平均效应与「在何种情形下」的调节因素。[2]
+      argument: >-
+        「成长型心智真的能提升学业成绩吗？」若期望的是普适、稳定、中等以上的主效应，元分析的回答偏冷淡；若期望的是「可扩展短时干预能否在全国样本的目标子群与匹配规范中造成可检测的成绩与选课变化」，Yeager 等给出谨慎的肯定。[1][2]
+        对政策来说，这意味着：可以在明确目标人群与学校条件的前提下试点，并继续用预注册与代表性样本检验；不宜把心智模块当成低成本替代课程与教学投入的万能方案。
+    open_parts: >-
+      长期追踪（不止十年级选课）、课堂实施变异、教师心智与同伴规范的因果操纵、以及不同国家教育系统中的可迁移性，仍需更多研究。Dweck/Yeager 2019 回顾全文本次未打开；更早的实验室与小规模现场实验细节以已打开的 Yeager（2019）与 Sisk（2018）为限。
+    references:
+    - id: 1
+      citation: >-
+        Yeager, David S., Paul Hanselman, Gregory M. Walton, Jared S. Murray, Robert Crosnoe, Chandra Muller, Elizabeth Tipton, et al. “A National Experiment Reveals Where a Growth Mindset Improves Achievement.” Nature 573 (2019): 364–369. https://doi.org/10.1038/s41586-019-1466-y . Open access article and PDF opened (https://www.nature.com/articles/s41586-019-1466-y ).
+      url: https://www.nature.com/articles/s41586-019-1466-y
+    - id: 2
+      citation: >-
+        Sisk, Victoria F., Alexander P. Burgoyne, Jingze Sun, Jennifer L. Butler, and Brooke N. Macnamara. “To What Extent and Under Which Circumstances Are Growth Mind-Sets Important to Academic Achievement? Two Meta-Analyses.” Psychological Science 29, no. 4 (2018): 549–571. https://doi.org/10.1177/0956797617739704 . Opened PDF: https://artscimedia.case.edu/wp-content/uploads/sites/141/2018/10/03145228/Sisk-et-al.-2018.pdf
+      url: https://artscimedia.case.edu/wp-content/uploads/sites/141/2018/10/03145228/Sisk-et-al.-2018.pdf

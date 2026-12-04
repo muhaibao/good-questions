@@ -1,0 +1,177 @@
+- id: 2026-12-05-sci-measurement
+  date: '2026-12-05'
+  category: science
+  title_zh: 量子力学中的「测量问题」是什么？波函数如何与确定的结果联系起来？
+  title_en: What is the measurement problem in quantum mechanics?
+  commentary: 同一套线性方程既能极准地预言干涉，又似乎说不清一次测量为何只留下一个结果。问题卡在形式体系与经验之间。
+  source_name: Stanford Encyclopedia of Philosophy entry on Measurement in Quantum Theory
+  source_url: https://plato.stanford.edu/entries/qt-measurement/
+  author: Henry Krips (retired SEP entry); overview now in Wayne Myrvold, “Philosophical Issues in Quantum Theory”
+  source_type: curated
+  tags:
+  - 测量问题
+  - 量子力学
+  - 波函数坍缩
+  - 多世界
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-05'
+    consensus:
+      label: 测量问题被广泛承认为量子理论基础中的核心困难；对如何解决——坍缩、隐变量、多世界、认识论／工具主义等——物理学与科学哲学界并无实验已裁决的共识解释
+      note: >-
+        现行 SEP 条目《Philosophical Issues in Quantum Theory》（Wayne Myrvold）开篇即写：尽管量子理论是当代物理学的核心部分，物理学家与物理学哲学家对经验成功究竟告诉我们什么并无共识。[1]
+        原「Measurement in Quantum Theory」条目已退役，本次打开其 Summer 2016 存档（作者 Henry Krips）与取代它的 Myrvold 概述条目；另打开 Lev Vaidman 的 SEP「Many-Worlds」条目，以及 Maximilian Schlosshauer 关于退相干与测量问题的 Reviews of Modern Physics 综述之 arXiv 全文。[2][3][4]
+        Myrvold 明确：主流进路都与既有观测相容；坍缩理论原则上可在尚未做过的实验上偏离量子概率，从而可被经验区分，但「哪一种解释正确」尚未由实验关闭。[1]
+    summary: >-
+      「测量问题」指的是：若把量子态的线性（薛定谔）演化认真应用到包含测量仪器的宏观复合系统上，典型实验会把系统与仪器带进对应不同确定读数的项的叠加（纠缠）；在把量子态当作完备描述的前提下，这并不对应于「仪器显示唯一确定结果」那种我们以为发生了的事。[1][2]
+      已退役的 SEP 测量条目用 David Albert 的话点出张力：动力学与坍缩公设彼此矛盾——坍缩似乎说对了测量时发生的事，动力学在测量时却显得怪异地错，而在不做测量时动力学又似乎是对的。[2]
+      Myrvold 借用 J. S. Bell 的两难来分类进路：（1）否认波函数／量子态给出完备描述（含哥本哈根变体、实用主义／反实在论，以及隐变量等「补全」方案）；（2）修改动力学以在适当情形产生坍缩；（3）两者都不接受——始终幺正演化且态描述原则上完备（Everett／多世界一类）。[1]
+      退相干解释了为何开放系统会迅速呈现出准经典的指针基、干涉项对局部观测者变得不可见，但 Schlosshauer 综述所引的多位作者强调：退相干本身并不等于已经解决「为何是唯一结果」的测量问题。[4]
+      因此，问题主要不是缺一个能算对概率的公式——共同操作核心已经极准——而是：在公式之外还要不要、以及如何添加关于「世界里发生了什么」的故事；这一点至今没有被实验单独裁决的标准答案。[1]
+    definitions:
+    - term: 测量问题（measurement problem）
+      text: >-
+        在把量子理论原则上视为普适、并把线性态演化应用到仪器时，实验通常导致对应不同宏观读数的叠加／纠缠态；若认为量子态完备，则该态并不对应于唯一确定的仪器读数。如何理解这一点，即测量问题（早期亦称观察问题）。[1]
+    - term: 坍缩公设（collapse postulate）
+      text: >-
+        标准教科书叙事中，测量时量子态非线性地「坍缩」到与观测结果对应的本征态。它与连续的线性动力学之间的冲突，是测量问题的经典表述之一。[2]
+    - term: 退相干（decoherence）
+      text: >-
+        现实量子系统与环境持续相互作用，导致系统与环境建立关联，并在由相互作用选择的「优选基」上局域地抑制干涉。它是标准量子形式体系内部的效应，本身既不是一种完整解释，也不是对量子力学的修改。[4]
+    - term: 多世界诠释（Many-Worlds Interpretation, MWI）
+      text: >-
+        源于 Everett（1957）的进路：测量的所有可能结果都实现，各自在不同「世界」中；宇宙的本体论是按薛定谔方程演化的量子态。Vaidman 的 SEP 条目称 MWI 为测量问题提供一种解法。[3]
+    milestones:
+    - year: '1932/1955'
+      name: von Neumann 形式化测量图式
+      explanation: >-
+        Schlosshauer 综述以 von Neumann 的理想测量图式说明微观叠加如何经纠缠被放大到宏观指针。[4] 英译本见 Mathematical Foundations of Quantum Mechanics（1955）。
+    - year: '1957'
+      name: Everett 相对态／多世界思路
+      explanation: >-
+        Vaidman 将 MWI 的基本观念追溯到 Everett（1957）：除我们意识到的世界外，还有无数并行世界；每次有不同结果的量子实验，所有结果都在不同世界中获得。[3]
+    - year: '2004'
+      name: Schlosshauer 退相干与测量问题综述
+      explanation: >-
+        Reviews of Modern Physics 76, 1267–1305（arXiv: quant-ph/0312059）。梳理退相干纲领及其对各解释进路的含义，并记录「退相干是否解决测量问题」的争议。[4]
+    views:
+    - position: 测量问题的核心是线性动力学与「唯一确定结果」之间的冲突；解决进路可按 Bell 两难划分——要么态不完备，要么动力学需改，要么两者皆否（始终幺正且完备）
+      consensus_role: 当代哲学物理学中对问题表述与分类的主流框架（以 Myrvold 的 SEP 概述为代表）；问题存在本身近乎共识，解法不是
+      evidence:
+        label: 权威百科概述与已退役专题条目的概念史；不是新实验
+        note: >-
+          Myrvold 给出可核对的问题表述与三分法，并强调「与经验冲突」的朴素说法具有误导性——难点在于如何解释含仪器的叠加态。[1]
+          Krips 存档条目提供 Albert 引语所凝练的动力学／坍缩张力。[2]
+          两者都不宣称某一解释已被实验选中。
+      holders:
+      - name: Wayne Myrvold
+        identity: SEP 条目 Philosophical Issues in Quantum Theory 作者（Metaphysics Research Lab, Stanford University 托管）。[1]
+      - name: Henry Krips
+        identity: 已退役 SEP 条目 Measurement in Quantum Theory（Summer 2016 存档）作者。[2]
+      argument: >-
+        设仪器对系统的 |0⟩、|1⟩ 能可靠给出对应读数。若系统处于叠加 a|0⟩+b|1⟩，且耦合后的演化是线性的，则终态是「读数为 0」与「读数为 1」两项的叠加，而不是二者之一的本征态；本征态—本征值链接因此给不出确定读数。[1]
+        Albert 的概括把教科书里的双重动力学推到前台：坍缩公设与薛定谔动力学不能同时普遍成立。[2]
+        Bell 的说法则提供分类轴：「要么薛定谔方程给出的波函数不是全部，要么它不对。」否认完备性的一边包括哥本哈根变体与把量子态视为主观／认识概率的 QBist 等，也包括隐变量补全；修改动力学的一边是客观坍缩理论；两边都不接受的是始终幺正且完备的 Everett 型理论。[1]
+        Myrvold 还指出：上述主流进路都不给意识观察者以特殊物理角色；它们与已做实验相容，但坍缩理论原则上可在其他实验上偏离，从而留下经验区分的空间。[1]
+      quotes:
+      - text: >-
+          Despite its status as a core part of contemporary physics, there is no consensus among physicists or philosophers of physics on the question of what, if anything, the empirical success of quantum theory is telling us about the physical world.
+        text_zh: >-
+          尽管量子理论是当代物理学的核心部分，物理学家或物理学哲学家对「量子理论的经验成功究竟有没有、以及在告诉我们关于物理世界的什么」这一问题并无共识。
+        attribution: Wayne Myrvold, Philosophical Issues in Quantum Theory
+        locator: SEP 条目引言第 1 段
+        ref: 1
+      - text: >-
+          The dynamics and the postulate of collapse are flatly in contradiction with one another ... the postulate of collapse seems to be right about what happens when we make measurements, and the dynamics seems to be bizarrely wrong about what happens when we make measurements, and yet the dynamics seems to be right about what happens whenever we aren't making measurements.
+        text_zh: >-
+          动力学与坍缩公设彼此截然矛盾……坍缩公设似乎说对了我们做测量时发生的事，而动力学在我们做测量时则显得怪异地错；可是每当我们不在做测量时，动力学又似乎是对的。
+        attribution: David Albert (1992, 79), as quoted in Henry Krips, Measurement in Quantum Theory
+        locator: SEP 存档条目（Summer 2016）开篇
+        ref: 2
+      - text: >-
+          Either the wavefunction, as given by the Schrödinger equation, is not everything, or it is not right
+        text_zh: 要么薛定谔方程给出的波函数不是全部，要么它不对
+        attribution: J. S. Bell, as quoted in Wayne Myrvold, Philosophical Issues in Quantum Theory
+        locator: 'SEP 条目 §4.2（引 Bell 1987: 41, 2004: 201）'
+        ref: 1
+    - position: 多世界诠释通过承认所有结果都在分支世界中实现，取消「单一结果」要求，从而在始终幺正演化下处理测量问题
+      consensus_role: 第三类进路中影响最大的方案之一；支持者视其为对测量问题的解决，批评者质疑概率与优选基等
+      evidence:
+        label: SEP 专题条目的概念阐述；不是对平行世界的直接实验证实
+        note: >-
+          Vaidman 明确写道 MWI 为测量问题提供了一种解决；并列出 Ockham 剃刀、优选基、概率公设导出等常见异议。[3]
+          Myrvold 记载：若接受 Everett 进路已解决其「证据问题」，则在经验上它与无坍缩理论难以区分；该条件本身仍有大量争论。[1]
+      holders:
+      - name: Lev Vaidman
+        identity: SEP 条目 Many-Worlds Interpretation of Quantum Mechanics 作者。[3]
+      argument: >-
+        按 Vaidman 的表述，MWI 有两部分：给出（单一）宇宙量子态时间演化的理论；以及在该量子态与我们的经验之间建立对应的处方。[3]
+        其根本观念是：宇宙中除我们意识到的世界外还有无数世界；每次有不同可能结果的量子实验，所有结果都会获得，各在不同的新世界中，哪怕我们只意识到自己见到的那个结果。[3]
+        这样，测量问题中「叠加为何变成单一读数」被改写为：读数在分支上各自确定，不需要非线性坍缩，也不需要说波函数不完备。[3]
+        代价是本体论膨胀，以及如何在「所有结果都发生」的图景里恢复量子概率的惯常用法——Myrvold 称之为 Everett 证据问题。[1][3]
+      quotes:
+      - text: >-
+          The Many-Worlds Interpretation (MWI) of quantum mechanics holds that there are numerous parallel worlds existing in the same space and time as our own. Recognizing the existence of these additional worlds makes it possible to remove fundamental randomness and action at a distance from quantum theory, and consequently, from all of physics. The MWI provides a solution to the measurement problem of quantum mechanics.
+        text_zh: >-
+          量子力学的多世界诠释主张：存在无数与我们自己的世界处于同一时空中的平行世界。承认这些额外世界的存在，便有可能从量子理论——从而从全部物理学——中去除根本随机性与超距作用。多世界诠释为量子力学的测量问题提供了一种解决。
+        attribution: Lev Vaidman, Many-Worlds Interpretation of Quantum Mechanics
+        locator: SEP 条目开篇摘要段
+        ref: 3
+      - text: >-
+          The fundamental idea of the MWI, going back to Everett (1957), is that there are myriads of worlds in the Universe in addition to the world we are aware of. In particular, every time a quantum experiment with different possible outcomes is performed, all outcomes are obtained, each in a different, newly created world, even if we are only aware of the world with the outcome we have seen.
+        text_zh: >-
+          多世界诠释的根本观念可追溯到 Everett（1957）：宇宙中除我们意识到的世界之外还有无数世界。尤其是，每当进行一次具有不同可能结果的量子实验，所有结果都会被获得，各自处于一个不同的、新产生的世界中，即便我们只意识到带有我们所见到的那个结果的世界。
+        attribution: Lev Vaidman, Many-Worlds Interpretation of Quantum Mechanics
+        locator: SEP 条目 §1 Introduction
+        ref: 3
+    - position: 退相干是理解「为何显得经典」的关键物理效应，但「退相干已经解决测量问题」的说法被多位该领域作者否定；认识论／工具主义进路则干脆降低「完备物理叙事」的要求
+      consensus_role: 对「新正统」退相干叙事的纠正，以及与哥本哈根／QBism 等工具主义家族并列的另一极
+      evidence:
+        label: 同行评议综述对文献主张的梳理；加 SEP 对 QBist／实用主义进路的定位
+        note: >-
+          Schlosshauer 引用 Joos、Zeh、Adler、Bacciagaluppi 等，记录「退相干清楚并未解决测量问题」一类判断；同时指出也有作者主张退相干几乎解决了测量的实践问题——争议本身被综述标出。[4]
+          Myrvold 将 QBist 等放在「量子态表示主观或认识概率」、以及更广的工具主义／实用主义态度之下，与隐变量、坍缩、Everett 并列，而不是实验优胜者。[1]
+      holders:
+      - name: Maximilian Schlosshauer
+        identity: 综述 Decoherence, the measurement problem, and interpretations of quantum mechanics 作者；文首署名为 University of Washington。[4]
+      - name: Wayne Myrvold
+        identity: 在 SEP 概述中定位 QBist／实用主义进路。[1]
+      argument: >-
+        退相干研究的核心洞见是：现实系统从不孤立，与环境的纠缠会在环境选择的基上局域压制干涉，使某些对象在被观察时显得经典。[4]
+        但「显得经典」不等于已经从幺正演化中推导出单一结果。Schlosshauer 转引 Joos：「退相干解决测量问题了吗？显然没有。」以及 Zeh：「退相干本身尚未解决测量问题」。[4]
+        因此，退相干更像是各解释都必须消化的物理约束，而不是取代解释的第三种动力学。
+        另一条路是削弱实在论负担：把量子力学主要当作协调经验、形成实验期望的工具；Myrvold 指出这一脉包括某些哥本哈根变体，以及主张量子态表示主观或认识概率的 QBist 等。[1]
+        对原问题「波函数如何与确定结果联系」：坍缩进路说测量时态变了；多世界说结果在分支上；工具主义说波函数本就不是那种需要「变成唯一结果」的完备世界图画——三种答案目前仍共存。[1][3][4]
+      quotes:
+      - text: >-
+          Does decoherence solve the measurement problem? Clearly not. What decoherence tells us, is that certain objects appear classical when they are observed. But what is an observation? At some stage, we still have to apply the usual probability rules of quantum theory.
+        text_zh: >-
+          退相干解决测量问题了吗？显然没有。退相干告诉我们的是：某些对象在被观察时显得经典。可什么是观察？在某个阶段，我们仍然必须应用量子理论通常的概率规则。
+        attribution: E. Joos, as quoted in Maximilian Schlosshauer (2004/2005 review)
+        locator: arXiv:quant-ph/0312059 综述正文（转引 Joos）
+        ref: 4
+      - text: >-
+          Decoherence by itself does not yet solve the measurement problem (…). This argument is nonetheless found wide-spread in the literature.
+        text_zh: >-
+          退相干本身尚未解决测量问题（……）。然而这一说法在文献中仍广为流传。
+        attribution: H. D. Zeh, as quoted in Maximilian Schlosshauer (2004/2005 review)
+        locator: arXiv:quant-ph/0312059 综述正文（转引 Zeh）
+        ref: 4
+    open_parts: >-
+      尚无实验在已完成的检验中单独选出一种对测量问题的完备解释；坍缩模型的偏离窗口、Everett 概率的 derivability、隐变量的本体论代价，均仍在争论。[1]
+      「哥本哈根诠释」本身不是单一公理体系，不同作者强调互补性、操作规则或信息约束的程度不同。[1][2]
+      退相干的实验与理论进展改变的是「宏观叠加为何极难维持」的物理图像，而不是已经关闭解释选择。[4]
+      扩展的 Wigner 朋友类思想实验被 Myrvold 列为新的无走定理来源，可能进一步收紧可一致叙述的空间，但其哲学含义仍有分歧。[1]
+    references:
+    - id: 1
+      citation: 'Myrvold, W. (2016/2022). Philosophical issues in quantum theory. In E. N. Zalta & U. Nodelman (Eds.), The Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/qt-issues/'
+      url: https://plato.stanford.edu/entries/qt-issues/
+    - id: 2
+      citation: 'Krips, H. (1999/2007). Measurement in quantum theory (Summer 2016 Edition archive). In E. N. Zalta (Ed.), The Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/archives/sum2016/entries/qt-measurement/'
+      url: https://plato.stanford.edu/archives/sum2016/entries/qt-measurement/
+    - id: 3
+      citation: 'Vaidman, L. (2002–). Many-worlds interpretation of quantum mechanics. In E. N. Zalta & U. Nodelman (Eds.), The Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/qm-manyworlds/'
+      url: https://plato.stanford.edu/entries/qm-manyworlds/
+    - id: 4
+      citation: 'Schlosshauer, M. (2004). Decoherence, the measurement problem, and interpretations of quantum mechanics. Reviews of Modern Physics, 76, 1267–1305. arXiv:quant-ph/0312059'
+      url: https://arxiv.org/pdf/quant-ph/0312059

@@ -1,0 +1,156 @@
+- id: 2026-12-05-phil-rawls
+  date: '2026-12-05'
+  category: philosophy
+  title_zh: 在「无知之幕」背后，我们会选择怎样的正义原则？
+  title_en: What principles of justice would we choose behind a veil of ignorance?
+  commentary: >-
+    若不知道自己会落在社会的哪一格，还愿不愿接受赢者通吃的规则？这个问题把公平从立场之争转成制度设计的思想实验。
+  source_name: Rawls, A Theory of Justice (1971/revised 1999) — veil of ignorance / two principles
+  source_url: https://plato.stanford.edu/entries/rawls/
+  author: John Rawls
+  source_type: curated
+  tags:
+  - 无知之幕
+  - 正义
+  - 罗尔斯
+  - 政治哲学
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-05'
+    consensus:
+      label: >-
+        这是规范政治哲学中的思想实验与原则之争，不是可用民调或实验「结算」的实证共识；罗尔斯主张无知之幕后的各方会选择「作为公平的正义」的两项原则，诺齐克等自由至上论者则拒绝把分配结果图案化并据此再分配，争论持续存在
+      note: >-
+        本题以斯坦福哲学百科 Leif Wenar 撰写的「John Rawls」条目（首次发布 2008-03-25；实质性修订标为 2025-09-03；archinfo 推荐引用 Fall 2025 版）为主要转述来源；条目明确说明反映的是罗尔斯对「作为公平的正义」的最终陈述。[1]
+        Rawls《正义论》（1971；修订版 1999）与《作为公平的正义：重述》（2001）全书本次未能打开合法全文，故两原则的英文表述按 SEP §4.3 所引 JF, 42–43 的块引转写，并标明未核全书页码以外的原文；论证结构按 SEP §4.6–4.7 的概述，不从记忆补写未打开段落。[1]
+        批评侧打开 Eric Mack 撰写的 SEP「Robert Nozick’s Political Philosophy」条目（首次发布 2014-06-22；实质性修订标为 2026-06-03；archinfo 推荐 Summer 2026 版），据其转述 Nozick《无政府、国家与乌托邦》（1974）对终端状态／图案原则与再分配的批评，以及「自由如何打乱图案」的 Wilt Chamberlain 思想实验；ASU 全书本次未打开，引语仅取自 SEP 中已核对的 Nozick 引文块。[2]
+        因此「共识」只能写成：该思想实验在当代政治哲学中极具影响，但原则选择本身属于规范性争论，不存在统一的实证结算。
+    summary: >-
+      罗尔斯把「自由平等公民之间公平的社会合作条款是什么」转写成：在公平条件下，代表这些公民的各方会同意哪些正义原则。原初状态是一次思想实验：每位真实公民有一名代表，各方在对称处境中就基本结构应遵循的原则达成协议；最醒目的设计是「无知之幕」——各方不知道自己所代表公民的种族、阶级、性别、年龄、自然禀赋、完备性学说等，也不知道当下社会的具体政经形态，但知道存在中等匮乏、公民有不同生活计划，以及无争议的一般社会科学事实。幕帘的目的，是不让任意的个人事实左右协议，从而使各方只能按「自由平等公民」来讨价还价。[1]
+      SEP 转述的两项原则（条目引 JF, 42–43）是：第一原则要求人人拥有与他人相同的、充分的平等基本自由体系；第二原则要求社会经济不平等须（a）附属于在公平机会平等条件下向所有人开放的职位，且（b）最有利于处境最不利者（差别原则）。第一原则优先于第二原则；在第二原则内部，公平机会平等优先于差别原则。[1]
+      在原初状态的论证里，各方首先在罗尔斯两原则与平均功利原则之间比较：罗尔斯主张此处适合用 maximin（最大化最差处境下的基本善），并据此偏向两原则，尤其因为平均功利可能为提高平均效用而限制弱势少数的政治与宗教自由，而各方不愿拿所代表公民的政治地位与最深承诺去赌博。[1] 在第二场比较中，差别原则的形式论证并不诉诸 maximin 或对不确定性的厌恶；论点转向持久合作与相互信任：差别原则对被更好禀赋者的要求，少于「受最低保障约束的平均效用」对处境最差者的牺牲感。[1]
+      诺齐克则把持有正义写成历史权利（获取、转让与矫正），并批评终端状态原则与图案原则：一旦按某图案把持有分配妥当，人们用自己正当持有去做无害交易（如百万球迷各付 Wilt Chamberlain 二角五分看球），就会打乱原图案；若仍按原图案宣布新格局不正义并强制再分配，就难以说明不正义如何进入，也像在收回人们对其正当持有的处分权。[2] 这把问题从「无知之幕后会选哪套原则」推到「正义是否首先是历史权利，而非不断校正的分配图案」。
+    definitions:
+    - term: 无知之幕（veil of ignorance）
+      text: >-
+        原初状态中最醒目的设计：各方被剥夺关于所代表公民的种族、族裔、性别、年龄、收入、财富、自然禀赋、完备性学说等，以及社会当下政经形态的具体信息，以免任意事实左右原则选择；同时仍知道公民有不同学说与生活计划、社会处于中等匮乏，以及无争议的一般事实与科学结论。[1]
+        对一般读者而言，它是一种「先摘掉身份标签再谈规则」的思想实验装置，用来逼问：若你不知道自己会落在哪一格，还愿不愿接受这套制度。
+    - term: 原初状态（original position）
+      text: >-
+        一次把「公平合作条款」转写成「公平条件下的协议」的思想实验：每位真实公民有代表，各方对称、无法威胁或拖延，并在无知之幕后就基本结构的正义原则达成有约束力的协议。[1]
+        它不是历史上的制宪会议，而是用来聚焦自由、平等与公平观念、并对照我们深思熟虑判断的推理装置。
+    - term: 差别原则（difference principle）
+      text: >-
+        罗尔斯第二原则的第二部分：社会经济不平等须对处境最不利的社会成员最为有利。它允许不平等，只要相对完全平等基线而言对人人有利，且尤其改善最差者的处境；不允许富人靠牺牲穷人而更富。[1]
+        通俗地说：可以有差距，但制度须证明这差距也在抬高底部，而不是赢者通吃。
+    - term: 持有的历史权利／图案原则（historical entitlement / patterned principles）
+      text: >-
+        在 Mack 对 Nozick 的概述中，历史权利学说按获取、转让与矫正过程判断持有是否正当；终端状态原则只看分配矩阵的算术特征（如总和最大或最平等），图案原则则要求持有跟踪某种个人特征（如应得或努力）。Nozick 批评（非琐碎的）终端状态与图案原则会与人们对正当持有的自由处分相冲突。[2]
+    milestones:
+    - year: '1971'
+      name: Rawls 发表《正义论》
+      explanation: >-
+        SEP 著录 A Theory of Justice（Cambridge, MA: Harvard University Press），修订版 1999；条目声明其页码引用针对 1971 版，并说明罗尔斯此后在 Political Liberalism（1993）、The Law of Peoples（1999）与 Justice as Fairness（2001）中继续重述「作为公平的正义」。本次未打开 TJ 全书。[1]
+    - year: '1974'
+      name: Nozick 发表《无政府、国家与乌托邦》
+      explanation: >-
+        SEP Nozick 条目以其为 Nozick 广为人知的政治哲学著作，并概述其中对最小国家与持有正义的辩护，以及对 Rawls 式再分配直觉的批评。本次未打开 ASU 全书。[2]
+    - year: '2001'
+      name: 《作为公平的正义：重述》刊行
+      explanation: >-
+        SEP 著录 Justice as Fairness: A Restatement，E. Kelly 编，Harvard University Press；§4.3 所引两原则英文表述标注为 JF, 42–43。[1]
+    views:
+    - position: >-
+        在无知之幕背后的原初状态中，代表自由平等公民的各方会同意「作为公平的正义」的两项原则（平等基本自由优先，其次是公平机会平等与差别原则），而不是平均功利或「受最低保障约束的平均效用」
+      consensus_role: >-
+        罗尔斯正义论的核心规范性主张；在当代政治哲学中影响巨大，但是否「会」如此选择、以及 maximin 是否适用于第一场比较，仍属规范与方法论争论
+      evidence:
+        label: 规范性思想实验与文本论证；不是实验或民调意义上的证据
+        note: >-
+          证据是罗尔斯对其推理装置的设计与两场「根本比较」的论证，经 SEP 概述：第一场比较诉诸对基本自由的 maximin 关切；第二场比较为差别原则提供的是合作与互信理由，并明确说 maximin 与对不确定性的厌恶在此不起作用（SEP 引 JF, xvii, 43, 95, 96）。[1]
+          本次未打开 TJ/JF 全书，故不能把未核段落写成已核原文；也不能把哲学论证强度误报成实证确认。
+      holders:
+      - name: John Rawls
+        identity: >-
+          美国政治哲学家；SEP 记其 1962 年起在 Harvard 任教三十余年，主要著作包括 A Theory of Justice（1971；修订 1999）、Political Liberalism（1993）、The Law of Peoples（1999）、Justice as Fairness: A Restatement（2001）。[1]
+      - name: Leif Wenar
+        identity: >-
+          斯坦福哲学百科「John Rawls」条目作者（archinfo 著录）；条目版权与机构头衔未在本次打开的正文页眉中印出，故不臆造其现职。[1]
+      argument: >-
+        若正义原则须对自由平等公民公平，就不能让「我恰好是富人／多数／禀赋强者」这种事实在讨价还价中占便宜。无知之幕把这些事实挡在外面，于是各方只能按基本善去保障所代表公民——尤其不能容忍为抬高平均效用而剥夺少数派的政治与宗教自由。由此，平等基本自由的优先性首先压过平均功利；再在「差别原则」与「最低保障加平均效用」之间，罗尔斯转而强调互惠与公共可接受性：允许禀赋更好者多得，条件是这也有利于处境较差的同胞，而不是让底部感到自己被牺牲掉。[1]
+        「我们会选择怎样的原则」在此首先是：在这些约束下，哪些原则是理性且合理的协议对象——而不是预测真实立宪会议的投票结果。
+      quotes:
+      - text: >-
+          The most striking feature of the original position is the veil of ignorance, which prevents arbitrary facts about citizens from influencing the agreement among their representatives.
+        text_zh: 原初状态最醒目的特征是无知之幕，它防止关于公民的任意事实影响其代表之间的协议。
+        attribution: Leif Wenar, “John Rawls,” Stanford Encyclopedia of Philosophy, §4.6
+        locator: SEP entry section 4.6 (live page opened 2026-12-05; substantive revision dated 2025-09-03)
+        ref: 1
+      - text: >-
+          First Principle: Each person has the same indefeasible claim to a fully adequate scheme of equal basic liberties, which scheme is compatible with the same scheme of liberties for all;
+          Second Principle: Social and economic inequalities are to satisfy two conditions: a. They are to be attached to offices and positions open to all under conditions of fair equality of opportunity; b. They are to be to the greatest benefit of the least-advantaged members of society (the difference principle) (JF, 42–43).
+        text_zh: 第一原则：每个人对一套充分的平等基本自由体系都有同样不可剥夺的主张，该体系须与所有人的同样自由体系相容；第二原则：社会经济不平等须满足两个条件：（a）附属于在公平机会平等条件下向所有人开放的职位与地位；（b）须对处境最不利的社会成员最为有利（差别原则）。（SEP 引 JF, 42–43）
+        attribution: "John Rawls, Justice as Fairness: A Restatement, as quoted in Wenar, SEP “John Rawls,” §4.3"
+        locator: >-
+          SEP §4.3 block quotation citing JF, 42–43; the book itself was not opened in this run—wording verified only as it appears on the opened SEP page
+        ref: 1
+    - position: >-
+        持有是否正当首先取决于历史的获取与转让过程；把正义写成须不断维护的分配图案（含差别原则一类终端／图案标准），会与人们对正当持有的自由处分相冲突，并在「自由打乱图案」之后无法说明不正义如何进入
+      consensus_role: >-
+        对罗尔斯式分配正义最著名的自由至上论批评之一；它挑战的是「无知之幕后应选再分配原则」这一议题设定本身
+      evidence:
+        label: 规范性论证与思想实验（Wilt Chamberlain），经 SEP 转述；ASU 全书未打开
+        note: >-
+          Mack 概述 Nozick 区分历史权利、终端状态与图案原则，并详述「How Liberty Upsets Patterns」：从假定符合某人偏爱图案的 P1 出发，球迷自愿付费给 Wilt Chamberlain 形成 P2，若仍按原图案宣布 P2 不正义并要求转向 P3，则面临「不正义如何进入」与「是否收回处分权」两难。[2]
+          SEP 中核对的 Nozick 引语带 ASU 页码（如 161–2、167、172）；这些页码来自 SEP 引文，不等于本次打开了 ASU 纸书。
+      holders:
+      - name: Robert Nozick
+        identity: >-
+          SEP 记其 1938–2002，Columbia 本科、Princeton 博士，1969 年起长期任教于 Harvard；1974 年 Anarchy, State, and Utopia 为其广为人知的政治哲学著作。[2]
+      - name: Eric Mack
+        identity: >-
+          斯坦福哲学百科「Robert Nozick’s Political Philosophy」条目作者（archinfo 著录）；条目版权与机构头衔未在本次打开的正文中另行核验，故不臆造现职。[2]
+      argument: >-
+        即便在无知之幕后「听起来公平」的图案，一旦落实为人们的正当持有，人们用这些持有去做无害的赠与与交换，就会生成新的持有格局。若正义原则仍命令按原图案切开新格局，第三者凭什么对他人自愿转让的一部分提出分配主张？Nozick 的挑战是：图案原则似乎造出了干涉它们自己所造权利的权利。[2]
+        因此，对「无知之幕后会选什么」的回答，在批评者看来不能默认「我们在选一个可反复用再分配去维护的分配图案」；也可能是在选一套尊重历史权利的权利约束。
+      quotes:
+      - text: >-
+          If the people were entitled to dispose of the resources to which they were entitled (under D 1), didn’t this include their being entitled to give it to, or exchange it with Wilt Chamberlain?
+        text_zh: 若人们有权处分其（在 D1 下）有权拥有的资源，这难道不包括他们有权把它送给 Wilt Chamberlain，或与之交换吗？
+        attribution: Robert Nozick, Anarchy, State, and Utopia, as quoted in Mack, SEP “Robert Nozick’s Political Philosophy,” §4.2
+        locator: >-
+          SEP quotation with parenthetical page 161; ASU book not opened—wording verified on the opened SEP page only
+        ref: 2
+      - text: >-
+          Patterned distributional principles do not give people what entitlement principles do, only better distributed. They do not give the right to choose what to do with what one has…
+        text_zh: 图案式分配原则并不给人权利原则所给的东西，而只是「分配得更好」。它们并不给予人们对自己所拥有之物去选择做什么的权利……
+        attribution: Robert Nozick, Anarchy, State, and Utopia, as quoted in Mack, SEP §4.2
+        locator: SEP quotation with parenthetical page 167; ASU not opened
+        ref: 2
+    - position: >-
+        功利主义把基本结构安排成最大化平均（或总额）效用；在原初状态的第一场比较中，它是罗尔斯明确树立的主要对手，但他认为各方会因基本自由风险而拒绝它
+      consensus_role: >-
+        作为罗尔斯论证中的对照传统，而非本题要辩护的结论；用以标明「无知之幕后的选择」在罗尔斯文本里首先是对功利主义的拒斥
+      evidence:
+        label: SEP 对原初状态第一场比较的转述；未打开古典功利主义原著来独立重述其正义观
+        note: >-
+          SEP §4.7 写明罗尔斯只试图表明其两原则会优于功利原则，并把各方的选择写成两原则对平均功利、以及后来对「受限制的功利」的比较。[1]
+          边沁、密尔等原著本次未打开，故不把功利主义写成已核原书的精细版本。
+      holders:
+      - name: John Rawls
+        identity: >-
+          在 SEP 所述原初状态论证中，把功利主义视为关于正义推理的主要竞争传统，并构造两场根本比较。[1]
+      argument: >-
+        若只最大化平均效用，就可能出现「限制弱势少数的政治与宗教自由以利多数」的制度；站在幕帘后、不知道自己是否属于该少数的代表，会觉得这不可接受，因为他们本可用两原则锁定平等自由。[1]
+        这一对照说明：罗尔斯所设想的「会选择的原则」，首先是一套以基本自由优先、并以互惠约束经济不平等的自由主义平等观，而不是效用加总规则。
+    open_parts: >-
+      原初状态的设计是否中立、maximin 是否合理、差别原则与「财产所有民主／福利国家」等制度推论、女性主义与种族正义对理想理论的批评，以及国际「万民法」与国内正义的关系，均超出本题已打开条目的核对范围；TJ/JF/ASU 全书未打开，精细文本争论须回到原书。规范问题上不存在「实验已经证明人们会选差别原则」式的结算。
+    references:
+    - id: 1
+      citation: >-
+        Wenar, Leif. “John Rawls.” The Stanford Encyclopedia of Philosophy (Fall 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.). https://plato.stanford.edu/archives/fall2025/entries/rawls/ (live entry opened: https://plato.stanford.edu/entries/rawls/ ; first published 25 Mar 2008; substantive revision 3 Sep 2025). A Theory of Justice and Justice as Fairness: A Restatement were not opened; JF 42–43 wording taken from the SEP quotation.
+      url: https://plato.stanford.edu/entries/rawls/
+    - id: 2
+      citation: >-
+        Mack, Eric. “Robert Nozick’s Political Philosophy.” The Stanford Encyclopedia of Philosophy (Summer 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.). https://plato.stanford.edu/archives/sum2026/entries/nozick-political/ (live entry opened: https://plato.stanford.edu/entries/nozick-political/ ; first published 22 Jun 2014; substantive revision dated 3 Jun 2026 on the opened page). Anarchy, State, and Utopia was not opened; Nozick quotations verified only as they appear in the SEP entry.
+      url: https://plato.stanford.edu/entries/nozick-political/

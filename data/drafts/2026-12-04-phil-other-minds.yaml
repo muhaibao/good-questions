@@ -1,0 +1,182 @@
+- id: 2026-12-04-phil-other-minds
+  date: '2026-12-04'
+  category: philosophy
+  title_zh: 我们如何知道他人也拥有心灵？（他心问题）
+  title_en: How do we know that other people have minds? (The problem of other minds)
+  commentary: >-
+    他人是否像我一样有思想与感受，是日常交往几乎从不怀疑、一旦严格追问却难以用观察彻底钉死的问题。它把知识论、心灵概念以及对他人的态度绑在一起，而不是一份可以用一次实验判定的事实清单。
+  source_name: Stanford Encyclopedia of Philosophy — Avramides, “Other Minds”
+  source_url: https://plato.stanford.edu/entries/other-minds/
+  author: Anita Avramides
+  source_type: curated
+  tags:
+  - 他心问题
+  - 知识论
+  - 类比论证
+  - 心灵哲学
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-04'
+    consensus:
+      label: >-
+        他心问题是哲学内部长期讨论的知识论与概念问题，并不存在已被普遍接受的「证明」；对问题本身该如何表述、有没有真正的问题、以及类比、最佳解释还是标准/概念进路更合适，都缺乏共识
+      note: >-
+        这一判断依据 Anita Avramides 为《斯坦福哲学百科》撰写的条目「Other Minds」。该条目首次发布于 2019 年 5 月 2 日，实质修订于 2023 年 12 月 19 日；官方引用信息页标明，最新已归档版本为 Winter 2023 Edition，作者为 Avramides（此前至 2019 年春季的旧条目作者为 Alec Hyslop）。[1]
+        Avramides 开篇即写：教科书常提到「他心问题」，但细看会发现，关于问题是什么、如何回应、甚至是否真有一个问题，都很少有一致意见。[1]
+        这是一项哲学论证问题，不是一项可用实验室观测直接判定他人是否具有心灵的经验「证明」。心理学与神经科学中关于如何把心理状态归于他人（包括婴儿与非人动物）的研究，在 Avramides 看来更多是离开了对激进怀疑的传统知识论关切；二者不应混为一谈，除非具体文献明确把它们连接起来。[1]
+        类比论证的经典表述，本次同时打开并核对该写了 J. S. Mill《对威廉·汉密尔顿爵士哲学的考察》1865 年第二版第 208 页的原文，而不把百科中的转述当作 Mill 的原句来引用。[2]
+    summary: >-
+      所谓他心问题，最常被放在知识论里提问：我如何知道——或如何为这一信念作辩护——存在着其他具有思想、感受等心理属性的存在者？[1]
+      一条长期被称作「传统」的答复是类比：我从自己的情况知道，身体状态是感受的先行条件，而某些行为是感受的外在标记；他人有类似的身体并表现出类似的标记，因而被推断为也有心灵。Mill 在 1865 年第二版中把这一推论写得很清楚，并把它比作由自己经验范围内的标记，推广到该范围之外。[2]
+      Avramides 指出，这一论证一度流行，后来却因「结论在逻辑上不可复核」「只从单一个案推广」以及「我是否能仅从自己的情况学会何谓思想与感受」等理由，被许多人视为不足以承担其任务；也有人尝试修补它。[1]
+      另一条在她看来今天得到广泛接受（无论明示还是默示）的路线，是最佳解释或溯因：他人具有与我类似的心理状态，被当作对所观察到的行为的最好假说，其合理性不必首先依赖于「从我自己那一例出发」。[1]
+      还有一条不那么标准、并与后期维特根斯坦传统相关的路线，诉诸行为作为心灵的「标准」（criteria），并把真正的困难看成概念性的：我何以竟然会想到还有其他能思想、能感受的存在者。[1]
+      这些策略回应的是哲学上的「厚」怀疑（例如他人全是自动机或僵尸、从而我在宇宙中独自存在的可能性），而不是日常里偶尔误判他人心情的「薄」问题；它们也不能被读成发展心理学中「心理理论」研究的替代品。[1]
+      本次打开的一手文献足以标明这些主要策略及其分歧，但并没有、也不可能给出一项把怀疑彻底取消的经验证明。
+    definitions:
+    - term: 他心问题（the problem of other minds）
+      text: >-
+        在 Avramides 所概述的传统知识论表述中，核心问题是：我如何知道（或如何为这一信念作辩护）存在着其他具有思想、感受等心理属性的存在者。[1]
+        该问题也可以被理解为关于知识来源的问题（鉴于我似乎不能像知道自己的心思那样直接知道他人的心思），而不只是「我们究竟有没有这种知识」的怀疑论问题。[1]
+        另一些作者则主张，更根本的是概念问题：在只从自己的情况出发来把握「疼痛」「思想」等概念时，如何理解把这些概念用于他人。[1]
+    - term: 类比论证（argument from analogy）
+      text: >-
+        一种从已知相似推广到进一步相似的推理。就他心而言，Mill 的表述是：我推断其他人有与我类似的感受，首先因为他们有与我类似的身体——在我自己的情形中，我知道这是感受的先行条件；其次因为他们表现出各种行为及其他外在标记——在我自己的情形中，我由经验知道这些是由感受引起的。[2]
+        Avramides 把它称为这一讨论中常被当作「传统」的推理形式。[1]
+    - term: 最佳解释论证（argument from best explanation）
+      text: >-
+        一种溯因式论证：在某一时刻，相信那个对既有现象提供最佳可用解释的假说是合理的。就他心而言，他人具有心理状态，被当作对我们所观察行为的最好解释；Avramides 写到，这一路线今天得到广泛接受，并有人主张它不必像类比论证那样关键地依赖「我自己的那一例」。[1]
+    - term: 标准（criteria）与概念问题
+      text: >-
+        在 Avramides 的叙述中，「标准」指一种被用来替代「心灵藏在行为背后并引起行为」的关系：行为是心灵的判准，这种关系既不同于逻辑蕴涵，也不同于归纳推理或把行为当作内在状态的「症状」。[1]
+        与之相连的概念问题是：我何以竟然会把思想与感受归于他人；有人认为，一旦概念的掌握从一开始就包含对他人的可应用性，传统的知识论怀疑就会失去立足点——这一点本身仍有争论。[1]
+    milestones:
+    - year: '1865'
+      name: Mill 发表对汉密尔顿哲学的考察，并陈述他心的类比论证
+      explanation: >-
+        本次打开的是伦敦 Longmans, Green, and Co. 1865 年第二版，第 XII 章「物质信念的心理学理论在多大程度上适用于心灵」，关键表述在第 208 页。[2]
+        Avramides 引用的是 1865 年著作的 1872 年版第 243 页；本次引文以已打开的 1865 年第二版页码为准，不把百科中的节略转述当作 Mill 原句。[1][2]
+    - year: '1953'
+      name: 后期维特根斯坦传统成为概念进路与「标准」讨论的主要思想来源
+      explanation: >-
+        Avramides 把概念问题及对私人语言、内省学习心理概念的批评，与《哲学研究》等后期文本联系起来，并讨论 Malcolm、Strawson、Wright、McDowell、Cavell 等人随后的不同发展。[1]
+        这些原著本次并未作为可核对的法律副本打开，故只按百科的综述来定位这一历史转折，不摘录其原文。
+    - year: '2019'
+      name: Avramides 重写《斯坦福哲学百科》「Other Minds」条目
+      explanation: >-
+        官方引用信息页写明：该条目的完全重写版于 2019 年 5 月 2 日发布，并于 2023 年 12 月 19 日最后修改；Winter 2023 为当前应引用的已归档版。此前归档条目的作者是 Alec Hyslop。[1]
+        Avramides 在牛津大学哲学系页面上的现职表述为 St Hilda's College 荣休院士（Emeritus Fellow），此前为该学院 Vice-Principal 及 Southover Manor Trust Tutorial Fellow in Philosophy，以及牛津大学心灵哲学 Reader。
+    views:
+    - position: 我们之所以有理由相信他人具有心灵，是因为他们的身体与行为与我自己的情形相类似，因而可以类比地推断其中也有感受与思想
+      consensus_role: >-
+        历史上最常被称作「传统」的知识论答复，一度相当流行；在二十世纪中叶以后的讨论中，其作为充分辩护的地位受到广泛质疑，同时也仍有修补与辩护
+      evidence:
+        label: 经典哲学论证，而非一项可独立复核他人内在状态的经验检验
+        note: >-
+          Mill 明确说，最激烈的直觉论者也并不把他人有心灵列为我由直接直觉知道的事情；他是从自己感受状态的经验所提供的标记作出推断，这些标记分为先行条件与后续效应两类。[2]
+          他进一步写到：在自己的情形中，序列是「身体的变化—感受—外在举止」；对他人，感官只直接给出首尾两环，中间一环必须推断——要么他人是活的（中间环节与我同类），要么他们是自动机。[2]
+          Avramides 归纳了后来的三条主要批评：结论在逻辑上不可复核；推理似乎只从单一个案出发；以及「我从自己的情况知道何谓思想与感受」这一前提本身成问题，甚至可能滑向概念上的唯我论。[1]
+          她也提到有人为其辩护（例如强调与由现在推至过去的类比、或主张关键在于自然齐一性），但这些辩护文献本次未作为全文打开，细节只按百科综述转述，不另加未核统计或未核引语。[1]
+          因此，类比论证提供的是一种可理解的理由，而不是对「厚」怀疑的判决性反驳。
+      holders:
+      - name: John Stuart Mill
+        identity: >-
+          《对威廉·汉密尔顿爵士哲学的考察》作者。本次打开并核对的是 1865 年第二版（London: Longmans, Green, and Co.）。[2]
+      - name: Anita Avramides
+        identity: >-
+          《斯坦福哲学百科》现行「Other Minds」条目作者；牛津大学哲学系页面将其署为 St Hilda's College 荣休院士，此前为该学院 Vice-Principal 及心灵哲学 Reader。[1]
+      argument: >-
+        类比论证的吸引力在于：它承认我并不能像观察身体那样观察他人的感受，但主张这并不使我的信念变得任意。Mill 把他人的身体与外在标记当作与自己情形同类的证据，并用「经验迫使我设定一个中间环节」来避免直接跳到「他们只是自动机」。[2]
+        可是，正如 Avramides 所梳理的，一旦把问题收紧为「逻辑上无法核对的他心」而不是「过去事件那种原则上可被直接知道的对象」，类比还能不能算作普通归纳的一种，就成了问题；若再追问心理概念是否只能从第一人称内省中习得，则类比的第一前提本身也会动摇。[1]
+        因此，即使人们在实践中几乎总是这样推断，把这一推断写成对唯我论的解决，仍然超出了论证本身所能担保的范围。
+      quotes:
+      - text: >-
+          By what evidence do I know, or by what considerations am I led to believe, that there exist other sentient creatures; that the walking and speaking figures which I see and hear, have sensations and thoughts, or in other words, possess Minds?
+        text_zh: >-
+          我凭什么证据知道，或凭什么考虑而被引导去相信：存在着其他有感觉的生物；我看见并听见的那些行走和说话的形象，具有感觉与思想，换句话说，拥有心灵？
+        attribution: John Stuart Mill, An Examination of Sir William Hamilton's Philosophy
+        locator: 1865 年第二版，第 208 页。Internet Archive 扫描本 identifier examinationofsir00mill（加州大学圣地亚哥分馆藏本），对应 PDF 第 220 页。标点与用词据页图像逐字核对，不采用百科中的节略转述。
+        ref: 2
+      - text: >-
+          I conclude that other human beings have feelings like me, because, first, they have bodies like me, which I know, in my own case, to be the antecedent condition of feelings; and because, secondly, they exhibit the acts, and other outward signs, which in my own case I know by experience to be caused by feelings.
+        text_zh: >-
+          我推断其他人具有与我类似的感受，首先因为他们有与我类似的身体——在我自己的情形中，我知道这是感受的先行条件；其次因为他们表现出各种行为及其他外在标记——在我自己的情形中，我由经验知道这些是由感受引起的。
+        attribution: John Stuart Mill, An Examination of Sir William Hamilton's Philosophy
+        locator: 1865 年第二版，第 208 页，同上，据页图像核对。请注意：百科转述略去了 “other”（“other outward signs”），并将句子从中途截出；本次引文以 1865 年第二版原文为准。
+        ref: 2
+    - position: 相信他人具有心灵，是因为这一假说对我们所观察的行为提供了最佳解释；它不必首先依赖「从我自己那一例出发」的类比
+      consensus_role: >-
+        据 Avramides 的综述，这一路线在当代——无论明示还是默示——得到广泛接受；但它同样是哲学论证，而非一项已决的经验证明，并且对其是否真能摆脱「自己的情形」仍有异议
+      evidence:
+        label: 对当代文献的权威综述，而非对最佳解释论证代表论文的全文核对
+        note: >-
+          Avramides 将最佳解释论证表述为对类比论证的一种推进：有人主张，恰恰因为它不必关键地依赖对自己情形的参照，它作为辩护更为可取；她并写到，这一论证形式今天得到广泛接受。[1]
+          她转述的典型思路是：心理状态被当作个体的内在状态，对他人可观察行为给出最好的解释；其他假说（如他人被像木偶一样操纵、唯独我有心理状态、或他人的心理状态与我的完全异质）被当作更不可信。[1]
+          她也记录了一种重要保留：有作者认为，若无对自己情形的参照，仅凭粗糙的行为证据并不足以支撑对他人心灵的信念，因而需要一种把类比与最佳解释结合起来的混合说明。[1]
+          条目中点名的 Pargetter（1984）、Chalmers（1996）、Melnyk（1994）等论文，本次均未打开全文，故不摘录其原句，也不转写未核页码上的措辞。[1]
+      holders:
+      - name: Anita Avramides
+        identity: >-
+          《斯坦福哲学百科》现行「Other Minds」条目作者，对该路线在当代文献中的位置作了综述。[1]
+      argument: >-
+        最佳解释路线的要点，是把「他人有心灵」放进与其他理论实体相同的 rational 标准下：我们并非先在自己内心看一眼，再把同样的东西投影到别人身上，而是选择那个能最好地说明行为的假说。[1]
+        若这一标准站得住，它似乎也较容易被用来讨论行为与我很不相同的个体，包括其他物种或表现异常的人类——Avramides 正是这样转述其被宣称的优点的。[1]
+        但「最佳」取决于备选假说的范围与评价标准；在「厚」怀疑所允许的极端假说（全部他人皆为自动机）面前，何为最佳并不是一项已经关闭的科学结论。条目本身也提到，完整的答复可能必须结合不止一种进路。[1]
+      quotes:
+      - text: >-
+          Whether or not one pauses to assess the relative merits of these two ways of defending the rationality of our belief in other minds, what is undoubtedly the case is that the argument from best explanation is—either explicitly or implicitly—a form of argument that enjoys wide acceptance today.
+        text_zh: >-
+          无论人们是否停下来评估这两种为我们相信他心的合理性作辩护的进路相对优劣，毫无疑问的是：最佳解释论证——无论明示还是默示——都是一种今天得到广泛接受的论证形式。
+        attribution: Anita Avramides, Other Minds
+        locator: Stanford Encyclopedia of Philosophy 条目「Other Minds」第 1.2 节 “Best Explanation”。本次打开的是现行动态页面（标明首次发布 2019 年 5 月 2 日，实质修订 2023 年 12 月 19 日）；破折号为原文的 em dash。
+        ref: 1
+    - position: 更根本的问题往往是概念上的：行为作为心灵的「标准」进入我们使用心理语词的方式；一旦如此理解，传统的、要求由外在证据推断内在状态的知识论问题就会被重新定位，甚至被一些人认为不再以原来的形式出现
+      consensus_role: >-
+        Avramides 称为「不那么标准」的进路，与后期维特根斯坦传统密切相关；它在二十世纪中叶以后影响很大，但在是否等于行为主义、标准是否可被击败、以及概念解决是否取消知识论怀疑等问题上，内部与外部都有实质性争论
+      evidence:
+        label: 对一组哲学论争的综述；所讨论的维特根斯坦、Malcolm、Strawson 等原著本次未打开全文
+        note: >-
+          Avramides 把「标准」进路与对笛卡尔式心灵图景的拒斥联系在一起：若心灵被设想为私有、在自己情形中可不经观察身体而知道、且他人永远可能在欺骗，传统知识论问题就会出现；标准关系则被用来避免把行为仅仅当成内在状态的假说性症状。[1]
+          她强调，哲学家们并不容易说清维特根斯坦所谓标准是什么，并记录了它被指责为行为主义、以及 Wright 与 McDowell 对「标准是否可被击败」的重大分歧。[1]
+          关于概念问题，她引用并讨论了《哲学研究》第 302 节、以及 Strawson 关于「人」这一概念之原初性的主张；这些文句均只出现在百科转述中，本次不作为已打开原著的引语来使用。[1]
+          因此，这一观点的证据是概念分析与哲学论证的谱系，不是一项对「标准关系」的实验证实。
+      holders:
+      - name: Anita Avramides
+        identity: >-
+          《斯坦福哲学百科》现行「Other Minds」条目作者；该条目把标准进路与概念问题作为与类比、最佳解释并列的主要策略加以叙述。[1]
+      argument: >-
+        若心理语词的用法从一开始就把对他人的可应用性编织进来，那么「我怎么知道那个身体后面也有心灵」这种提问方式，就可能已经假定了一种有问题的心灵/行为分裂。[1]
+        Avramides 转述的 Strawson 思路是：要对他人（以及对自己）如我们所做的那样归属意识状态，就不能把心理状态与行为着的身体彻底拆开；「人」是一种既能被归属意识谓词、也能被归属身体谓词的原初实体类型。[1]
+        批评者会在其中看到行为主义的回潮；辩护者则区分「行为表达心灵」与把心灵还原为「纯粹行为」。条目明确指出，说清概念的掌握条件，还不等于证明该概念已被例示；是否因此取消知识论问题，取决于人们接受哪一种概念解答。[1]
+        本次未打开维特根斯坦或 Strawson 的原书，上述只是对百科综述的忠实转述。
+      quotes:
+      - text: >-
+          Textbooks in philosophy often refer to the problem of other minds. At a superficial glance it can look as if there is agreement about what the problem is and how we might address it. But on closer inspection one finds there is little agreement either about the problem or the solution to it. Indeed, there is little agreement about whether there is a problem here at all.
+        text_zh: >-
+          哲学教科书常常提到他心问题。表面看去，仿佛对问题是什么、我们如何应对，已经有了一致意见。但更仔细地看，无论关于问题本身还是关于其解决，都很少有一致意见。的确，对于这里到底有没有一个问题，也很少有一致意见。
+        attribution: Anita Avramides, Other Minds
+        locator: Stanford Encyclopedia of Philosophy 条目「Other Minds」开篇第一段。现行动态页面，首次发布 2019 年 5 月 2 日，实质修订 2023 年 12 月 19 日。“the problem of other minds” 在原文中为斜体。
+        ref: 1
+      - text: >-
+          One might see this work as leaving behind traditional epistemological concerns with radical scepticism, addressing instead the question of how we go about ascribing mental states to others—a question that can be asked not just of adult humans, but of infants (when and how do they come to ascribe mental states to others), and also of other, non-human, animals.
+        text_zh: >-
+          人们或许会把这类工作看成已经离开了关于激进怀疑的传统知识论关切，转而处理我们如何把心理状态归于他人的问题——这个问题不仅可以向成年人类提出，也可以向婴儿（他们何时以及如何开始把心理状态归于他人）提出，还可以向其他非人动物提出。
+        attribution: Anita Avramides, Other Minds
+        locator: 同条目导论靠后段落，讨论心理学与神经科学刺激下的「自然主义转向」之处。原文拼写为英国英语 scepticism；破折号为 em dash。
+        ref: 1
+    open_parts: >-
+      仍未解决的，首先是问题本身的定位：它主要是对「厚」怀疑的知识论答复，是关于知识来源的不对称，还是关于心理概念如何能够一般地用于他人的概念问题；对其中一些问题，甚至是否构成一个真正的问题，都没有共识。[1]
+      类比、最佳解释、标准/知觉以及证言等策略如何结合，条目已提示完整答复可能需要不止一种进路，但本次并未打开 Gomes（2015）、McDowell、Dretske 或现象学传统的代表性全文，因而不能把那些未核文本的具体论点写成已核对结论。[1]
+      必须反复区分的是：哲学上的他心问题，并不等同于发展心理学中儿童如何获得「心理理论」、或在何种情况下出现归属能力缺损（如围绕自闭症的讨论）。Avramides 把后者放在自然主义转向下，并视为可以离开激进怀疑来提出的问题；若要把两类问题连接起来，需要另外打开明确作此连接的文献。[1]
+      在已打开的文献范围内，没有、也不应当期待出现一项从第三人称观察「证明」他人具有心灵的实验结果。
+    references:
+    - id: 1
+      citation: >-
+        Avramides, A. (2019, substantive revision 2023, December 19). Other minds. In E. N. Zalta & U. Nodelman (Eds.), The Stanford Encyclopedia of Philosophy. 本次打开并核对的现行页面：https://plato.stanford.edu/entries/other-minds/
+        官方引用信息页（https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=other-minds）建议引用已归档的 Winter 2023 版：Avramides, Anita, “Other Minds”, The Stanford Encyclopedia of Philosophy (Winter 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = https://plato.stanford.edu/archives/win2023/entries/other-minds/ 。该归档页面本次亦打开（HTTP 200）。条目版权行署 Copyright © 2023 by Anita Avramides。
+      url: https://plato.stanford.edu/entries/other-minds/
+    - id: 2
+      citation: >-
+        Mill, J. S. (1865). An examination of Sir William Hamilton's philosophy and of the principal philosophical questions discussed in his writings (2nd ed.). London: Longmans, Green, and Co. 关键表述见第 XII 章，第 208 页。
+        本次打开并据页图像核对的 Internet Archive 扫描本（identifier examinationofsir00mill，加州大学圣地亚哥分馆藏本）：https://archive.org/details/examinationofsir00mill 及其 PDF https://archive.org/download/examinationofsir00mill/examinationofsir00mill.pdf
+      url: https://archive.org/details/examinationofsir00mill

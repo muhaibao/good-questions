@@ -1,0 +1,164 @@
+- id: 2026-12-04-psych-styles
+  date: '2026-12-04'
+  category: psychology
+  title_zh: 「学习风格」理论有科学依据吗？
+  title_en: Is there evidence for learning styles?
+  commentary: >-
+    「按学习风格施教」在教育实践中流传极广，但它真正需要的并不是「人们确有偏好」，而是一种特定的风格与教学法交互。把通俗说法与它所要求的实验标准分开，才能看清现有证据到底缺在哪里。
+  source_name: Psychological Science in the Public Interest — Pashler, McDaniel, Rohrer & Bjork (2008/2009)
+  source_url: https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/07/Pashler_McDaniel_Rohrer_Bjork_2009_PSPI.pdf
+  author: Harold Pashler, Mark McDaniel, Doug Rohrer, and Robert Bjork
+  source_type: curated
+  tags:
+  - 学习风格
+  - 教育心理学
+  - 证据
+  - 个性化教学
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-04'
+    consensus:
+      label: >-
+        人们确实会表达自己偏好的信息呈现方式，也可能在特定能力上有差异；但要把「按学习风格施教能带来更好的学习结果」确立为有证据的教育做法，需要一种特定的 crossover 交互，而 2008/2009 年的系统综述认为当时几乎没有满足这一标准的证据，后续一项按同一标准设计的小学实验也同样没有发现该交互
+      note: >-
+        本题以 Harold Pashler、Mark McDaniel、Doug Rohrer 与 Robert Bjork 发表于 Psychological Science in the Public Interest 第 9 卷第 3 期第 105–119 页的综述为首要来源。作者单位分别署为 University of California, San Diego；Washington University in St. Louis；University of South Florida；University of California, Los Angeles。通讯作者 Pashler 的地址为 UCSD Department of Psychology。[1]
+        该期在 Crossref 上的印刷日期为 2008 年 12 月，在线日期为 2009 年 12 月 1 日；本次打开的机构 PDF 版权行印为 Copyright © 2009 Association for Psychological Science。以下按卷期页码引用，并同时标明这组日期。[1]
+        作者受该刊委托，评估教育中流行的学习风格测评与据此调整教学的做法是否有科学证据。他们的结论是：当时没有足够的证据基础，来证明把学习风格测评纳入一般教育实践是正当的；有限的教育资源应更好地用于其他已有较强证据的做法。他们同时明确警告：由于方法学上合格的研究很少，不能由此推论所有可能的学习风格版本都已被检验并被发现不足；许多版本根本尚未被检验。[1]
+        本次另打开 Rogowsky、Calhoun 与 Tallal 2020 年在 Frontiers in Psychology 上的简报。该文按 Pashler 等人提出的设计，在五年级学生中检验视觉/听觉偏好与阅读/听讲教学之间是否出现 meshing 所要求的 crossover；作者报告未发现显著的教学方式×风格交互，视觉风格组在听力与阅读理解上都更高，图形上没有 crossover。[2]
+    summary: >-
+      Pashler 等人把「学习风格」理解为：个体在何种教学或学习方式对自己最有效这一点上存在差异；支持测评的人主张，最佳教学需要先诊断风格，再据此调整教学。最常见、但并非唯一的教学相关性假说，是 meshing hypothesis：教学最好以匹配学习者偏好的形式提供，例如对「视觉学习者」强调视觉呈现。[1]
+      作者区分两件常常被混在一起的事情。第一，研究偏好是否存在：文献中有充分证据表明，若被询问，儿童与成人会表达自己更希望信息如何呈现；也有大量证据表明，人们在某些相当具体的思维与信息加工能力上存在差异。第二，这些偏好或能力差异是否足以支持「按风格定制教学」：要证明为了获得最佳学习结果必须这样做，实验必须显示一种特定的交互——对一种风格的学生效果最好的方法，并不是对另一种风格的学生效果最好的方法。[1]
+      他们回顾后认为，几乎找不到上述交互模式的证据；尽管相关文献极其庞大，却很少有研究哪怕采用了能够检验其教育应用效力的实验方法；而在少数采用了适当方法的研究中，有几项结果与流行的 meshing 假说直接相反。[1]
+      2020 年，Rogowsky 等人把这一实验标准用到学龄样本上。在把学生按「强听觉且视觉弱/无偏好」与「强视觉且听觉弱/无偏好」分组（分别为 12 与 22 人）后，他们报告风格组别的主效应显著，视觉组在听力与阅读理解上均更好，但教学方式主效应与教学×风格交互均不显著，图形上没有 Pashler 等人所要求的 crossover。[2]
+      这并不是在断言「所有人都应该用同一种方法来教」，也不是在否认人们有偏好。Pashler 等人特意澄清：他们并不主张同一种教学在一切情境、对一切学习者都最有用，例如写作课与几何课的最佳材料构成显然可能不同；他们反对的，是在缺乏所需交互证据的情况下，把风格测评当作一般教育实践来推广。[1]
+    definitions:
+    - term: 学习风格（learning styles）
+      text: >-
+        在这篇综述的用法中，指这样一种看法：不同的人用不同的方式学习信息；其教育主张是，最佳教学需要诊断个体的学习风格并据此调整教学。测评通常请人评价自己偏好何种信息呈现（例如语词、图画或口语），和/或觉得何种心理活动更投合，但工具种类极为多样。[1]
+    - term: 啮合假说（meshing hypothesis）
+      text: >-
+        Pashler 等人所称的、学习风格假说中最突出的一个具体版本：教学应当以与学习者自身倾向相啮合的方式提供。例如，若学习者是「视觉学习者」，则应尽可能以视觉方式呈现信息。他们写到，大多数学习风格观念的支持者都持有某种形式的 meshing 假说。[1]
+    - term: 交叉交互 / crossover 交互（crossover interaction）
+      text: >-
+        作者为检验学习风格假说所设定的最低证据形式：先按风格把被试分类，再随机分配到不同教学方法，最后所有人接受同一项测验；当且仅当使一组平均测验成绩最优的方法，不同于使另一组最优的方法时，该假说才得到支持——在以风格为横轴的图上，这表现为 crossover（他们的图 1A–C）。若对两组而言最优方法是同一个（图 1D–I），则即便交互统计显著，也不构成所要求的证据。[1]
+    milestones:
+    - year: '2004'
+      name: Coffield 等人发表对多种学习风格方案的大型综述
+      explanation: >-
+        Pashler 等人在概述该领域时引用 Coffield 等人 2004 年的综述，称其描述了 71 种不同方案，且作者并不声称清单穷尽。本次未打开 Coffield 原文，故只按已打开综述中的这一记述来定位其规模，不转写其未核评价。[1]
+    - year: '2008'
+      name: Pashler、McDaniel、Rohrer 与 Bjork 发表关于概念与证据的委托综述
+      explanation: >-
+        Psychological Science in the Public Interest, 9(3), 105–119。Crossref 记录的印刷日期为 2008 年 12 月；打开的 PDF 版权页为 2009 年。通讯作者为 Harold Pashler（UCSD）。[1]
+    - year: '2020'
+      name: Rogowsky、Calhoun 与 Tallal 在五年级样本中按 Pashler 标准检验视觉/听觉啮合
+      explanation: >-
+        Frontiers in Psychology 第 11 卷，文章编号 164，发表于 2020 年 2 月 14 日。作者单位分别署为 Bloomsburg University of Pennsylvania 的 Department of Teaching and Learning（Rogowsky）；Nashville 的 Independent Researcher（Calhoun）；Rutgers University, Newark 的 Center for Molecular and Behavioral Neuroscience 以及 UCSD 的 Center for Human Development（Tallal）。[2]
+    views:
+    - position: 在把学习风格测评纳入一般教育实践之前，必须先有稳健的实验证据表明：使一种风格的学习者获得最佳结果的教学方法，并不是使另一种风格的学习者获得最佳结果的方法；就当时文献而言，这一证据基础并不充分
+      consensus_role: >-
+        一篇受 Psychological Science in the Public Interest 委托、针对公共教育实践的权威综述所提出的方法学标准与当时结论；它约束的是「按风格施教」这一教育主张，而不是否认偏好或能力差异的存在
+      evidence:
+        label: 对既有文献的系统方法学审查，而非一项新的随机实验；作者坦承合格研究本身很少
+        note: >-
+          作者先给出他们认为任何可信的学习风格教学验证都必须满足的设计：按风格分组，再把各组学生随机分配到多种教学方法之一，然后所有人参加同一项最终测验；若要证明最佳学习需要按所谓风格来定制教学，还必须出现上述那种特定交互。[1]
+          他们报告：文献中有充分证据表明人们会表达呈现偏好，也有大量证据表明存在某些具体能力差异；但几乎没有上述交互模式的证据。文献数量极大，却很少有研究采用了能够检验其教育应用的实验方法；在采用了适当方法的研究中，有几项结果与流行的 meshing 假说相矛盾。[1]
+          他们的实践结论是：当时没有足够的证据基础，来证明把学习风格测评纳入一般教育实践是正当的，有限资源应更好地用于其他证据更强的做法；但鉴于方法学上健全的研究缺乏，若断言所有可能版本都已被检验并被发现不足，则是错误的——许多版本根本尚未被检验。[1]
+          在「Points of Clarification」中，他们强调并不主张同一种教学在一切情境、对一切学习者都最有用，并举例说写作课程大概应有很重的语词成分，而教几何的高效方法显然需要视觉—空间材料；各学科的最优方法本身仍是经验问题。[1]
+          本次打开的是这篇综述本身，而不是它所评论的每一项原始实验，因此不把那些未逐一打开的研究的具体效应量写成已核对数字。
+      holders:
+      - name: Harold Pashler
+        identity: >-
+          综述第一作者与通讯作者，署名为 University of California, San Diego；通讯地址为 Department of Psychology 0109, University of California, San Diego, La Jolla, CA 92093。[1]
+      - name: Mark McDaniel
+        identity: >-
+          共同作者，署名为 Washington University in St. Louis。[1]
+      - name: Doug Rohrer
+        identity: >-
+          共同作者，署名为 University of South Florida。[1]
+      - name: Robert Bjork
+        identity: >-
+          共同作者，署名为 University of California, Los Angeles。[1]
+      argument: >-
+        这一立场的关键，是把「有偏好」与「按偏好来教会学得更好」拆开。前者即使成立，也只说明人们会选择或喜欢某种呈现方式；要支持改变课堂实践，还需要证明：为甲类学习者选的方法，若用在乙类学习者身上就不是最好的。否则，一种对所有人都更好的方法，并不因为人们喜欢不同风格就需要被拆成两套课程。[1]
+        作者用来操作这一要求的，就是 crossover 交互。他们并不嘲笑偏好的存在，也不否认能力可以是特异的；他们要求的是，教育应用必须通过一项事先说清的实验标准。按他们的审查，这项标准当时几乎没有被满足，少数合格研究里还有与 meshing 相反的结果，因此把风格测评当作一般做法来推广，是不明智且浪费有限资源的。[1]
+        他们同时留下了明确的界限：将来仍可能发展出能够与干预一起被验证的风格测量；在那之前，缺的是证据，而不是已经完成的全面证伪。[1]
+      quotes:
+      - text: >-
+          We conclude therefore, that at present, there is no adequate evidence base to justify incorporating learning-styles assessments into general educational practice. Thus, limited education resources would better be devoted to adopting other educational practices that have a strong evidence base, of which there are an increasing number.
+        text_zh: >-
+          因此我们的结论是：就目前而言，并没有足够的证据基础，来证明把学习风格测评纳入一般教育实践是正当的。因而，有限的教育资源应更好地用于采用其他已有较强证据基础的教育做法，而这类做法正在增多。
+        attribution: "Harold Pashler, Mark McDaniel, Doug Rohrer, and Robert Bjork, Learning Styles: Concepts and Evidence"
+        locator: Psychological Science in the Public Interest 9(3), 105–119，第 105 页，Summary 靠后部分。逗号在 “therefore,” 之后，据本次打开的机构 PDF 核对。
+        ref: 1
+      - text: >-
+          However, given the lack of methodologically sound studies of learning styles, it would be an error to conclude that all possible versions of learning styles have been tested and found wanting; many have simply not been tested at all.
+        text_zh: >-
+          然而，鉴于缺乏方法学上健全的学习风格研究，若由此断定所有可能的学习风格版本都已被检验并被发现不足，则是错误的；许多版本根本尚未被检验。
+        attribution: "Harold Pashler, Mark McDaniel, Doug Rohrer, and Robert Bjork, Learning Styles: Concepts and Evidence"
+        locator: 同上，第 105 页，Summary 末句。
+        ref: 1
+      - text: >-
+          Although we have argued that the extant data do not provide support for the learning-styles hypothesis, it should be emphasized that we do not claim that the same kind of instruction is most useful in all contexts and with all learners.
+        text_zh: >-
+          尽管我们主张，现有数据并不为学习风格假说提供支持，但应当强调：我们并不声称，同一种教学在一切情境中、对一切学习者都最有用。
+        attribution: "Harold Pashler, Mark McDaniel, Doug Rohrer, and Robert Bjork, Learning Styles: Concepts and Evidence"
+        locator: 第 116 页，小节 “Points of Clarification” 首句。
+        ref: 1
+    - position: 即使用 Pashler 等人要求的分类与随机分配设计，在一项针对五年级学生的视觉/听觉教学实验中，也没有出现啮合假说所要求的 crossover；视觉风格组在听力与阅读理解上都更高
+      consensus_role: >-
+        一项明确按照前述方法学标准设计的后续实验，把结论从「文献中缺少合格研究」推进到「在这一学龄样本与这一对模态上未观察到所要求的交互」；样本中进入分类分析的人数有限，不能单独关闭一切风格方案
+      evidence:
+        label: 一项五年级实验；分类分析使用强风格对比子集 n = 34
+        note: >-
+          作者写明，支持学习风格假说的证据应表现为：对一种风格最有效的教学方法，并不是对另一种风格最有效的方法。[2]
+          在实施 Pashler 方法时，他们把学生限定为「强听觉且视觉为无偏好或弱」（n = 12，11%）与「强视觉且听觉为无偏好或弱」（n = 22，21%）。另有 73 名学生（68%）在听觉与视觉上偏好相近，因而不进入这一分类对比。[2]
+          对这 34 名学生的混合设计双向方差分析：风格组别主效应显著，F(1, 32) = 12.92，p = 0.001，η² = 0.29，视觉组（M = 39.07, SE = 1.73）显著优于听觉组（M = 28.58, SE = 2.35）；教学方式主效应不显著，F(1, 32) = 1.15，p = 0.29；教学×风格交互亦不显著，作者报告为 F(1, 38) = 1.16，p = 0.29。他们据此认为，视觉学习者在听力与阅读理解上均显著更好，图形上没有 crossover。[2]
+          交互项的自由度在原文印为 F(1, 38)，与同段 n = 34、主效应 F(1, 32) 并不一致；本次只按原文报告该检验的 p 值与「无显著交互、无 crossover」的结论，不擅自改动印出的自由度，也不把这一可能的排印问题写成另外的统计发现。
+          该研究针对的是听觉/视觉这一对常见划分，以及阅读与听讲两种呈现；它不能自动推广到一切风格分类或一切学科。
+      holders:
+      - name: Beth A. Rogowsky
+        identity: >-
+          2020 年论文第一作者与通讯作者，署名为 Department of Teaching and Learning, Bloomsburg University of Pennsylvania, Bloomsburg, PA。[2]
+      - name: Barbara M. Calhoun
+        identity: >-
+          共同作者，署名为 Independent Researcher, Nashville, TN。[2]
+      - name: Paula Tallal
+        identity: >-
+          共同作者，署名为 Center for Molecular and Behavioral Neuroscience, Rutgers University, Newark，以及 Center for Human Development, University of California, San Diego。[2]
+      argument: >-
+        若 meshing 假说在课堂里成立，那么被归为听觉型的学生应在听讲测验上相对更占优势，被归为视觉型的学生应在阅读测验上相对更占优势，从而画出 Pashler 等人所谓可接受的 crossover。[2]
+        Rogowsky 等人得到的，却是另一种图形：被归为视觉型的学生在两种测验上都更高，交互不显著。这更接近「一组整体理解更好」，而不是「必须按偏好匹配模态」。[2]
+        作者还指出，约三分之二的学生甚至没有被分进「一强一弱」的对立风格，这本身就限制了把全班按两套风格来施教的可操作性。他们把结果视为进一步削弱了在课堂中广泛使用学习风格做法的理由，但这项研究的分类分析人数不多，只应被读作对某一对模态、某一个年龄组的一次合格检验，而不是对全部风格理论的终审。[2]
+      quotes:
+      - text: >-
+          Consistent with earlier findings with adults, results failed to find a significant relationship between auditory or visual learning style preference and comprehension. Fifth graders with a visual learning style scored higher than those with an auditory learning style on listening and reading comprehension measures.
+        text_zh: >-
+          与先前在成人中的发现相一致，结果未能发现听觉或视觉学习风格偏好与理解之间存在显著关系。具有视觉学习风格的五年级学生，在听力与阅读理解测量上的得分高于具有听觉学习风格的学生。
+        attribution: Beth A. Rogowsky, Barbara M. Calhoun, and Paula Tallal, Providing Instruction Based on Students’ Learning Style Preferences Does Not Improve Learning
+        locator: "Frontiers in Psychology 11:164 (2020)，摘要。发表日期为 2020 年 2 月 14 日。"
+        ref: 2
+      - text: >-
+          These results indicate that visual learners were significantly better at both listening and reading comprehension, as compared to auditory learners.
+        text_zh: >-
+          这些结果表明：与听觉学习者相比，视觉学习者在听力理解与阅读理解上均显著更好。
+        attribution: Beth A. Rogowsky, Barbara M. Calhoun, and Paula Tallal, Providing Instruction Based on Students’ Learning Style Preferences Does Not Improve Learning
+        locator: 同文 Results 中 “Analyses Using Categorical Learning Style Variables…” 一节，讨论分类 ANOVA 之后。该文以文章编号分页，不以臆造的传统期刊连续页码定位。
+        ref: 2
+    open_parts: >-
+      Pashler 等人已经写明：方法学上健全的研究很少，因此不能说一切可能的学习风格版本都已被检验并失败；未来若出现能与干预一起产生真正组×处理交互的测量，仍需按同一标准重新评估。[1]
+      Rogowsky 等人只检验了听觉/视觉偏好与读、听两种呈现，分类分析的有效样本为 34 人，且约 68% 的学生并未表现出一强一弱的对立风格；把这一结果外推到其他风格分类、其他年龄或其他学科，需要新的实验。[2]
+      「人们有偏好」与「特异能力存在」这两点，综述认为证据充足，它们并不等于 meshing 假说，却常常在实践话语中被当作同一件事。如何在不嘲笑偏好的前提下，把有证据的学科教学法与无充分证据的风格匹配区分开，仍然是教育政策与教师培训中的实际问题。[1]
+      本次未打开 Coffield 等人 2004 年的原报告，也未打开 Willingham 或此后所有评述；那些文献中的具体论断，不以已核对事实的形式出现。
+    references:
+    - id: 1
+      citation: >-
+        Pashler, H., McDaniel, M., Rohrer, D., & Bjork, R. (2008). Learning styles: Concepts and evidence. Psychological Science in the Public Interest, 9(3), 105–119. https://doi.org/10.1111/j.1539-6053.2009.01038.x
+        Crossref 记录的印刷日期为 2008 年 12 月，在线日期为 2009 年 12 月 1 日；本次打开的 UCLA Bjork 实验室托管 PDF 版权行印为 Copyright © 2009 Association for Psychological Science：https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/07/Pashler_McDaniel_Rohrer_Bjork_2009_PSPI.pdf
+        同一文件的另一机构副本（HTTP 200，内容相同）为：https://sites.lifesci.ucla.edu/psych-bjorklab/wp-content/uploads/sites/13/2016/07/Pashler_McDaniel_Rohrer_Bjork_2009_PSPI.pdf
+      url: https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/07/Pashler_McDaniel_Rohrer_Bjork_2009_PSPI.pdf
+    - id: 2
+      citation: >-
+        Rogowsky, B. A., Calhoun, B. M., & Tallal, P. (2020). Providing instruction based on students’ learning style preferences does not improve learning. Frontiers in Psychology, 11, 164. https://doi.org/10.3389/fpsyg.2020.00164
+        本次打开并核对的开放获取 PDF：https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.00164/pdf
+      url: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.00164/pdf

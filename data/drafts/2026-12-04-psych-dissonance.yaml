@@ -1,0 +1,159 @@
+- id: 2026-12-04-psych-dissonance
+  date: '2026-12-04'
+  category: psychology
+  title_zh: 认知失调如何改变人们的态度与行为？
+  title_en: How does cognitive dissonance change attitudes and behavior?
+  commentary: >-
+    当人们被诱导去说自己并不相信的话时，私下态度有时反而朝那句话靠拢。1959 年这项强迫依从实验把「理由越不充分、态度越可能改变」写成可检验的预测，并引出后来关于失调动机与自我知觉的长期争论。
+  source_name: Journal of Abnormal and Social Psychology — Festinger & Carlsmith (1959)
+  source_url: https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Motivation/Festinger_Carlsmith_1959_Cognitive_consequences_of_forced_compliance.pdf
+  author: Leon Festinger and James M. Carlsmith
+  source_type: curated
+  tags:
+  - 认知失调
+  - 态度改变
+  - 强迫依从
+  - 自我说服
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-04'
+    consensus:
+      label: >-
+        在报酬刚够诱发出与私下意见相反的公开表态时，事后私下态度会朝该表态靠拢，而且较大报酬并不带来更大的态度改变——这一「理由不足」模式被 1959 年的实验室实验所报告，并成为认知失调理论最著名的预测之一；但同一组数据也可以被自我知觉理论重新解释，不必假定一种趋向一致的厌恶动机
+      note: >-
+        本题以 Leon Festinger 与 James M. Carlsmith 1959 年发表于 Journal of Abnormal and Social Psychology 第 58 卷第 2 期第 203–210 页的论文为首要来源。论文作者单位署为 Stanford University。Crossref 记录将该文日期标为 1959 年 3 月，DOI 为 10.1037/h0041593。[1]
+        作者把预测明确写为：用来诱使一个人说出与私下意见相反的话的压力（在超过刚能引出该行为的最低限度之后）越大，随后的意见改变应当越小。[1]
+        他们对 71 名斯坦福大学心理学导论课男性学生做了实验，11 人的数据因怀疑、拒绝受雇或破坏程序等原因被剔除，分析样本为三组各 20 人。在关键的「任务有多愉快」评分（−5 到 +5）上，1 美元组均值为 +1.35，控制组为 −.45，两组差异达 .02 水平（t = 2.48，双侧）；20 美元组均值为 −.05，与控制组差异不显著，与 1 美元组的差异达 .03 水平（t = 2.22，双侧）。作者认为结果有力地支持了所检验的理论。[1]
+        本次同时打开了 Daryl J. Bem 1967 年在 Psychological Review 第 74 卷第 3 期第 183–200 页的论文。Bem 当时署名为 Carnegie Institute of Technology，主张不必假定趋向一致的厌恶动机，而把失调实验中的态度陈述看作观察者与被观察者恰好是同一人的人际判断。[2]
+        Festinger 1957 年的专著本次未能打开法律副本，其理论细节只按 1959 年论文中的概述来转述，不从记忆中补写该书原文或未核页码。[1]
+    summary: >-
+      Festinger 与 Carlsmith 所检验的，是强迫依从之后的认知后果。他们的出发点是：一个人私下持有意见 “X”，却因外来压力而公开说了 “not X”。关于私下信念的认知，与关于自己实际公开表态的认知，在心理上「合不到一起」，因而是失调的；而那些诱使他这么说的报酬、压力或惩罚，则与「我说了 not X」相协调。总失调幅度被他们写成失调之和与（失调之和加协调之和）的函数：在其他条件不变时，诱使他说出 “not X” 的压力越多、越重要，总失调就越小。因此，当报酬或惩罚刚好刚能引出该行为时，失调最大；再增大报酬，失调反而变小。一种减低失调的办法，是改变私下意见，使之与已经说出的话相一致；于是应能在实验室里看到：报酬越大，随后的意见改变越小。[1]
+      实验被伪装成名为 “Measures of Performance” 的两小时作业。被试先用一只手把 12 个线轴反复装盘、倒空，做半小时，再在一块有 48 根方钉的板上把每根钉子一次次顺时针转四分之一圈，又做半小时，以获得一次相当单调、可预期会偏负向评价的经验。之后，控制组不被要求对任何人说谎；1 美元组与 20 美元组则被付给相应金额，去对一名正在等候的「下一被试」（实为助手）说，这些任务有趣、愉快、很好玩。随后，在一种被说成与本实验无直接关系的访谈里，测量他们对任务的私下评价。[1]
+      与预测一致，1 美元组把任务评得明显更愉快，20 美元组则接近控制组。作者还用录音评定排除了一种替代解释：并不是 1 美元组说得更卖力、更有说服力——若有差异，反而是 20 美元组略高。[1]
+      八年后，Bem 提出自我知觉理论，作为对若干主要失调现象的替代解释。就这项实验而言，他的想法是：一个旁听者若知道某人只收了 1 美元却仍把任务说得很好，会更倾向于从那番话推断其真态度；若知道收了 20 美元，则会把那番话看成受金钱控制、不可信。把这个旁听者「放进同一层皮肤里」，不必假定厌恶的失调压力，也可以得到 1 美元组评价更高的结果。Bem 并用人际复制（由局外观察者来推断原实验中人物的态度）来支持这一分析。[2]
+    definitions:
+    - term: 认知失调（cognitive dissonance）
+      text: >-
+        在 1959 年论文对 Festinger 1957 年理论的概述中，若一个人持有两项在心理上「合不到一起」的认知，就会产生失调。就强迫依从而言，一项认知是「我相信 X」，另一项是「我公开说了 not X」；诱使他这么说的报酬或惩罚，则与公开表态相协调。总失调幅度随协调因素的数量与重要性增大而减小。[1]
+        对一般读者而言，这指的不是「脑子里有两件事实」这么简单，而是：当自己的行为与原本的看法冲突、又找不到足够充分的外部理由时，那种令人不适的不一致，以及随后为减轻它而发生的调整。
+    - term: 强迫依从（forced compliance）
+      text: >-
+        指一个人因报酬、压力或惩罚等外在因素，被诱导去做或去说与私下意见相反的事。Festinger 与 Carlsmith 强调，他们关心的是这种依从之后私下意见是否改变，以及用来引出该行为的压力大小如何影响改变的幅度。[1]
+        所谓「强迫」在本实验中并不是物理强制：被试是被请来「雇」去做的，且有 3 人拒绝接受金钱与雇用，其数据被剔除。[1]
+    - term: 理由不足 / 不足以充分正当化（insufficient justification）
+      text: >-
+        由上述推导得出的核心预测：当外部理由刚好刚能引出相反表态时，失调最大，事后把私下态度改得与表态一致的压力也最大；超过这一最低限度后再增加报酬，效应反而变小。[1]
+        在本实验中，这一对比被操作化为 1 美元与 20 美元两种雇用报酬。[1]
+    - term: 自我知觉（self-perception）
+      text: >-
+        Bem 1967 年提出的替代解释：个体根据自己的行为及其可见的控制变量，来推断自己的态度，其方式类似于旁观者推断他人态度。因此，失调实验里作为主要因变量的态度陈述，可以被看成「观察者与被观察者恰好是同一个人」的人际判断，而不必假定一种趋向一致的厌恶动机驱动。[2]
+    milestones:
+    - year: '1957'
+      name: Festinger 提出认知失调理论
+      explanation: >-
+        1959 年论文把理论出处标明为 Festinger, L., A theory of cognitive dissonance, Evanston, Ill.: Row, Peterson, 1957，并说明有关强迫依从后意见改变的推导详见该书第 4 章；本次只核对该论文中的概述，未打开 1957 年专著全文。[1]
+    - year: '1959'
+      name: Festinger 与 Carlsmith 发表强迫依从实验
+      explanation: >-
+        Journal of Abnormal and Social Psychology, 58(2), 203–210。作者单位为 Stanford University；样本为该校心理学导论课男性学生。稿件收稿日期印为 1957 年 11 月 18 日。[1]
+    - year: '1967'
+      name: Bem 提出以自我知觉重新解释失调现象
+      explanation: >-
+        Psychological Review, 74(3), 183–200。作者当时署名为 Carnegie Institute of Technology。论文既重述了 1959 年实验，也报告了由局外观察者推断态度的人际复制。[2]
+    views:
+    - position: 若一个人被诱导去说或做与私下意见相反的事，他会倾向于改变私下意见以与已经做出的行为相一致；用来引出该行为的压力（在超过刚能引出它的最低限度之后）越大，这种改变越弱
+      consensus_role: >-
+        认知失调理论对强迫依从的核心预测，并由 1959 年这项实验室实验所支持；它解释的是「理由不足」条件下的态度改变，而不是「报酬越大、说服越强」的常识预期
+      evidence:
+        label: 一项实验室实验；分析样本为三组各 20 名男性本科生，关键对比达到作者所报告的统计显著水平
+        note: >-
+          原计划与实际分析人数：71 名被试中有 11 人被剔除——5 人怀疑自己被付钱去说谎才是真目的（1 美元组 3 人，20 美元组 2 人）；2 人（均在 1 美元组）向女孩坦白自己是被雇来的、任务其实很无聊；3 人拒绝接受金钱与雇用（1 美元组 1 人，20 美元组 2 人）；1 人（1 美元组）在谈话后要求女孩的电话并打算向她说明真相。剔除后每组 20 人。[1]
+          表 1 中「任务有多愉快」（−5 到 +5）：控制组 −.45，1 美元组 +1.35，20 美元组 −.05。1 美元组与控制组差异达 .02 水平（t = 2.48）；20 美元组与控制组差异不显著；1 美元组与 20 美元组差异达 .03 水平（t = 2.22）。文中声明所有统计检验均为双侧。[1]
+          「是否愿意参加类似实验」（−5 到 +5）：控制组 −.62，1 美元组 +1.20，20 美元组 −.25。方向与上一题相同，但 1 美元组与控制组只达 .08 水平（t = 1.78），1 美元组与 20 美元组只达 .15 水平（t = 1.46）。[1]
+          「科学重要性」（0 到 10）：控制组 5.60，1 美元组 6.45，20 美元组 5.18。1 美元与 20 美元之差达 .08 水平（t = 1.79）；1 美元与控制组 t = 1.21，作者称为并不令人印象深刻；20 美元低于控制组被作者视为机遇（t = 0.58）。[1]
+          「从实验中学到多少」（0 到 10）：控制组 3.08，1 美元组 2.80，20 美元组 3.15，各组间差异可忽略，最高 t 仅为 0.48。作者把该题当作与所制造的失调内容无关的对照。[1]
+          对 Janis 与 King 式「心理演练、想出更多论点从而说服自己」的替代解释，作者根据与女孩谈话的录音评分加以检验：在五项评分上，20 美元组都略高，差异很小，仅「谈论该主题的时间」一项接近显著；他们据此认为 1 美元组并没有即兴发挥得更多或表现得更有说服力。[1]
+          这仍是一项单一实验室研究，被试均为当时斯坦福导论课的男性学生，且分析前剔除了 11 人；它支持的是该设计下的预测，而不是对一切态度改变机制的普遍定律。
+      holders:
+      - name: Leon Festinger
+        identity: >-
+          1959 年论文第一作者，署名为 Stanford University；文内把所检验的理论归于其 1957 年专著，并说明本研究得到美国国家科学基金会给资深作者的资助。[1]
+      - name: James M. Carlsmith
+        identity: >-
+          同一篇论文的第二作者，同样署名为 Stanford University。[1]
+      argument: >-
+        常识容易以为：给人的钱越多，他越会被自己说出的话说服。失调理论给出相反的推导：大钱本身就是说那句话的充分理由，反而减少了「我说了与所想相反的话」所造成的失调，从而减弱了事后改态度的压力；小钱则几乎不能为说谎提供理由，于是最容易靠改变私下评价来减轻失调。[1]
+        实验把这一对比写成 1 美元对 20 美元，并把控制组当作未经引入失调时对单调任务的基线。关键题目上，只有 1 美元组清楚地越过中性点，并与另外两组分开；作者认为这正是「超过刚能引出行为的报酬之后，报酬越大效应越小」。[1]
+        他们并未声称任何说谎都会改变态度，也用「学到多少」这种与失调内容无关的题目，来表明效应并非对实验的一切评价都普遍上扬。[1]
+      quotes:
+      - text: >-
+          The difference between the One Dollar and Twenty Dollar conditions is significant at the .03 level (t = 2.22). In short, when an S was induced, by offer of reward, to say something contrary to his private opinion, this private opinion tended to change so as to correspond more closely with what he had said. The greater the reward offered (beyond what was necessary to elicit the behavior) the smaller was the effect.
+        text_zh: >-
+          1 美元条件与 20 美元条件之间的差异在 .03 水平上显著（t = 2.22）。简言之，当一名被试被报酬诱使去说与其私下意见相反的话时，这一私下意见往往朝着与他所曾说过的话更为一致的方向改变。所提供的报酬越大（在超出引出该行为所需的限度之后），效应就越小。
+        attribution: Leon Festinger and James M. Carlsmith, Cognitive Consequences of Forced Compliance
+        locator: Journal of Abnormal and Social Psychology 58(2), 1959, 第 208 页，讨论「How Enjoyable the Tasks Were」之后的总结句。t 值与显著性水平据该页图像核对；原文用 “S” 指被试。
+        ref: 1
+      - text: >-
+          If a person is induced to do or say something which is contrary to his private opinion, there will be a tendency for him to change his opinion so as to bring it into correspondence with what he has done or said.
+        text_zh: >-
+          若一个人被诱导去做或去说与其私下意见相反的事，他会有一种倾向，改变自己的意见，以使之与他已经做了或说了的事情相一致。
+        attribution: Leon Festinger and James M. Carlsmith, Cognitive Consequences of Forced Compliance
+        locator: 同上，第 209–210 页，Summary 中受检验的第一项推导。第二项推导紧随其后：用来引出该外显行为的压力越大（在超出引出它所需的最低限度之后），上述倾向就越弱。
+        ref: 1
+      - text: >-
+          The results strongly corroborate the theory that was tested.
+        text_zh: >-
+          结果有力地确证了所检验的理论。
+        attribution: Leon Festinger and James M. Carlsmith, Cognitive Consequences of Forced Compliance
+        locator: 第 210 页，Summary 末句。
+        ref: 1
+    - position: 强迫依从实验中的态度改变，可以看成个人根据自己的行为及其可见控制条件所作的自我判断，而不必假定一种趋向认知一致的厌恶动机
+      consensus_role: >-
+        对原初失调解释最重要的早期替代理论之一；Bem 用与 1959 年设计平行的人际复制来支持它，但这并不是对原实验数据的否定，而是对其机制的重新描述
+      evidence:
+        label: 一篇理论论文，辅以由局外观察者推断态度的实验室复制；并不重新采集原实验被试的态度
+        note: >-
+          Bem 把 1959 年实验称为此类研究中最著名、被转载与引用最多的一项，并复述其设计与方向性结果：1 美元组对任务的评价显著高于 20 美元组，20 美元组与控制组无显著差异。[2]
+          他的人际复制使用 75 名大学本科生，每条件 25 人，听一段被说成是「Bob」参与原类实验后与等候室女孩谈话的录音，然后估计 Bob 对任务的态度（量表同样为 −5 到 +5）。表 1 给出的均值为：Festinger–Carlsmith 控制组 −0.45、1 美元 +1.35、20 美元 −0.05（每组 N = 20）；人际复制控制组 −1.56、1 美元 +0.52、20 美元 −1.96（每组 N = 25）。Bem 认为两套评分在 10 点量表上相当可比。[2]
+          这一证据支持的是「旁观者可以画出类似的逆向报酬—态度关系」，从而表明不必调用内在的失调驱力也能叙述该函数关系；它并不证明原被试事实上没有体验到失调，也不是对 1959 年均值本身的再测量。
+          本次未系统打开此后比较两种理论的评述或「关键检验」文献（例如关于生理唤醒、或何种条件下两种预测分离的研究），故不把那些未核结论写成已决事实。
+      holders:
+      - name: Daryl J. Bem
+        identity: >-
+          1967 年论文作者，署名为 Carnegie Institute of Technology；文首致谢 Ford Foundation Grant 140055 对该校的资助，以及密歇根大学语言与语言行为研究中心等支持。[2]
+      argument: >-
+        失调理论把 1 美元组的态度上扬解释为：公开称赞与微薄报酬「不能由此推出」，于是产生失调，须靠改看任务来减轻。[2]
+        Bem 请读者改从旁观者的位置看：听到某人收了 20 美元还在称赞那些重复性任务，会把这番话看成受金钱控制，因而不可作为其真态度的指南；听到只收了 1 美元的人作同样的称赞，则更可能从话语内容推断其态度。把这个旁观者与当事人看成同一个人，就得到了原实验的函数关系，而不需要一种厌恶的动机压力。[2]
+        这一重新描述并不否认 1959 年观察到的均值模式，而是质疑其机制是否必须是「失调的唤起与减低」。两种说法如何在其他设计中被分开，已经超出本次所打开文献的范围。
+      quotes:
+      - text: >-
+          It is suggested that the attitude statements which comprise the major dependent variables in dissonance experiments may be regarded as interpersonal judgments in which the observer and the observed happen to be the same individual and that it is unnecessary to postulate an aversive motivational drive toward consistency to account for the attitude change phenomena observed.
+        text_zh: >-
+          本文提出：在失调实验中构成主要因变量的那些态度陈述，可以被看作人际判断，其中观察者与被观察者恰好是同一个人；因而，要说明所观察到的态度改变现象，不必假定一种趋向一致的厌恶动机驱动。
+        attribution: "Daryl J. Bem, Self-Perception: An Alternative Interpretation of Cognitive Dissonance Phenomena"
+        locator: Psychological Review 74(3), 1967, 第 183 页，摘要。措辞据该页图像核对。
+        ref: 2
+      - text: >-
+          If one now places the hypothetical observer and the communicator into the same skin, the findings obtained by Festinger and Carlsmith are the result. There is no aversive motivational pressure postulated; the dependent variable is viewed simply as a self-judgment based on the available evidence, evidence that includes the apparent controlling variables of the observed behavior.
+        text_zh: >-
+          若现在把这位假想的观察者与那位言说者放进同一层皮肤里，Festinger 与 Carlsmith 所得到的发现就是其结果。这里没有假定任何厌恶的动机压力；因变量只被看作一种基于可得证据的自我判断，这些证据包括所观察行为的那些表面上的控制变量。
+        attribution: "Daryl J. Bem, Self-Perception: An Alternative Interpretation of Cognitive Dissonance Phenomena"
+        locator: Psychological Review 74(3), 1967, 第 188 页，对 Festinger 与 Carlsmith 实验的自我知觉分析。
+        ref: 2
+    open_parts: >-
+      1959 年实验支持的是一项具体预测，而不是「认知失调可以说明一切态度改变」。样本仅限当时一所大学导论课的男性学生，71 人中有 11 人被剔除，关键题目之外的几项测量只达到较弱或不显著的水平；这些限制都写在原论文里，外推时不应被抹去。[1]
+      Festinger 1957 年专著本次未能打开，因此不能把该书中的定义、公理或第 4 章的全部推导当作已核对文本来引用。[1]
+      Bem 提供了一种不依赖厌恶驱力的机制性替代，并用观察者判断来表明类似的函数关系可以被复制；但「原被试改变态度时究竟是否体验到失调」并未被这项人际复制直接测量。[2]
+      此后数十年里，关于失调是否伴有可测量的唤醒、自我知觉与失调理论分别在何种条件下更适用、以及强迫依从效应的可重复性与边界，还有大量讨论。本次没有打开这些后续评述或元分析，故不报告其效应量或裁决性结论。
+    references:
+    - id: 1
+      citation: >-
+        Festinger, L., & Carlsmith, J. M. (1959). Cognitive consequences of forced compliance. The Journal of Abnormal and Social Psychology, 58(2), 203–210. https://doi.org/10.1037/h0041593
+        本次打开并据页图像核对的 MIT 课程托管 PDF：https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Motivation/Festinger_Carlsmith_1959_Cognitive_consequences_of_forced_compliance.pdf
+        卷期与页码亦经 Crossref 记录确认（issued 1959-03）。
+      url: https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Motivation/Festinger_Carlsmith_1959_Cognitive_consequences_of_forced_compliance.pdf
+    - id: 2
+      citation: >-
+        Bem, D. J. (1967). Self-perception: An alternative interpretation of cognitive dissonance phenomena. Psychological Review, 74(3), 183–200. https://doi.org/10.1037/h0024835
+        本次打开并核对的 MIT 课程托管 PDF：https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Motivation/Bem_1967_Self_perception.pdf
+      url: https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Motivation/Bem_1967_Self_perception.pdf

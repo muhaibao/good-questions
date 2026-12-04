@@ -1,0 +1,149 @@
+- id: 2026-12-04-biz-solow
+  date: '2026-12-04'
+  category: business
+  title_zh: 为什么计算机已经无处不在，生产率统计里却看不见？（索洛生产率悖论）
+  title_en: Why can we see computers everywhere but in the productivity statistics? (The Solow productivity paradox)
+  commentary: >-
+    这句话的力量，不在于断言计算机「没有用」，而在于把到处可见的技术变革，和生产率统计里同期的减速放在一起。它迫使后来的研究去区分测量问题、时滞、资本份额过小和真实收益不足，而不是把技术进步直接写成统计里立刻可见的加速。
+  source_name: New York Times Book Review — Solow (1987)
+  source_url: https://gwern.net/doc/economics/automation/1987-solow.pdf
+  author: Robert M. Solow
+  source_type: curated
+  tags:
+  - 生产率悖论
+  - 信息技术
+  - 索洛
+  - 测量
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-04'
+    consensus:
+      label: >-
+        「索洛生产率悖论」源自一篇书评里的观察，而不是一篇正式的统计论文；后来的研究提出了多种互不排斥的解释（资本份额过小、测量、时滞、技术本身不那么高产等），并没有一个已被普遍接受的单一结案。1990年代中后期的生产率加速，被后来文献称作原初悖论的至少部分缓解，但2010年代前后又出现了与人工智能相关的新一轮「统计里看不见」的讨论
+      note: >-
+        本题以本次打开的 Robert M. Solow,《We'd Better Watch Out》, New York Times Book Review, 1987年7月12日，第36页为出发点。这是对 Stephen S. Cohen 与 John Zysman《Manufacturing Matters》的一页书评；文中作者简介写明 Solow 当时是麻省理工学院经济学教授。[1]
+        对原初悖论的解释清单，使用本次打开的 Jack E. Triplett 文稿《The Solow Productivity Paradox: What Do Computers Do to Productivity?》。该稿首页标注日期为 1998年5月7日、更正于5月20日，作者署名为 Brookings Institution；脚注说明文稿写于作者任美国经济分析局（BEA）首席经济学家期间，并曾在1998年1月美国经济学会会议上宣读。官方 Brookings 文章页将其列为 1999年3月1日发布。这是该页提供的文稿，不是带有 BPEA 卷期页码的排印本，故不以未打开的期刊页码引用。[2]
+        关于原初悖论后来是否缓解、以及人工智能时代是否再现类似张力，使用本次打开的 Erik Brynjolfsson、Daniel Rock 与 Chad Syverson,《Artificial Intelligence and the Modern Productivity Paradox: A Clash of Expectations and Statistics》, NBER Working Paper 24001（2017年11月）。作者当时分别署名为 MIT Sloan School of Management 与 NBER、MIT Sloan School of Management，以及 University of Chicago Booth School of Business 与 NBER。该文为工作论文，文首标明未经 NBER 同行评审。[3]
+        本次未能打开常被作为早期综述引用的 Brynjolfsson 1993 年 Communications of the ACM 原文，故不转述其未核对的分类或数据。
+    summary: >-
+      1987年，Solow 在一篇关于美国制造业与「后工业经济」的书评里写下那句后来被反复引用的话：计算机时代到处可见，却看不见它出现在生产率统计里。[1] 这句话出现在他对作者所谓「可编程自动化革命」的批评中：人人都感到发生了技术革命、生产生活已剧烈变化，可是这一过程在各处——包括日本——伴随的是生产率增长放慢，而不是加快。[1] 因此，原初的「悖论」首先是书评里的观察，指向感受与加总统计之间的落差，而不是一篇给出新估计的计量论文。
+      十年后，Triplett 把这句话拆成一组彼此竞争、也可以并存的解释：计算机在有经济意义的资本存量中份额仍然很小；价格指数可能把计算机「到处可见」夸大了；大量投资集中在产出概念不清的服务业；计算机做的某些事情根本不被计入产出；扩散需要很长时间；计算机其实没有人们以为的那么高产；以及，有人用算术而不是对数尺度去数「新事物」，从而误以为出现了史无前例的加速。[2] 他引用的增长核算文献指出，即便计算机投入增长很快，只要份额很小，对总增长的贡献也可以不大；同时他也强调，若把悖论理解为多要素生产率，增长核算本身并不能直接解释「生产率为什么没有更高」。[2] 对「等一等就会在统计里看见」的电力类比，他持明显保留：计算机价格下降的幅度与电力扩散史并不相似。[2]
+      再往后，Brynjolfsson、Rock 与 Syverson 把 1995–2004 年的劳动生产率加速，称作索洛悖论的「至少部分」缓解；同时又指出，2000年代中期以后出现了新一轮落差：人工智能等领域的表现迅速提高，股票与投资升温，可是美国 2005–2016 年劳动生产率年均增长只有他们所报告的 1.3%，不到 1995–2004 年 2.8% 的一半，且他们所引 OECD 样本中 29 个国家有 28 个出现类似减速。[3] 他们列出四种可能解释——虚假希望、测量失误、再分配，以及实施时滞——并认为时滞很可能是最大贡献因素：像其他通用目的技术一样，机器学习的充分效果要等到互补创新、组织调整和新技能到位之后才会在加总数据中显现。[3] 因此，审慎的回答不是「悖论已经解决」或「技术没有用」，而是：原初观察仍是一个关于测量、份额、时滞与真实收益的研究纲领；它在 1990 年代后期曾被部分缓解，又在新的技术浪潮下以相似形式再现。
+    definitions:
+    - term: 索洛生产率悖论（Solow productivity paradox）
+      text: >-
+        由 Solow 1987 年书评中的那句话得名：人们感到计算机时代已经到来，可是生产率统计并未相应上升。Brynjolfsson、Rock 与 Syverson 把它概括为「我们到处看见变革性的新技术，却看不见它出现在生产率统计里」。[1][3] 这是对感受与加总统计之落差的命名，本身不是一个已估计的参数。
+    - term: 多要素生产率（multifactor productivity）
+      text: >-
+        Triplett 在讨论增长核算时区分：计算机作为投入，其增长可以解释产出增长的一部分，但多要素生产率是核算方程中与各项投入贡献分开的残差项。他认为 Solow 所说的更可能是多要素生产率，而不是劳动生产率；若如此，仅计算「计算机贡献了多少增长」并不能直接回答「生产率为什么没有更高」。[2]
+    - term: 实施时滞与互补创新（implementation lags and complementary innovations）
+      text: >-
+        Brynjolfsson、Rock 与 Syverson 提出的主要解释：像通用目的技术一样，人工智能尤其是机器学习要等到足够大的资本存量建立起来、并且互补的流程、组织变革和技能被发明并实施之后，加总生产率数据才会显现其效果；市场估值向前看，国民统计向后看，两者在技术变革期最容易分道扬镳。[3]
+    - term: 通用目的技术（general purpose technology, GPT）
+      text: >-
+        他们用来刻画机器学习之潜力的概念：应用面极广、自身可随时间改进、并能催生互补创新的技术。他们认为，正是这类技术最容易在早期制造「预期很高、统计很平」的局面。[3]
+    milestones:
+    - year: '1987'
+      name: Solow 在书评中写下后来被称为「索洛悖论」的观察
+      explanation: >-
+        《纽约时报书评》1987年7月12日第36页，评论 Cohen 与 Zysman 的《Manufacturing Matters》。作者简介写明他当时是麻省理工学院经济学教授。[1]
+    - year: '1998'
+      name: Triplett 系统评估对原初悖论的七类解释
+      explanation: >-
+        本次打开的是标注 1998年5月7日、5月20日更正的文稿，作者署名为 Brookings Institution；官方 Brookings 页面将其作为 1999年3月1日发布的文章提供下载。文稿讨论计算机份额、价格指数、服务业测量、时滞与电力类比等问题，并不宣布悖论已被单一机制关闭。[2]
+    - year: '1995–2004'
+      name: 后来文献所称的劳动生产率加速，被视为原初悖论的至少部分缓解
+      explanation: >-
+        Brynjolfsson、Rock 与 Syverson（2017）写道，1990 年代后期的加速是索洛悖论的「至少部分」缓解；他们报告美国劳动生产率在 1995–2004 年年均增长 2.8%，而 2005–2016 年降至 1.3%。[3] 这一判断属于 2017 年工作论文对历史段落的回顾，不是 1990 年代当时的官方「结案声明」。
+    views:
+    - position: 原初「悖论」是书评中的观察：被感到的技术革命，在各处伴随的是生产率增长放慢而不是加快
+      consensus_role: 该问题的经典出发点；后来文献广泛引用这句话，但原文本不是一篇新的生产率估计
+      evidence:
+        label: 一篇一页的书评观察，附有作者对当时生产率减速的定性判断，而不是新的回归或增长核算
+        note: >-
+          Solow 的句子出现在他批评 Cohen 与 Zysman 未能证明新技术已造成生产率增长路径断裂的段落中。他写的是「人人都感到的技术革命」与「到处包括日本在内的生产率增长放慢」之间的反差，并没有在这篇书评里给出自己的增长率数字或部门分解。[1] 因此不宜把这句话写成已经证实「计算机对生产率没有贡献」。
+      holders:
+      - name: Robert M. Solow
+        identity: 该书写评的作者简介写明：麻省理工学院经济学教授（a professor of economics at the Massachusetts Institute of Technology）。[1]
+      argument: >-
+        把问题理解成「计算机有没有用」，会错过原句的结构。Solow 面对的是：作者宣称制造业发生了名为可编程自动化的革命，却又说不必证明新技术造成了与过去不同的生产率增长模式，因为那还取决于技术被使用得是否有效。[1] 在他看来，这等于回避了一个让当时许多人都感到尴尬的事实——被感到的革命，并没有在生产率统计里表现为加速。[1] 这一观察后来被命名为悖论，恰恰因为它把「可见的技术」和「不可见的统计」拆开，为测量、时滞和份额等后续研究纲领留下了空间。
+      quotes:
+      - text: >-
+          You can see the computer age everywhere but in the productivity statistics.
+        text_zh: 计算机时代到处可见，却看不见它出现在生产率统计里。
+        attribution: Robert M. Solow, We'd Better Watch Out
+        locator: New York Times Book Review, 1987年7月12日，第36页，右侧栏讨论可编程自动化与生产率减速的段落
+        ref: 1
+    - position: 对原初悖论可以给出多种互不排斥的解释；在 Triplett 的评估里，计算机在资本存量中的份额很小是关键的核算事实之一，而「等一等就会看见」的电力类比并不令人信服，测量问题则既可能重要也不自动等于向下偏差
+      consensus_role: 1990 年代末对原初悖论最常被引用的解释清单之一；它整理争论，而不是宣布某一解释已经胜出
+      evidence:
+        label: 一篇综述性评估，大量引用当时已发表的增长核算与价格指数研究，本身不是一组新的官方统计修订
+        note: >-
+          Triplett 转述 Oliner 与 Sichel（1994）以及 Jorgenson 与 Stiroh 的结果：即便在 1980 年代计算机技术已经广泛扩散，计算机设备对经济增长的贡献仍然相对较小；他写到，计算机设备仍只占物质资本存量大约 2% 或更少，占资本服务的比重也在 2% 以下。[2] 这些数字来自他所引用的文献与附表，不是本次对原始数据的重新计算。关于服务业测量，他承认严重的测量问题已经确立，并引用 Griliches 关于投资集中于「不可测部门」的判断，但也明确警告：「测量失误」并不总是意味着价格指数偏高、产出和生产率偏低。[2] 对电力类比，他的批评是论证性的：计算机算力价格在大约 45 年里下降了两千倍以上，与电力史并不同类。[2] 文稿日期为 1998 年，不覆盖此后的生产率加速，故不能单独用来判断悖论后来是否消失。
+      holders:
+      - name: Jack E. Triplett
+        identity: 本次打开的文稿署名为 Brookings Institution；脚注说明该稿写于作者任美国经济分析局首席经济学家期间。[2]
+      argument: >-
+        Triplett 把 Solow 的警句拆成七个立场，避免用单一故事结束讨论。[2] 其中一条是：在有经济意义的尺度上，计算机其实并不「到处都是」——份额很小的投入，即使自身增长极快，对总增长的贡献也可以有限；若把悖论理解为多要素生产率，增长核算甚至可能只是在讲投入替代，而不是在解释生产率残差。[2] 另一条是测量：大量计算机投资进入金融、保险和商业服务等产出概念本就不清楚的部门，测量误差若方向合适，可能在很大程度上「解释」悖论，但方向并不能事先确定。[2] 至于时滞，他并不否认计算机的生产潜力可能尚未充分实现，但怀疑电力扩散是一个好类比，因为价格路径从而扩散路径根本不同。[2] 最后，他还提出一种「其实没有悖论」的想法：人们用算术尺度去数新产品，却没有证明「新事物」的出现速率在对数尺度上也在加快。[2] 把这些合在一起，1998 年这篇评估给出的不是「已经解决」，而是一张需要分别检验的地图。
+      quotes:
+      - text: >-
+          As table 2 shows, computer equipment still accounts for only around 2 percent or less
+          of the physical capital stock, and under 2 percent of capital services.
+        text_zh: 如表 2 所示，计算机设备仍只占物质资本存量大约 2% 或更少，占资本服务的比重也在 2% 以下。
+        attribution: Jack E. Triplett, The Solow Productivity Paradox
+        locator: 本次打开的 1998 年 5 月文稿第 5 页，第 I 节讨论计算机在资本存量中的份额
+        ref: 2
+    - position: 1990 年代后期的生产率加速，构成原初索洛悖论的至少部分缓解；但此后又出现了与人工智能相关的「现代生产率悖论」，其最重要的候选解释是实施时滞与互补创新，而不是断言新技术只是虚假希望
+      consensus_role: 对「悖论后来怎样了」以及「是否在人工智能时代重演」的有影响的工作论文判断；不是官方统计机构的终审
+      evidence:
+        label: 2017 年的 NBER 工作论文，综合已发表的生产率序列与概念论证，并明确未经 NBER 同行评审
+        note: >-
+          作者报告：美国劳动生产率在 2005–2016 年年均增长 1.3%，不到 1995–2004 年 2.8% 的一半；在他们所引 OECD 编制了数据的 29 个其他国家中，有 28 个出现类似减速，这些国家 1995–2004 年与 2005–2015 年的未加权平均年增长分别为 2.3% 与 1.1%。[3] 他们把 1990 年代后期的加速称为索洛悖论的「至少部分」缓解，同时又把当时的局面写成该悖论的重演。[3] 他们列出四种解释，并说每一种都可以成立，但认为时滞很可能是最大贡献因素；他们也引用后来的研究，认为测量失误不太可能是生产率减速的主要解释。[3] 文中若干关于图像识别误差率、私募 AI 投资额的数字来自他们所引的外部来源，本次未逐一打开那些原始网页或竞赛结果页，故不把那些具体百分比写成已独立核对的事实。
+      holders:
+      - name: Erik Brynjolfsson
+        identity: 该工作论文署名为 MIT Sloan School of Management, 100 Main Street, E62-414, Cambridge, MA 02142, and NBER。[3]
+      - name: Daniel Rock
+        identity: 该工作论文署名为 MIT Sloan School of Management, 100 Main Street, E62-365, Cambridge, MA 02142。[3]
+      - name: Chad Syverson
+        identity: 该工作论文署名为 University of Chicago Booth School of Business, 5807 S. Woodlawn Ave., Chicago, IL 60637, and NBER。[3]
+      argument: >-
+        这条路线的关键，是把「向前看的乐观」和「向后看的失望」写成可以同时成立，尤其是在通用目的技术要求大规模互补投资的阶段。[3] 作者并不否认虚假希望、测量失误或收益再分配可能各有作用，但认为前三种解释在面对关键事实时都有困难；实施与重构的时滞，则可以同时说明为何技术看起来很强、而加总生产率仍然疲弱。[3] 他们还用电力与内燃机扩散的历史作为对照：两个时代都先经历大约四分之一世纪相对缓慢的生产率增长，随后出现约十年的加速（他们标出的是 1915–1924 与 1995–2004）。[3] 按照这一读法，1990 年代后期的加速回答的是 Solow 那句关于计算机的老问题，而 2010 年代前后的新减速，则是同类机制在机器学习上的再次展开——至少这是这篇 2017 年工作论文的判断，而不是对此后年份的预测已经应验。
+      quotes:
+      - text: >-
+          We thus appear to be facing a redux of the Solow (1987) Paradox: we see
+          transformative new technologies everywhere but in the productivity statistics.
+        text_zh: 于是我们似乎正面对索洛（1987）悖论的重演：变革性的新技术到处可见，却看不见它们出现在生产率统计里。
+        attribution: Erik Brynjolfsson, Daniel Rock, and Chad Syverson, Artificial Intelligence and the Modern Productivity Paradox
+        locator: NBER Working Paper 24001, 2017年11月，正文第1页
+        ref: 3
+      - text: >-
+          The late-1990s acceleration was the (at least partial) resolution of the Solow
+          Paradox.
+        text_zh: 1990 年代后期的加速，是索洛悖论的（至少部分）缓解。
+        attribution: Erik Brynjolfsson, Daniel Rock, and Chad Syverson, Artificial Intelligence and the Modern Productivity Paradox
+        locator: NBER Working Paper 24001, 2017年11月，正文第26页
+        ref: 3
+    open_parts: >-
+      Solow 的原句没有给出可直接检验的统计定义，后来文献对「悖论」究竟指劳动生产率还是多要素生产率、以及应把哪些数字服务计入产出，仍有分歧。[1][2] Triplett 的评估截止于 1990 年代末的数据与争论，不能单独裁决此后是否已经「看见」计算机；Brynjolfsson、Rock 与 Syverson 把 1995–2004 年的加速写成至少部分缓解，但这也仍是一篇 2017 年工作论文中的历史判断。[2][3]
+      现代悖论是否主要来自时滞，取决于互补创新是否会扩散、以及国民核算能否及时捕捉无形资产与新服务的价值；作者自己也保留测量和再分配的位置，并指出统计甚至可能在某些阶段给出错误的符号。[3] 本次未能打开 Brynjolfsson 1993 年的早期综述以及 Oliner–Sichel、David 等人的原文页，因此对这些被二次引用的具体估计，不以原始报告的身份重述。对 2017 年之后的生产率与人工智能扩散，本文没有打开更新的官方序列或后续论文，故不把「时滞解释已经被后来数据证实或证伪」写成已核对结论。
+    references:
+    - id: 1
+      citation: >-
+        Solow, R. M. (1987, July 12). We'd Better Watch Out [Review of the book Manufacturing
+        Matters: The Myth of the Post-Industrial Economy, by S. S. Cohen & J. Zysman]. The New
+        York Times Book Review, p. 36.
+      url: https://gwern.net/doc/economics/automation/1987-solow.pdf
+    - id: 2
+      citation: >-
+        Triplett, J. E. (1998, May 7; corrected May 20). The Solow productivity paradox: What
+        do computers do to productivity? Unpublished manuscript, Brookings Institution. Official
+        Brookings article page (dated March 1, 1999) at
+        https://www.brookings.edu/articles/the-solow-productivity-paradox-what-do-computers-do-to-productivity/;
+        PDF opened from that page.
+      url: https://www.brookings.edu/wp-content/uploads/2016/06/199904.pdf
+    - id: 3
+      citation: >-
+        Brynjolfsson, E., Rock, D., & Syverson, C. (2017). Artificial intelligence and the
+        modern productivity paradox: A clash of expectations and statistics (NBER Working Paper
+        No. 24001). National Bureau of Economic Research. https://doi.org/10.3386/w24001
+      url: https://www.nber.org/system/files/working_papers/w24001/w24001.pdf

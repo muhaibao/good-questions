@@ -1,0 +1,137 @@
+- id: 2026-12-04-ai-bitter
+  date: '2026-12-04'
+  category: ai
+  title_zh: 什么是人工智能中的「苦涩的教训」？它说对了吗？
+  title_en: The Bitter Lesson
+  commentary: 这篇文章把过去数十年人工智能进步的一种模式说得很硬：更能利用计算的通用方法，最终往往胜过依赖人类领域知识的方法。它究竟是对一段历史的概括，还是对所有未来路线的判决，本身就值得仔细分开来看。
+  source_name: Rich Sutton, “The Bitter Lesson” (2019)
+  source_url: http://www.incompleteideas.net/IncIdeas/BitterLesson.html
+  author: Rich Sutton
+  source_type: curated
+  tags:
+  - 苦涩的教训
+  - 计算
+  - 通用方法
+  - 领域知识
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-04'
+    consensus:
+      label: Sutton 把「苦涩的教训」表述为一条来自约七十年研究史的观察，而不是一条已证明的定理；其历史例证常被引用，但能否由此推出应停止把人类知识内建到系统中，尤其在开放域问题上，仍有明确争议
+      note: >-
+        本题的首要来源是本次打开的 Rich Sutton 短文《The Bitter Lesson》，文首署明日期为 2019 年 3 月 13 日。这是一篇非正式随笔，没有给出定理、统计检验或可复现的实验表。[1]
+        文中的历史主张是：能够利用计算的通用方法最终最为有效，而且优势很大；作者把原因归为计算单位成本持续指数下降这一摩尔定律的推广，并依次回顾国际象棋、围棋、语音识别与计算机视觉中的模式。[1]
+        对这一教训的限定与反驳，取自本次打开的 Gary Marcus 文稿《The Next Decade in AI: Four Steps Towards Robust Artificial Intelligence》（arXiv:2002.06177v3，文稿日期署为 2020 年 2 月 17 日）。Marcus 直接引用 Sutton，并主张其例证主要来自闭域，开放的常识与稳健智能仍需要知识与认知模型；该文同样不是一篇给出新基准总表的实验报告。[2]
+    summary: >-
+        Sutton 在开篇把「最大的教训」写成：从七十年人工智能研究中可以读出，能够利用计算的通用方法最终最为有效，而且优势很大。[1]
+        他区分两种常常相互争时间、也相互形成心理承诺的研究习惯：一种是在较短的项目周期里，借助研究者对领域的人类知识来提高表现；另一种是让方法去利用将来必然变得更便宜、更充裕的计算。[1]
+        在他看来，从长远看真正重要的是利用计算；把「我们以为自己如何思考」写进系统，长期并不奏效。[1]
+        他用来支撑这一历史观察的例子包括：1997 年击败卡斯帕罗夫的国际象棋程序依靠大规模深层搜索；围棋上类似的模式又晚了约二十年，并加上自我对弈学习；语音识别中更统计、更耗费计算的隐马尔可夫模型胜过依赖人类语音知识的专用方法，后来的深度学习进一步减少对人类知识的依赖；计算机视觉中，早期的边缘、广义圆柱或 SIFT 等构想，被主要依赖卷积与某些不变性的深度网络所取代。[1]
+        这些都是作者在随笔中给出的历史叙述，而不是本次另行核对过的比赛记录或算力曲线。[1]
+
+
+        把上述历史观察推进成对未来研究的处方，是这篇短文更有争议的一步。Sutton 认为，似乎可以随计算任意扩展的两类方法是搜索与学习；我们应只内建能够发现并捕捉外部世界任意复杂性的元方法，而不是把空间、物体、多智能体或对称性等「心智内容」写成简单的内建原则。[1]
+        Marcus 承认「苦涩的教训」概括了一种转向数据与计算的潮流，但主张 Sutton 用来说明「通用方法、不要人类知识」的例子来自游戏、物体分类和语音识别这类闭域，而常识是开放的；在开放域上仅靠算力，结果往往点状、斑驳，不足以可靠。[2]
+        因此，可以把「苦涩的教训」读成对一段研究史的有力概括，但不能把它当成已经证明的、关于全部未来人工智能的定理。
+    definitions:
+    - term: 苦涩的教训（the bitter lesson）
+      text: >-
+        Sutton 把它建立在四条历史观察上：（1）人工智能研究者常常试图把知识内建到他们的智能体中；（2）这在短期内总是有帮助，并且让研究者本人感到满意；（3）从长远看它会进入平台期，甚至妨碍进一步进展；（4）突破性进展最终来自相反的进路，即通过搜索与学习来扩展计算。成功因此带有苦味，而且往往消化不全，因为它是对一种受偏爱的、以人类为中心的进路的胜利。[1]
+    - term: 通用方法（general methods / general purpose methods）
+      text: >-
+        在 Sutton 的用法里，指即使在可获得的计算已经非常大时，仍能随着计算增加而继续扩展的方法。他认为以这种方式似乎可以任意扩展的两类方法，是搜索与学习。[1]
+    - term: 人类领域知识进路（human-knowledge approach）
+      text: >-
+        研究者借助自己对领域的理解——例如棋的特殊结构、词与音素、声道、或视觉中的边缘与特征——来改进系统，以便在较短周期内见效，或减少所需的搜索。Sutton 认为，这种做法往往会把方法弄得更复杂，从而更不适合利用那些依靠计算的通用方法。[1]
+    milestones:
+    - year: '2019'
+      name: Sutton 发表短文《The Bitter Lesson》
+      explanation: >-
+        页面署名为 Rich Sutton，日期为 March 13, 2019。本次作为首要来源打开的是作者站点上的正式 HTML 文本；另用一份 2022 年课程打印的同页 PDF 核对了全文。页面未印出所属机构，故此处不补充未核到的头衔。[1]
+    - year: '2020'
+      name: Marcus 发表《The Next Decade in AI》，直接讨论并限定「苦涩的教训」
+      explanation: >-
+        arXiv:2002.06177，本次打开并核对的是 2020 年 2 月 19 日的 v3；PDF 首页署名为 Gary Marcus，单位写作 Robust AI，日期为 17 February 2020。该文把 Sutton 的短文称为一篇被广泛阅读的文章，并主张其例证主要来自闭域，开放的稳健智能仍需要知识、推理与认知模型。[2]
+    views:
+    - position: 从人工智能研究史中可以读出一条苦涩的教训：能够利用计算的通用方法——尤其是搜索与学习——最终往往胜过主要依靠人类领域知识的方法
+      consensus_role: 该随笔的核心历史主张，此后常被用来概括深度学习时代「大力出奇迹」的经验；它仍是一篇非正式论文中的概括，而不是一条已证明的定律
+      evidence:
+        label: 一篇短文中的历史叙述，列举国际象棋、围棋、语音识别与计算机视觉，没有附表或计量估计
+        note: >-
+          Sutton 给出的具体说法包括：1997 年击败世界冠军卡斯帕罗夫的方法基于大规模深层搜索；围棋上类似模式又晚了约二十年，并且自我对弈学习也很重要；语音识别中，DARPA 在 1970 年代主办过早期竞赛，更统计、更耗费计算的隐马尔可夫模型胜过依赖人类知识的专用方法。[1]
+          这些日期与事件是作者在打开的页面上写下的历史例证。本次没有打开对局报告或独立的算力统计来复核，因此不另补比赛分数、参数量或训练开销等原文未给出的数字。[1]
+          短文本身也把教训建立在「历史观察」上，而不是形式证明上。[1]
+      holders:
+      - name: Rich Sutton
+        identity: 《The Bitter Lesson》的署名作者，页面印作 Rich Sutton。该页未列出所属机构，故此处不补充未核到的头衔或单位。[1]
+      argument: >-
+        Sutton 的论证有两层，需要分开。第一层是历史的：多数研究仿佛假定智能体可获得的计算是固定的，于是利用人类领域知识几乎成了提高表现的少数途径之一；但在比单个项目稍长的时间里，可获得的计算总会大幅增加，于是更能利用计算的方法最终胜出。[1]
+        国际象棋、围棋、语音与视觉被他写成同一模式的重复出现：研究者起初把精力放在嵌入人类理解上，后来真正更大的成功来自在规模上有效地使用搜索与学习。[1]
+        第二层是处方性的，已经超出对过去的概括。他认为应学习的是通用方法的力量，以及心智的实际内容极度复杂、无法被还原成关于空间或物体的简单内建原则；我们想要的是能够像我们一样去发现的智能体，而不是装满我们已经发现之物的系统。[1]
+        即便接受第一层历史叙述，第二层也不自动成为对一切未来任务的证明：它是作者从那段历史里抽出的研究建议。
+      quotes:
+      - text: >-
+          The biggest lesson that can be read from 70 years of AI research is that general methods that leverage computation are ultimately the most effective, and by a large margin.
+        text_zh: 从七十年人工智能研究中可以读出的最大教训是：能够利用计算的通用方法最终最为有效，而且优势很大。
+        attribution: Rich Sutton, The Bitter Lesson
+        locator: 2019 年 3 月 13 日，正文首句。本次自作者站点页面抄录，并用德克萨斯大学奥斯汀分校一份课程打印 PDF（页脚为 www.incompleteideas.net/IncIdeas/BitterLesson.html）核对了措辞。
+        ref: 1
+      - text: >-
+          The bitter lesson is based on the historical observations that 1) AI researchers have often tried to build knowledge into their agents, 2) this always helps in the short term, and is personally satisfying to the researcher, but 3) in the long run it plateaus and even inhibits further progress, and 4) breakthrough progress eventually arrives by an opposing approach based on scaling computation by search and learning.
+        text_zh: 这一苦涩的教训建立在如下历史观察上：（1）人工智能研究者常常试图把知识内建到他们的智能体中；（2）这在短期内总是有帮助，并且让研究者本人感到满意；（3）从长远看它会进入平台期，甚至妨碍进一步进展；（4）突破性进展最终来自相反的进路，即通过搜索与学习来扩展计算。
+        attribution: Rich Sutton, The Bitter Lesson
+        locator: 2019 年 3 月 13 日，提出「这是一个重大教训」之后、归纳四条历史观察的段落
+        ref: 1
+      - text: >-
+          We want AI agents that can discover like we can, not which contain what we have discovered.
+        text_zh: 我们想要的是能够像我们一样去发现的人工智能体，而不是装满我们已经发现之物的系统。
+        attribution: Rich Sutton, The Bitter Lesson
+        locator: 2019 年 3 月 13 日，文末关于只应内建元方法的段落
+        ref: 1
+    - position: Sutton 用来支持「通用方法、不要人类知识」的例子主要来自闭域；在开放的常识与寻求稳健智能的问题上，把人类知识和认知模型重新当作一等公民，仍然必要，因而不能把这篇随笔读成对全部未来路线的判决
+      consensus_role: 一篇直接回应「苦涩的教训」的反驳与限定，代表强调知识、推理与内部模型的认知科学进路；同样是论证性文稿，而不是对 2019 年之后所有系统的全面评估
+      evidence:
+        label: 一篇 2020 年的纲领性文稿，引用 Sutton 原文并给出概念性反驳，辅以当时 GPT-2 等系统的说明性例子
+        note: >-
+          Marcus 明确把《The Bitter Lesson》称为一篇被广泛阅读的文章，并摘引了其开篇关于通用方法与计算的句子。[2]
+          他的关键限定是：Sutton 的例子来自游戏、物体分类和语音识别这类闭域，而常识是开放的；当把纯粹的计算能力用到对话语言理解与对世界的推理等开放域时，「事情从未完全按计划发展」，结果「总是过于点状、斑驳，不足以可靠」。[2]
+          文中关于 GPT-2 的例子是说明性的，并且针对的是 2020 年前后的系统；本次不把后来更大模型的表现写成对该文的证实或证伪，因为那些结果不在本次打开的文本里。[2]
+      holders:
+      - name: Gary Marcus
+        identity: 该文作者。本次打开的 PDF 首页署名为 Gary Marcus，单位写作 Robust AI，日期为 17 February 2020。[2]
+      argument: >-
+        Marcus 并不否认深度学习与大规模计算带来了显著进展，但他反对由此推出：应当尽可能抛弃显式的人类知识与内部模型。[2]
+        在他看来，Sutton 据以论证「通用方法」价值的例子，与解释新闻、解决一架航天器上临时出现的空气过滤器问题这类开放的、一次性的常识推理不是同一类任务。[2]
+        该文最核心的主张是：如果我们的系统不表示并推理关于外部世界的详细、有结构的内部模型，不汲取关于世界及其动力学的大量知识，它们就永远会有些地方做对、却并不理解正在发生的事情，尤其在真实情形偏离训练数据时，将难以被信赖。[2]
+        这一反驳针对的是把「苦涩的教训」读成普遍处方的做法，而不是否认 Sutton 所叙述的那段闭域历史。两边的文本都不是定理：一边是历史随笔中的概括与建议，另一边是对稳健智能之必要条件的论证。是否「说对了」，取决于所问的是过去数十年若干基准任务上的经验模式，还是对开放域、可信人工智能的未来判断。[1][2]
+      quotes:
+      - text: >-
+          Crucially, Sutton’s examples for the value of "general methods" in lieu of human knowledge come from closed-ended domains, such as games, object classification, and speech recognition, whereas common-sense is open-ended.
+        text_zh: 关键在于，Sutton 用来说明「通用方法」相对人类知识之价值的例子，来自游戏、物体分类和语音识别这类封闭域，而常识则是开放的。
+        attribution: "Gary Marcus, The Next Decade in AI: Four Steps Towards Robust Artificial Intelligence"
+        locator: arXiv:2002.06177v3，第 1 节之后转入第 2 节之前的段落，本次打开的 PDF 第 8 页
+        ref: 2
+      - text: >-
+          When sheer computational power is applied to open-ended domains—such as conversational language understanding and reasoning about the world—things never turn out quite as planned. Results are invariably too pointillistic and spotty to be reliable.
+        text_zh: 当把纯粹的计算能力应用到开放域——例如对话中的语言理解与对世界的推理——时，事情从未完全按计划发展。结果总是过于点状、斑驳，不足以可靠。
+        attribution: "Gary Marcus, The Next Decade in AI: Four Steps Towards Robust Artificial Intelligence"
+        locator: arXiv:2002.06177v3，同上节，本次打开的 PDF 第 8 页
+        ref: 2
+    open_parts: >-
+        《The Bitter Lesson》是一篇随笔，不是一条已证明的定理，也没有给出可独立复核的算力—性能曲线。[1]
+        即便接受其对国际象棋、围棋、语音与视觉等案例的历史概括，仍不能自动得到「在所有任务上、任何把人类知识内建进系统的做法都必然失败」。Sutton 自己也写过，利用人类知识与利用计算二者不必彼此反对，只是在实践中往往会争抢时间与心理投入。[1]
+        Marcus 提出的限定——闭域成功不能直接推广到开放的常识与稳健智能——是一条需要新证据的研究主张；2020 年文稿中的说明性例子不能代替对后来系统的系统评估，而本次也没有打开那些后续评估。[2]
+        搜索与学习是否真能「任意」随计算扩展，计算扩展本身是否会在数据、能量或任务结构上遇到上限，以及何种最小先验仍然必要，都超出了这两篇打开文本所能判决的范围。
+    references:
+    - id: 1
+      citation: >-
+        Sutton, R. (2019, March 13). The bitter lesson. Incomplete Ideas.
+        http://www.incompleteideas.net/IncIdeas/BitterLesson.html
+        本次作为首要来源打开并据以摘句的是该正式页面的全文；另打开并核对了课程打印本 https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf （打印页脚标明同一官方网址）。
+      url: http://www.incompleteideas.net/IncIdeas/BitterLesson.html
+    - id: 2
+      citation: >-
+        Marcus, G. (2020). The next decade in AI: Four steps towards robust artificial intelligence. arXiv:2002.06177v3 [cs.AI].
+        https://doi.org/10.48550/arXiv.2002.06177
+        本次打开并核对的 PDF：https://arxiv.org/pdf/2002.06177 （文稿首页日期为 17 February 2020；arXiv 记录为 2020 年 2 月 14 日提交，v3 修订于 2020 年 2 月 19 日）。摘要页：https://arxiv.org/abs/2002.06177
+      url: https://arxiv.org/pdf/2002.06177

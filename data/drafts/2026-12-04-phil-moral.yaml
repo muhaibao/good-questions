@@ -1,0 +1,174 @@
+- id: 2026-12-04-phil-moral
+  date: '2026-12-04'
+  category: philosophy
+  title_zh: 道德是客观的吗？
+  title_en: Is morality objective? (Moral realism)
+  commentary: >-
+    日常道德判断听起来像在陈述事实，但「客观」究竟是指这些判断旨在为真并且其中一些为真，还是指道德事实独立于我们的态度而成立，会把实在论、错误理论、非认知主义与建构论分开。把这些立场画成一张地图，比用口号宣布道德「就是客观的」或「只是主观的」更有解释力。
+  source_name: Stanford Encyclopedia of Philosophy — “Moral Realism”
+  source_url: https://plato.stanford.edu/entries/moral-realism/
+  author: Geoff Sayre-McCord
+  source_type: curated
+  tags:
+  - 道德实在论
+  - 元伦理学
+  - 客观性
+  - 错误理论
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-04'
+    consensus:
+      label: >-
+        这是一场仍在进行、且内部区分很细的元伦理学争论，而不是已经有胜负的经验问题：道德实在论至少主张道德判断旨在报告事实、并且其中一些判断为真；反实在论则包括非认知主义、错误理论，以及承认道德事实却否定其客观性的非客观主义或建构论。各立场都有有影响的表述与反驳，本文不宣布其中一方已经获胜
+      note: >-
+        本题以本次打开的 Geoff Sayre-McCord 为《斯坦福哲学百科全书》撰写的条目《Moral Realism》为实在论一侧的地图。条目页标明：首次发表于 2005 年 10 月 3 日（星期一），实质性修订于 2026 年 7 月 31 日（星期五）。版权页写明 Copyright © 2026 by Geoff Sayre-McCord。作者与引用信息页建议引用 Fall 2026 档案版，并记录该条目最后修改于 2026 年 7 月 31 日。条目正文未另印机构职务，故不以未核对该页的头衔称呼作者。[1]
+        反实在论一侧的分类，使用本次打开的 Richard Joyce 条目《Moral Anti-Realism》。条目页标明：首次发表于 2007 年 7 月 30 日（星期一），实质性修订于 2021 年 5 月 24 日（星期一）；版权页为 Copyright © 2021 by Richard Joyce。作者与引用信息页记录最后修改于 2026 年 5 月 28 日，并建议引用 Summer 2026 档案版。同样，条目未另印机构职务。[2]
+        经典一手文献使用本次打开的 J. L. Mackie,《Ethics: Inventing Right and Wrong》（New York: Penguin Books, 1977）第一章《The Subjectivity of Values》（该扫描件起于原书第15页）。打开的副本未印作者当时所属机构，故只按其著作署名介绍。[3]
+        对「态度独立的价值实在论」的一项有影响的当代挑战，使用本次打开的 Sharon Street,《A Darwinian Dilemma for Realist Theories of Value》, Philosophical Studies 127 (2006), 第109–166页。文末署名单位为 New York University, Department of Philosophy。[4]
+        本次未能打开可可靠引用的 G. E. Moore《Principia Ethica》全文（Project Gutenberg 返回 503，fair-use.org 返回 500），因此不以记忆中的「未决问题论证」原句来代表 Moore。
+    summary: >-
+      若把道德判断按照字面来理解，它们看起来很像普通的事实陈述。Sayre-McCord 举的对照是：「Nigel 有道德义务遵守诺言」与「Nyx 是一只黑猫」一样，都宣称在报告一件事实，并且当世界正如其所说时为真。[1] 道德实在论者认为，在这些方面就应当按字面来看：道德主张确实旨在报告事实，并且至少有一些道德主张实际上为真。[1] 他同时提醒，有些对实在论的表述还会加上额外承诺，例如道德事实独立于人类的思想与实践，或这些事实在某种特定意义上是客观的；但按他给出的「或多或少具有定义性」的公共基地，实在论首先是认知主义加上对错误理论的拒绝。[1]
+      一旦接受这个划分，拒绝实在论的人便大致分成两类：认为道德主张根本不旨在报告可真可假之事实的人（非认知主义者），以及承认这种旨趣却否认任何道德主张实际上为真的人（错误理论家）。[1] Joyce 把反实在论写成三个支项的析取：道德非认知主义、道德错误理论，以及虽然承认道德事实存在、却认为其存在是非客观的「非客观主义」（他也将观念论或建构论归入这一侧）。[2] 他强调，这些标签并不精确，而且「实在论」本身缺乏共识，因而「反实在论」也不自动标出一个单一、明确的立场。[2] 因此，「道德是客观的吗？」至少包含两层问题：道德判断是不是在做真值旨趣的陈述？若是，世界里有没有使其中一些陈述为真的东西，以及那些东西是否以不依赖于我们态度的方式存在？
+      在经典的错误理论表述里，Mackie 以「不存在客观价值」作为第一章的直截了当的命题，并把它澄清为一种二阶观点：它所讨论的是道德价值在世界中的地位，而不是在提倡「应当抛开一切现行道德」的一阶态度。[3] 他把自己的立场称为一种「错误理论」：虽然大多数人在做出道德判断时，隐含地宣称自己在指向某种客观地规定行动的东西，但这些宣称都是假的。[3] 与此相对，Street 把她所针对的价值实在论，定义成「至少存在一些独立于我们全部评价性态度而成立的评价性事实或真理」，并论证达尔文式的考虑给这种实在论制造了两难；她同时勾勒了一种建构论式的反实在论，用以避开这一两难。[4] 这些文献共同表明：争论的焦点不是「有没有人真诚地作出道德判断」，而是这些判断的语义、形而上学与认识论地位。本文只把已打开的地图和论证陈述清楚，不把其中任何一方写成已经结案的答案。
+    definitions:
+    - term: 道德实在论（moral realism）
+      text: >-
+        按 Sayre-McCord 的界定：道德主张旨在报告事实，并在把事实说对时为真；而且至少有一些道德主张实际上为真。这是他所谓实在论者的共同基地；有些表述还会加上道德事实独立于人类思想与实践、或具有某种特定客观性等额外承诺。[1] Street 则把她所讨论的价值实在论，更明确地写成：至少存在一些独立于我们全部评价性态度而成立的评价性事实或真理。[4]
+    - term: 错误理论（error theory）
+      text: >-
+        Mackie 给自己立场的名称：大多数人在做道德判断时，隐含地宣称自己在指向某种客观地规定行动的东西，但这些宣称都是假的。[3] Joyce 把它概括为：道德判断虽然旨在求真，却系统地得不到真理，因为世界里并没有使这些判断为真的那种「东西」。[2] 它与非认知主义的区别在于：它承认道德话语是在做有真假的陈述。
+    - term: 非认知主义（noncognitivism）
+      text: >-
+        Joyce 的初始刻画是：我们的道德判断并不以求真为业。他用 A. J. Ayer 的观点作为例子来说明这一类立场，但本文并未打开 Ayer 的原书，故不以 Ayer 的原句来陈述该立场。[2] 在 Sayre-McCord 的二分里，非认知主义者对「道德主张是否旨在报告事实」这一问题给出否定回答。[1]
+    - term: 非客观主义 / 建构论（non-objectivism / constructivism）
+      text: >-
+        Joyce 用来涵盖「承认道德事实存在、但否认其客观性」的一类反实在论；他也提到观念论或建构论常被放在这一侧。[2] Street 给出的一个建构论例子是：关于「X 是行动者 A 去做 Y 的理由」是否为真，取决于该判断是否会进入 A 在反思平衡中的评价性判断之列——真理仍可能独立于某人当下的某个判断，却并不独立于其评价性态度的整体（或经反思后可能持有的整体）。[4]
+    milestones:
+    - year: '1977'
+      name: Mackie 出版《伦理学：发明对与错》，以错误理论陈述「不存在客观价值」
+      explanation: >-
+        本次打开的是 Penguin Books 1977 年版第一章《The Subjectivity of Values》（原书第15页起）。他把「道德怀疑论」澄清为关于道德价值地位的二阶本体论主张，并以相对性论证与怪异性论证作为主要支持。[3]
+    - year: '2005–2007'
+      name: 斯坦福哲学百科全书先后设立「道德实在论」与「道德反实在论」条目，成为当代争论的标准地图
+      explanation: >-
+        Sayre-McCord 的《Moral Realism》首次发表于 2005 年 10 月 3 日，本次打开的文本经过 2026 年 7 月 31 日的实质性修订。[1] Joyce 的《Moral Anti-Realism》首次发表于 2007 年 7 月 30 日，条目页所印的实质性修订日期为 2021 年 5 月 24 日。[2]
+    - year: '2006'
+      name: Street 提出针对实在论的「达尔文两难」
+      explanation: >-
+        Philosophical Studies 第 127 卷，第109–166页。作者当时署名为纽约大学哲学系。该文挑战的是「存在独立于评价性态度的评价性真理」这一实在论主张，并勾勒反实在论如何避开这一两难；它并不是对全部元伦理学立场的综览。[4]
+    views:
+    - position: 道德主张应按字面理解为旨在报告事实，并且至少有一些道德主张实际上为真
+      consensus_role: 道德实在论的标准出发点；Sayre-McCord 认为常识与初始外观站在这一边，但承认这一优势可能被有力论证压过
+      evidence:
+        label: 哲学百科条目中的概念界定与论证地图，属于哲学论证的整理，而不是实验室数据或调查共识
+        note: >-
+          Sayre-McCord 把实在论的公共基地写成认知主义加上「至少有一些道德主张为真」，并指出实在论者彼此在「究竟是世界中的什么使这些主张为真」上分歧很大。[1] 条目开篇就提醒：围绕实在论的许多争论，其实是在争「一般而言是什么使主张可真可假」，或「道德主张要为真需要世界提供什么」。[1] 他还写到，要准确圈定哪些主张算「道德主张」本身就极其困难。[1] 因此，把「常识站在实在论一边」写成已经决定胜负，并不符合该条目自己的审慎程度。Street 所针对的「态度独立」实在论，比这一最小界定更强；两者不应被当成同一个命题。[4]
+      holders:
+      - name: Geoff Sayre-McCord
+        identity: 《斯坦福哲学百科全书》条目《Moral Realism》的作者（本次打开的文本标注实质性修订于 2026 年 7 月 31 日）。条目未另印机构职务。[1]
+      argument: >-
+        按这一界定，肯定道德客观性的第一条路，并不是先发明一套独特的道德「质料」，而是拒绝两种撤退：既不把道德判断改写成仅仅在表达情感或下达命令，也不接受「这类判断虽然像在说事实、却全是假的」。[1] 实在论者可以在自然主义或非自然主义、在具体规范理论上彼此不同，只要他们共同承认：道德话语有真假，并且有些话语为真。[1]
+        这一立场的吸引力，在于它保住了道德分歧看起来像是关于同一件事的对错之争，也给道德进步、道德知识留下了概念空间。它付出的代价，则是必须说明：使道德判断为真的事实是什么样的，它们如何被认识，以及为何在明显的道德分歧面前仍然可以坚持其中一些判断为真。[1] Sayre-McCord 把后面这些问题视为实在论辩论的主要战场，而不是把最小界定本身当成已经完成的证明。
+      quotes:
+      - text: >-
+          Moral realists are those who think that, in these respects, things should be
+          taken at face value—moral claims do purport to report facts and
+          are true if they get the facts right. Moreover, they hold, at least
+          some moral claims actually are true.
+        text_zh: 道德实在论者认为，在这些方面就应当按字面来看——道德主张确实旨在报告事实，并且在把事实说对时为真。此外，他们认为，至少有一些道德主张实际上为真。
+        attribution: Geoff Sayre-McCord, Moral Realism, Stanford Encyclopedia of Philosophy
+        locator: 条目开篇第二段；本次打开的文本标明首次发表于 2005 年 10 月 3 日，实质性修订于 2026 年 7 月 31 日
+        ref: 1
+    - position: 不存在客观价值；普通道德判断隐含地提出了客观的、规定行动的主张，但这些主张都是假的（错误理论）
+      consensus_role: 反实在论中最明确的认知主义分支之一；把「主观性」表述为二阶的本体论论题，而不是「怎么做都行」的一阶放任
+      evidence:
+        label: 一部有影响的哲学专著的第一章，提出相对性论证与怪异性论证；其力量取决于读者是否接受他对普通道德思想之「客观规定性」的诊断
+        note: >-
+          Mackie 明确区分一阶与二阶问题：他讨论的是道德价值如何嵌入世界，一个人可以在二阶上是道德怀疑论者，同时并不在一阶上拒绝一切现行道德。[3] 他把错误理论写成与语言和概念分析相对的本体论主张，并说这一理论与有时被称为常识的东西相冲突，因而需要实质性论证，主要是相对性论证与怪异性论证。[3] 本次打开并核对该章关于错误理论与相对性论证的段落；怪异性论证的细节在随后各页展开，解答中按其在第35页被预告的方式概述，而不从记忆补写未在此处逐字核对的句子。打开的副本来自课程网页上的扫描件，但版权页与内文均标明 Penguin Books 1977 年版。
+      holders:
+      - name: J. L. Mackie
+        identity: '《Ethics: Inventing Right and Wrong》（Penguin Books, 1977）作者；本次打开的第一章扫描件未印当时所属机构。[3]'
+      argument: >-
+        Mackie 的策略，是先把论题说得足够鲜明，再限制它可能引起的误解。「不存在客观价值」不是说残酷和仁慈在描述上没有区别，也不是说提出这一论题的人必须停止使用道德语言或放弃主观上的关切；他甚至警告，否定客观价值并不是停止在意任何事情的好理由。[3] 他要否定的，是价值作为世界构造成分、尤其是作为不依赖于欲望而规定行动的「范畴命令」要素而客观有效。[3]
+        把这一立场称为错误理论，是为了承认：按照他对日常道德思想的解读，人们在做判断时已经把客观规定性写进了判断的内容。于是问题不在于改写语义、把判断变成纯粹的态度表达，而在于指出这些已经提出的客观性主张不能成立。[3] 相对性论证的出发点是道德规范在社会、时代和群体之间的显著差异；Mackie 承认这本身只是人类学事实，并不直接推出一阶或二阶结论，但它可以间接支持主观主义，因为这些差异似乎更容易由「判断反映不同的生活方式」来解释，而不是由「它们是对客观价值的知觉、只是大多严重失真」来解释。[3] 怪异性论证则被他预告为：若真有这种客观价值，它们在形而上学与认识论上都会显得与世界中的其他事物格格不入。[3] 即使人们拒绝他的结论，这一章仍把「客观性」从口号变成了必须分清层次的论题。
+      quotes:
+      - text: >-
+          There are no objective values. This is a bald statement of the
+          thesis of this chapter, but before arguing for it I shall try to
+          clarify and restrict it in ways that may meet some objections
+          and prevent some misunderstanding.
+        text_zh: 不存在客观价值。这是对本意的直截了当的陈述，但在论证它之前，我将先以可能回应某些反对、并防止某些误解的方式，对它加以澄清和限定。
+        attribution: 'J. L. Mackie, Ethics: Inventing Right and Wrong, Chapter 1'
+        locator: Penguin Books, 1977, 第15页，第1节「Moral scepticism」首段
+        ref: 3
+      - text: >-
+          But the denial of objective values will have to be put
+          forward not as the result of an analytic approach, but as an
+          'error theory', a theory that although most people in making
+          moral judgements implicitly claim, among other things, to be
+          pointing to something objectively prescriptive, these claims are
+          all false.
+        text_zh: 但是，对客观价值的否定，将不得不作为「错误理论」提出，而不是作为分析方法的结果：按照这种理论，虽然大多数人在做出道德判断时，隐含地宣称自己（除其他事情外）是在指向某种客观地规定行动的东西，但这些宣称都是假的。
+        attribution: 'J. L. Mackie, Ethics: Inventing Right and Wrong, Chapter 1'
+        locator: Penguin Books, 1977, 第35页
+        ref: 3
+    - position: 即便承认道德判断可以有真假，也不必接受独立于我们评价性态度的道德事实；非客观主义或建构论把道德真理置于态度、理想化或反思平衡之中，而 Street 认为这种反实在论更能安置进化对人类价值内容的深刻影响
+      consensus_role: 反实在论中与错误理论、非认知主义并列的第三条路线，也是当代建构论争论的重要入口之一
+      evidence:
+        label: 哲学百科中的概念地图，加上一篇针对「态度独立的实在论」的长篇论证；两者都是哲学论证，不是对道德信念分布的经验调查
+        note: >-
+          Joyce 把非客观主义写成：允许道德事实存在，但主张它们是非客观的；他提醒「心灵依赖」本身是个棘手概念，并且「客观性」条款有把反实在论变得平凡为真的风险。[2] 本次只依据该条目的初始刻画与分类，不把其中列举、但未打开原文的具体理论写成已核对的原著立场。Street 明确把她的靶子写成「至少存在一些独立于我们全部评价性态度的评价性事实或真理」，并区分这种「立场独立性」与「某个判断的真不依赖于一个人当下作出该判断」——后一点，反实在论也可以承认。[4] 她的两难依赖于「进化力量深刻塑造了人类评价性态度的内容」这一前提，以及「实在论无法在『无关』与『选择有利于把握独立真理』之间给出可接受的说明」这一论证；这些都是可争议的哲学步骤，而不是已经关闭的科学结论。
+      holders:
+      - name: Richard Joyce
+        identity: 《斯坦福哲学百科全书》条目《Moral Anti-Realism》的作者（条目页所印实质性修订日期为 2021 年 5 月 24 日）。条目未另印机构职务。[2]
+      - name: Sharon Street
+        identity: 《A Darwinian Dilemma for Realist Theories of Value》（Philosophical Studies, 2006）作者；文末署名为纽约大学哲学系（Department of Philosophy, New York University, Silver Center Room 503, 100 Washington Square East, New York, NY 10003）。[4]
+      argument: >-
+        这条路线试图避开一个两难：若像非认知主义那样放弃真假，似乎很难说明道德争论与道德知识；若像错误理论那样保留真假却让全部判断为假，又似乎代价过大。[2] 非客观主义或建构论的承诺是：可以有道德信念、道德事实甚至道德进步，但这些事实以某种方式依赖于我们——例如依赖于理想化的观察者、约定，或一个人在反思平衡中会持有的评价性判断。[2][4]
+        Street 的论证则给「为何要拒绝态度独立的实在论」提供了一种当代理由。她认为，进化力量已经极大地塑造了人类评价性态度的内容；实在论必须说明这些影响与它所设定的独立评价性真理之间是什么关系。[4] 若主张毫无关系，则大多数评价性判断似乎会因达尔文式压力而偏离目标；若主张自然选择曾偏爱能够把握那些独立真理的祖先，她认为这在科学上不可接受。[4] 反实在论则可以把评价性事实本身与这些态度联系起来，从而不必在「大规模出错」与「进化追踪独立道德真理」之间选择。[4] 需要强调的是：即便这一两难对某种实在论构成压力，它也不自动证成某一特定的建构论细节，更不解决「依赖我们的哪一部分、在什么理想化条件下依赖」这些内部分歧。
+      quotes:
+      - text: >-
+          The defining claim of realism about value, as I will be understanding it, is that there are at least some evaluative facts or
+          truths that hold independently of all our evaluative attitudes.
+        text_zh: 按照我对价值实在论的理解，其定义性主张是：至少存在一些独立于我们全部评价性态度而成立的评价性事实或真理。
+        attribution: Sharon Street, A Darwinian Dilemma for Realist Theories of Value
+        locator: Philosophical Studies 127 (2006), 第110页，第2节首句
+        ref: 4
+      - text: >-
+          Antirealist theories of value are able to offer an alternative
+          account of the relation between evolutionary forces and evaluative facts—an account that allows us to reconcile our
+          understanding of evaluative truth with our understanding of
+          the many non-rational causes that have played a role in shaping our evaluative judgements.
+        text_zh: 反实在论的价值理论能够为进化力量与评价性事实之间的关系提供另一种说明——这种说明让我们能够把对评价性真理的理解，与对许多曾参与塑造我们评价性判断的非理性原因的理解调和起来。
+        attribution: Sharon Street, A Darwinian Dilemma for Realist Theories of Value
+        locator: Philosophical Studies 127 (2006), 第110页，第1节末
+        ref: 4
+    open_parts: >-
+      「道德是客观的吗？」取决于「客观」被定义成最小的「有些道德判断为真」，还是更强的「独立于我们的态度、实践或理想化程序」。Sayre-McCord 与 Street 的界定并不重合，Joyce 也强调这些标签并非精确科学；把不同界定下的胜负直接相加，会制造虚假的共识或虚假的对立。[1][2][4]
+      错误理论依赖于对普通道德思想已经「宣称客观规定性」的诊断，非认知主义依赖于对道德语句语义的另一种分析，建构论则必须说明其依赖关系既非任意、又不至于重新引入实在论想要的那种独立性。这些都是仍在进行的哲学争论。本次未能打开 Moore 的《伦理学原理》以及其他常被引用的原著（如 Railton、Ayer 的原书），因此不把条目中的转述写成这些作者的原话。关于道德心理学或跨文化规范差异的经验研究，也未被用作对任一形而上学立场的直接判决。
+    references:
+    - id: 1
+      citation: >-
+        Sayre-McCord, G. (2026). Moral realism. In E. N. Zalta & U. Nodelman (Eds.), The
+        Stanford Encyclopedia of Philosophy (Fall 2026 Edition). Metaphysics Research Lab,
+        Stanford University. https://plato.stanford.edu/archives/fall2026/entries/moral-realism/
+        (live page opened: https://plato.stanford.edu/entries/moral-realism/)
+      url: https://plato.stanford.edu/entries/moral-realism/
+    - id: 2
+      citation: >-
+        Joyce, R. (2021/2026). Moral anti-realism. In E. N. Zalta & U. Nodelman (Eds.), The
+        Stanford Encyclopedia of Philosophy (Summer 2026 Edition). Metaphysics Research Lab,
+        Stanford University. https://plato.stanford.edu/archives/sum2026/entries/moral-anti-realism/
+        (live page opened: https://plato.stanford.edu/entries/moral-anti-realism/; entry heading
+        prints a substantive revision date of 24 May 2021)
+      url: https://plato.stanford.edu/entries/moral-anti-realism/
+    - id: 3
+      citation: >-
+        Mackie, J. L. (1977). Ethics: Inventing right and wrong (Chap. 1, “The subjectivity of
+        values”). Penguin Books.
+      url: https://spot.colorado.edu/~heathwoo/readings/mackie.pdf
+    - id: 4
+      citation: >-
+        Street, S. (2006). A Darwinian dilemma for realist theories of value. Philosophical
+        Studies, 127(1), 109–166. https://doi.org/10.1007/s11098-005-1726-6
+      url: https://www.sjsu.edu/people/kyle.yrigoyen/courses/132/s1/street---darwinian-dilemma.pdf

@@ -1,0 +1,169 @@
+- id: 2026-12-05-ai-icl
+  date: '2026-12-05'
+  category: ai
+  title_zh: 大语言模型为什么能在不更新权重的情况下，仅凭提示里的例子完成新任务？（上下文学习）
+  title_en: Why can large language models learn from examples in a prompt without updating weights? (In-context learning)
+  commentary: >-
+    提示里给几个例子，模型就能做新任务——这像学习，却没有梯度更新。问题逼问「预训练到底留下了什么」，以及所谓上下文学习是不是真正的学习。
+  source_name: Brown et al., “Language Models are Few-Shot Learners”, NeurIPS 2020 (arXiv:2005.14165)
+  source_url: https://arxiv.org/pdf/2005.14165
+  author: Tom B. Brown et al.
+  source_type: curated
+  tags:
+  - 上下文学习
+  - 大语言模型
+  - 少样本
+  - 元学习
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-05'
+    consensus:
+      label: >-
+        大模型能在不更新权重的情况下，仅凭提示中的示范完成许多新任务，这一经验现象自 GPT-3 以来被广泛复现；但「它究竟在学什么、是否在做真正的输入—标签映射学习」，学界没有单一定论，理论解释仍以假说与有限设定下的证明为主
+      note: >-
+        本题以本次打开的 Brown 等人 arXiv:2005.14165v4（2020 年 7 月 22 日；PDF 共 75 页正文加附录，页脚印刷页码至约第 75 页）为首要经验来源：作者把少样本设定写成推理时给出若干示范、但不允许权重更新，并称之为上下文学习（in-context learning）。[1]
+        关于机制，本次打开 Xie、Raghunathan、Liang 与 Ma 的 ICLR 2022 论文（arXiv:2111.02080v6），把上下文学习解释为对提示中共享潜在概念的隐式贝叶斯推断，并在 HMM 混合的受控设定中给出可证明条件；这是理论假说加合成数据，不是对真实网页预训练分布的完整刻画。[2]
+        本次打开 Min 等人 EMNLP 2022 长文（arXiv:2202.12837v2）：在分类与多选题上，把示范标签换成随机标签往往几乎不伤成绩，提示模型未必主要依赖示范中的真实输入—标签映射。[3]
+        综述性背景参考本次打开的 Dong 等人 arXiv:2301.00234v6（2024 年 10 月 5 日修订）：把 ICL 写成参数冻结、仅靠示范提示做预测的范式；该文为综述而非新的因果证明。[4]
+    summary: >-
+      Brown 等人用 1750 亿参数的 GPT-3 系统测量「零样本／单样本／少样本」表现：任务与示范只通过文本交互给定，对所有任务都不做梯度更新或微调。[1]
+      他们把外环的无监督预训练与内环的、发生在前向传播中的适应合称为一种元学习结构，并用「上下文学习」专指内环。[1]
+      经验上，更大模型往往更能利用上下文中的示范；作者强调这些「学习曲线」并不涉及梯度更新，只是增加作为条件的示范数量。[1]
+
+
+      这留下机制问题：预训练并未显式训练「从示范中学习」，为何推理时会出现类似少样本学习的行为？Xie 等人提出：若预训练文档具有长程一致性，模型必须推断文档级潜在概念才能连贯地预测下一词；测试时，当提示中的多个例子共享同一潜在概念时，就会表现为上下文学习——即便提示分布与预训练分布并不匹配。[2]
+      他们在 HMM 混合设定中证明这一过程何时仍可发生，并构造小型合成数据 GINC，使 Transformer 与 LSTM 都表现出上下文学习及若干与大规模现象相似的定性行为。[2]
+
+
+      Min 等人则从另一侧追问「示范里到底什么在起作用」：在一系列分类与多选题上，用随机标签替换金标准标签，成绩通常只轻微下降；作者据此认为，模型并不像通常设想的那样依赖示范中的真实输入—标签对应，而更依赖标签空间、输入分布与序列格式等信息。[3]
+      因此，「看起来像在学」并不自动等于「在示范上做了监督学习意义上的映射学习」。Dong 等人的综述把 ICL 形式化为参数冻结条件下的提示预测，并梳理训练、提示设计与分析方向，同时承认「ICL 如何工作」仍是开放问题。[4]
+    definitions:
+    - term: 上下文学习（in-context learning）
+      text: >-
+        Brown 等人用来描述预训练语言模型在前向传播内环中、仅凭序列条件适应新任务的过程；与之配套的少样本设定明确不允许权重更新，任务与示范只通过文本给定。[1]
+    - term: 少样本／单样本／零样本（few-shot / one-shot / zero-shot）
+      text: >-
+        按推理时提供的示范数量区分的条件设定：少样本给出若干示范，单样本只给一个，零样本不给示范而通常只给任务的自然语言说明；三者都与传统微调相对，后者要更新权重。[1]
+    - term: 隐式贝叶斯推断解释
+      text: >-
+        Xie 等人的理论框架：把提示中的例子理解为共享某一潜在概念的观测，模型通过对该概念做后验推断（并边缘化）来预测测试输出；该证明依赖受控的生成模型假设，不是对真实网页语料的直接测量。[2]
+    milestones:
+    - year: '2020'
+      name: Brown 等人发布 GPT-3 并系统测量少样本／上下文学习
+      explanation: >-
+        arXiv:2005.14165v4，OpenAI；本次打开的 PDF 标注提交主题为 cs.CL，修订日期 2020 年 7 月 22 日。作者把「无梯度更新的文本示范」写成可规模化评估的实验设定，并引入「上下文学习」一词来指称内环适应。[1]
+    - year: '2022'
+      name: Xie 等人提出隐式贝叶斯解释；Min 等人质疑示范标签的必要性
+      explanation: >-
+        Xie 等：ICLR 2022（arXiv:2111.02080）。Min 等：EMNLP 2022 长文（arXiv:2202.12837；arXiv 评论栏写明 Published as a conference paper at EMNLP 2022 (long)）。二者分别提供「为何可能发生」的理论叙事，与「示范中映射是否被用到」的经验反证。[2][3]
+    views:
+    - position: 上下文学习首先是一种可测量的推理时现象：足够大的语言模型可以在权重固定的前提下，仅靠提示中的任务说明与示范，在多种 NLP 与临时推理任务上达到有竞争力的表现；规模往往提高利用上下文的效率
+      consensus_role: 自 GPT-3 以来被大量后续工作当作事实起点的经验主张；争论通常不在「有没有这种现象」，而在「该叫学习吗、机制是什么」
+      evidence:
+        label: 大规模自回归模型上的系统评测（零／单／少样本曲线），辅以后续复现与综述；不是对内部算法的因果鉴定
+        note: >-
+          Brown 等人报告翻译、问答、完形填空以及若干需要即时推理或领域适应的任务；同时明确指出仍有任务在少样本下表现不佳，并讨论网络语料污染等方法论问题。[1]
+          文中的聚合图与单任务曲线是描述性证据：它们显示「示范数量与模型规模」的相关趋势，并不能单独证明模型在示范上执行了与梯度下降等价的算法。[1]
+          Dong 等人综述确认 ICL 已成为评估与外推大模型能力的重要范式，但仍把「如何工作」列为待推进的研究目标。[4]
+      holders:
+      - name: Tom B. Brown、Benjamin Mann、Nick Ryder、Melanie Subbiah 等
+        identity: GPT-3 论文作者；本次打开的 PDF 署名为 OpenAI。摘要中写明对所有任务应用 GPT-3 时不做任何梯度更新或微调。[1]
+      - name: Qingxiu Dong 等
+        identity: 《A Survey on In-context Learning》作者；本次打开的 arXiv:2301.00234v6 作者单位包括 Peking University、Hong Kong Polytechnic University、ByteDance、Shanghai AI Lab、Alibaba Group、Carnegie Mellon University 等。[4]
+      argument: >-
+        若把问题读成「不更新权重是否仍能完成新任务」，答案在经验层面已经相当清楚：可以，而且往往随规模改善。[1]
+        Brown 等人刻意把这一设定与微调对照：微调要为每个任务更新权重；少样本则只在推理时把示范当作条件，不允许权重更新。[1]
+        他们还强调，所谓「学习曲线」只是增加上下文中的示范，并不包含梯度步骤——因此「像学习」首先是行为描述，而不是训练算法的声明。[1]
+        这一观点的边界同样清楚：它不回答模型是否在示范上推断了正确的输入—标签函数，也不提供统一的内部机制；后续的贝叶斯叙事与随机标签实验，正是针对这些缺口。[2][3]
+      quotes:
+      - text: >-
+          For all tasks, GPT-3 is applied without any gradient updates or fine-tuning, with tasks and few-shot demonstrations specified purely via text interaction with the model.
+        text_zh: 对所有任务，GPT-3 的应用都不做任何梯度更新或微调，任务与少样本示范纯粹通过与模型的文本交互来指定。
+        attribution: Tom B. Brown et al., Language Models are Few-Shot Learners
+        locator: arXiv:2005.14165v4，摘要，本次打开的 PDF 第 1 页
+        ref: 1
+      - text: >-
+          We use the term “in-context learning” to describe the inner loop of this process, which occurs within the forward-pass upon each sequence.
+        text_zh: 我们使用「上下文学习」一词来描述这一过程的内环，它发生在每条序列的前向传播之中。
+        attribution: Tom B. Brown et al., Language Models are Few-Shot Learners
+        locator: arXiv:2005.14165v4，第 1 节 Introduction，图 1.1 说明文字，本次打开的 PDF 印刷页码第 3 页
+        ref: 1
+      - text: >-
+          We emphasize that these “learning” curves involve no gradient updates or fine-tuning, just increasing numbers of demonstrations given as conditioning.
+        text_zh: 我们强调，这些「学习」曲线并不涉及梯度更新或微调，而只是增加作为条件给出的示范数量。
+        attribution: Tom B. Brown et al., Language Models are Few-Shot Learners
+        locator: arXiv:2005.14165v4，第 1 节 Introduction，本次打开的 PDF 印刷页码第 5 页
+        ref: 1
+    - position: 一种有影响力的机制假说是：预训练迫使模型推断文档级潜在概念，测试时对提示中共享概念的同类推断表现为上下文学习；它在受控生成模型中可被证明，并在合成数据上可被诱导出来
+      consensus_role: 重要的理论进路之一，常被后续分析引用；它解释的是「为何可能发生」，而不是已经在真实预训练语料上被直接验证的唯一机制
+      evidence:
+        label: 形式化证明（HMM 混合设定）加小型合成实验；作者自己对照「脏」的大规模真实数据
+        note: >-
+          Xie 等人明确指出：真正能做上下文学习的大模型是在「messy」大规模数据上训练的，而他们为了研究机制构造了小规模合成数据 GINC。[2]
+          因此，该文提供的是可检验的假说与充分条件，不是对 GPT-3 内部计算的逆向工程结论。[2]
+          它与 Min 等人的发现也不自动矛盾：即便整体表现像「推断了任务概念」，示范中的逐条正确标签仍可能不是主要信息通道。[3]
+      holders:
+      - name: Sang Michael Xie、Aditi Raghunathan、Percy Liang、Tengyu Ma
+        identity: 该文作者，发表时均署名为 Stanford University（通讯邮箱见本次打开 PDF 首页）。ICLR 2022。[2]
+      argument: >-
+        若预训练文本在文档尺度上连贯，下一词预测就不仅仅是局部 n-gram 问题：模型需要维持对「这篇文档在谈什么」的隐含状态。[2]
+        Xie 等人把这种状态称为潜在概念，并论证：当提示里的多个输入—输出例子共享同一概念时，条件预测就会看起来像在做少样本学习。[2]
+        关键的严格部分在于分布不匹配——提示并不是预训练时见过的文档——他们给出在何种可区分性条件下推断仍然成功，并用 GINC 展示 Transformer 与 LSTM 都能出现上下文学习，以及规模、例子顺序、零样本有时优于少样本等与真实系统相似的现象。[2]
+        这一叙事的价值是把「没有梯度也能适应」从神秘现象改写成「预训练目标已经要求某种推断」；其限度是：真实网页语料是否近似文中的 HMM 混合、以及大模型是否真在做近似贝叶斯更新，仍属外推。[2]
+      quotes:
+      - text: >-
+          Here, the LM must infer a latent document-level concept to generate coherent next tokens during pretraining. At test time, in-context learning occurs when the LM also infers a shared latent concept between examples in a prompt.
+        text_zh: 在此设定下，语言模型在预训练中必须推断文档级潜在概念，才能生成连贯的下一词。测试时，当模型也推断出提示中各例子共享的潜在概念时，就会发生上下文学习。
+        attribution: Sang Michael Xie, Aditi Raghunathan, Percy Liang, and Tengyu Ma, An Explanation of In-context Learning as Implicit Bayesian Inference
+        locator: arXiv:2111.02080v6，摘要，本次打开的 PDF 第 1 页
+        ref: 2
+    - position: 即便示范标签被随机替换，许多分类与多选题上的上下文学习成绩仍大体保持；这表明「提示里的例子」提供的关键信息常常是格式、标签空间与输入分布，而不是逐条正确的输入—标签映射——因而不能把 ICL 直接等同于示范上的监督学习
+      consensus_role: 对「ICL＝从示范中读出正确映射」这一朴素解读的有力经验修正；主要证据目前集中在分类与多选题，作者声明尚未轻易推广到开放生成
+      evidence:
+        label: 对 12 个模型（含 GPT-3 家族）在多个数据集上的对照实验；宏观平均显著，但个别数据集差距更大
+        note: >-
+          Min 等人报告：用随机标签替换金标准标签时，成绩通常只轻微下降；进一步消融显示标签空间、输入文本分布与整体格式是关键驱动因素。[3]
+          作者在局限性中写明：个别数据集—模型组合上，金标准与随机标签的差距可达约 14 个百分点；工作主要限于分类与多选题，开放生成上如何「去掉对应关系又保留输出分布」并不显然。[3]
+          因此，这是对机制的强约束，不是「标签完全无用」的普遍定律。[3]
+      holders:
+      - name: Sewon Min、Xinxi Lyu、Ari Holtzman、Hannaneh Hajishirzi、Luke Zettlemoyer
+        identity: 作者单位包括 University of Washington；Hannaneh Hajishirzi 同时署 Allen Institute for AI；Luke Zettlemoyer 等亦署 Meta AI。EMNLP 2022 长文。[3]
+      - name: Mikel Artetxe、Mike Lewis
+        identity: 共同作者，署名为 Meta AI。[3]
+      argument: >-
+        如果上下文学习主要是在示范上做「读出正确函数」，那么打乱标签应当严重破坏成绩；Min 等人发现常常并非如此。[3]
+        更合理的读法是：示范告诉模型「这是什么样的题、标签长什么样、输入大概什么分布、输出应嵌在什么模板里」，而把具体映射留给预训练阶段已经学到的先验。[3]
+        这对「ICL 是不是真正的学习」给出了精细答案：在行为上，它确实改变了模型对查询的预测；在算法上，它未必是在上下文窗口里新学出一个从输入到金标准标签的分类器。[3]
+        与 Xie 等人的贝叶斯叙事可以并存——模型仍可能在推断「任务概念」——但「概念」的内容未必是示范所展示的那张正确对照表。[2][3]
+      quotes:
+      - text: >-
+          In this paper, we show that ground truth demonstrations are in fact not required—randomly replacing labels in the demonstrations barely hurts performance on a range of classification and multi-choce tasks, consistently over 12 different models including GPT-3.
+        text_zh: 本文表明，实际上并不需要金标准示范——在一系列分类与多选题上，随机替换示范中的标签几乎不损害表现，且在包括 GPT-3 在内的 12 个不同模型上一致成立。
+        attribution: "Sewon Min et al., Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?"
+        locator: arXiv:2202.12837v2，摘要，本次打开的 PDF 第 1 页（摘要原文拼写为 multi-choce）
+        ref: 3
+    open_parts: >-
+      仍未解决的核心是：真实大规模预训练中，上下文学习对应哪些内部计算（检索、隐式优化、贝叶斯推断的近似，或其他）？不同任务族是否依赖不同机制？
+      Min 等人已表明分类／多选题上金标准映射往往不是主因，但开放生成、数学推理链等设定是否同样成立，原文声明尚未解决。[3]
+      Xie 等人的可证明条件依赖合成生成过程，如何把「潜在概念」操作化到真实网页文档与指令微调后的模型，仍属外推。[2]
+      Brown 等人已警告数据污染与部分任务失败；任何把 ICL 写成「已经理解的元学习算法」的说法，都超出了本次打开文献所能支持的范围。[1][4]
+    references:
+    - id: 1
+      citation: >-
+        Brown, T. B., Mann, B., Ryder, N., Subbiah, M., Kaplan, J., Dhariwal, P., … Amodei, D. (2020). Language models are few-shot learners. arXiv:2005.14165v4 [cs.CL].
+        本次打开并核对的 PDF：https://arxiv.org/pdf/2005.14165 （75 页；页眉标注 22 Jul 2020）。摘要页：https://arxiv.org/abs/2005.14165
+      url: https://arxiv.org/pdf/2005.14165
+    - id: 2
+      citation: >-
+        Xie, S. M., Raghunathan, A., Liang, P., & Ma, T. (2022). An explanation of in-context learning as implicit Bayesian inference. International Conference on Learning Representations (ICLR 2022).
+        arXiv:2111.02080v6 [cs.CL]（本次打开的 PDF；页眉 21 Jul 2022；arXiv 评论栏标注 ICLR 2022）。https://doi.org/10.48550/arXiv.2111.02080
+      url: https://arxiv.org/pdf/2111.02080
+    - id: 3
+      citation: >-
+        Min, S., Lyu, X., Holtzman, A., Artetxe, M., Lewis, M., Hajishirzi, H., & Zettlemoyer, L. (2022). Rethinking the role of demonstrations: What makes in-context learning work? EMNLP 2022 (long paper).
+        arXiv:2202.12837v2 [cs.CL]（本次打开的 PDF；页眉 20 Oct 2022）。https://doi.org/10.48550/arXiv.2202.12837
+      url: https://arxiv.org/pdf/2202.12837
+    - id: 4
+      citation: >-
+        Dong, Q., Li, L., Dai, D., Zheng, C., Ma, J., Li, R., … Sui, Z. (2024). A survey on in-context learning. arXiv:2301.00234v6 [cs.CL]（本次打开的 PDF；页眉 5 Oct 2024）。https://doi.org/10.48550/arXiv.2301.00234
+      url: https://arxiv.org/pdf/2301.00234

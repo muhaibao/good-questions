@@ -1,0 +1,177 @@
+- id: 2026-12-05-ai-circuits
+  date: '2026-12-05'
+  category: ai
+  title_zh: 我们能否把神经网络「逆向工程」成可理解的算法？
+  title_en: Can we reverse-engineer neural networks into human-understandable algorithms? (Mechanistic interpretability)
+  commentary: >-
+    若网络内部真有可命名的特征与电路，解释就不只是事后贴标签；若没有，可解释 AI 的上限就完全不同。
+  source_name: "Olah et al., “Zoom In: An Introduction to Circuits”, Distill (2020)"
+  source_url: https://distill.pub/2020/circuits/zoom-in/
+  author: Chris Olah et al.
+  source_type: curated
+  tags:
+  - 机械可解释性
+  - 电路
+  - 特征可视化
+  - 对齐
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-05'
+    consensus:
+      label: >-
+        「特征—电路」研究纲领认为网络内部存在可理解的计算子图，并在视觉模型与小型 Transformer 上给出了具体案例；但作者自己把若干核心主张标为推测性，叠加（superposition）等现象又表明神经元与特征并不总一一对应。把「已经可以完全逆向工程任意前沿模型」写成业界共识，缺乏依据
+      note: >-
+        本题以本次打开的 Distill 文章 Olah、Cammarata、Schubert、Goh、Petrov 与 Carter，《Zoom In: An Introduction to Circuits》（2020 年 3 月 10 日；DOI 10.23915/distill.00024.001；作者当时均署 OpenAI）为纲领性陈述：提出关于特征、电路与普遍性的三项推测性主张。[1]
+        关于语言模型中的具体电路，本次打开 Anthropic 的 Olsson 等人《In-context Learning and Induction Heads》（2022 年 3 月 8 日；transformer-circuits.pub），把机械可解释性定义为试图系统刻画网络内部线路，并报告 induction heads 与上下文学习的关联。[2]
+        关于「神经元为何常常不是干净特征」，本次打开 Elhage 等人《Toy Models of Superposition》（2022 年 9 月 14 日；Anthropic 与 Harvard；HTML 与 PDF 均打开），用玩具模型研究特征数超过维度时的叠加与多义神经元。[3]
+        上述文献提供的是研究纲领、案例与障碍分析，而不是一份已经完成的、对任意网络的逆向工程证明。
+    summary: >-
+      Distill 的 Circuits 线索把问题从「给整个网络一个简单事后解释」转向「放大」：把单个神经元乃至权重当作值得认真研究的对象，并声称连接起来的子图可以对应关于世界的有意义算法——例如从曲线拼出圆检测器，或实现高层视觉特征上的简单逻辑。[1]
+      文章提出三项明确标为推测性的主张：特征是网络的基本单元并对应方向；特征由权重连接成可研究的电路；类似特征与电路会跨模型与任务出现（普遍性）。[1]
+
+
+      同一研究传统随后在 Transformer 语言模型上寻找可命名线路。Olsson 等人把机械可解释性界定为可解释性中专注于系统刻画内部线路的子集，并聚焦 induction head：一种回顾序列、复制并完成先前出现过的模式的电路；在其研究的双层仅注意力模型中，他们报告 induction heads 似乎是上下文学习的主要来源。[2]
+
+
+      但「神经元＝干净特征」这一便利图像并不总成立。Elhage 等人指出，尤其在大语言模型中，神经元干净对应单一特征的情形似乎很少；当特征稀疏时，模型可以把多于维度个数的特征叠进同一激活空间，代价是干扰，并表现为多义（polysemantic）单元。[3]
+      因此，能否把网络逆向成人类可理解算法，取决于特征是否可分离、电路是否可识别且干预有效，以及这些发现能否从玩具与小模型扩展到前沿系统——而这些条件在已打开文献中被当作开放问题，而非已交付结果。[1][2][3]
+    definitions:
+    - term: 特征（feature）
+      text: >-
+        在 Zoom In 的用法中，特征是神经网络的基本单元，对应激活空间中的方向（可为单个神经元，或一层中神经元的线性组合）；作者主张它们往往可被严格研究与理解，但也讨论多义神经元等例外。[1]
+    - term: 电路（circuit）
+      text: >-
+        神经网络的一个计算子图：由一组特征及其之间的加权边组成；研究中常从少于约十二个特征的小电路入手，但也可以更大。[1]
+    - term: 机械可解释性（mechanistic interpretability）
+      text: >-
+        Olsson 等人将其界定为更广的可解释性领域中的一个子集，特点是试图系统刻画神经网络内部线路，而不只是说明输出。[2]
+    - term: 叠加（superposition）
+      text: >-
+        模型表示的特征数超过其维度时所出现的现象；在稀疏特征下，叠加允许超出线性模型的压缩，但引入干扰，并与多义神经元相关。[3]
+    milestones:
+    - year: '2020'
+      name: Distill 发表 Zoom In，提出 Circuits 研究纲领
+      explanation: >-
+        Chris Olah、Nick Cammarata、Ludwig Schubert、Gabriel Goh、Michael Petrov、Shan Carter，当时所属单位均为 OpenAI；文章是 Circuits 线索的导论，DOI 10.23915/distill.00024.001。[1]
+    - year: '2022'
+      name: Anthropic 发表 Induction Heads 与 Toy Models of Superposition
+      explanation: >-
+        《In-context Learning and Induction Heads》（2022-03-08）把电路分析推向 Transformer 语言模型；《Toy Models of Superposition》（2022-09-14）系统讨论特征叠加对「一神经元一特征」图像的挑战。[2][3]
+    views:
+    - position: 值得认真对待的研究假说是：网络由可理解的特征组成，特征经权重连成可理解的电路，且类似结构可跨模型复现；若该假说成立，「逆向工程」就意味着读出这些算法，而不只是对输出做事后归因
+      consensus_role: Circuits／机械可解释性传统中的纲领性立场；作者自己称之为推测性主张，并用早期视觉等案例作为支持性证据，而非最终证明
+      evidence:
+        label: 以 InceptionV1 等视觉模型上的特征可视化与连接分析为主的案例研究；主张被原文标为 speculative
+        note: >-
+          Zoom In 写明三项主张既是经验主张也是规范性主张，并强调它们是故意推测性的；文章展示圆、狗头、汽车等组合例子以及简单逻辑电路，作为「若为真则值得建立放大式学科」的动机。[1]
+          这些是精心呈现的例子与概念框架，不是对任意网络、任意任务的完备枚举，也未提供「已完全逆向」的统计成功率。[1]
+      holders:
+      - name: Chris Olah、Nick Cammarata、Ludwig Schubert、Gabriel Goh、Michael Petrov、Shan Carter
+        identity: Zoom In 作者；本次打开的页面署名为 OpenAI（2020）。[1]
+      argument: >-
+        若可解释性只追求用几句话概括整个网络，细节中的算法结构就会被平均掉。[1]
+        Zoom In 主张换一种分辨率：把神经元与权重当作细胞生物学意义上的对象，追踪它们如何组装成检测器与逻辑。[1]
+        三项主张把这一计划说死——特征、电路、普遍性——以便后来的工作可以证实或证伪，而不是停留在「网络很复杂」的含糊印象。[1]
+        其力量在于给出可进步的研究问题；其限度在于原文已声明主张可能为假，且主要插图来自特定视觉模型，不能直接外推为「所有现代语言模型都已被读懂」。[1]
+      quotes:
+      - text: >-
+          We believe there’s a lot of value in articulating a strong version of something one may believe to be true, even if it might be false like Schwann’s third claim. In this spirit, we offer three claims about neural networks.
+        text_zh: 我们相信，把某件人们可能以为为真的事情表述成一个强硬版本，是有价值的——即便它有可能像施旺的第三条主张那样为假。本着这一精神，我们提出关于神经网络的三项主张。
+        attribution: "Chris Olah et al., Zoom In: An Introduction to Circuits"
+        locator: Distill (2020)，Three Speculative Claims about Neural Networks 一节；本次打开 https://distill.pub/2020/circuits/zoom-in/
+        ref: 1
+      - text: >-
+          Features are the fundamental unit of neural networks. They correspond to directions.
+        text_zh: 特征是神经网络的基本单元。它们对应方向。
+        attribution: "Chris Olah et al., Zoom In: An Introduction to Circuits"
+        locator: "Distill (2020)，Claim 1: Features；本次打开 https://distill.pub/2020/circuits/zoom-in/"
+        ref: 1
+      - text: >-
+          Features are connected by weights, forming circuits.
+        text_zh: 特征由权重相连，形成电路。
+        attribution: "Chris Olah et al., Zoom In: An Introduction to Circuits"
+        locator: "Distill (2020)，Claim 2: Circuits；本次打开同一页面"
+        ref: 1
+      - text: >-
+          Analogous features and circuits form across models and tasks.
+        text_zh: 类似的特征与电路会跨模型与任务形成。
+        attribution: "Chris Olah et al., Zoom In: An Introduction to Circuits"
+        locator: "Distill (2020)，Claim 3: Universality；本次打开同一页面"
+        ref: 1
+    - position: 在 Transformer 语言模型中，已有可指认的具体电路——尤其是 induction heads——与上下文学习等行为相关；这说明「逆向工程」至少在小模型与特定机制上可以做出可检验的进展，而不仅是视觉网络的特例
+      consensus_role: 机械可解释性在语言模型上的代表性正面结果；其范围由作者研究的模型族与评测定义所限定，不能读成对全部能力的完整说明书
+      evidence:
+        label: 对小型（含 1–2 层仅注意力）模型的近乎完整说明，以及对更大模型中 induction-like 头的探测；属于机制案例，而非全模型证明
+        note: >-
+          Olsson 等人回顾其先前工作：在小模型中给出近乎完整的功能说明，并发现 induction head；本文进一步把它与上下文学习联系起来，并讨论更大模型中的相关现象。[2]
+          作者把机械可解释性明确写成安全相关的可能路径之一，同时也是更广可解释性的子集——即并未宣称所有解释问题都已被这种电路分析穷尽。[2]
+      holders:
+      - name: Catherine Olsson、Nelson Elhage、Neel Nanda 等
+        identity: 论文列出多位 Anthropic 作者；核心研究贡献者包括 Olsson、Elhage、Nanda 等，通讯作者标注为 Chris Olah（colah@anthropic.com）。[2]
+      argument: >-
+        若「可理解算法」要求的是能够指出哪类子计算在实现哪类行为，那么 induction heads 是一个具体答案：它们通过两层注意力头的组合，完成「查找先前出现的 token 并复制其后继」这类模式补全。[2]
+        作者报告，在所研究的双层仅注意力模型中，这一线路似乎是上下文学习的主要来源——从而把 GPT-3 以来的行为现象，与一种可画出来的内部结构连起来。[2]
+        这一进展支持「值得继续逆向」的乐观面，但证据几何结构仍有限：完整故事首先写在小模型上；更大模型中的 head 探测与相关性，不等于已经读出全部电路，也不等于这些电路在安全关键行为上充分可控。[2]
+      quotes:
+      - text: >-
+          Mechanistic interpretability is distinguished by a specific focus on trying to systematically characterize the internal circuitry of a neural net.
+        text_zh: 机械可解释性的特点，在于它特别关注试图系统刻画神经网络的内部线路。
+        attribution: Catherine Olsson et al., In-context Learning and Induction Heads
+        locator: transformer-circuits.pub，2022 年 3 月 8 日文首；本次打开 https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/
+        ref: 2
+      - text: >-
+          For 2-layer attention-only models, we were able to show precisely that induction heads implement this pattern copying behavior and appear to be the primary source of in-context learning.
+        text_zh: 对于双层仅注意力模型，我们能够精确表明 induction heads 实现了这种模式复制行为，并且似乎是上下文学习的主要来源。
+        attribution: Catherine Olsson et al., In-context Learning and Induction Heads
+        locator: 同上，导论段（原文随后用脚注说明 induction heads 不出现在单层模型中，因其需要跨层注意力头组合）
+        ref: 2
+    - position: 叠加与多义神经元表明，许多特征并不以「一个神经元一个概念」的方式存放；在未解决叠加之前，把网络读成干净算法会系统性受阻——因此可扩展、可靠的逆向工程仍受基本表示障碍约束
+      consensus_role: 同一研究传统内部提出的核心障碍与限定；用来反对「已经可以完全逆向」的过度宣称，而不是用来否定一切电路工作
+      evidence:
+        label: 合成数据上的玩具 ReLU 模型分析（叠加、几何结构、多义性），并对真实大模型中「干净神经元罕见」作出经验观察性陈述
+        note: >-
+          Elhage 等人写明：在理想化情况下人们希望神经元对单一特征响应，但经验上并非总是如此，尤其在大语言模型中干净对应似乎很少见。[3]
+          玩具模型展示稀疏性如何诱发叠加，以及叠加如何与干扰、非线性过滤相关；作者讨论消除叠加的可能途径，并估计真实模型可能从叠加中获益，因而代价不低。[3]
+          这是机制障碍的模型化，不是对某一具体前沿模型「不可解释」的形式证明。[3]
+      holders:
+      - name: Nelson Elhage、Tristan Hume、Catherine Olsson、Nicholas Schiefer 等
+        identity: Toy Models of Superposition 作者；页面署名为 Anthropic, Harvard；通讯作者标注 Chris Olah。[3]
+      argument: >-
+        Zoom In 已经提醒存在多义神经元，需要用「方向」而不总是单神经元来谈特征。[1]
+        Toy Models 把困难推进一步：若模型故意把过多特征叠进有限维度，那么可视化某个神经元看到的将是混合物，电路边界也会变得不稳定。[3]
+        因此，对「我们能否逆向工程」的清醒回答是：在叠加可被缓解、特征可被分离的区域，局部逆向已经开始；在叠加严重的区域，人类可读算法可能对应的是某种更大、更稀疏的「虚拟」网络，而不是表面上的神经元图。[3]
+        把这一障碍写进共识，是为了避免用早期视觉电路的成功例子，外推出「可解释 AI 已经解决」。[1][3]
+      quotes:
+      - text: >-
+          It would be very convenient if the individual neurons of artificial neural networks corresponded to cleanly interpretable features of the input. … But it isn't always the case that features correspond so cleanly to neurons, especially in large language models where it actually seems rare for neurons to correspond to clean features.
+        text_zh: 若人工神经网络的单个神经元能干净地对应可解释的输入特征，会非常方便。……但特征并非总是如此干净地对应神经元，尤其在大语言模型中，神经元对应干净特征的情形实际上似乎很少见。
+        attribution: Nelson Elhage et al., Toy Models of Superposition
+        locator: transformer-circuits.pub，2022 年 9 月 14 日文首；本次打开 HTML 与 PDF
+        ref: 3
+      - text: >-
+          When features are sparse, superposition allows compression beyond what a linear model would do, at the cost of "interference" that requires nonlinear filtering.
+        text_zh: 当特征稀疏时，叠加允许超出线性模型所能达到的压缩，代价是需要非线性过滤的「干扰」。
+        attribution: Nelson Elhage et al., Toy Models of Superposition
+        locator: 同上，导论对 superposition 的界定
+        ref: 3
+    open_parts: >-
+      仍不清楚的是：电路发现能在多大程度上自动化、规模化到最大模型；对电路的因果干预能否稳定预测真实部署中的行为；叠加是否可在可接受的损失代价下消除，或必须改用稀疏自编码器等另一套特征基。
+      Zoom In 的普遍性主张、Induction Heads 向大模型的外推、以及 Toy Models 与真实语言模型的定量差距，都仍是开放的经验问题。[1][2][3]
+      本次未打开专门批评机械可解释性可靠性或「可解释性幻觉」的独立论文全文，故不转引未核对的批评原句；但已打开文献本身已足够排除「业界已共识可以完全逆向」这一说法。
+    references:
+    - id: 1
+      citation: >-
+        Olah, C., Cammarata, N., Schubert, L., Goh, G., Petrov, M., & Carter, S. (2020). Zoom in: An introduction to circuits. Distill.
+        https://doi.org/10.23915/distill.00024.001
+        本次打开并核对：https://distill.pub/2020/circuits/zoom-in/ （Published March 10, 2020；作者页署 OpenAI）
+      url: https://distill.pub/2020/circuits/zoom-in/
+    - id: 2
+      citation: >-
+        Olsson, C., Elhage, N., Nanda, N., Joseph, N., DasSarma, N., Henighan, T., … Olah, C. (2022). In-context learning and induction heads. Transformer Circuits Thread.
+        本次打开：https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/ （Published Mar 8, 2022；Anthropic）
+      url: https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/
+    - id: 3
+      citation: >-
+        Elhage, N., Hume, T., Olsson, C., Schiefer, N., Henighan, T., Kravec, S., … Olah, C. (2022). Toy models of superposition. Transformer Circuits Thread.
+        本次打开 HTML：https://transformer-circuits.pub/2022/toy_model/index.html ；PDF：https://transformer-circuits.pub/2022/toy_model/toy_model.pdf （Published Sept 14, 2022；Anthropic, Harvard）
+      url: https://transformer-circuits.pub/2022/toy_model/index.html

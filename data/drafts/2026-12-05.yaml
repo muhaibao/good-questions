@@ -1,0 +1,981 @@
+- id: 2026-12-05-ai-circuits
+  date: '2026-12-05'
+  category: ai
+  title_zh: 我们能否把神经网络「逆向工程」成可理解的算法？
+  title_en: Can we reverse-engineer neural networks into human-understandable algorithms? (Mechanistic interpretability)
+  commentary: 若网络内部真有可命名的特征与电路，解释就不只是事后贴标签；若没有，可解释 AI 的上限就完全不同。
+  source_name: 'Olah et al., “Zoom In: An Introduction to Circuits”, Distill (2020)'
+  source_url: https://distill.pub/2020/circuits/zoom-in/
+  author: Chris Olah et al.
+  source_type: curated
+  tags:
+  - 机械可解释性
+  - 电路
+  - 特征可视化
+  - 对齐
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-05'
+    consensus:
+      label: 「特征—电路」研究纲领认为网络内部存在可理解的计算子图，并在视觉模型与小型 Transformer 上给出了具体案例；但作者自己把若干核心主张标为推测性，叠加（superposition）等现象又表明神经元与特征并不总一一对应。把「已经可以完全逆向工程任意前沿模型」写成业界共识，缺乏依据
+      note: '本题以本次打开的 Distill 文章 Olah、Cammarata、Schubert、Goh、Petrov 与 Carter，《Zoom In: An Introduction to Circuits》（2020 年 3 月 10 日；DOI 10.23915/distill.00024.001；作者当时均署 OpenAI）为纲领性陈述：提出关于特征、电路与普遍性的三项推测性主张。[1] 关于语言模型中的具体电路，本次打开 Anthropic 的 Olsson 等人《In-context Learning and Induction Heads》（2022 年 3 月 8 日；transformer-circuits.pub），把机械可解释性定义为试图系统刻画网络内部线路，并报告 induction heads 与上下文学习的关联。[2] 关于「神经元为何常常不是干净特征」，本次打开 Elhage 等人《Toy Models of Superposition》（2022 年 9 月 14 日；Anthropic 与 Harvard；HTML 与 PDF 均打开），用玩具模型研究特征数超过维度时的叠加与多义神经元。[3] 上述文献提供的是研究纲领、案例与障碍分析，而不是一份已经完成的、对任意网络的逆向工程证明。'
+    summary: 'Distill 的 Circuits 线索把问题从「给整个网络一个简单事后解释」转向「放大」：把单个神经元乃至权重当作值得认真研究的对象，并声称连接起来的子图可以对应关于世界的有意义算法——例如从曲线拼出圆检测器，或实现高层视觉特征上的简单逻辑。[1] 文章提出三项明确标为推测性的主张：特征是网络的基本单元并对应方向；特征由权重连接成可研究的电路；类似特征与电路会跨模型与任务出现（普遍性）。[1]
+
+
+      同一研究传统随后在 Transformer 语言模型上寻找可命名线路。Olsson 等人把机械可解释性界定为可解释性中专注于系统刻画内部线路的子集，并聚焦 induction head：一种回顾序列、复制并完成先前出现过的模式的电路；在其研究的双层仅注意力模型中，他们报告 induction heads 似乎是上下文学习的主要来源。[2]
+
+
+      但「神经元＝干净特征」这一便利图像并不总成立。Elhage 等人指出，尤其在大语言模型中，神经元干净对应单一特征的情形似乎很少；当特征稀疏时，模型可以把多于维度个数的特征叠进同一激活空间，代价是干扰，并表现为多义（polysemantic）单元。[3] 因此，能否把网络逆向成人类可理解算法，取决于特征是否可分离、电路是否可识别且干预有效，以及这些发现能否从玩具与小模型扩展到前沿系统——而这些条件在已打开文献中被当作开放问题，而非已交付结果。[1][2][3]'
+    definitions:
+    - term: 特征（feature）
+      text: 在 Zoom In 的用法中，特征是神经网络的基本单元，对应激活空间中的方向（可为单个神经元，或一层中神经元的线性组合）；作者主张它们往往可被严格研究与理解，但也讨论多义神经元等例外。[1]
+    - term: 电路（circuit）
+      text: 神经网络的一个计算子图：由一组特征及其之间的加权边组成；研究中常从少于约十二个特征的小电路入手，但也可以更大。[1]
+    - term: 机械可解释性（mechanistic interpretability）
+      text: Olsson 等人将其界定为更广的可解释性领域中的一个子集，特点是试图系统刻画神经网络内部线路，而不只是说明输出。[2]
+    - term: 叠加（superposition）
+      text: 模型表示的特征数超过其维度时所出现的现象；在稀疏特征下，叠加允许超出线性模型的压缩，但引入干扰，并与多义神经元相关。[3]
+    milestones:
+    - year: '2020'
+      name: Distill 发表 Zoom In，提出 Circuits 研究纲领
+      explanation: Chris Olah、Nick Cammarata、Ludwig Schubert、Gabriel Goh、Michael Petrov、Shan Carter，当时所属单位均为 OpenAI；文章是 Circuits 线索的导论，DOI 10.23915/distill.00024.001。[1]
+    - year: '2022'
+      name: Anthropic 发表 Induction Heads 与 Toy Models of Superposition
+      explanation: 《In-context Learning and Induction Heads》（2022-03-08）把电路分析推向 Transformer 语言模型；《Toy Models of Superposition》（2022-09-14）系统讨论特征叠加对「一神经元一特征」图像的挑战。[2][3]
+    views:
+    - position: 值得认真对待的研究假说是：网络由可理解的特征组成，特征经权重连成可理解的电路，且类似结构可跨模型复现；若该假说成立，「逆向工程」就意味着读出这些算法，而不只是对输出做事后归因
+      consensus_role: Circuits／机械可解释性传统中的纲领性立场；作者自己称之为推测性主张，并用早期视觉等案例作为支持性证据，而非最终证明
+      evidence:
+        label: 以 InceptionV1 等视觉模型上的特征可视化与连接分析为主的案例研究；主张被原文标为 speculative
+        note: Zoom In 写明三项主张既是经验主张也是规范性主张，并强调它们是故意推测性的；文章展示圆、狗头、汽车等组合例子以及简单逻辑电路，作为「若为真则值得建立放大式学科」的动机。[1] 这些是精心呈现的例子与概念框架，不是对任意网络、任意任务的完备枚举，也未提供「已完全逆向」的统计成功率。[1]
+      holders:
+      - name: Chris Olah、Nick Cammarata、Ludwig Schubert、Gabriel Goh、Michael Petrov、Shan Carter
+        identity: Zoom In 作者；本次打开的页面署名为 OpenAI（2020）。[1]
+      argument: 若可解释性只追求用几句话概括整个网络，细节中的算法结构就会被平均掉。[1] Zoom In 主张换一种分辨率：把神经元与权重当作细胞生物学意义上的对象，追踪它们如何组装成检测器与逻辑。[1] 三项主张把这一计划说死——特征、电路、普遍性——以便后来的工作可以证实或证伪，而不是停留在「网络很复杂」的含糊印象。[1] 其力量在于给出可进步的研究问题；其限度在于原文已声明主张可能为假，且主要插图来自特定视觉模型，不能直接外推为「所有现代语言模型都已被读懂」。[1]
+      quotes:
+      - text: We believe there’s a lot of value in articulating a strong version of something one may believe to be true, even if it might be false like Schwann’s third claim. In this spirit, we offer three claims about neural networks.
+        text_zh: 我们相信，把某件人们可能以为为真的事情表述成一个强硬版本，是有价值的——即便它有可能像施旺的第三条主张那样为假。本着这一精神，我们提出关于神经网络的三项主张。
+        attribution: 'Chris Olah et al., Zoom In: An Introduction to Circuits'
+        locator: Distill (2020)，Three Speculative Claims about Neural Networks 一节；本次打开 https://distill.pub/2020/circuits/zoom-in/
+        ref: 1
+      - text: Features are the fundamental unit of neural networks. They correspond to directions.
+        text_zh: 特征是神经网络的基本单元。它们对应方向。
+        attribution: 'Chris Olah et al., Zoom In: An Introduction to Circuits'
+        locator: 'Distill (2020)，Claim 1: Features；本次打开 https://distill.pub/2020/circuits/zoom-in/'
+        ref: 1
+      - text: Features are connected by weights, forming circuits.
+        text_zh: 特征由权重相连，形成电路。
+        attribution: 'Chris Olah et al., Zoom In: An Introduction to Circuits'
+        locator: 'Distill (2020)，Claim 2: Circuits；本次打开同一页面'
+        ref: 1
+      - text: Analogous features and circuits form across models and tasks.
+        text_zh: 类似的特征与电路会跨模型与任务形成。
+        attribution: 'Chris Olah et al., Zoom In: An Introduction to Circuits'
+        locator: 'Distill (2020)，Claim 3: Universality；本次打开同一页面'
+        ref: 1
+    - position: 在 Transformer 语言模型中，已有可指认的具体电路——尤其是 induction heads——与上下文学习等行为相关；这说明「逆向工程」至少在小模型与特定机制上可以做出可检验的进展，而不仅是视觉网络的特例
+      consensus_role: 机械可解释性在语言模型上的代表性正面结果；其范围由作者研究的模型族与评测定义所限定，不能读成对全部能力的完整说明书
+      evidence:
+        label: 对小型（含 1–2 层仅注意力）模型的近乎完整说明，以及对更大模型中 induction-like 头的探测；属于机制案例，而非全模型证明
+        note: Olsson 等人回顾其先前工作：在小模型中给出近乎完整的功能说明，并发现 induction head；本文进一步把它与上下文学习联系起来，并讨论更大模型中的相关现象。[2] 作者把机械可解释性明确写成安全相关的可能路径之一，同时也是更广可解释性的子集——即并未宣称所有解释问题都已被这种电路分析穷尽。[2]
+      holders:
+      - name: Catherine Olsson、Nelson Elhage、Neel Nanda 等
+        identity: 论文列出多位 Anthropic 作者；核心研究贡献者包括 Olsson、Elhage、Nanda 等，通讯作者标注为 Chris Olah（colah@anthropic.com）。[2]
+      argument: 若「可理解算法」要求的是能够指出哪类子计算在实现哪类行为，那么 induction heads 是一个具体答案：它们通过两层注意力头的组合，完成「查找先前出现的 token 并复制其后继」这类模式补全。[2] 作者报告，在所研究的双层仅注意力模型中，这一线路似乎是上下文学习的主要来源——从而把 GPT-3 以来的行为现象，与一种可画出来的内部结构连起来。[2] 这一进展支持「值得继续逆向」的乐观面，但证据几何结构仍有限：完整故事首先写在小模型上；更大模型中的 head 探测与相关性，不等于已经读出全部电路，也不等于这些电路在安全关键行为上充分可控。[2]
+      quotes:
+      - text: Mechanistic interpretability is distinguished by a specific focus on trying to systematically characterize the internal circuitry of a neural net.
+        text_zh: 机械可解释性的特点，在于它特别关注试图系统刻画神经网络的内部线路。
+        attribution: Catherine Olsson et al., In-context Learning and Induction Heads
+        locator: transformer-circuits.pub，2022 年 3 月 8 日文首；本次打开 https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/
+        ref: 2
+      - text: For 2-layer attention-only models, we were able to show precisely that induction heads implement this pattern copying behavior and appear to be the primary source of in-context learning.
+        text_zh: 对于双层仅注意力模型，我们能够精确表明 induction heads 实现了这种模式复制行为，并且似乎是上下文学习的主要来源。
+        attribution: Catherine Olsson et al., In-context Learning and Induction Heads
+        locator: 同上，导论段（原文随后用脚注说明 induction heads 不出现在单层模型中，因其需要跨层注意力头组合）
+        ref: 2
+    - position: 叠加与多义神经元表明，许多特征并不以「一个神经元一个概念」的方式存放；在未解决叠加之前，把网络读成干净算法会系统性受阻——因此可扩展、可靠的逆向工程仍受基本表示障碍约束
+      consensus_role: 同一研究传统内部提出的核心障碍与限定；用来反对「已经可以完全逆向」的过度宣称，而不是用来否定一切电路工作
+      evidence:
+        label: 合成数据上的玩具 ReLU 模型分析（叠加、几何结构、多义性），并对真实大模型中「干净神经元罕见」作出经验观察性陈述
+        note: Elhage 等人写明：在理想化情况下人们希望神经元对单一特征响应，但经验上并非总是如此，尤其在大语言模型中干净对应似乎很少见。[3] 玩具模型展示稀疏性如何诱发叠加，以及叠加如何与干扰、非线性过滤相关；作者讨论消除叠加的可能途径，并估计真实模型可能从叠加中获益，因而代价不低。[3] 这是机制障碍的模型化，不是对某一具体前沿模型「不可解释」的形式证明。[3]
+      holders:
+      - name: Nelson Elhage、Tristan Hume、Catherine Olsson、Nicholas Schiefer 等
+        identity: Toy Models of Superposition 作者；页面署名为 Anthropic, Harvard；通讯作者标注 Chris Olah。[3]
+      argument: Zoom In 已经提醒存在多义神经元，需要用「方向」而不总是单神经元来谈特征。[1] Toy Models 把困难推进一步：若模型故意把过多特征叠进有限维度，那么可视化某个神经元看到的将是混合物，电路边界也会变得不稳定。[3] 因此，对「我们能否逆向工程」的清醒回答是：在叠加可被缓解、特征可被分离的区域，局部逆向已经开始；在叠加严重的区域，人类可读算法可能对应的是某种更大、更稀疏的「虚拟」网络，而不是表面上的神经元图。[3] 把这一障碍写进共识，是为了避免用早期视觉电路的成功例子，外推出「可解释 AI 已经解决」。[1][3]
+      quotes:
+      - text: It would be very convenient if the individual neurons of artificial neural networks corresponded to cleanly interpretable features of the input. … But it isn't always the case that features correspond so cleanly to neurons, especially in large language models where it actually seems rare for neurons to correspond to clean features.
+        text_zh: 若人工神经网络的单个神经元能干净地对应可解释的输入特征，会非常方便。……但特征并非总是如此干净地对应神经元，尤其在大语言模型中，神经元对应干净特征的情形实际上似乎很少见。
+        attribution: Nelson Elhage et al., Toy Models of Superposition
+        locator: transformer-circuits.pub，2022 年 9 月 14 日文首；本次打开 HTML 与 PDF
+        ref: 3
+      - text: When features are sparse, superposition allows compression beyond what a linear model would do, at the cost of "interference" that requires nonlinear filtering.
+        text_zh: 当特征稀疏时，叠加允许超出线性模型所能达到的压缩，代价是需要非线性过滤的「干扰」。
+        attribution: Nelson Elhage et al., Toy Models of Superposition
+        locator: 同上，导论对 superposition 的界定
+        ref: 3
+    open_parts: 仍不清楚的是：电路发现能在多大程度上自动化、规模化到最大模型；对电路的因果干预能否稳定预测真实部署中的行为；叠加是否可在可接受的损失代价下消除，或必须改用稀疏自编码器等另一套特征基。 Zoom In 的普遍性主张、Induction Heads 向大模型的外推、以及 Toy Models 与真实语言模型的定量差距，都仍是开放的经验问题。[1][2][3] 本次未打开专门批评机械可解释性可靠性或「可解释性幻觉」的独立论文全文，故不转引未核对的批评原句；但已打开文献本身已足够排除「业界已共识可以完全逆向」这一说法。
+    references:
+    - id: 1
+      citation: 'Olah, C., Cammarata, N., Schubert, L., Goh, G., Petrov, M., & Carter, S. (2020). Zoom in: An introduction to circuits. Distill. https://doi.org/10.23915/distill.00024.001 本次打开并核对：https://distill.pub/2020/circuits/zoom-in/ （Published March 10, 2020；作者页署 OpenAI）'
+      url: https://distill.pub/2020/circuits/zoom-in/
+    - id: 2
+      citation: Olsson, C., Elhage, N., Nanda, N., Joseph, N., DasSarma, N., Henighan, T., … Olah, C. (2022). In-context learning and induction heads. Transformer Circuits Thread. 本次打开：https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/ （Published Mar 8, 2022；Anthropic）
+      url: https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/
+    - id: 3
+      citation: Elhage, N., Hume, T., Olsson, C., Schiefer, N., Henighan, T., Kravec, S., … Olah, C. (2022). Toy models of superposition. Transformer Circuits Thread. 本次打开 HTML：https://transformer-circuits.pub/2022/toy_model/index.html ；PDF：https://transformer-circuits.pub/2022/toy_model/toy_model.pdf （Published Sept 14, 2022；Anthropic, Harvard）
+      url: https://transformer-circuits.pub/2022/toy_model/index.html
+- id: 2026-12-05-ai-icl
+  date: '2026-12-05'
+  category: ai
+  title_zh: 大语言模型为什么能在不更新权重的情况下，仅凭提示里的例子完成新任务？（上下文学习）
+  title_en: Why can large language models learn from examples in a prompt without updating weights? (In-context learning)
+  commentary: 提示里给几个例子，模型就能做新任务——这像学习，却没有梯度更新。问题逼问「预训练到底留下了什么」，以及所谓上下文学习是不是真正的学习。
+  source_name: Brown et al., “Language Models are Few-Shot Learners”, NeurIPS 2020 (arXiv:2005.14165)
+  source_url: https://arxiv.org/pdf/2005.14165
+  author: Tom B. Brown et al.
+  source_type: curated
+  tags:
+  - 上下文学习
+  - 大语言模型
+  - 少样本
+  - 元学习
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-05'
+    consensus:
+      label: 大模型能在不更新权重的情况下，仅凭提示中的示范完成许多新任务，这一经验现象自 GPT-3 以来被广泛复现；但「它究竟在学什么、是否在做真正的输入—标签映射学习」，学界没有单一定论，理论解释仍以假说与有限设定下的证明为主
+      note: 本题以本次打开的 Brown 等人 arXiv:2005.14165v4（2020 年 7 月 22 日；PDF 共 75 页正文加附录，页脚印刷页码至约第 75 页）为首要经验来源：作者把少样本设定写成推理时给出若干示范、但不允许权重更新，并称之为上下文学习（in-context learning）。[1] 关于机制，本次打开 Xie、Raghunathan、Liang 与 Ma 的 ICLR 2022 论文（arXiv:2111.02080v6），把上下文学习解释为对提示中共享潜在概念的隐式贝叶斯推断，并在 HMM 混合的受控设定中给出可证明条件；这是理论假说加合成数据，不是对真实网页预训练分布的完整刻画。[2] 本次打开 Min 等人 EMNLP 2022 长文（arXiv:2202.12837v2）：在分类与多选题上，把示范标签换成随机标签往往几乎不伤成绩，提示模型未必主要依赖示范中的真实输入—标签映射。[3] 综述性背景参考本次打开的 Dong 等人 arXiv:2301.00234v6（2024 年 10 月 5 日修订）：把 ICL 写成参数冻结、仅靠示范提示做预测的范式；该文为综述而非新的因果证明。[4]
+    summary: 'Brown 等人用 1750 亿参数的 GPT-3 系统测量「零样本／单样本／少样本」表现：任务与示范只通过文本交互给定，对所有任务都不做梯度更新或微调。[1] 他们把外环的无监督预训练与内环的、发生在前向传播中的适应合称为一种元学习结构，并用「上下文学习」专指内环。[1] 经验上，更大模型往往更能利用上下文中的示范；作者强调这些「学习曲线」并不涉及梯度更新，只是增加作为条件的示范数量。[1]
+
+
+      这留下机制问题：预训练并未显式训练「从示范中学习」，为何推理时会出现类似少样本学习的行为？Xie 等人提出：若预训练文档具有长程一致性，模型必须推断文档级潜在概念才能连贯地预测下一词；测试时，当提示中的多个例子共享同一潜在概念时，就会表现为上下文学习——即便提示分布与预训练分布并不匹配。[2] 他们在 HMM 混合设定中证明这一过程何时仍可发生，并构造小型合成数据 GINC，使 Transformer 与 LSTM 都表现出上下文学习及若干与大规模现象相似的定性行为。[2]
+
+
+      Min 等人则从另一侧追问「示范里到底什么在起作用」：在一系列分类与多选题上，用随机标签替换金标准标签，成绩通常只轻微下降；作者据此认为，模型并不像通常设想的那样依赖示范中的真实输入—标签对应，而更依赖标签空间、输入分布与序列格式等信息。[3] 因此，「看起来像在学」并不自动等于「在示范上做了监督学习意义上的映射学习」。Dong 等人的综述把 ICL 形式化为参数冻结条件下的提示预测，并梳理训练、提示设计与分析方向，同时承认「ICL 如何工作」仍是开放问题。[4]'
+    definitions:
+    - term: 上下文学习（in-context learning）
+      text: Brown 等人用来描述预训练语言模型在前向传播内环中、仅凭序列条件适应新任务的过程；与之配套的少样本设定明确不允许权重更新，任务与示范只通过文本给定。[1]
+    - term: 少样本／单样本／零样本（few-shot / one-shot / zero-shot）
+      text: 按推理时提供的示范数量区分的条件设定：少样本给出若干示范，单样本只给一个，零样本不给示范而通常只给任务的自然语言说明；三者都与传统微调相对，后者要更新权重。[1]
+    - term: 隐式贝叶斯推断解释
+      text: Xie 等人的理论框架：把提示中的例子理解为共享某一潜在概念的观测，模型通过对该概念做后验推断（并边缘化）来预测测试输出；该证明依赖受控的生成模型假设，不是对真实网页语料的直接测量。[2]
+    milestones:
+    - year: '2020'
+      name: Brown 等人发布 GPT-3 并系统测量少样本／上下文学习
+      explanation: arXiv:2005.14165v4，OpenAI；本次打开的 PDF 标注提交主题为 cs.CL，修订日期 2020 年 7 月 22 日。作者把「无梯度更新的文本示范」写成可规模化评估的实验设定，并引入「上下文学习」一词来指称内环适应。[1]
+    - year: '2022'
+      name: Xie 等人提出隐式贝叶斯解释；Min 等人质疑示范标签的必要性
+      explanation: Xie 等：ICLR 2022（arXiv:2111.02080）。Min 等：EMNLP 2022 长文（arXiv:2202.12837；arXiv 评论栏写明 Published as a conference paper at EMNLP 2022 (long)）。二者分别提供「为何可能发生」的理论叙事，与「示范中映射是否被用到」的经验反证。[2][3]
+    views:
+    - position: 上下文学习首先是一种可测量的推理时现象：足够大的语言模型可以在权重固定的前提下，仅靠提示中的任务说明与示范，在多种 NLP 与临时推理任务上达到有竞争力的表现；规模往往提高利用上下文的效率
+      consensus_role: 自 GPT-3 以来被大量后续工作当作事实起点的经验主张；争论通常不在「有没有这种现象」，而在「该叫学习吗、机制是什么」
+      evidence:
+        label: 大规模自回归模型上的系统评测（零／单／少样本曲线），辅以后续复现与综述；不是对内部算法的因果鉴定
+        note: Brown 等人报告翻译、问答、完形填空以及若干需要即时推理或领域适应的任务；同时明确指出仍有任务在少样本下表现不佳，并讨论网络语料污染等方法论问题。[1] 文中的聚合图与单任务曲线是描述性证据：它们显示「示范数量与模型规模」的相关趋势，并不能单独证明模型在示范上执行了与梯度下降等价的算法。[1] Dong 等人综述确认 ICL 已成为评估与外推大模型能力的重要范式，但仍把「如何工作」列为待推进的研究目标。[4]
+      holders:
+      - name: Tom B. Brown、Benjamin Mann、Nick Ryder、Melanie Subbiah 等
+        identity: GPT-3 论文作者；本次打开的 PDF 署名为 OpenAI。摘要中写明对所有任务应用 GPT-3 时不做任何梯度更新或微调。[1]
+      - name: Qingxiu Dong 等
+        identity: 《A Survey on In-context Learning》作者；本次打开的 arXiv:2301.00234v6 作者单位包括 Peking University、Hong Kong Polytechnic University、ByteDance、Shanghai AI Lab、Alibaba Group、Carnegie Mellon University 等。[4]
+      argument: 若把问题读成「不更新权重是否仍能完成新任务」，答案在经验层面已经相当清楚：可以，而且往往随规模改善。[1] Brown 等人刻意把这一设定与微调对照：微调要为每个任务更新权重；少样本则只在推理时把示范当作条件，不允许权重更新。[1] 他们还强调，所谓「学习曲线」只是增加上下文中的示范，并不包含梯度步骤——因此「像学习」首先是行为描述，而不是训练算法的声明。[1] 这一观点的边界同样清楚：它不回答模型是否在示范上推断了正确的输入—标签函数，也不提供统一的内部机制；后续的贝叶斯叙事与随机标签实验，正是针对这些缺口。[2][3]
+      quotes:
+      - text: For all tasks, GPT-3 is applied without any gradient updates or fine-tuning, with tasks and few-shot demonstrations specified purely via text interaction with the model.
+        text_zh: 对所有任务，GPT-3 的应用都不做任何梯度更新或微调，任务与少样本示范纯粹通过与模型的文本交互来指定。
+        attribution: Tom B. Brown et al., Language Models are Few-Shot Learners
+        locator: arXiv:2005.14165v4，摘要，本次打开的 PDF 第 1 页
+        ref: 1
+      - text: We use the term “in-context learning” to describe the inner loop of this process, which occurs within the forward-pass upon each sequence.
+        text_zh: 我们使用「上下文学习」一词来描述这一过程的内环，它发生在每条序列的前向传播之中。
+        attribution: Tom B. Brown et al., Language Models are Few-Shot Learners
+        locator: arXiv:2005.14165v4，第 1 节 Introduction，图 1.1 说明文字，本次打开的 PDF 印刷页码第 3 页
+        ref: 1
+      - text: We emphasize that these “learning” curves involve no gradient updates or fine-tuning, just increasing numbers of demonstrations given as conditioning.
+        text_zh: 我们强调，这些「学习」曲线并不涉及梯度更新或微调，而只是增加作为条件给出的示范数量。
+        attribution: Tom B. Brown et al., Language Models are Few-Shot Learners
+        locator: arXiv:2005.14165v4，第 1 节 Introduction，本次打开的 PDF 印刷页码第 5 页
+        ref: 1
+    - position: 一种有影响力的机制假说是：预训练迫使模型推断文档级潜在概念，测试时对提示中共享概念的同类推断表现为上下文学习；它在受控生成模型中可被证明，并在合成数据上可被诱导出来
+      consensus_role: 重要的理论进路之一，常被后续分析引用；它解释的是「为何可能发生」，而不是已经在真实预训练语料上被直接验证的唯一机制
+      evidence:
+        label: 形式化证明（HMM 混合设定）加小型合成实验；作者自己对照「脏」的大规模真实数据
+        note: Xie 等人明确指出：真正能做上下文学习的大模型是在「messy」大规模数据上训练的，而他们为了研究机制构造了小规模合成数据 GINC。[2] 因此，该文提供的是可检验的假说与充分条件，不是对 GPT-3 内部计算的逆向工程结论。[2] 它与 Min 等人的发现也不自动矛盾：即便整体表现像「推断了任务概念」，示范中的逐条正确标签仍可能不是主要信息通道。[3]
+      holders:
+      - name: Sang Michael Xie、Aditi Raghunathan、Percy Liang、Tengyu Ma
+        identity: 该文作者，发表时均署名为 Stanford University（通讯邮箱见本次打开 PDF 首页）。ICLR 2022。[2]
+      argument: 若预训练文本在文档尺度上连贯，下一词预测就不仅仅是局部 n-gram 问题：模型需要维持对「这篇文档在谈什么」的隐含状态。[2] Xie 等人把这种状态称为潜在概念，并论证：当提示里的多个输入—输出例子共享同一概念时，条件预测就会看起来像在做少样本学习。[2] 关键的严格部分在于分布不匹配——提示并不是预训练时见过的文档——他们给出在何种可区分性条件下推断仍然成功，并用 GINC 展示 Transformer 与 LSTM 都能出现上下文学习，以及规模、例子顺序、零样本有时优于少样本等与真实系统相似的现象。[2] 这一叙事的价值是把「没有梯度也能适应」从神秘现象改写成「预训练目标已经要求某种推断」；其限度是：真实网页语料是否近似文中的 HMM 混合、以及大模型是否真在做近似贝叶斯更新，仍属外推。[2]
+      quotes:
+      - text: Here, the LM must infer a latent document-level concept to generate coherent next tokens during pretraining. At test time, in-context learning occurs when the LM also infers a shared latent concept between examples in a prompt.
+        text_zh: 在此设定下，语言模型在预训练中必须推断文档级潜在概念，才能生成连贯的下一词。测试时，当模型也推断出提示中各例子共享的潜在概念时，就会发生上下文学习。
+        attribution: Sang Michael Xie, Aditi Raghunathan, Percy Liang, and Tengyu Ma, An Explanation of In-context Learning as Implicit Bayesian Inference
+        locator: arXiv:2111.02080v6，摘要，本次打开的 PDF 第 1 页
+        ref: 2
+    - position: 即便示范标签被随机替换，许多分类与多选题上的上下文学习成绩仍大体保持；这表明「提示里的例子」提供的关键信息常常是格式、标签空间与输入分布，而不是逐条正确的输入—标签映射——因而不能把 ICL 直接等同于示范上的监督学习
+      consensus_role: 对「ICL＝从示范中读出正确映射」这一朴素解读的有力经验修正；主要证据目前集中在分类与多选题，作者声明尚未轻易推广到开放生成
+      evidence:
+        label: 对 12 个模型（含 GPT-3 家族）在多个数据集上的对照实验；宏观平均显著，但个别数据集差距更大
+        note: Min 等人报告：用随机标签替换金标准标签时，成绩通常只轻微下降；进一步消融显示标签空间、输入文本分布与整体格式是关键驱动因素。[3] 作者在局限性中写明：个别数据集—模型组合上，金标准与随机标签的差距可达约 14 个百分点；工作主要限于分类与多选题，开放生成上如何「去掉对应关系又保留输出分布」并不显然。[3] 因此，这是对机制的强约束，不是「标签完全无用」的普遍定律。[3]
+      holders:
+      - name: Sewon Min、Xinxi Lyu、Ari Holtzman、Hannaneh Hajishirzi、Luke Zettlemoyer
+        identity: 作者单位包括 University of Washington；Hannaneh Hajishirzi 同时署 Allen Institute for AI；Luke Zettlemoyer 等亦署 Meta AI。EMNLP 2022 长文。[3]
+      - name: Mikel Artetxe、Mike Lewis
+        identity: 共同作者，署名为 Meta AI。[3]
+      argument: 如果上下文学习主要是在示范上做「读出正确函数」，那么打乱标签应当严重破坏成绩；Min 等人发现常常并非如此。[3] 更合理的读法是：示范告诉模型「这是什么样的题、标签长什么样、输入大概什么分布、输出应嵌在什么模板里」，而把具体映射留给预训练阶段已经学到的先验。[3] 这对「ICL 是不是真正的学习」给出了精细答案：在行为上，它确实改变了模型对查询的预测；在算法上，它未必是在上下文窗口里新学出一个从输入到金标准标签的分类器。[3] 与 Xie 等人的贝叶斯叙事可以并存——模型仍可能在推断「任务概念」——但「概念」的内容未必是示范所展示的那张正确对照表。[2][3]
+      quotes:
+      - text: In this paper, we show that ground truth demonstrations are in fact not required—randomly replacing labels in the demonstrations barely hurts performance on a range of classification and multi-choce tasks, consistently over 12 different models including GPT-3.
+        text_zh: 本文表明，实际上并不需要金标准示范——在一系列分类与多选题上，随机替换示范中的标签几乎不损害表现，且在包括 GPT-3 在内的 12 个不同模型上一致成立。
+        attribution: 'Sewon Min et al., Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?'
+        locator: arXiv:2202.12837v2，摘要，本次打开的 PDF 第 1 页（摘要原文拼写为 multi-choce）
+        ref: 3
+    open_parts: 仍未解决的核心是：真实大规模预训练中，上下文学习对应哪些内部计算（检索、隐式优化、贝叶斯推断的近似，或其他）？不同任务族是否依赖不同机制？ Min 等人已表明分类／多选题上金标准映射往往不是主因，但开放生成、数学推理链等设定是否同样成立，原文声明尚未解决。[3] Xie 等人的可证明条件依赖合成生成过程，如何把「潜在概念」操作化到真实网页文档与指令微调后的模型，仍属外推。[2] Brown 等人已警告数据污染与部分任务失败；任何把 ICL 写成「已经理解的元学习算法」的说法，都超出了本次打开文献所能支持的范围。[1][4]
+    references:
+    - id: 1
+      citation: Brown, T. B., Mann, B., Ryder, N., Subbiah, M., Kaplan, J., Dhariwal, P., … Amodei, D. (2020). Language models are few-shot learners. arXiv:2005.14165v4 [cs.CL]. 本次打开并核对的 PDF：https://arxiv.org/pdf/2005.14165 （75 页；页眉标注 22 Jul 2020）。摘要页：https://arxiv.org/abs/2005.14165
+      url: https://arxiv.org/pdf/2005.14165
+    - id: 2
+      citation: Xie, S. M., Raghunathan, A., Liang, P., & Ma, T. (2022). An explanation of in-context learning as implicit Bayesian inference. International Conference on Learning Representations (ICLR 2022). arXiv:2111.02080v6 [cs.CL]（本次打开的 PDF；页眉 21 Jul 2022；arXiv 评论栏标注 ICLR 2022）。https://doi.org/10.48550/arXiv.2111.02080
+      url: https://arxiv.org/pdf/2111.02080
+    - id: 3
+      citation: 'Min, S., Lyu, X., Holtzman, A., Artetxe, M., Lewis, M., Hajishirzi, H., & Zettlemoyer, L. (2022). Rethinking the role of demonstrations: What makes in-context learning work? EMNLP 2022 (long paper). arXiv:2202.12837v2 [cs.CL]（本次打开的 PDF；页眉 20 Oct 2022）。https://doi.org/10.48550/arXiv.2202.12837'
+      url: https://arxiv.org/pdf/2202.12837
+    - id: 4
+      citation: Dong, Q., Li, L., Dai, D., Zheng, C., Ma, J., Li, R., … Sui, Z. (2024). A survey on in-context learning. arXiv:2301.00234v6 [cs.CL]（本次打开的 PDF；页眉 5 Oct 2024）。https://doi.org/10.48550/arXiv.2301.00234
+      url: https://arxiv.org/pdf/2301.00234
+- id: 2026-12-05-biz-agency
+  date: '2026-12-05'
+  category: business
+  title_zh: 为什么公司所有者与经营者的利益常常不一致？（委托—代理问题）
+  title_en: Why do the interests of owners and managers diverge? (The principal–agent problem)
+  commentary: 所有权与控制权一旦分离，激励就不自动对齐。这个问题把「公司治理」从口号变成可分析的契约与监督成本。
+  source_name: 'Jensen & Meckling, “Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure”, Journal of Financial Economics 3 (1976)'
+  source_url: https://josephmahoney.web.illinois.edu/BA549_Fall%202018/Session%205/5_Jensen_Meckling%20%281976%29.pdf
+  author: Michael C. Jensen and William H. Meckling
+  source_type: curated
+  tags:
+  - 委托代理
+  - 公司治理
+  - 代理成本
+  - 契约
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-05'
+    consensus:
+      label: 在所有权与控制权分离的企业中，所有者与经营者目标不必一致，由此产生可分析的代理成本——这一点已成为公司金融与组织理论的标准框架；但代理理论应解释多广、经验上有多强，自提出起就有争议，不能把「代理问题总是主导一切组织现象」写成定论
+      note: '本题以本次打开的 Jensen 与 Meckling，《Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure》，Journal of Financial Economics 3 (1976): 305–360 为经典定义来源。本次核对的是 University of Illinois 课程站点托管的期刊扫描 PDF（PII 0304-405X(76)90026-X；56 页）；作者当时署 University of Rochester。[1] 任务给定的 SFU 镜像 https://www.sfu.ca/~wainwrig/Econ400/jensen-meckling.pdf 本次返回 403，故 source_url 改用已打开的 Illinois 副本；另打开 SJSU Stable 镜像作对照，正文定义一致。 概念史补充：本次打开 Ross，《The Economic Theory of Agency: The Principal’s Problem》，American Economic Review 63(2) (1973): 134–139（gwern.net 托管 PDF）。[2] 组织理论侧评估：本次打开 Eisenhardt，《Agency Theory: An Assessment and Review》，Academy of Management Review 14(1) (1989): 57–74（Stanford University；SJSU Stable／JSTOR 扫描 PDF）。[3]'
+    summary: 'Jensen 与 Meckling 把代理关系定义为一种契约：一个或多个委托人聘用代理人代其提供服务，并授予部分决策权。若双方都是效用最大化者，就有理由相信代理人不会总按委托人的最佳利益行事。[1] 委托人可通过激励与监督限制偏离，代理人有时也会支出保证（bonding）费用；但在零成本下通常无法保证最优决策。监督支出、保证支出，以及仍无法消除的福利损失（剩余损失），合称为代理成本。[1] 现代公司中股东与经理的关系被他们视为纯粹代理关系；「所有权与控制权分离」随之被放进这一成本框架里分析，并延伸到外部股权与债务融资如何内生地影响所有权结构。[1]
+
+
+      Ross 更早地把代理写成决策领域中「一方代表另一方」的普遍契约结构，并讨论报酬安排如何协调双方。[2] Eisenhardt 则在管理学语境中评估这一理论：肯定它在信息系统、结果不确定性、激励与风险等方面提供独特洞见，并认为在与其他视角结合时经验上站得住；同时也记录了自提出以来的两极评价——有人视为组织理论的基础，有人斥为狭隘甚至「危险」。[3]'
+    definitions:
+    - term: 代理关系（agency relationship）
+      text: Jensen 与 Meckling 的定义：一个或多个委托人聘用另一人（代理人）代其提供服务，并涉及授予部分决策权的契约关系。[1]
+    - term: 代理成本（agency costs）
+      text: 监督支出（委托人）＋保证支出（代理人）＋剩余损失（在最优监督与保证之后，代理人决策与委托人福利最大化决策之间仍存的福利差额的货币等价）。[1]
+    - term: 委托—代理问题（principal–agent problem）
+      text: 当代理人的行动或信息不可被委托人无成本地完全观察／控制时，如何设计契约与激励，使代理人的选择尽量符合委托人目标；Ross 将其作为代理理论的核心「委托人问题」来讨论。[2]
+    milestones:
+    - year: '1973'
+      name: 'Ross 发表《The Economic Theory of Agency: The Principal’s Problem》'
+      explanation: 'American Economic Review 63(2): 134–139。把代理关系形式化为委托人选择报酬安排、代理人选择行动的决策问题，并强调例子几乎无处不在。[2]'
+    - year: '1976'
+      name: Jensen 与 Meckling 定义代理成本并连接企业所有权结构
+      explanation: 'Journal of Financial Economics 3: 305–360。把代理成本三维分解，并分析外部股权与债务如何产生代理成本、由谁承担。[1]'
+    - year: '1989'
+      name: Eisenhardt 对代理理论作组织理论评估与综述
+      explanation: 'Academy of Management Review 14(1): 57–74。归纳贡献、争议与可检验命题，建议在具有合作结构的问题上纳入代理视角。[3]'
+    views:
+    - position: 所有者与经营者利益之所以常常不一致，是因为现代公司把决策权委托给并不拥有全部剩余索取权的经理；只要双方效用最大化，偏离就具有系统动机，而纠正偏离必须支付监督、保证与剩余损失等代理成本
+      consensus_role: 公司金融中关于所有权—控制权分离的经典分析框架；后续大量治理、薪酬与资本结构研究以此为起点
+      evidence:
+        label: 概念定义与比较静态的理论论文，辅以对外部股权／债务代理成本的模型分析；不是单一随机对照实验
+        note: Jensen 与 Meckling 明确从亚当·斯密关于合股公司经理「管理他人钱财」的评论切入，把分离问题写成代理成本的特例。[1] 文中关于谁承担代理成本、市场如何把预期偏离折进证券价格的论证，属于理论推导；其经验强度取决于后续公司金融文献，而不是该文本身的计量结果。[1]
+      holders:
+      - name: Michael C. Jensen
+        identity: 1976 年论文作者之一；当时署 University of Rochester, Rochester, NY。[1]
+      - name: William H. Meckling
+        identity: 共同作者；当时同样署 University of Rochester。[1]
+      argument: 若经理只拥有企业的一部分股权，增加在职消费或偷懒的私人收益，其成本却由全体股东分担，目标函数就不会与外部股东自动重合。[1] Jensen 与 Meckling 的关键步骤，是把这种冲突从道德指责改写成可加总的成本：委托人会花钱监督，代理人有时会花钱自证，而世界仍留下一块叫剩余损失的缺口。[1] 一旦成本被定义，所有权结构就不再是外生标签：发行多少外部股权、多少债务，都会改变代理成本的形态与归属，从而进入企业理论的核心。[1] 这一观点解释的是「为何不一致是常态、以及市场与契约如何部分内化它」，而不是断言经理总在作恶，或任何治理工具都能把成本降到零。[1]
+      quotes:
+      - text: We define an agency relationship as a contract under which one or more persons (the principal(s)) engage another person (the agent) to perform some service on their behalf which involves delegating some decision making authority to the agent. If both parties to the relationship are utility maximizers, there is good reason to believe that the agent will not always act in the best interests of the principal.
+        text_zh: 我们将代理关系定义为一种契约：一个或多个委托人聘用另一人（代理人）代其提供某种服务，并涉及授予代理人部分决策权。若关系双方都是效用最大化者，就有充分理由相信代理人不会总按委托人的最佳利益行事。
+        attribution: Michael C. Jensen and William H. Meckling, Theory of the Firm
+        locator: Journal of Financial Economics 3 (1976)，§1.4 Agency costs，印刷页码第 308 页；本次打开 Illinois 托管扫描 PDF
+        ref: 1
+      - text: 'We define agency costs as the sum of: (1) the monitoring expenditures by the principal, (2) the bonding expenditures by the agent, (3) the residual loss.'
+        text_zh: 我们将代理成本定义为下列各项之和：（1）委托人的监督支出；（2）代理人的保证支出；（3）剩余损失。
+        attribution: Michael C. Jensen and William H. Meckling, Theory of the Firm
+        locator: Journal of Financial Economics 3 (1976)，§1.4，印刷页码第 308 页；定义措辞对照本次打开的 Illinois 期刊扫描与 SJSU Stable 镜像核对
+        ref: 1
+    - position: 委托—代理冲突是契约理论中的一般「委托人问题」：关键不只是经理不听话，而是在信息不对称与行动不可无成本观察时，如何设计报酬与控制；其适用范围远大于公司经理，但也因此必须说明何时代理视角最有解释力
+      consensus_role: 经济学与组织理论中的一般化表述；与 Jensen–Meckling 的公司金融应用互补
+      evidence:
+        label: Ross 的短篇理论论文定义代理并提出委托人问题；Eisenhardt 综述其在多学科中的应用、争议与命题
+        note: Ross 开篇即称代理例子几乎普遍存在于合同安排之中。[2] Eisenhardt 记录代理理论既被赞为组织理论基础，也被批评为琐碎、非人化甚至危险，并主张它在与互补视角结合时尤其有经验效力。[3] 本次打开的是综述与经典理论文，并不替代对「股权激励是否总有效」等后续计量争论的逐项裁决；未打开的具体薪酬—绩效研究不在此编造效应量。[3]
+      holders:
+      - name: Stephen A. Ross
+        identity: '《The Economic Theory of Agency: The Principal’s Problem》作者；AER 1973。本次打开的 PDF 元数据作者栏为 Stephen A. Ross。[2]'
+      - name: Kathleen M. Eisenhardt
+        identity: 1989 年 AMR 综述作者；文中署 Stanford University。[3]
+      argument: Ross 的表述帮助说明：所有者—经理只是代理关系的一个实例；雇佣、监管等契约都有「一方代表另一方决策」的结构。[2] 由此，利益不一致不必诉诸性格缺陷，而可来自信息与激励的结构——委托人看不到的行动、双方对风险的不同态度、以及费用表如何依赖世界状态与产出。[2] Eisenhardt 则提醒管理研究者：代理理论有两派文献与多重解读，既不要把它夸成万能革命，也不要用漫画式批评一次性打发；更有成效的做法是在具有合作结构的问题里认真纳入激励、风险与信息不对称。[3] 对「利益为何不一致」的回答因而有两层：一层是 Jensen–Meckling 的公司所有权结构；一层是更一般的契约设计问题。后者同时打开了批评空间——若理论过度聚焦股价或自利假设，可能忽略权力、信任与其他组织机制。[3]
+      quotes:
+      - text: We will say that an agency relationship has arisen between two (or more) parties when one, designated as the agent, acts for, on behalf of, or as representative for the other, designated the principal, in a particular domain of decision problems. Examples of agency are universal.
+        text_zh: 当两方（或更多方）中的一方——称为代理人——在特定决策问题领域中为另一方——称为委托人——行事、代表其行事或作为其代表时，我们就说他们之间产生了代理关系。代理的例子普遍存在。
+        attribution: 'Stephen A. Ross, The Economic Theory of Agency: The Principal’s Problem'
+        locator: American Economic Review 63(2) (1973)，开篇定义，本次打开 PDF 约第 134–135 页对应文本
+        ref: 2
+      - text: Agency theory is an important, yet controversial, theory. … Its proponents argue that a revolution is at hand … Its detractors call it trivial, dehumanizing, and even "dangerous" (Perrow, 1986, p. 235).
+        text_zh: 代理理论是一个重要却有争议的理论。……支持者声称一场革命即将到来……批评者则称它琐碎、非人化，甚至「危险」。
+        attribution: 'Kathleen M. Eisenhardt, Agency Theory: An Assessment and Review'
+        locator: Academy of Management Review 14(1) (1989)，第 57 页；本次打开 SJSU Stable／JSTOR 扫描 PDF
+        ref: 3
+    open_parts: 经典理论解释了不一致的动机与成本分类，但并未一劳永逸地规定「何种治理或薪酬合同在何种企业中最能降低代理成本」。 Eisenhardt 已指出文献存在争议与范围之争；股权激励、董事会监督、债务约束等工具的净效果，取决于后续经验研究，且结果随时期与样本而变——本次未打开那些计量论文的全文，故不报告未核对的系数或「激励无效／有效」的笼统裁决。[3] 行为动机是否总可用效用最大化与冲突偏好刻画、非自利与程序正义因素应占多大比重，仍是代理理论边界上的开放争论；此处仅能记录争议存在，而不能用未打开的文献代替证据。[3]
+    references:
+    - id: 1
+      citation: 'Jensen, M. C., & Meckling, W. H. (1976). Theory of the firm: Managerial behavior, agency costs and ownership structure. Journal of Financial Economics, 3(4), 305–360. 本次打开并据以核对引文的扫描 PDF（Illinois 课程站点托管）：https://josephmahoney.web.illinois.edu/BA549_Fall%202018/Session%205/5_Jensen_Meckling%20%281976%29.pdf 任务原列 SFU 镜像本次 HTTP 403，未采用。另打开 SJSU Stable 镜像对照：https://strategy.sjsu.edu/www.stable/pdf/Jensen%20%26%20Meckling%2C%20Journal%20of%20Finacial%20Economics%2C%201976.pdf'
+      url: https://josephmahoney.web.illinois.edu/BA549_Fall%202018/Session%205/5_Jensen_Meckling%20%281976%29.pdf
+    - id: 2
+      citation: 'Ross, S. A. (1973). The economic theory of agency: The principal’s problem. American Economic Review, 63(2), 134–139. 本次打开：https://gwern.net/doc/economics/mechanism-design/1973-ross.pdf'
+      url: https://gwern.net/doc/economics/mechanism-design/1973-ross.pdf
+    - id: 3
+      citation: 'Eisenhardt, K. M. (1989). Agency theory: An assessment and review. Academy of Management Review, 14(1), 57–74. 本次打开：https://strategy.sjsu.edu/www.stable/pdf/Eisenhardt,%20K.%20M.,%201989,%20The%20Academy%20of%20Management%20Review%2014(1)%2057-74.pdf （JSTOR 扫描副本；Stable URL http://www.jstor.org/stable/258191）'
+      url: https://strategy.sjsu.edu/www.stable/pdf/Eisenhardt,%20K.%20M.,%201989,%20The%20Academy%20of%20Management%20Review%2014(1)%2057-74.pdf
+- id: 2026-12-05-biz-cities
+  date: '2026-12-05'
+  category: business
+  title_zh: 城市为什么存在？为什么经济活动会在空间上集聚？
+  title_en: Why do cities exist? Why does economic activity agglomerate in space?
+  commentary: 若运输与远程协作越来越便宜，人们本可以更分散；可城市依然巨大。问题逼出收益递增、知识外溢与拥挤成本之间的权衡。
+  source_name: Krugman, “Increasing Returns and Economic Geography”, Journal of Political Economy 99(3) (1991)
+  source_url: https://www.princeton.edu/~pkrugman/geography.pdf
+  author: Paul Krugman
+  source_type: curated
+  tags:
+  - 集聚
+  - 经济地理
+  - 城市
+  - 收益递增
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-05'
+    consensus:
+      label: 城市经济学与新经济地理广泛承认：集聚来自收益递增／外溢与运输（广义距离）成本的相互作用，并被房价、拥挤等空间均衡力量抵消；对「哪一种机制在当代最重要」仍有实证争议，但「集聚经济存在」本身已接近工作共识
+      note: 本题以本次打开的 Paul Krugman,《Increasing Returns and Economic Geography》, Journal of Political Economy 99(3) (1991), 第 483–499 页（作者页 PDF）为形式化起点。[1] Alfred Marshall《经济学原理》Book IV, Chapter X 关于地方化工业的经典段落（Econlib 公开文本）提供知识外溢、中间投入与劳动池三类机制的古典表述。[2] Edward L. Glaeser 与 Joshua D. Gottlieb 的 NBER Working Paper 14806（2009）综述空间均衡框架：把人口、收入与房价联立，并强调现代城市更依赖密度加速思想流动，同时住房供给弹性决定城市「成功」表现为更多人还是更高房价。[3] 三者合在一起说明的是机制与权衡，而不是给出单一可外推的集聚弹性数值。
+    summary: 「城市为什么存在」在经验上几乎不证自明：人口与产值高度集中在少数地点。理论问题是：若土地广袤、运输并非无限昂贵，为什么生产与居住不更均匀地铺开？[1][3] Krugman 1991 年把一般性制造业为何会在少数地区形成「核心」、其余地区沦为农业「边缘」写成一个可解的模型：企业为利用规模经济并节省运输成本，倾向于落在需求更大的地区，而需求本身又取决于制造业的分布；核心—边缘格局是否出现，取决于运输成本、规模经济强度以及制造业在国民收入中的份额。[1] 比这更早，Marshall 用地方化工业解释为何同一熟练行业一旦选定地点就容易长期留下来：邻近使行业「秘诀」仿佛在空气中、衍生配套行业、并形成对特殊技能的稳定市场。[2] 这些后来常被概括为知识外溢、中间投入共享与劳动市场池。 Glaeser 与 Gottlieb 则提醒：在国家内部研究城市，必须同时看人口、收入与房价。空间均衡假定边际迁移者在各地福利相等；集聚经济（生产力随密度上升）被广泛接受，但幅度难估；货物运输成本驱动的制造业扎堆对当代城市成功已不那么重要，密度加速思想流动更为关键；住房供给弹性决定生产力冲击主要变成人口增长还是房价／收入上升。[3] 因此，城市持续存在，并不等于「运输越便宜城市必然越大」：运输与远程协作变便宜会削弱某些集聚力，但若知识外溢、厚劳动市场等仍强，而住房与拥挤成本又决定谁能留下，空间格局仍可高度集中。
+    definitions:
+    - term: 核心—边缘格局（core–periphery pattern）
+      text: Krugman 模型中的内生分化：一国可分化为工业化的「核心」与农业「边缘」。制造业企业为同时实现规模经济并最小化运输成本，倾向于落在需求较大的地区，而需求分布又取决于制造业本身的分布。[1]
+    - term: 地方化工业／马歇尔集聚（localized industry / Marshallian agglomeration）
+      text: Marshall 描述的现象：某一行业集中于特定地方后，往往因邻近带来的优势而长期停留——包括行业知识仿佛「在空气中」、配套行业成长，以及对特殊技能的稳定供需市场。[2]
+    - term: 空间均衡（spatial equilibrium）
+      text: Glaeser 与 Gottlieb 综述中的核心工具：假定工人与企业在空间上（至少对边际迁移者）无差异，因而人口、收入与房价必须联立理解；住房供给弹性决定城市成功更多地表现为「更多人」还是「更高收入／房价」。[3]
+    - term: 集聚经济（agglomeration economies）
+      text: 生产力随密度上升的优势。Glaeser 与 Gottlieb 写道，城市经济学家一般接受其存在，但估计幅度困难；其根源可理解为降低货物、人员或思想的「运输」成本。[3]
+    milestones:
+    - year: '1890'
+      name: Marshall《经济学原理》论地方化工业
+      explanation: Book IV, Chapter X（本次打开 Econlib 公开的 Principles of Economics 文本）系统讨论地方化工业的成因与邻近优势，成为后世知识外溢、配套产业与劳动池叙事的经典出处。[2]
+    - year: '1991'
+      name: Krugman 发表《收益递增与经济地理》
+      explanation: Journal of Political Economy 99(3), 第 483–499 页。作者署名为 Massachusetts Institute of Technology。用可解模型说明运输成本、规模经济与制造业份额如何内生出核心—边缘。[1]
+    - year: '2009'
+      name: Glaeser 与 Gottlieb《城市的财富》工作论文
+      explanation: NBER Working Paper 14806。作者当时分别署名为 Harvard University（Glaeser，兼 NBER）与 Harvard University（Gottlieb）。以空间均衡综集聚实证，并强调思想流动与住房供给。[3]
+    views:
+    - position: 一般性制造业集聚可由规模经济与运输成本的相互作用内生：需求吸引企业，企业又扩大当地需求；运输成本足够低、规模经济足够强、制造业份额足够高时，会出现核心—边缘
+      consensus_role: 新经济地理的奠基模型之一；把「为何制造业整体集中」从非正式循环因果写成可分析的均衡条件
+      evidence:
+        label: 一篇 1991 年的理论文章：高度简化的两部门模型与比较静态，不是对真实城市的计量估计
+        note: Krugman 明确说模型极度简化，甚至不讨论特定产业的地方化；其贡献是展示工业组织工具如何形式化经济地理洞见。[1] 文中「循环因果」依赖需求联系（后向／前向联系），外溢是金钱外部性而非诉诸难以观测的纯技术外部性。[1] 对当代服务业主导、思想流动主导的城市，该机制仍是参照系，但不是唯一机制。[3]
+      holders:
+      - name: Paul Krugman
+        identity: 该文作者；文首署名为 Massachusetts Institute of Technology。[1]
+      argument: Krugman 开篇指出：经济地理的事实极为醒目——例如美国人口大部挤在少数都市带——但主流理论长期把国家当成无维度的点。[1] 他的问题不是「某一行业为何在某一小镇」，而是：制造业整体为何会集中在一国的少数地区，其余地区主要充当农业供应者。[1] 机制是：制造业自身也构成需求；生产倾向于落在大市场，而大市场又在生产集中处——这就是 Myrdal 式「循环因果」或 Arthur 式正反馈，并可被前向联系加强。[1] 形式结果表明：高运输成本、小的可流动制造业份额或弱规模经济时，制造业分布跟从农民等「初级阶层」的分布；运输成本下降、制造业份额上升或规模经济增强时，循环因果启动，制造业会集中到率先领先的地区。[1] 对「城市为什么存在」的含义是：即便没有神秘的技术外溢，只要有收益递增与距离成本，空间集中就可以自我强化；反过来，运输极端昂贵时，生产反而贴近分散的需求，城市不必形成。
+      quotes:
+      - text: This paper develops a simple model that shows how a country can endogenously become differentiated into an industrialized "core" and an agricultural "periphery." In order to realize scale economies while minimizing transport costs, manufacturing firms tend to locate in the region with larger demand, but the location of demand itself depends on the distribution of manufacturing. Emergence of a core-periphery pattern depends on transportation costs, economies of scale, and the share of manufacturing in national income.
+        text_zh: 本文建立一个简单模型，说明一个国家如何能内生地分化为工业化的「核心」与农业的「边缘」。为了在实现规模经济的同时最小化运输成本，制造企业倾向于落在需求较大的地区，但需求本身的区位又取决于制造业的分布。核心—边缘格局是否出现，取决于运输成本、规模经济以及制造业在国民收入中的份额。
+        attribution: Paul Krugman, Increasing Returns and Economic Geography
+        locator: Journal of Political Economy 99(3), 1991, 摘要（第 483 页起）
+        ref: 1
+      - text: In an economy characterized by high transportation costs, a small share of footloose manufacturing, or weak economies of scale, the distribution of manufacturing production will be determined by the distribution of the "primary stratum" of peasants. With lower transportation costs, a higher manufacturing share, or stronger economies of scale, circular causation sets in, and manufacturing will concentrate in whichever region gets a head start.
+        text_zh: 在运输成本高、可流动制造业份额小或规模经济弱的经济中，制造业生产的分布将由农民这一「初级阶层」的分布决定。随着运输成本降低、制造业份额提高或规模经济增强，循环因果开始起作用，制造业将集中到哪个地区率先取得领先地位，就集中到哪里。
+        attribution: Paul Krugman, Increasing Returns and Economic Geography
+        locator: 作者页 PDF 文末讨论 Figure 3 的段落（对应 JPE 99(3), 1991, 第 483–499 页正文）
+        ref: 1
+    - position: 行业一旦地方化，邻近本身带来持久优势：知识「在空气中」、配套行业与技能市场共享，使集聚自我维持
+      consensus_role: 集聚机制的古典源头；当代文献常将其概括为马歇尔式外溢，并与 Krugman 的一般性制造业模型互补
+      evidence:
+        label: 经典教科书论述与历史例证，不是因果识别论文
+        note: Marshall 以气候、矿产、燃料等物理条件解释地方化的起因，再用邻近优势解释为何会留下来；例证包括谢菲尔德刀具、斯塔福德郡陶瓷等。[2] 本次打开的是公开文本，未逐页核对纸质版页码，故引语定位到章与节，不虚构页码。
+      holders:
+      - name: Alfred Marshall
+        identity: 《Principles of Economics》作者；本次使用的是 Econlib 公开的 Book IV, Chapter X 文本。[2]
+      argument: Marshall 把集中于某些地方的行业称为地方化工业，并区分起源与持续。起源上，气候、土壤、矿藏与燃料等物理条件往往是主因。[2] 一旦选定地点，邻近从事同一熟练行业的人会带来巨大优势：行业秘诀不再神秘，「仿佛在空气中」，儿童在无意中学会许多；改进会被迅速讨论；一人提出新想法，他人接过并加入自己的建议，于是成为进一步新想法的来源；配套行业在附近成长，提供工具、材料并组织运输。[2] 他还强调技能的常设市场：雇主去可能找到合适技工的地方，工人去有许多雇主需要其技能的地方；孤立工厂即使一般劳动力充足，也常为特殊技能发愁。[2] 这与 Krugman 的金钱外部性模型并不互相取消：Marshall 更直接写知识与劳动匹配；Krugman 则展示即便不诉诸「空气中的秘诀」，需求联系也可驱动一般性集中。[1][2]
+      quotes:
+      - text: 'When an industry has thus chosen a locality for itself, it is likely to stay there long: so great are the advantages which people following the same skilled trade get from near neighbourhood to one another. The mysteries of the trade become no mysteries; but are as it were in the air, and children learn many of them unconsciously. Good work is rightly appreciated, inventions and improvements in machinery, in processes and the general organization of the business have their merits promptly discussed: if one man starts a new idea, it is taken up by others and combined with suggestions of their own; and thus it becomes the source of further new ideas. And presently subsidiary trades grow up in the neighbourhood, supplying it with implements and materials, organizing its traffic, and in many ways conducing to the economy of its material.'
+        text_zh: 当一个行业这样为自己选定了地点之后，它多半会长期留在那里：从事同一熟练行业的人们彼此邻近，所得的利益是如此之大。行业的秘诀不再是秘诀，而仿佛就在空气之中，儿童在不知不觉中学到许多。好的工作得到恰当评价；机器、工艺与企业一般组织方面的发明与改进，其优点会迅速被讨论：若一人提出新想法，他人会接过来并加入自己的建议，于是它成为进一步新想法的来源。不久，配套行业在附近成长起来，为它提供工具与材料，组织其运输，并在许多方面促成其物料的节约。
+        attribution: Alfred Marshall, Principles of Economics, Book IV, Chapter X
+        locator: §3，Econlib 公开文本
+        ref: 2
+    - position: 城市存在还须在空间均衡中理解：集聚提高生产力，但房价与住房供给会吸收或限制人口；当代城市成功更依赖思想流动，而非货物运输成本
+      consensus_role: 把「为何集中」与「集中如何被房价／供给抵消」放在同一框架里的主流城市经济学综述立场
+      evidence:
+        label: 2009 年 NBER 工作论文综述；作者声明工作论文未经同行评议
+        note: 摘要明确：城市经济学家一般接受集聚经济存在，但估计幅度困难；制造业为降低货物运输成本而扎堆，这一力量似乎已不再是驱动当代城市成功的重要因素；现代城市远更依赖密度加速思想流动。[3] 文中关于住房供给弹性的讨论，说明同一生产力冲击可表现为建房／人口或工资与房价。[3] 这不是对「拥挤成本精确数值」的最终测定，而是框架性结论。
+      holders:
+      - name: Edward L. Glaeser、Joshua D. Gottlieb
+        identity: NBER Working Paper 14806 作者；当时分别署名为 Harvard University / NBER 与 Harvard University。[3]
+      argument: Glaeser 与 Gottlieb 把城市经济学的中心问题写成：城市为何存在，以及密集地区为何生产力高得多；并用国家内部收入、密度与房价的共变来回答，因为密度本身是与价格、工资联立决定的结果。[3] 空间均衡要求（至少对边际迁移者）各地福利相等，从而劳动力供给、住房供给与劳动需求共同决定地区人口、工资与价格。[3] 在这一框架里，集聚经济像乘数：外生生产力优势吸引人口，人口又进一步提高生产力；但住房若难以扩张，冲击会更多变成房价与名义收入，而不是城市继续膨胀。[3] 他们对机制的当代判断是：货物运输成本对制造业区位仍有证据，但对解释今日城市比较优势已不那么重要；城市降低人员「运输」成本以及加速思想流动，更为关键。[3] 这直接回应题干里的张力：远程协作变便宜，可能削弱货物型集聚，却未必消除思想与匹配型集聚；而高房价正是空间均衡用来「清算」城市吸引力的价格。
+      quotes:
+      - text: Urban economists generally accept the existence of agglomeration economies, which exist when productivity rises with density, but estimating the magnitude of those economies is difficult. Some manufacturing firms cluster to reduce the costs of moving goods, but this force no longer appears to be important in driving urban success. Instead, modern cities are far more dependent on the role that density can play in speeding the flow of ideas.
+        text_zh: 城市经济学家一般接受集聚经济的存在——即生产力随密度上升——但估计这些经济的幅度是困难的。一些制造企业聚集是为了降低搬运货物的成本，但这一力量似乎已不再是驱动城市成功的重要因素。相反，现代城市远更依赖于密度在加速思想流动方面所能发挥的作用。
+        attribution: Edward L. Glaeser and Joshua D. Gottlieb, The Wealth of Cities
+        locator: NBER Working Paper 14806, 2009, 摘要
+        ref: 3
+      - text: 'Empirical research on cities starts with a spatial equilibrium condition: workers and firms are assumed to be indifferent across space. This condition implies that research on cities is different from research on countries, and that work on places within countries needs to consider population, income and housing prices simultaneously. Housing supply elasticity will determine whether urban success shows up in more people or higher incomes.'
+        text_zh: 对城市的实证研究从空间均衡条件开始：假定工人与企业在空间上无差异。这一条件意味着研究城市不同于研究国家，并且研究一国内的地点需要同时考虑人口、收入与房价。住房供给弹性将决定城市成功是表现为更多的人，还是更高的收入。
+        attribution: Edward L. Glaeser and Joshua D. Gottlieb, The Wealth of Cities
+        locator: NBER Working Paper 14806, 2009, 摘要
+        ref: 3
+    open_parts: Krugman 模型解释的是可贸易制造业的核心—边缘，不是服务业、平台经济或远程办公下的全部城市形态；他自己也说模型过度简化。[1] 集聚弹性的因果估计仍然困难：城市规模与生产力相互决定，工具变量与结构模型结果敏感。[3] 运输与通信成本持续下降时，哪些任务会离心、哪些仍需面对面，是开放的实证问题；高房价究竟主要反映生产力、宜居性还是供给限制，也因城而异。[3] Marshall 的「空气中的秘诀」是机制直觉，不是可直接测量的知识流量。[2]
+    references:
+    - id: 1
+      citation: Krugman, P. (1991). Increasing returns and economic geography. Journal of Political Economy, 99(3), 483–499.
+      url: https://www.princeton.edu/~pkrugman/geography.pdf
+    - id: 2
+      citation: Marshall, A. Principles of Economics, Book IV, Chapter X (“Industrial Organization, Continued. The Concentration of Specialized Industries in Particular Localities”), §3. Public text via Econlib / Library of Economics and Liberty.
+      url: https://www.econlib.org/book-chapters/chapter-bk-ivch-x/
+    - id: 3
+      citation: 'Glaeser, E. L., & Gottlieb, J. D. (2009). The wealth of cities: Agglomeration economies and spatial equilibrium in the United States (NBER Working Paper No. 14806). National Bureau of Economic Research.'
+      url: https://www.nber.org/system/files/working_papers/w14806/w14806.pdf
+- id: 2026-12-05-phil-rawls
+  date: '2026-12-05'
+  category: philosophy
+  title_zh: 在「无知之幕」背后，我们会选择怎样的正义原则？
+  title_en: What principles of justice would we choose behind a veil of ignorance?
+  commentary: 若不知道自己会落在社会的哪一格，还愿不愿接受赢者通吃的规则？这个问题把公平从立场之争转成制度设计的思想实验。
+  source_name: Rawls, A Theory of Justice (1971/revised 1999) — veil of ignorance / two principles
+  source_url: https://plato.stanford.edu/entries/rawls/
+  author: John Rawls
+  source_type: curated
+  tags:
+  - 无知之幕
+  - 正义
+  - 罗尔斯
+  - 政治哲学
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-05'
+    consensus:
+      label: 这是规范政治哲学中的思想实验与原则之争，不是可用民调或实验「结算」的实证共识；罗尔斯主张无知之幕后的各方会选择「作为公平的正义」的两项原则，诺齐克等自由至上论者则拒绝把分配结果图案化并据此再分配，争论持续存在
+      note: 本题以斯坦福哲学百科 Leif Wenar 撰写的「John Rawls」条目（首次发布 2008-03-25；实质性修订标为 2025-09-03；archinfo 推荐引用 Fall 2025 版）为主要转述来源；条目明确说明反映的是罗尔斯对「作为公平的正义」的最终陈述。[1] Rawls《正义论》（1971；修订版 1999）与《作为公平的正义：重述》（2001）全书本次未能打开合法全文，故两原则的英文表述按 SEP §4.3 所引 JF, 42–43 的块引转写，并标明未核全书页码以外的原文；论证结构按 SEP §4.6–4.7 的概述，不从记忆补写未打开段落。[1] 批评侧打开 Eric Mack 撰写的 SEP「Robert Nozick’s Political Philosophy」条目（首次发布 2014-06-22；实质性修订标为 2026-06-03；archinfo 推荐 Summer 2026 版），据其转述 Nozick《无政府、国家与乌托邦》（1974）对终端状态／图案原则与再分配的批评，以及「自由如何打乱图案」的 Wilt Chamberlain 思想实验；ASU 全书本次未打开，引语仅取自 SEP 中已核对的 Nozick 引文块。[2] 因此「共识」只能写成：该思想实验在当代政治哲学中极具影响，但原则选择本身属于规范性争论，不存在统一的实证结算。
+    summary: 罗尔斯把「自由平等公民之间公平的社会合作条款是什么」转写成：在公平条件下，代表这些公民的各方会同意哪些正义原则。原初状态是一次思想实验：每位真实公民有一名代表，各方在对称处境中就基本结构应遵循的原则达成协议；最醒目的设计是「无知之幕」——各方不知道自己所代表公民的种族、阶级、性别、年龄、自然禀赋、完备性学说等，也不知道当下社会的具体政经形态，但知道存在中等匮乏、公民有不同生活计划，以及无争议的一般社会科学事实。幕帘的目的，是不让任意的个人事实左右协议，从而使各方只能按「自由平等公民」来讨价还价。[1] SEP 转述的两项原则（条目引 JF, 42–43）是：第一原则要求人人拥有与他人相同的、充分的平等基本自由体系；第二原则要求社会经济不平等须（a）附属于在公平机会平等条件下向所有人开放的职位，且（b）最有利于处境最不利者（差别原则）。第一原则优先于第二原则；在第二原则内部，公平机会平等优先于差别原则。[1] 在原初状态的论证里，各方首先在罗尔斯两原则与平均功利原则之间比较：罗尔斯主张此处适合用 maximin（最大化最差处境下的基本善），并据此偏向两原则，尤其因为平均功利可能为提高平均效用而限制弱势少数的政治与宗教自由，而各方不愿拿所代表公民的政治地位与最深承诺去赌博。[1] 在第二场比较中，差别原则的形式论证并不诉诸 maximin 或对不确定性的厌恶；论点转向持久合作与相互信任：差别原则对被更好禀赋者的要求，少于「受最低保障约束的平均效用」对处境最差者的牺牲感。[1] 诺齐克则把持有正义写成历史权利（获取、转让与矫正），并批评终端状态原则与图案原则：一旦按某图案把持有分配妥当，人们用自己正当持有去做无害交易（如百万球迷各付 Wilt Chamberlain 二角五分看球），就会打乱原图案；若仍按原图案宣布新格局不正义并强制再分配，就难以说明不正义如何进入，也像在收回人们对其正当持有的处分权。[2] 这把问题从「无知之幕后会选哪套原则」推到「正义是否首先是历史权利，而非不断校正的分配图案」。
+    definitions:
+    - term: 无知之幕（veil of ignorance）
+      text: 原初状态中最醒目的设计：各方被剥夺关于所代表公民的种族、族裔、性别、年龄、收入、财富、自然禀赋、完备性学说等，以及社会当下政经形态的具体信息，以免任意事实左右原则选择；同时仍知道公民有不同学说与生活计划、社会处于中等匮乏，以及无争议的一般事实与科学结论。[1] 对一般读者而言，它是一种「先摘掉身份标签再谈规则」的思想实验装置，用来逼问：若你不知道自己会落在哪一格，还愿不愿接受这套制度。
+    - term: 原初状态（original position）
+      text: 一次把「公平合作条款」转写成「公平条件下的协议」的思想实验：每位真实公民有代表，各方对称、无法威胁或拖延，并在无知之幕后就基本结构的正义原则达成有约束力的协议。[1] 它不是历史上的制宪会议，而是用来聚焦自由、平等与公平观念、并对照我们深思熟虑判断的推理装置。
+    - term: 差别原则（difference principle）
+      text: 罗尔斯第二原则的第二部分：社会经济不平等须对处境最不利的社会成员最为有利。它允许不平等，只要相对完全平等基线而言对人人有利，且尤其改善最差者的处境；不允许富人靠牺牲穷人而更富。[1] 通俗地说：可以有差距，但制度须证明这差距也在抬高底部，而不是赢者通吃。
+    - term: 持有的历史权利／图案原则（historical entitlement / patterned principles）
+      text: 在 Mack 对 Nozick 的概述中，历史权利学说按获取、转让与矫正过程判断持有是否正当；终端状态原则只看分配矩阵的算术特征（如总和最大或最平等），图案原则则要求持有跟踪某种个人特征（如应得或努力）。Nozick 批评（非琐碎的）终端状态与图案原则会与人们对正当持有的自由处分相冲突。[2]
+    milestones:
+    - year: '1971'
+      name: Rawls 发表《正义论》
+      explanation: 'SEP 著录 A Theory of Justice（Cambridge, MA: Harvard University Press），修订版 1999；条目声明其页码引用针对 1971 版，并说明罗尔斯此后在 Political Liberalism（1993）、The Law of Peoples（1999）与 Justice as Fairness（2001）中继续重述「作为公平的正义」。本次未打开 TJ 全书。[1]'
+    - year: '1974'
+      name: Nozick 发表《无政府、国家与乌托邦》
+      explanation: SEP Nozick 条目以其为 Nozick 广为人知的政治哲学著作，并概述其中对最小国家与持有正义的辩护，以及对 Rawls 式再分配直觉的批评。本次未打开 ASU 全书。[2]
+    - year: '2001'
+      name: 《作为公平的正义：重述》刊行
+      explanation: 'SEP 著录 Justice as Fairness: A Restatement，E. Kelly 编，Harvard University Press；§4.3 所引两原则英文表述标注为 JF, 42–43。[1]'
+    views:
+    - position: 在无知之幕背后的原初状态中，代表自由平等公民的各方会同意「作为公平的正义」的两项原则（平等基本自由优先，其次是公平机会平等与差别原则），而不是平均功利或「受最低保障约束的平均效用」
+      consensus_role: 罗尔斯正义论的核心规范性主张；在当代政治哲学中影响巨大，但是否「会」如此选择、以及 maximin 是否适用于第一场比较，仍属规范与方法论争论
+      evidence:
+        label: 规范性思想实验与文本论证；不是实验或民调意义上的证据
+        note: 证据是罗尔斯对其推理装置的设计与两场「根本比较」的论证，经 SEP 概述：第一场比较诉诸对基本自由的 maximin 关切；第二场比较为差别原则提供的是合作与互信理由，并明确说 maximin 与对不确定性的厌恶在此不起作用（SEP 引 JF, xvii, 43, 95, 96）。[1] 本次未打开 TJ/JF 全书，故不能把未核段落写成已核原文；也不能把哲学论证强度误报成实证确认。
+      holders:
+      - name: John Rawls
+        identity: '美国政治哲学家；SEP 记其 1962 年起在 Harvard 任教三十余年，主要著作包括 A Theory of Justice（1971；修订 1999）、Political Liberalism（1993）、The Law of Peoples（1999）、Justice as Fairness: A Restatement（2001）。[1]'
+      - name: Leif Wenar
+        identity: 斯坦福哲学百科「John Rawls」条目作者（archinfo 著录）；条目版权与机构头衔未在本次打开的正文页眉中印出，故不臆造其现职。[1]
+      argument: 若正义原则须对自由平等公民公平，就不能让「我恰好是富人／多数／禀赋强者」这种事实在讨价还价中占便宜。无知之幕把这些事实挡在外面，于是各方只能按基本善去保障所代表公民——尤其不能容忍为抬高平均效用而剥夺少数派的政治与宗教自由。由此，平等基本自由的优先性首先压过平均功利；再在「差别原则」与「最低保障加平均效用」之间，罗尔斯转而强调互惠与公共可接受性：允许禀赋更好者多得，条件是这也有利于处境较差的同胞，而不是让底部感到自己被牺牲掉。[1] 「我们会选择怎样的原则」在此首先是：在这些约束下，哪些原则是理性且合理的协议对象——而不是预测真实立宪会议的投票结果。
+      quotes:
+      - text: The most striking feature of the original position is the veil of ignorance, which prevents arbitrary facts about citizens from influencing the agreement among their representatives.
+        text_zh: 原初状态最醒目的特征是无知之幕，它防止关于公民的任意事实影响其代表之间的协议。
+        attribution: Leif Wenar, “John Rawls,” Stanford Encyclopedia of Philosophy, §4.6
+        locator: SEP entry section 4.6 (live page opened 2026-12-05; substantive revision dated 2025-09-03)
+        ref: 1
+      - text: 'First Principle: Each person has the same indefeasible claim to a fully adequate scheme of equal basic liberties, which scheme is compatible with the same scheme of liberties for all; Second Principle: Social and economic inequalities are to satisfy two conditions: a. They are to be attached to offices and positions open to all under conditions of fair equality of opportunity; b. They are to be to the greatest benefit of the least-advantaged members of society (the difference principle) (JF, 42–43).'
+        text_zh: 第一原则：每个人对一套充分的平等基本自由体系都有同样不可剥夺的主张，该体系须与所有人的同样自由体系相容；第二原则：社会经济不平等须满足两个条件：（a）附属于在公平机会平等条件下向所有人开放的职位与地位；（b）须对处境最不利的社会成员最为有利（差别原则）。（SEP 引 JF, 42–43）
+        attribution: 'John Rawls, Justice as Fairness: A Restatement, as quoted in Wenar, SEP “John Rawls,” §4.3'
+        locator: SEP §4.3 block quotation citing JF, 42–43; the book itself was not opened in this run—wording verified only as it appears on the opened SEP page
+        ref: 1
+    - position: 持有是否正当首先取决于历史的获取与转让过程；把正义写成须不断维护的分配图案（含差别原则一类终端／图案标准），会与人们对正当持有的自由处分相冲突，并在「自由打乱图案」之后无法说明不正义如何进入
+      consensus_role: 对罗尔斯式分配正义最著名的自由至上论批评之一；它挑战的是「无知之幕后应选再分配原则」这一议题设定本身
+      evidence:
+        label: 规范性论证与思想实验（Wilt Chamberlain），经 SEP 转述；ASU 全书未打开
+        note: Mack 概述 Nozick 区分历史权利、终端状态与图案原则，并详述「How Liberty Upsets Patterns」：从假定符合某人偏爱图案的 P1 出发，球迷自愿付费给 Wilt Chamberlain 形成 P2，若仍按原图案宣布 P2 不正义并要求转向 P3，则面临「不正义如何进入」与「是否收回处分权」两难。[2] SEP 中核对的 Nozick 引语带 ASU 页码（如 161–2、167、172）；这些页码来自 SEP 引文，不等于本次打开了 ASU 纸书。
+      holders:
+      - name: Robert Nozick
+        identity: SEP 记其 1938–2002，Columbia 本科、Princeton 博士，1969 年起长期任教于 Harvard；1974 年 Anarchy, State, and Utopia 为其广为人知的政治哲学著作。[2]
+      - name: Eric Mack
+        identity: 斯坦福哲学百科「Robert Nozick’s Political Philosophy」条目作者（archinfo 著录）；条目版权与机构头衔未在本次打开的正文中另行核验，故不臆造现职。[2]
+      argument: 即便在无知之幕后「听起来公平」的图案，一旦落实为人们的正当持有，人们用这些持有去做无害的赠与与交换，就会生成新的持有格局。若正义原则仍命令按原图案切开新格局，第三者凭什么对他人自愿转让的一部分提出分配主张？Nozick 的挑战是：图案原则似乎造出了干涉它们自己所造权利的权利。[2] 因此，对「无知之幕后会选什么」的回答，在批评者看来不能默认「我们在选一个可反复用再分配去维护的分配图案」；也可能是在选一套尊重历史权利的权利约束。
+      quotes:
+      - text: If the people were entitled to dispose of the resources to which they were entitled (under D 1), didn’t this include their being entitled to give it to, or exchange it with Wilt Chamberlain?
+        text_zh: 若人们有权处分其（在 D1 下）有权拥有的资源，这难道不包括他们有权把它送给 Wilt Chamberlain，或与之交换吗？
+        attribution: Robert Nozick, Anarchy, State, and Utopia, as quoted in Mack, SEP “Robert Nozick’s Political Philosophy,” §4.2
+        locator: SEP quotation with parenthetical page 161; ASU book not opened—wording verified on the opened SEP page only
+        ref: 2
+      - text: Patterned distributional principles do not give people what entitlement principles do, only better distributed. They do not give the right to choose what to do with what one has…
+        text_zh: 图案式分配原则并不给人权利原则所给的东西，而只是「分配得更好」。它们并不给予人们对自己所拥有之物去选择做什么的权利……
+        attribution: Robert Nozick, Anarchy, State, and Utopia, as quoted in Mack, SEP §4.2
+        locator: SEP quotation with parenthetical page 167; ASU not opened
+        ref: 2
+    - position: 功利主义把基本结构安排成最大化平均（或总额）效用；在原初状态的第一场比较中，它是罗尔斯明确树立的主要对手，但他认为各方会因基本自由风险而拒绝它
+      consensus_role: 作为罗尔斯论证中的对照传统，而非本题要辩护的结论；用以标明「无知之幕后的选择」在罗尔斯文本里首先是对功利主义的拒斥
+      evidence:
+        label: SEP 对原初状态第一场比较的转述；未打开古典功利主义原著来独立重述其正义观
+        note: SEP §4.7 写明罗尔斯只试图表明其两原则会优于功利原则，并把各方的选择写成两原则对平均功利、以及后来对「受限制的功利」的比较。[1] 边沁、密尔等原著本次未打开，故不把功利主义写成已核原书的精细版本。
+      holders:
+      - name: John Rawls
+        identity: 在 SEP 所述原初状态论证中，把功利主义视为关于正义推理的主要竞争传统，并构造两场根本比较。[1]
+      argument: 若只最大化平均效用，就可能出现「限制弱势少数的政治与宗教自由以利多数」的制度；站在幕帘后、不知道自己是否属于该少数的代表，会觉得这不可接受，因为他们本可用两原则锁定平等自由。[1] 这一对照说明：罗尔斯所设想的「会选择的原则」，首先是一套以基本自由优先、并以互惠约束经济不平等的自由主义平等观，而不是效用加总规则。
+    open_parts: 原初状态的设计是否中立、maximin 是否合理、差别原则与「财产所有民主／福利国家」等制度推论、女性主义与种族正义对理想理论的批评，以及国际「万民法」与国内正义的关系，均超出本题已打开条目的核对范围；TJ/JF/ASU 全书未打开，精细文本争论须回到原书。规范问题上不存在「实验已经证明人们会选差别原则」式的结算。
+    references:
+    - id: 1
+      citation: 'Wenar, Leif. “John Rawls.” The Stanford Encyclopedia of Philosophy (Fall 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.). https://plato.stanford.edu/archives/fall2025/entries/rawls/ (live entry opened: https://plato.stanford.edu/entries/rawls/ ; first published 25 Mar 2008; substantive revision 3 Sep 2025). A Theory of Justice and Justice as Fairness: A Restatement were not opened; JF 42–43 wording taken from the SEP quotation.'
+      url: https://plato.stanford.edu/entries/rawls/
+    - id: 2
+      citation: 'Mack, Eric. “Robert Nozick’s Political Philosophy.” The Stanford Encyclopedia of Philosophy (Summer 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.). https://plato.stanford.edu/archives/sum2026/entries/nozick-political/ (live entry opened: https://plato.stanford.edu/entries/nozick-political/ ; first published 22 Jun 2014; substantive revision dated 3 Jun 2026 on the opened page). Anarchy, State, and Utopia was not opened; Nozick quotations verified only as they appear in the SEP entry.'
+      url: https://plato.stanford.edu/entries/nozick-political/
+- id: 2026-12-05-phil-theseus
+  date: '2026-12-05'
+  category: philosophy
+  title_zh: 若一艘船上的木板被逐一全部更换，它还是原来那艘船吗？（忒修斯之船）
+  title_en: If every plank of a ship is replaced, is it still the same ship? (The Ship of Theseus)
+  commentary: 同一性似乎既依赖物质零件，也依赖延续的历史与功能。这个问题把「什么叫同一个」从直觉逼成必须表态的形而上学选择。
+  source_name: Stanford Encyclopedia of Philosophy, “Identity Over Time” / Plutarch Theseus
+  source_url: https://plato.stanford.edu/entries/identity-time/
+  author: Andre Gallois and Irem Kurtsal (SEP); Plutarch (Theseus)
+  source_type: curated
+  tags:
+  - 同一性
+  - 忒修斯之船
+  - 形而上学
+  - 持存
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-05'
+    consensus:
+      label: 忒修斯之船是历时同一性的经典谜题；学界对「换完全部木板后是否仍是原船」并无单一被接受的答案，而是分化为严格部分同一、宽松延续、四维主义／阶段论等多种表态
+      note: 古代出处以本次打开的 Plutarch《Theseus》23.1（Bernadotte Perrin 英译，Perseus / Lexundria）为准：雅典人保存该船并不断更换旧木料，哲学家遂就其是否仍为同一艘船争论。[1] 当代概念地图以 Andre Gallois 与 Irem Kurtsal 的 SEP 条目 Identity Over Time 为主：其中把忒修斯之船写成非对称裂变式谜题，并分别讨论 Chisholm 的严格／宽松同一性与四维主义（含阶段论）等候选解法。[2] 这些是形而上学选项，不是可由航海史裁决的经验命题。
+    summary: 据 Plutarch，忒修斯与少年们乘返、保全下来的三十桨船，被雅典人保存到 Demetrius Phalereus 时代；他们不时拆去旧木料、换上新而完好的木料，于是这艘船成了哲学家讨论「生长」问题时的常设例证——有人说它仍是同一艘，有人说不是。[1] 在当代分析形而上学中，标准加强版还会设想：拆下的旧木板被重新组装成另一艘船（Reassembly），而逐步更换得到的船叫 Replacement，于是「部分全部相同」与「功能／历史延续」两套直觉打架，并威胁同一性的传递性。[2] 一种回应（Chisholm，经 Butler）区分严格哲学意义上的同一与宽松通俗意义上的同一：严格同一要求部分完全共有，故更换后的船并不严格等于原船；日常说「还是那艘船」用的是宽松意义。[2] 另一种有影响的回应是四维主义：船是贯穿时间的对象，由不同时间部分组成；忒修斯案例中存在可按多种方式切开的、呈 Y 形分支的四维对象，其中不定数量的部分本身也是船。[2] 因此「还是不是原来那艘船」没有唯一常识答案：你选的是对「同一个」的哪一种理论，答案才会跟着固定。
+    definitions:
+    - term: 历时同一性（diachronic identity）
+      text: 对象在不同时间是否为「同一个」的问题。SEP 条目以此组织变化与持存的古典谜题，并区分同时同一性与历时同一性。[2]
+    - term: 严格同一与宽松同一（strict vs loose identity）
+      text: Chisholm（循 Butler）的区分：严格哲学意义上，若 a 与 b 没有全部相同的部分，则不可能严格同一；日常所说的「还是同一个」往往只是宽松通俗意义上的同一，由前后相继的替代者（entia successiva）来支撑。[2]
+    - term: 四维主义／持存（four-dimensionalism / perdurance）
+      text: 主张持久对象在时间上也有部分（时间部分）；经典四维主义者（持存论者）认为对象由这些时间部分组成。阶段论（stage theory / exdurantism）则把日常所指等同于阶段，并用对应体关系谈「将会如何」。[2]
+    - term: Replacement 与 Reassembly
+      text: SEP 对忒修斯之船加强版的标签：逐一换板得到的后期船称 Replacement；用全部旧板重新组装的船称 Reassembly。两套直觉分别拉向「延续」与「物质部分」。[2]
+    milestones:
+    - year: c. 100
+      name: Plutarch 记载忒修斯之船与哲学家争论
+      explanation: 《Theseus》23.1（Perrin 英译，1914）：船被保存并更换木料，成为关于生长／同一性的常设例证。[1]
+    - year: 1969/1976
+      name: Chisholm 发展严格／宽松同一性框架
+      explanation: SEP 引 Chisholm 1969a、1976，用以处理杯柄与忒修斯之船等部分变更案例。[2]
+    - year: 1986/2001–2002
+      name: Lewis 与 Sider／Hawley 的四维主义与阶段论
+      explanation: SEP §4.5 以 Lewis 的经典四维主义与 Sider、Hawley 的阶段论作为历时同一性谜题的主要当代选项之一。[2]
+    views:
+    - position: 历史记载已经把问题定为开放争论：有人主张更换木料后仍是原船，有人主张不是；谜题的力量来自两种日常标准的冲突
+      consensus_role: 问题的古典源头；本身不站队，但规定了后来形而上学必须解释的现象
+      evidence:
+        label: 古代传记中的哲学轶事，不是系统同一性理論
+        note: Plutarch 的叙述目的是记忒修斯传说与雅典风俗，顺带提到哲学家争论；未给出论证细节或他自己的裁决。[1] 英译以 Perrin 的 Loeb 本为准，本次打开 Perseus 与 Lexundria 两处文本交叉核对；Perseus 作 “became a standing illustration”，Lexundria 脱漏冠词 a，引语采用 Perseus 文本。[1]
+      holders:
+      - name: Plutarch
+        identity: 《Parallel Lives》中 Theseus 的作者；英译采用 Bernadotte Perrin（1914）。[1]
+      argument: 文本说：忒修斯与少年们乘之安全返回的三十桨船，被雅典人保存到 Demetrius Phalereus 时代；他们不时取走旧木料，换上新而坚实的木料，于是这艘船成了哲学家讨论生长问题时的常设例证——有人宣称它仍是同一艘，有人宣称不是。[1] 关键不在航海考古学，而在：若持存允许逐步更换部分，「同一个」似乎可以与「没有任何原初物质」并存；若持存要求物质部分，则逐步更换最终毁掉原船。两种标准在日常生活中都有用法，于是出现持久分歧。 当代加强版再引入旧板重装船，使「部分标准」与「延续标准」对打，并凸出传递性压力。[2] 但那是后人对谜题的精确化；Plutarch 原文只记录「是／不是」两造，没有 Reassembly 情节。[1]
+      quotes:
+      - text: The ship on which Theseus sailed with the youths and returned in safety, the thirty-oared galley, was preserved by the Athenians down to the time of Demetrius Phalereus. They took away the old timbers from time to time, and put new and sound ones in their places, so that the vessel became a standing illustration for the philosophers in the mooted question of growth, some declaring that it remained the same, others that it was not the same vessel.
+        text_zh: 忒修斯与那些少年乘之航行并安全返回的那艘船——三十桨船——被雅典人保存到 Demetrius Phalereus 的时代。他们不时取走旧木料，换上新而完好的木料，于是这艘船成了哲学家们在争论「生长」问题时的常设例证：有人宣称它仍是同一艘，有人宣称它已不是同一艘船。
+        attribution: Plutarch, Theseus 23.1, trans. Bernadotte Perrin
+        locator: Perseus Digital Library, Plutarch Theseus ch. 23 sec. 1
+        ref: 1
+    - position: 在严格哲学意义上，部分必须完全共有才同一，故换板后的船并不严格等于原船；日常说「还是那艘」只是宽松同一
+      consensus_role: 用双重意义化解悖论的经典分析策略之一（Chisholm）
+      evidence:
+        label: SEP 对 Chisholm 立场的转述与应用于忒修斯之船；非本次打开的 Chisholm 原书全文
+        note: 论证细节与术语以 Gallois & Kurtsal 的 SEP 条目 §4.3 为准；Chisholm 原著本次未打开，故不引其页码原句，只转述 SEP 已核对的概括，并引用 SEP 自己的句子。[2]
+      holders:
+      - name: Roderick Chisholm（经 SEP 转述）
+        identity: SEP 引其 1969a、1976 等；严格／宽松区分循 Bishop Butler。[2]
+      - name: Andre Gallois、Irem Kurtsal
+        identity: SEP 条目 Identity Over Time 作者。[2]
+      argument: 按 SEP 的转述：Chisholm 认为，若 a 与 b 没有全部相同的部分，则二者不可能在严格哲学意义上同一；因此较早的带柄杯与后来的无柄杯并不严格同一。[2] 但在宽松通俗意义上仍可说「还是那个杯」：由一串前后替代的对象（entia successiva）依次「顶替」日常所指。[2] 应用到忒修斯之船：我们觉得 Replacement 仍是原船，是因为心里想着宽松同一；觉得 Reassembly 够格，则是因为它与原初木板集合满足严格同一的部分要求。被刻画为相继存在者的「忒修斯之船」本身不是真实实体，而是从原船到 Replacement 的材料演替上的逻辑构造。[2] 这样一来，传递性不会在严格同一层面上被破坏，因为 Replacement 并不与原船严格同一。[2]
+      quotes:
+      - text: According to Chisholm, the puzzles we have encountered stem from our conflating strict with loose and popular identity. In the case of Ship of Theseus, we find it intuitive to say that Replacement is the same as the original ship because we have in mind loose and popular identity. We also find Reassembly to be a good fit to be identical to the original since they share all the same parts and so pass the demands of strict identity.
+        text_zh: 据 Chisholm，我们遇到的这些谜题源于把严格同一性与宽松通俗的同一性混为一谈。在忒修斯之船的例子里，我们觉得直觉上可以说 Replacement 与原船是同一艘，因为我们心里想的是宽松通俗的同一性。我们也会觉得 Reassembly 很适合与原船同一，因为它们共享全部相同的部分，从而通过严格同一性的要求。
+        attribution: Andre Gallois and Irem Kurtsal, Identity Over Time
+        locator: SEP 条目 §4.3
+        ref: 2
+      - text: The Ship of Theseus characterized as entia successiva is not real but a logical construction, in a succession of materials that go from the original to Replacement. ... Whatever Chisholm says about the putative identity of the original planks and Reassembly, however, it is clear how according to his view, transitivity of identity is not violated, since Replacement is not strictly identical with the original ship.
+        text_zh: 被刻画为相继存在者（entia successiva）的忒修斯之船并不是真实的，而只是从原船到 Replacement 的材料演替上的逻辑构造。……无论 Chisholm 对原初木板与 Reassembly 的所谓同一性持何说法，按他的观点，同一性的传递性如何不被违反是清楚的：因为 Replacement 与原船并不严格同一。
+        attribution: Andre Gallois and Irem Kurtsal, Identity Over Time
+        locator: SEP 条目 §4.3
+        ref: 2
+    - position: 四维主义把船视为贯穿时间、具有时间部分的对象；忒修斯案例中存在可多切分的 Y 形分支四维对象，从而改写「是不是同一艘」的提问方式
+      consensus_role: 当代持存形而上学中被广泛讨论的主流选项之一；另有阶段论变体
+      evidence:
+        label: SEP §4.5 的概念阐明，引用 Lewis、Heller、Sider、Hawley 等文献传统
+        note: 本次打开的是 SEP 综述，不是 Lewis《On the Plurality of Worlds》或 Sider《Four-Dimensionalism》全书；故引语仅取 SEP 原文，不伪造专著页码。[2] SEP 也记载反对意见（如受 Frank Jackson 启发的论证）：四维主义似乎在纯形而上学层面预设宇宙物质在每一瞬间被「刷新」。[2]
+      holders:
+      - name: David Lewis 等经典四维主义者（经 SEP 转述）
+        identity: SEP §4.5 以 Lewis 1986 等为经典持存论代表；Heller 等被用于忒修斯 Y 形分支图景。[2]
+      - name: Theodore Sider、Katherine Hawley（阶段论）
+        identity: SEP 记载二者为阶段论／外显持存的主要辩护者（Hawley 2001, Sider 2002）。[2]
+      argument: 经典四维主义者会说：对象在时间上延展，正如在空间上延展；所谓「某时刻的船」是其时间部分。在忒修斯案例中，可借助无限制的分体组合原则，承认存在一个 Y 形分支的四维对象，可按不定多种方式切成四维真部分，其中不定数量的部分本身是船——例如「主干加更换支」与「仅主干」「仅更换支」。[2] 于是「换完板后还是不是原船」不再是一个非此即彼的三维实体标签战，而变成：你在用哪个四维部分、哪条历史路径来指称。 阶段论走得更远：日常谈及的对象就是阶段；说桌子十分钟后仍在，是因为现在的阶段与十分钟后的阶段有适当的对应体关系。[2] SEP 强调：四维主义与 Chisholm 的宽松同一并不相同——四维主义下，任何持续一段时间的持存通常要求更短命的时间部分存在；Chisholm 的三维对象在无部分变化时并不需要更短命的三维对象。[2]
+      quotes:
+      - text: Armed with the unrestricted mereological composition principle a four-dimensionalist can say that what there is, in the case of Theseus’ ship, is a Y branching object dividable in an indefinite number of ways into four dimensional proper parts an indefinite number of which are ships. For example the ship consisting of the stem together with the replacement branch has as two of its proper parts a ship consisting of just the stem, and one consisting of just the replacement branch (Heller 1984, 1990, 2000, Lewis 1986.)
+        text_zh: 掌握了无限制的分体组合原则后，四维主义者可以这样说：在忒修斯之船的情形中，存在着的是一个 Y 形分支对象，可用不定多种方式划分成四维真部分，其中不定数量的部分是船。例如，由主干与更换支共同组成的那艘船，其两个真部分可以是：仅由主干组成的船，以及仅由更换支组成的船。
+        attribution: Andre Gallois and Irem Kurtsal, Identity Over Time
+        locator: SEP 条目 §4.5
+        ref: 2
+      - text: The best known example of an asymmetrical fission case is the Ship of Theseus. Over a long period all of the planks composing a certain ship are replaced one by one. Eventually a ship indiscernible from the original, but composed of entirely different planks, results. Call that later ship Replacement. As each plank is removed from the original ship it is used to construct a ship that is constituted from all and only the planks belonging to the original ship.
+        text_zh: 非对称裂变案例中最著名的例子就是忒修斯之船。在很长一段时间里，组成某艘船的全部木板被一块一块更换。最终得到一艘与原船无法分辨、却由完全不同的木板组成的船。把这艘后来的船叫做 Replacement。每当一块木板从原船上被取下，它就被用来建造一艘由且仅由原船木板构成的船。
+        attribution: Andre Gallois and Irem Kurtsal, Identity Over Time
+        locator: SEP 条目（Ship of Theseus 加强版设定段）
+        ref: 2
+    open_parts: 「严格物质部分」「历史／功能延续」「四维路径／阶段」等标准之间的选择，依赖更广的本体论承诺，没有实验室式的单一判决。[2] 旧板重装情节是现代精确化，不宜读回 Plutarch 原文。[1] 暂时同一性、相对同一性、构成论与阶段论等另外的分支，SEP 有专节，本题未逐一展开；任一完整立场还需处理雕像与泥团、人格裂变等姊妹谜题。[2] 语言直觉本身可被理论修正：不同理论会预测不同的「普通说话」该如何重新诠释。
+    references:
+    - id: 1
+      citation: 'Plutarch. Theseus 23.1. In Plutarch’s Lives, Vol. I, trans. Bernadotte Perrin. Cambridge, MA: Harvard University Press; London: William Heinemann, 1914. Perseus Digital Library.'
+      url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0067%3Achapter%3D23%3Asection%3D1
+    - id: 2
+      citation: Gallois, A., & Kurtsal, I. Identity over time. In E. N. Zalta & U. Nodelman (Eds.), The Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/identity-time/
+      url: https://plato.stanford.edu/entries/identity-time/
+- id: 2026-12-05-psych-confirm
+  date: '2026-12-05'
+  category: psychology
+  title_zh: 人们为什么更愿意寻找能证实自己已有看法的信息？（确认偏误）
+  title_en: Why do people seek information that confirms what they already believe? (Confirmation bias)
+  commentary: 若推理常被用来捍卫而非检验信念，那「更多信息」本身就不保证更接近真相。这个问题连接实验室推理任务与公共争论中的各说各话。
+  source_name: 'Nickerson, “Confirmation Bias: A Ubiquitous Phenomenon in Many Guises”, Review of General Psychology 1998'
+  source_url: https://pages.ucsd.edu/~mckenzie/nickersonConfirmationBias.pdf
+  author: Raymond S. Nickerson
+  source_type: curated
+  tags:
+  - 确认偏误
+  - 推理
+  - 认知偏误
+  - 沃森
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-05'
+    consensus:
+      label: 在假设检验与证据搜寻的实验室传统中，人们常表现出偏爱与已有假设一致的证据、并较少主动寻求否证——这一现象被广泛讨论并称为确认偏误；但「确认偏误」涵盖多种机制，且正向检验策略并不在一切条件下都等于非理性，标签不宜不加区分地套用
+      note: '本题主文献为 Raymond S. Nickerson 1998 年发表于 Review of General Psychology 第 2 卷第 2 期第 175–220 页的综述；作者署名为 Tufts University。任务给定的 psy2.ucsd.edu URL 本次 TLS 失败；全文由同路径镜像 https://pages.ucsd.edu/~mckenzie/nickersonConfirmationBias.pdf 打开并核对（PDF 46 页）。[1] 经典实验打开 P. C. Wason 1960 年 “On the failure to eliminate hypotheses in a conceptual task,” Quarterly Journal of Experimental Psychology 12(3): 129–140（作者署 Medical Research Council Industrial Psychology Research Group, University College, London）；MIT 托管 PDF 已打开。[2] Nickerson 同时综述了选择任务、社会判断中的证据加权，以及 Klayman 与 Ha（1987）的正向检验策略解释；Klayman & Ha 原文本次未单独打开，相关论点仅按 Nickerson 的转述与评论来写，并标明转述关系。[1]'
+    summary: Nickerson 把心理学文献中通常所谓的确认偏误，概括为以偏袒既有信念、预期或手头假设的方式去寻求或解释证据；他强调自己关心的多半是不自觉的选择性，而不是律师式的故意一面之词。[1] 在规则发现传统里，Wason（1960）的 2-4-6 任务要求被试发现实验者心中的三元组规则：种子例子是 2-4-6，正确规则是「三个递增的数」，但被试常猜想更窄的规则（如依次偶数）并主要生成自己认为符合该猜想的例子。Wason 报告：29 名被试中，6 人在未曾给出错误结论的情况下达到正确结论，13 人曾给出一个错误结论，9 人给出两个或更多错误结论，1 人未给出任何结论；多次给出错误结论者表现为不能或不愿检验自己的假设。[2] Nickerson 指出，可把这类结果看成正向检验策略的表现：人们用自己认为具有假设属性的例子来做检验（他转述 Klayman & Ha, 1987）。当假设规则的实例集是正确规则实例集的真子集时，只做正向检验往往发现不了错误；在相反的集合关系下，正向检验却可能碰巧提供否证信息。因此，「只找能证实的例子」有时是默认启发式的过度使用，而不必在每一次上都等于有动机的自我欺骗。[1] 另一条线索是动机性确认：在已有立场或愿望介入时，人们更可能去搜集、加权重支持性证据并贬低反证。Nickerson 区分有动机与无动机的形式，并引用包括 Bacon 在内的思想史观察；但他也提醒，确认偏误一词在文献中覆盖多种具体现象，需要分清是搜寻、解释还是记忆与加权上的偏向。[1]
+    definitions:
+    - term: 确认偏误（confirmation bias）
+      text: 按 Nickerson 的用法：以偏袒既有信念、预期或手头假设的方式去寻求或解释证据；作为属概念，它统摄若干更具体的、对假设或信念的不当撑腰。[1] 对一般读者而言，就是更愿意看到「我是对的」的信息，并容易把暧昧信息读成支持自己。
+    - term: 正向检验策略（positive-test strategy）
+      text: Nickerson 转述 Klayman 与 Ha（1987）：用「假设事件被预期发生的条件」或「已知发生的实例」来检验假设——即挑选自己认为符合假设的例子来问「是不是这样」。它不等于在逻辑上故意逃避否证，但在某些集合关系下会系统性地发现不了错误规则。[1] 通俗地说：你老是拿「我觉得算数的例子」去问，而很少拿「我觉得不算数的例子」去撞墙。
+    - term: 枚举归纳／排除归纳（enumerative vs eliminative induction）
+      text: Wason（1960）开篇把问题写成：聪明人在简单概念任务里，是主要只寻求确认证据（枚举归纳），还是同时寻求确认与否证证据（排除归纳）；实验被设计成「只靠确认证据几乎必错」，因为正确概念被许多更醒目的概念所蕴含，且可能实例的宇宙是无限的。[2]
+    milestones:
+    - year: '1960'
+      name: Wason 发表 2-4-6 规则发现实验
+      explanation: Quarterly Journal of Experimental Psychology, 12(3), 129–140。把「未能排除假设」写成可观察的实验室现象，并讨论其与科学思维的关联。[2]
+    - year: 1966/1968
+      name: Wason 选择任务进入推理研究
+      explanation: Nickerson 综述把四卡片选择任务作为形式推理中确认偏误讨论的核心范式之一，并引用 Wason 1968 等；本次未打开选择任务原始论文全文，细节仅按 Nickerson 的转述使用，不从记忆补写未核数据。[1]
+    - year: '1998'
+      name: Nickerson 发表确认偏误综述
+      explanation: Review of General Psychology, 2(2), 175–220。系统梳理该标签下的多种现象、解释与效用问题。[1]
+    views:
+    - position: 人们在检验假设时，常常寻求或过度加权与已有信念／手头假设一致的证据，而较少自发地寻求否证；这种偏向足够普遍，足以成为人类推理误差讨论中的核心候选
+      consensus_role: 认知心理学与推理研究中的主流描述性概括（Nickerson 综述所代表的文献共识方向）；具体效应大小随任务而异
+      evidence:
+        label: 权威综述 + 经典实验室实验；不是单一效应量的元分析结算
+        note: Nickerson 开篇即把确认偏误写成人类推理文献中最广为人知、最被广泛接受的推断误差概念之一，并引用 Evans（1989）的类似判断；综述覆盖规则发现、选择任务、社会判断等。[1] Wason（1960）提供早期实验演示：在 n=29 的智能年轻成人样本上，多数被试至少宣布过错误规则，且多次错误者显得不能或不愿检验假设。[2] 这支持「偏爱确认性检验」的存在性，但 1960 年样本小、任务特殊，不能直接外推为一切公共争论中的唯一机制。
+      holders:
+      - name: Raymond S. Nickerson
+        identity: 1998 年综述作者，署名为 Tufts University，Department of Psychology（文内通信地址）。[1]
+      - name: P. C. Wason
+        identity: 1960 年论文作者，署名为 Medical Research Council Industrial Psychology Research Group, University College, London。[2]
+      argument: 若推理的默认动作是「找更多能说得通的例子」，而正确规则往往比最初猜想更宽，那么确认性抽样会让人反复得到「对了」的反馈，却永远撞不到反例——Wason 的任务正是把这种结构做进实验室。[2] Nickerson 进一步把同类偏向连到更广的寻求与解释证据方式：不自觉的选择性本身，就可以在个体、群体与国家之间制造大量各说各话，即便没有人在故意造假。[1]
+      quotes:
+      - text: Confirmation bias, as the term is typically used in the psychological literature, connotes the seeking or interpreting of evidence in ways that are partial to existing beliefs, expectations, or a hypothesis in hand.
+        text_zh: 在心理学文献的通常用法中，确认偏误指的是：以偏袒既有信念、预期或手头假设的方式去寻求或解释证据。
+        attribution: 'Raymond S. Nickerson, “Confirmation Bias: A Ubiquitous Phenomenon in Many Guises,” Review of General Psychology, 1998'
+        locator: abstract, p. 175 (PDF text layer)
+        ref: 1
+      - text: Six out of 29 subjects reached the correct conclusion without previous incorrect ones, 13 reached one incorrect conclusion, nine reached two or more incorrect conclusions, and one reached no conclusion. The results showed that those subjects, who reached two or more incorrect conclusions, were unable, or unwilling to test their hypotheses.
+        text_zh: 29 名被试中，6 人在未曾给出错误结论的情况下达到正确结论，13 人达到一个错误结论，9 人达到两个或更多错误结论，1 人未达任何结论。结果表明，那些达到两个或更多错误结论的被试不能、或不愿检验自己的假设。
+        attribution: P. C. Wason, “On the failure to eliminate hypotheses in a conceptual task,” 1960
+        locator: abstract (opened MIT-hosted PDF of QJEPS 12:129–140)
+        ref: 2
+    - position: 许多「确认」现象可理解为默认的正向检验策略：人们用自己认为符合假设的例子来检验；该策略在一些现实条件下有效，但人们往往过度依赖它，且在假设实例集为正确规则真子集时特别容易失败
+      consensus_role: 对「一律斥为非理性确认偏误」的重要修正性解释；要求区分逻辑否证策略与启发式的信息搜寻
+      evidence:
+        label: 综述对 Klayman & Ha（1987）的转述与评论；Klayman & Ha 原文未打开
+        note: Nickerson 专节 “Positive-Test Strategy or Positivity Bias” 转述：正向检验是考虑假设事件被预期发生的条件，或检查已知发生实例是否具备假设条件；其有效性取决于假设规则与正确规则的集合关系；若干研究者主张不宜把正向检验必然视为有偏搜集，因为它并不排除否定答案。[1] Nickerson 也写到：人们一般选择与自己相信为正确的规则一致的测验项，很少带着否证意图去选题；并把 Wason（1960）的 triplets 结果视为正向检验策略的表现。[1] 由于未打开 Klayman & Ha 原文，此处不引用其未核页码或未核原句。
+      holders:
+      - name: Raymond S. Nickerson
+        identity: 在 1998 年综述中转述并评论 Klayman 与 Ha（1987）的正向检验策略框架。[1]
+      argument: 「为什么找能证实的信息」不必总写成「因为想自欺」。更弱、也更常成立的描述是：检验假设时，人默认去碰「若我是对的、就会是这样」的例子。当世界结构让这类例子也能带来否定反馈时，策略并不糟；当正确规则更宽、你的猜想更窄时，你就会在一片「确认」里迷路——这正是 2-4-6 任务的结构教训。[1][2] 因此，政策与教育上更有用的问题也许是：如何提示人们去考虑替代假设、或去抽「我认为不符合」的例子，而不是只道德指责「你有确认偏误」。
+      quotes:
+      - text: One could view the results that Wason (1960) originally obtained with the number-triplet task, which constituted the point of departure for much of the subsequent work on confirmation bias, as a manifestation of the positive-test strategy, according to which one tests cases one thinks likely to have the hypothesized property (Klayman & Ha, 1987).
+        text_zh: 可以把 Wason（1960）在数字三元组任务上最初得到的、并成为此后大量确认偏误研究出发点的结果，看成正向检验策略的一种表现：按照该策略，人们去检验自己认为很可能具有假设属性的例子（Klayman & Ha, 1987）。
+        attribution: Raymond S. Nickerson, 1998
+        locator: p. 201 region (PDF text layer; page header “CONFIRMATION BIAS 201”)
+        ref: 1
+    - position: 「确认偏误」标签涵盖故意的案件构建与不自觉的选择性等多种现象；若把一切与己方一致的证据搜寻都叫确认偏误，会削弱概念的判别力，也忽略有动机与无动机形式的差别
+      consensus_role: 综述作者的概念澄清与审慎评论；提醒下游讨论不要把标签用成万能归因
+      evidence:
+        label: 同一篇综述中的概念区分；非独立的计量研究
+        note: Nickerson 开篇区分公正评估证据与为已有结论构建案件，并区分有意识的片面构建与不自觉的塑形；他写明本文与心理学家通常用法更接近后者。[1] 他也讨论效用／无效用问题，并指出该偏向看起来足够强、足够普遍，以至于可能解释大量争端——这是修辞强度很高的综述判断，不是新的因果识别。
+      holders:
+      - name: Raymond S. Nickerson
+        identity: 同上，Tufts University。[1]
+      argument: 律师的工作就是确认某一立场；科学家与公民若在不自知时做了类似的选择性，才是 Nickerson 意义上的确认偏误。公共争论里「各看各的信息源」可能混杂着动机性推理、正向检验启发式、以及纯粹的暴露结构（算法推荐、社群分隔）。把所有这些都收成同一个道德化标签，既不精确，也帮不上设计「如何让否证更容易被碰到」的制度问题。[1]
+    open_parts: 确认偏误与动机性推理、信念回音室、贝叶斯理性模型之间的边界仍在争论；选择任务上内容效应与社会交换解释等大量后续文献本次仅部分经 Nickerson 转述。Klayman & Ha（1987）与 Wason 选择任务原文未打开，精细实验数字以已打开的 Wason（1960）与 Nickerson（1998）为准。
+    references:
+    - id: 1
+      citation: 'Nickerson, Raymond S. “Confirmation Bias: A Ubiquitous Phenomenon in Many Guises.” Review of General Psychology 2, no. 2 (1998): 175–220. Opened via https://pages.ucsd.edu/~mckenzie/nickersonConfirmationBias.pdf (the task URL https://psy2.ucsd.edu/~mckenzie/nickersonConfirmationBias.pdf failed TLS in this run). Author affiliation on the paper: Tufts University.'
+      url: https://pages.ucsd.edu/~mckenzie/nickersonConfirmationBias.pdf
+    - id: 2
+      citation: 'Wason, P. C. “On the Failure to Eliminate Hypotheses in a Conceptual Task.” The Quarterly Journal of Experimental Psychology 12, no. 3 (1960): 129–140. https://doi.org/10.1080/17470216008416717 . Opened PDF: https://web.mit.edu/curhan/www/docs/Articles/biases/12_Quarterly_J_Experimental_Psychology_129_(Wason).pdf'
+      url: https://web.mit.edu/curhan/www/docs/Articles/biases/12_Quarterly_J_Experimental_Psychology_129_(Wason).pdf
+- id: 2026-12-05-psych-mindset
+  date: '2026-12-05'
+  category: psychology
+  title_zh: 「成长型心智」真的能提升学业成绩吗？
+  title_en: Does a growth mindset improve academic achievement?
+  commentary: 把能力看成可塑，听起来既善意又廉价；真正难的是效应有多大、在什么条件下、能否被大规模干预稳定复制。
+  source_name: Yeager et al., “A national experiment reveals where a growth mindset improves achievement”, Nature 2019
+  source_url: https://www.nature.com/articles/s41586-019-1466-y
+  author: David S. Yeager et al.
+  source_type: curated
+  tags:
+  - 成长型心智
+  - 干预
+  - 可复制性
+  - 教育心理
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-05'
+    consensus:
+      label: 有正面的大规模、预注册国家样本实验显示：短时在线成长型心智干预可提高美国九年级低成就学生的核心课程 GPA，并提高十年级高等数学选课率，且效应依赖于学校同伴规范等情境；但 2018 年元分析表明，心智与成绩的相关以及干预对成绩的平均效应整体偏弱——不能写成「已证实万能」
+      note: 正面证据主文献为 Yeager 等 2019 年 Nature 论文（开放获取；DOI 10.1038/s41586-019-1466-y），第一作者 David S. Yeager 署 University of Texas at Austin，末位作者 Carol S. Dweck 署 Stanford University；全文 HTML 与 PDF 均已打开。[1] 平均效应与边界条件的审慎证据为 Sisk, Burgoyne, Sun, Butler 与 Macnamara 2018 年 Psychological Science 两篇元分析（29(4):549–571；DOI 10.1177/0956797617739704）；作者单位为 Case Western Reserve University 与 Michigan State University；机构托管 PDF 已打开。[2] Dweck 与 Yeager 2019 年 Perspectives on Psychological Science 回顾文章本次多次尝试打开 PDF 失败（站点挑战／非 PDF 响应），故不从该文取引语；心智定义以 Yeager 等 2019 正文中的操作化表述为准。[1]
+    summary: 「成长型心智」干预把智力能力教成可因努力、策略与求助而发展，而不是固定不变。Yeager 等在美国全国代表的高中样本中，用时不足一小时的在线干预，检验它能否改善九年级成绩与后续高阶课程选择；分析预注册，并由独立数据处理与盲法贝叶斯分析交叉核对。[1] 对先前成绩处于本校中位数及以下的低成就学生（n = 6,320，k = 65 校），干预组核心课程 GPA 平均高 0.10 分（95% CI 0.04–0.16；标准化均值差约 0.11）。数学与科学 GPA 的次要分析得到同样的 B = 0.10。全文队列中，十年级修读高等数学（代数 II 或更高）的可能性提高约 3 个百分点（n = 6,670，k = 41）。作者还报告：干预改变自我报告心智的效应跨校较同质，但 GPA 效应跨校异质，且在同伴规范与干预讯息更一致的学校更易维持成绩效应。[1] 另一方面，Sisk 等 2018 年第一项元分析（k = 273，N = 365,915）估计成长型心智与学业成绩的平均相关仅为 r = .10（95% CI [.08, .13]）；第二项元分析（k = 43，N = 57,155）估计干预对成绩的平均标准化均差为 d = 0.08（95% CI [0.02, 0.14]）。作者明确写整体效应弱，但部分结果支持理论中的条件性主张：低社会经济地位或学业高风险学生更可能受益（例如低 SES 子组干预 d = 0.34，但效应量数很少）。[2] 把两套证据放在一起：成长型心智不是对所有学生、所有学校都有大而稳的「成绩神药」；更审慎的结论是——短时干预可以在全国尺度上对目标子群产生小到中等、且依赖情境的增益，而跨越全部文献的平均效应仍然偏小。
+    definitions:
+    - term: 成长型心智／固定型心智（growth vs fixed mindset）
+      text: 在 Yeager 等 2019 的操作化表述中，成长型心智干预针对青少年关于智力本质的信念，使学生把智力能力看成能够随专注努力、尝试新策略与适当求助而成长，而不是固定的；固定型心智则把智力看成固定，并可能把「感到困难、需要努力」解读为缺乏天赋、不太可能成功。[1] 对一般读者而言：成长型是「还能练」；固定型是「就这样了」。
+    - term: 心智干预（mind-set intervention）
+      text: 旨在改变学生对属性可塑性信念、并进而影响学业行为与成绩的标准化讯息或课程模块。Yeager 等评估的是短时、在线、可扩展版本；Sisk 等元分析则汇总各类心智干预对成绩的效应。[1][2]
+    - term: 效应异质性（heterogeneity of treatment effects）
+      text: 同一干预在不同学校或学生子群中效应大小不同。Yeager 等预见到心智自我报告的改变较同质，而低成就学生 GPA 效应会因学校正式资源与同伴挑战规范等而异质，并对此做了检验。[1]
+    milestones:
+    - year: '2018'
+      name: Sisk 等发表两篇心智—成绩元分析
+      explanation: Psychological Science, 29(4), 549–571。报告相关与干预平均效应均弱，并考察 SES、学业风险等调节因素。[2]
+    - year: '2019'
+      name: Yeager 等发表全国代表样本的 Nature 实验
+      explanation: Nature, 573, 364–369（开放获取；在线发表 2019-08-07）。在可推广样本上估计短时在线干预的效应及其学校情境调节。[1]
+    views:
+    - position: 短时在线成长型心智干预可以提升低成就青少年的核心课程成绩，并提高随后高等数学选课率；成绩增益在同伴规范与干预讯息更一致的学校更容易出现
+      consensus_role: 目前最有力的大规模随机证据之一（预注册、国家代表样本、独立处理与盲法稳健分析）；支持的是「有条件的小效应」，不是普遍大效应
+      evidence:
+        label: 一项全国代表高中样本中的随机干预实验；低成就 GPA 分析 n=6,320
+        note: 低成就组核心 GPA：B = 0.10 分（95% CI 0.04–0.16），s.e. = 0.03，n = 6,320，k = 65，t = 3.51，P = 0.001，SMD ≈ 0.11。[1] 作者把「成绩不良率」（GPA&lt;2.0）映射为政策指标，并估计相对风险降低约 11%（从 46% 到 41% 的模型估计）；这一外推依赖模型与定义，应与主效应分开理解。[1] 十年级高等数学选课：提升 3 个百分点（95% CI 0.01–0.04），n = 6,670，k = 41，t = 3.18，P = 0.001，控制组基线约 33%。[1] 跨校：心智自我报告效应变异不显著，低成就 GPA 效应变异显著；作者强调学校情境（含同伴挑战规范）的维持作用。[1]
+      holders:
+      - name: David S. Yeager
+        identity: 2019 年 Nature 论文第一作者，署 University of Texas at Austin。[1]
+      - name: Carol S. Dweck
+        identity: 同文末位作者，署 Stanford University；成长型心智研究传统的代表学者之一（身份以该文署名单位为准）。[1]
+      argument: 若心智信念会影响学生是否把困难解读为「能练」还是「没天赋」，那么在升入中学、成绩容易下滑的窗口期，一次可扩展的信念干预就可能改变学习行为；但行为能否变成分数，还取决于学校是否提供可抓住的学习机会，以及同伴是否支持挑战寻求。[1] Yeager 等的贡献，是在「全国可推广」样本上把这句话写成预注册的、带异质性的估计，而不是只在便利样本里报一个平均正效应。
+      quotes:
+      - text: Here we show that a short (less than one hour), online growth mindset intervention—which teaches that intellectual abilities can be developed—improved grades among lower-achieving students and increased overall enrolment to advanced mathematics courses in a nationally representative sample of students in secondary education in the United States.
+        text_zh: 我们在此表明：一次短时（不足一小时）、在线的成长型心智干预——教导智力能力可以发展——在美国中等教育阶段具有全国代表性的学生样本中，提高了低成就学生的成绩，并提高了总体的高等数学课程选修率。
+        attribution: David S. Yeager et al., Nature, 2019
+        locator: Abstract
+        ref: 1
+      - text: In line with our first major prediction, lower-achieving adolescents earned higher GPAs in core classes at the end of the ninth grade when assigned to the growth mindset intervention, B = 0.10 grade points (95% confidence interval = 0.04, 0.16), s.e. = 0.03, n = 6,320, k = 65, t = 3.51, P = 0.001, standardized mean difference effect size of 0.11, relative to comparable students in the control condition.
+        text_zh: 与我们的首要预测一致：被分配到成长型心智干预的低成就青少年，在九年级结束时核心课程 GPA 更高，B = 0.10 分（95% 置信区间 0.04, 0.16），s.e. = 0.03，n = 6,320，k = 65，t = 3.51，P = 0.001，标准化均值差效应量为 0.11，相对于对照组中可比的学生。
+        attribution: Yeager et al., 2019
+        locator: section “Average effects on core course GPAs”
+        ref: 1
+    - position: 综观已发表与未发表文献，心智与成绩的相关以及心智干预对成绩的平均效应都偏弱；理论更可能在特定高风险／低 SES 子群中得到有限支持，而不是对一般学生普遍产生大效应
+      consensus_role: 元分析层面的审慎结论；用来校准「全国实验报了正效应」之后的期望值
+      evidence:
+        label: 两项元分析（相关 k=273；干预 k=43）；作者报告整体弱效应与高异质性
+        note: 相关：平均 r = .10，95% CI [.08, .13]；若假定心智测量信度 .80，校正后约 r = .12。273 个效应量中 58% 与零无显著差异，6% 显著为负，37% 显著为正；I² ≈ 96%，异质性很大。[2] 干预：平均 d = 0.08，95% CI [0.02, 0.14]，p = .010；中等异质性 I² ≈ 43%。调节分析中，低 SES（仅 7 个效应量）d = 0.34；高风险子组在某些设定下出现边界显著的更大效应，但低／中风险子组不显著。[2] 摘要明确写 Overall effects were weak for both meta-analyses。[2]
+      holders:
+      - name: Victoria F. Sisk
+        identity: 2018 年 Psychological Science 论文第一作者，署 Department of Psychological Sciences, Case Western Reserve University。[2]
+      - name: Brooke N. Macnamara
+        identity: 通信作者，署 Case Western Reserve University（文内通信地址）。[2]
+      - name: Alexander P. Burgoyne
+        identity: 共同作者，署 Department of Psychology, Michigan State University。[2]
+      argument: 即便存在机制上说得通的信念—动机—成绩路径，真实教育现场仍充满课程、家庭、同伴与测量噪声；把大量研究平均起来，信号就会变小。Sisk 等的结果并不「否证」Yeager 等的国家实验，而是提醒：从「某次设计良好的干预在目标子群与匹配情境中有效」推到「心智干预普遍能提升学业成绩」，中间隔着效应异质性与发表／实施差异。[2][1]
+      quotes:
+      - text: Overall effects were weak for both meta-analyses. However, some results supported specific tenets of the theory, namely, that students with low socioeconomic status or who are academically at risk might benefit from mind-set interventions.
+        text_zh: 两项元分析的总体效应都偏弱。不过，部分结果支持该理论的某些具体主张，即社会经济地位低或学业处于风险中的学生，有可能从心智干预中获益。
+        attribution: Victoria F. Sisk et al., Psychological Science, 2018
+        locator: Abstract
+        ref: 2
+      - text: The meta-analytic average standardized mean difference (i.e., the average of various population effects) in academic achievement between students receiving a growth-mind-set intervention and students in control groups is d = 0.08, 95% CI = [0.02, 0.14], p = .010.
+        text_zh: 接受成长型心智干预的学生与对照组学生在学业成绩上的元分析平均标准化均差（即各总体效应的平均）为 d = 0.08，95% CI = [0.02, 0.14]，p = .010。
+        attribution: Sisk et al., 2018
+        locator: Meta-Analysis 2 results section (opened PDF text)
+        ref: 2
+    - position: 关键问题应从「是否有效」细化为「对谁、在什么学校情境下、多大幅度」；平均弱效应与国家样本中的局部正效应可以同时成立
+      consensus_role: 把 Yeager 与 Sisk 两线证据合成后的方法论立场；避免在「神药」与「全假」之间二选一
+      evidence:
+        label: 对已打开的国家实验与元分析的综合解读；不是第三项独立研究
+        note: Yeager 等主动以异质性与同伴规范调节作为研究目标，并警告许多初期有效的干预在扩大时平均效应变弱。[1] Sisk 等则提供文献平均图像与调节线索，但部分关键子组效应量数量很少，估计不稳定。[2]
+      holders:
+      - name: David S. Yeager et al.
+        identity: 在 2019 年 Nature 文中把「异质性／情境机制」写成与主效应并列的科学目标。[1]
+      - name: Sisk et al.
+        identity: 在 2018 年元分析中同时估计平均效应与「在何种情形下」的调节因素。[2]
+      argument: 「成长型心智真的能提升学业成绩吗？」若期望的是普适、稳定、中等以上的主效应，元分析的回答偏冷淡；若期望的是「可扩展短时干预能否在全国样本的目标子群与匹配规范中造成可检测的成绩与选课变化」，Yeager 等给出谨慎的肯定。[1][2] 对政策来说，这意味着：可以在明确目标人群与学校条件的前提下试点，并继续用预注册与代表性样本检验；不宜把心智模块当成低成本替代课程与教学投入的万能方案。
+    open_parts: 长期追踪（不止十年级选课）、课堂实施变异、教师心智与同伴规范的因果操纵、以及不同国家教育系统中的可迁移性，仍需更多研究。Dweck/Yeager 2019 回顾全文本次未打开；更早的实验室与小规模现场实验细节以已打开的 Yeager（2019）与 Sisk（2018）为限。
+    references:
+    - id: 1
+      citation: 'Yeager, David S., Paul Hanselman, Gregory M. Walton, Jared S. Murray, Robert Crosnoe, Chandra Muller, Elizabeth Tipton, et al. “A National Experiment Reveals Where a Growth Mindset Improves Achievement.” Nature 573 (2019): 364–369. https://doi.org/10.1038/s41586-019-1466-y . Open access article and PDF opened (https://www.nature.com/articles/s41586-019-1466-y ).'
+      url: https://www.nature.com/articles/s41586-019-1466-y
+    - id: 2
+      citation: 'Sisk, Victoria F., Alexander P. Burgoyne, Jingze Sun, Jennifer L. Butler, and Brooke N. Macnamara. “To What Extent and Under Which Circumstances Are Growth Mind-Sets Important to Academic Achievement? Two Meta-Analyses.” Psychological Science 29, no. 4 (2018): 549–571. https://doi.org/10.1177/0956797617739704 . Opened PDF: https://artscimedia.case.edu/wp-content/uploads/sites/141/2018/10/03145228/Sisk-et-al.-2018.pdf'
+      url: https://artscimedia.case.edu/wp-content/uploads/sites/141/2018/10/03145228/Sisk-et-al.-2018.pdf
+- id: 2026-12-05-sci-measurement
+  date: '2026-12-05'
+  category: science
+  title_zh: 量子力学中的「测量问题」是什么？波函数如何与确定的结果联系起来？
+  title_en: What is the measurement problem in quantum mechanics?
+  commentary: 同一套线性方程既能极准地预言干涉，又似乎说不清一次测量为何只留下一个结果。问题卡在形式体系与经验之间。
+  source_name: Stanford Encyclopedia of Philosophy entry on Measurement in Quantum Theory
+  source_url: https://plato.stanford.edu/entries/qt-measurement/
+  author: Henry Krips (retired SEP entry); overview now in Wayne Myrvold, “Philosophical Issues in Quantum Theory”
+  source_type: curated
+  tags:
+  - 测量问题
+  - 量子力学
+  - 波函数坍缩
+  - 多世界
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-05'
+    consensus:
+      label: 测量问题被广泛承认为量子理论基础中的核心困难；对如何解决——坍缩、隐变量、多世界、认识论／工具主义等——物理学与科学哲学界并无实验已裁决的共识解释
+      note: 现行 SEP 条目《Philosophical Issues in Quantum Theory》（Wayne Myrvold）开篇即写：尽管量子理论是当代物理学的核心部分，物理学家与物理学哲学家对经验成功究竟告诉我们什么并无共识。[1] 原「Measurement in Quantum Theory」条目已退役，本次打开其 Summer 2016 存档（作者 Henry Krips）与取代它的 Myrvold 概述条目；另打开 Lev Vaidman 的 SEP「Many-Worlds」条目，以及 Maximilian Schlosshauer 关于退相干与测量问题的 Reviews of Modern Physics 综述之 arXiv 全文。[2][3][4] Myrvold 明确：主流进路都与既有观测相容；坍缩理论原则上可在尚未做过的实验上偏离量子概率，从而可被经验区分，但「哪一种解释正确」尚未由实验关闭。[1]
+    summary: 「测量问题」指的是：若把量子态的线性（薛定谔）演化认真应用到包含测量仪器的宏观复合系统上，典型实验会把系统与仪器带进对应不同确定读数的项的叠加（纠缠）；在把量子态当作完备描述的前提下，这并不对应于「仪器显示唯一确定结果」那种我们以为发生了的事。[1][2] 已退役的 SEP 测量条目用 David Albert 的话点出张力：动力学与坍缩公设彼此矛盾——坍缩似乎说对了测量时发生的事，动力学在测量时却显得怪异地错，而在不做测量时动力学又似乎是对的。[2] Myrvold 借用 J. S. Bell 的两难来分类进路：（1）否认波函数／量子态给出完备描述（含哥本哈根变体、实用主义／反实在论，以及隐变量等「补全」方案）；（2）修改动力学以在适当情形产生坍缩；（3）两者都不接受——始终幺正演化且态描述原则上完备（Everett／多世界一类）。[1] 退相干解释了为何开放系统会迅速呈现出准经典的指针基、干涉项对局部观测者变得不可见，但 Schlosshauer 综述所引的多位作者强调：退相干本身并不等于已经解决「为何是唯一结果」的测量问题。[4] 因此，问题主要不是缺一个能算对概率的公式——共同操作核心已经极准——而是：在公式之外还要不要、以及如何添加关于「世界里发生了什么」的故事；这一点至今没有被实验单独裁决的标准答案。[1]
+    definitions:
+    - term: 测量问题（measurement problem）
+      text: 在把量子理论原则上视为普适、并把线性态演化应用到仪器时，实验通常导致对应不同宏观读数的叠加／纠缠态；若认为量子态完备，则该态并不对应于唯一确定的仪器读数。如何理解这一点，即测量问题（早期亦称观察问题）。[1]
+    - term: 坍缩公设（collapse postulate）
+      text: 标准教科书叙事中，测量时量子态非线性地「坍缩」到与观测结果对应的本征态。它与连续的线性动力学之间的冲突，是测量问题的经典表述之一。[2]
+    - term: 退相干（decoherence）
+      text: 现实量子系统与环境持续相互作用，导致系统与环境建立关联，并在由相互作用选择的「优选基」上局域地抑制干涉。它是标准量子形式体系内部的效应，本身既不是一种完整解释，也不是对量子力学的修改。[4]
+    - term: 多世界诠释（Many-Worlds Interpretation, MWI）
+      text: 源于 Everett（1957）的进路：测量的所有可能结果都实现，各自在不同「世界」中；宇宙的本体论是按薛定谔方程演化的量子态。Vaidman 的 SEP 条目称 MWI 为测量问题提供一种解法。[3]
+    milestones:
+    - year: 1932/1955
+      name: von Neumann 形式化测量图式
+      explanation: Schlosshauer 综述以 von Neumann 的理想测量图式说明微观叠加如何经纠缠被放大到宏观指针。[4] 英译本见 Mathematical Foundations of Quantum Mechanics（1955）。
+    - year: '1957'
+      name: Everett 相对态／多世界思路
+      explanation: Vaidman 将 MWI 的基本观念追溯到 Everett（1957）：除我们意识到的世界外，还有无数并行世界；每次有不同结果的量子实验，所有结果都在不同世界中获得。[3]
+    - year: '2004'
+      name: Schlosshauer 退相干与测量问题综述
+      explanation: 'Reviews of Modern Physics 76, 1267–1305（arXiv: quant-ph/0312059）。梳理退相干纲领及其对各解释进路的含义，并记录「退相干是否解决测量问题」的争议。[4]'
+    views:
+    - position: 测量问题的核心是线性动力学与「唯一确定结果」之间的冲突；解决进路可按 Bell 两难划分——要么态不完备，要么动力学需改，要么两者皆否（始终幺正且完备）
+      consensus_role: 当代哲学物理学中对问题表述与分类的主流框架（以 Myrvold 的 SEP 概述为代表）；问题存在本身近乎共识，解法不是
+      evidence:
+        label: 权威百科概述与已退役专题条目的概念史；不是新实验
+        note: Myrvold 给出可核对的问题表述与三分法，并强调「与经验冲突」的朴素说法具有误导性——难点在于如何解释含仪器的叠加态。[1] Krips 存档条目提供 Albert 引语所凝练的动力学／坍缩张力。[2] 两者都不宣称某一解释已被实验选中。
+      holders:
+      - name: Wayne Myrvold
+        identity: SEP 条目 Philosophical Issues in Quantum Theory 作者（Metaphysics Research Lab, Stanford University 托管）。[1]
+      - name: Henry Krips
+        identity: 已退役 SEP 条目 Measurement in Quantum Theory（Summer 2016 存档）作者。[2]
+      argument: 设仪器对系统的 |0⟩、|1⟩ 能可靠给出对应读数。若系统处于叠加 a|0⟩+b|1⟩，且耦合后的演化是线性的，则终态是「读数为 0」与「读数为 1」两项的叠加，而不是二者之一的本征态；本征态—本征值链接因此给不出确定读数。[1] Albert 的概括把教科书里的双重动力学推到前台：坍缩公设与薛定谔动力学不能同时普遍成立。[2] Bell 的说法则提供分类轴：「要么薛定谔方程给出的波函数不是全部，要么它不对。」否认完备性的一边包括哥本哈根变体与把量子态视为主观／认识概率的 QBist 等，也包括隐变量补全；修改动力学的一边是客观坍缩理论；两边都不接受的是始终幺正且完备的 Everett 型理论。[1] Myrvold 还指出：上述主流进路都不给意识观察者以特殊物理角色；它们与已做实验相容，但坍缩理论原则上可在其他实验上偏离，从而留下经验区分的空间。[1]
+      quotes:
+      - text: Despite its status as a core part of contemporary physics, there is no consensus among physicists or philosophers of physics on the question of what, if anything, the empirical success of quantum theory is telling us about the physical world.
+        text_zh: 尽管量子理论是当代物理学的核心部分，物理学家或物理学哲学家对「量子理论的经验成功究竟有没有、以及在告诉我们关于物理世界的什么」这一问题并无共识。
+        attribution: Wayne Myrvold, Philosophical Issues in Quantum Theory
+        locator: SEP 条目引言第 1 段
+        ref: 1
+      - text: The dynamics and the postulate of collapse are flatly in contradiction with one another ... the postulate of collapse seems to be right about what happens when we make measurements, and the dynamics seems to be bizarrely wrong about what happens when we make measurements, and yet the dynamics seems to be right about what happens whenever we aren't making measurements.
+        text_zh: 动力学与坍缩公设彼此截然矛盾……坍缩公设似乎说对了我们做测量时发生的事，而动力学在我们做测量时则显得怪异地错；可是每当我们不在做测量时，动力学又似乎是对的。
+        attribution: David Albert (1992, 79), as quoted in Henry Krips, Measurement in Quantum Theory
+        locator: SEP 存档条目（Summer 2016）开篇
+        ref: 2
+      - text: Either the wavefunction, as given by the Schrödinger equation, is not everything, or it is not right
+        text_zh: 要么薛定谔方程给出的波函数不是全部，要么它不对
+        attribution: J. S. Bell, as quoted in Wayne Myrvold, Philosophical Issues in Quantum Theory
+        locator: 'SEP 条目 §4.2（引 Bell 1987: 41, 2004: 201）'
+        ref: 1
+    - position: 多世界诠释通过承认所有结果都在分支世界中实现，取消「单一结果」要求，从而在始终幺正演化下处理测量问题
+      consensus_role: 第三类进路中影响最大的方案之一；支持者视其为对测量问题的解决，批评者质疑概率与优选基等
+      evidence:
+        label: SEP 专题条目的概念阐述；不是对平行世界的直接实验证实
+        note: Vaidman 明确写道 MWI 为测量问题提供了一种解决；并列出 Ockham 剃刀、优选基、概率公设导出等常见异议。[3] Myrvold 记载：若接受 Everett 进路已解决其「证据问题」，则在经验上它与无坍缩理论难以区分；该条件本身仍有大量争论。[1]
+      holders:
+      - name: Lev Vaidman
+        identity: SEP 条目 Many-Worlds Interpretation of Quantum Mechanics 作者。[3]
+      argument: 按 Vaidman 的表述，MWI 有两部分：给出（单一）宇宙量子态时间演化的理论；以及在该量子态与我们的经验之间建立对应的处方。[3] 其根本观念是：宇宙中除我们意识到的世界外还有无数世界；每次有不同可能结果的量子实验，所有结果都会获得，各在不同的新世界中，哪怕我们只意识到自己见到的那个结果。[3] 这样，测量问题中「叠加为何变成单一读数」被改写为：读数在分支上各自确定，不需要非线性坍缩，也不需要说波函数不完备。[3] 代价是本体论膨胀，以及如何在「所有结果都发生」的图景里恢复量子概率的惯常用法——Myrvold 称之为 Everett 证据问题。[1][3]
+      quotes:
+      - text: The Many-Worlds Interpretation (MWI) of quantum mechanics holds that there are numerous parallel worlds existing in the same space and time as our own. Recognizing the existence of these additional worlds makes it possible to remove fundamental randomness and action at a distance from quantum theory, and consequently, from all of physics. The MWI provides a solution to the measurement problem of quantum mechanics.
+        text_zh: 量子力学的多世界诠释主张：存在无数与我们自己的世界处于同一时空中的平行世界。承认这些额外世界的存在，便有可能从量子理论——从而从全部物理学——中去除根本随机性与超距作用。多世界诠释为量子力学的测量问题提供了一种解决。
+        attribution: Lev Vaidman, Many-Worlds Interpretation of Quantum Mechanics
+        locator: SEP 条目开篇摘要段
+        ref: 3
+      - text: The fundamental idea of the MWI, going back to Everett (1957), is that there are myriads of worlds in the Universe in addition to the world we are aware of. In particular, every time a quantum experiment with different possible outcomes is performed, all outcomes are obtained, each in a different, newly created world, even if we are only aware of the world with the outcome we have seen.
+        text_zh: 多世界诠释的根本观念可追溯到 Everett（1957）：宇宙中除我们意识到的世界之外还有无数世界。尤其是，每当进行一次具有不同可能结果的量子实验，所有结果都会被获得，各自处于一个不同的、新产生的世界中，即便我们只意识到带有我们所见到的那个结果的世界。
+        attribution: Lev Vaidman, Many-Worlds Interpretation of Quantum Mechanics
+        locator: SEP 条目 §1 Introduction
+        ref: 3
+    - position: 退相干是理解「为何显得经典」的关键物理效应，但「退相干已经解决测量问题」的说法被多位该领域作者否定；认识论／工具主义进路则干脆降低「完备物理叙事」的要求
+      consensus_role: 对「新正统」退相干叙事的纠正，以及与哥本哈根／QBism 等工具主义家族并列的另一极
+      evidence:
+        label: 同行评议综述对文献主张的梳理；加 SEP 对 QBist／实用主义进路的定位
+        note: Schlosshauer 引用 Joos、Zeh、Adler、Bacciagaluppi 等，记录「退相干清楚并未解决测量问题」一类判断；同时指出也有作者主张退相干几乎解决了测量的实践问题——争议本身被综述标出。[4] Myrvold 将 QBist 等放在「量子态表示主观或认识概率」、以及更广的工具主义／实用主义态度之下，与隐变量、坍缩、Everett 并列，而不是实验优胜者。[1]
+      holders:
+      - name: Maximilian Schlosshauer
+        identity: 综述 Decoherence, the measurement problem, and interpretations of quantum mechanics 作者；文首署名为 University of Washington。[4]
+      - name: Wayne Myrvold
+        identity: 在 SEP 概述中定位 QBist／实用主义进路。[1]
+      argument: 退相干研究的核心洞见是：现实系统从不孤立，与环境的纠缠会在环境选择的基上局域压制干涉，使某些对象在被观察时显得经典。[4] 但「显得经典」不等于已经从幺正演化中推导出单一结果。Schlosshauer 转引 Joos：「退相干解决测量问题了吗？显然没有。」以及 Zeh：「退相干本身尚未解决测量问题」。[4] 因此，退相干更像是各解释都必须消化的物理约束，而不是取代解释的第三种动力学。 另一条路是削弱实在论负担：把量子力学主要当作协调经验、形成实验期望的工具；Myrvold 指出这一脉包括某些哥本哈根变体，以及主张量子态表示主观或认识概率的 QBist 等。[1] 对原问题「波函数如何与确定结果联系」：坍缩进路说测量时态变了；多世界说结果在分支上；工具主义说波函数本就不是那种需要「变成唯一结果」的完备世界图画——三种答案目前仍共存。[1][3][4]
+      quotes:
+      - text: Does decoherence solve the measurement problem? Clearly not. What decoherence tells us, is that certain objects appear classical when they are observed. But what is an observation? At some stage, we still have to apply the usual probability rules of quantum theory.
+        text_zh: 退相干解决测量问题了吗？显然没有。退相干告诉我们的是：某些对象在被观察时显得经典。可什么是观察？在某个阶段，我们仍然必须应用量子理论通常的概率规则。
+        attribution: E. Joos, as quoted in Maximilian Schlosshauer (2004/2005 review)
+        locator: arXiv:quant-ph/0312059 综述正文（转引 Joos）
+        ref: 4
+      - text: Decoherence by itself does not yet solve the measurement problem (…). This argument is nonetheless found wide-spread in the literature.
+        text_zh: 退相干本身尚未解决测量问题（……）。然而这一说法在文献中仍广为流传。
+        attribution: H. D. Zeh, as quoted in Maximilian Schlosshauer (2004/2005 review)
+        locator: arXiv:quant-ph/0312059 综述正文（转引 Zeh）
+        ref: 4
+    open_parts: 尚无实验在已完成的检验中单独选出一种对测量问题的完备解释；坍缩模型的偏离窗口、Everett 概率的 derivability、隐变量的本体论代价，均仍在争论。[1] 「哥本哈根诠释」本身不是单一公理体系，不同作者强调互补性、操作规则或信息约束的程度不同。[1][2] 退相干的实验与理论进展改变的是「宏观叠加为何极难维持」的物理图像，而不是已经关闭解释选择。[4] 扩展的 Wigner 朋友类思想实验被 Myrvold 列为新的无走定理来源，可能进一步收紧可一致叙述的空间，但其哲学含义仍有分歧。[1]
+    references:
+    - id: 1
+      citation: Myrvold, W. (2016/2022). Philosophical issues in quantum theory. In E. N. Zalta & U. Nodelman (Eds.), The Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/qt-issues/
+      url: https://plato.stanford.edu/entries/qt-issues/
+    - id: 2
+      citation: Krips, H. (1999/2007). Measurement in quantum theory (Summer 2016 Edition archive). In E. N. Zalta (Ed.), The Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/archives/sum2016/entries/qt-measurement/
+      url: https://plato.stanford.edu/archives/sum2016/entries/qt-measurement/
+    - id: 3
+      citation: Vaidman, L. (2002–). Many-worlds interpretation of quantum mechanics. In E. N. Zalta & U. Nodelman (Eds.), The Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/qm-manyworlds/
+      url: https://plato.stanford.edu/entries/qm-manyworlds/
+    - id: 4
+      citation: Schlosshauer, M. (2004). Decoherence, the measurement problem, and interpretations of quantum mechanics. Reviews of Modern Physics, 76, 1267–1305. arXiv:quant-ph/0312059
+      url: https://arxiv.org/pdf/quant-ph/0312059

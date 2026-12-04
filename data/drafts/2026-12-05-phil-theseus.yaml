@@ -1,0 +1,154 @@
+- id: 2026-12-05-phil-theseus
+  date: '2026-12-05'
+  category: philosophy
+  title_zh: 若一艘船上的木板被逐一全部更换，它还是原来那艘船吗？（忒修斯之船）
+  title_en: If every plank of a ship is replaced, is it still the same ship? (The Ship of Theseus)
+  commentary: 同一性似乎既依赖物质零件，也依赖延续的历史与功能。这个问题把「什么叫同一个」从直觉逼成必须表态的形而上学选择。
+  source_name: Stanford Encyclopedia of Philosophy, “Identity Over Time” / Plutarch Theseus
+  source_url: https://plato.stanford.edu/entries/identity-time/
+  author: Andre Gallois and Irem Kurtsal (SEP); Plutarch (Theseus)
+  source_type: curated
+  tags:
+  - 同一性
+  - 忒修斯之船
+  - 形而上学
+  - 持存
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-05'
+    consensus:
+      label: 忒修斯之船是历时同一性的经典谜题；学界对「换完全部木板后是否仍是原船」并无单一被接受的答案，而是分化为严格部分同一、宽松延续、四维主义／阶段论等多种表态
+      note: >-
+        古代出处以本次打开的 Plutarch《Theseus》23.1（Bernadotte Perrin 英译，Perseus / Lexundria）为准：雅典人保存该船并不断更换旧木料，哲学家遂就其是否仍为同一艘船争论。[1]
+        当代概念地图以 Andre Gallois 与 Irem Kurtsal 的 SEP 条目 Identity Over Time 为主：其中把忒修斯之船写成非对称裂变式谜题，并分别讨论 Chisholm 的严格／宽松同一性与四维主义（含阶段论）等候选解法。[2]
+        这些是形而上学选项，不是可由航海史裁决的经验命题。
+    summary: >-
+      据 Plutarch，忒修斯与少年们乘返、保全下来的三十桨船，被雅典人保存到 Demetrius Phalereus 时代；他们不时拆去旧木料、换上新而完好的木料，于是这艘船成了哲学家讨论「生长」问题时的常设例证——有人说它仍是同一艘，有人说不是。[1]
+      在当代分析形而上学中，标准加强版还会设想：拆下的旧木板被重新组装成另一艘船（Reassembly），而逐步更换得到的船叫 Replacement，于是「部分全部相同」与「功能／历史延续」两套直觉打架，并威胁同一性的传递性。[2]
+      一种回应（Chisholm，经 Butler）区分严格哲学意义上的同一与宽松通俗意义上的同一：严格同一要求部分完全共有，故更换后的船并不严格等于原船；日常说「还是那艘船」用的是宽松意义。[2]
+      另一种有影响的回应是四维主义：船是贯穿时间的对象，由不同时间部分组成；忒修斯案例中存在可按多种方式切开的、呈 Y 形分支的四维对象，其中不定数量的部分本身也是船。[2]
+      因此「还是不是原来那艘船」没有唯一常识答案：你选的是对「同一个」的哪一种理论，答案才会跟着固定。
+    definitions:
+    - term: 历时同一性（diachronic identity）
+      text: >-
+        对象在不同时间是否为「同一个」的问题。SEP 条目以此组织变化与持存的古典谜题，并区分同时同一性与历时同一性。[2]
+    - term: 严格同一与宽松同一（strict vs loose identity）
+      text: >-
+        Chisholm（循 Butler）的区分：严格哲学意义上，若 a 与 b 没有全部相同的部分，则不可能严格同一；日常所说的「还是同一个」往往只是宽松通俗意义上的同一，由前后相继的替代者（entia successiva）来支撑。[2]
+    - term: 四维主义／持存（four-dimensionalism / perdurance）
+      text: >-
+        主张持久对象在时间上也有部分（时间部分）；经典四维主义者（持存论者）认为对象由这些时间部分组成。阶段论（stage theory / exdurantism）则把日常所指等同于阶段，并用对应体关系谈「将会如何」。[2]
+    - term: Replacement 与 Reassembly
+      text: >-
+        SEP 对忒修斯之船加强版的标签：逐一换板得到的后期船称 Replacement；用全部旧板重新组装的船称 Reassembly。两套直觉分别拉向「延续」与「物质部分」。[2]
+    milestones:
+    - year: 'c. 100'
+      name: Plutarch 记载忒修斯之船与哲学家争论
+      explanation: >-
+        《Theseus》23.1（Perrin 英译，1914）：船被保存并更换木料，成为关于生长／同一性的常设例证。[1]
+    - year: '1969/1976'
+      name: Chisholm 发展严格／宽松同一性框架
+      explanation: >-
+        SEP 引 Chisholm 1969a、1976，用以处理杯柄与忒修斯之船等部分变更案例。[2]
+    - year: '1986/2001–2002'
+      name: Lewis 与 Sider／Hawley 的四维主义与阶段论
+      explanation: >-
+        SEP §4.5 以 Lewis 的经典四维主义与 Sider、Hawley 的阶段论作为历时同一性谜题的主要当代选项之一。[2]
+    views:
+    - position: 历史记载已经把问题定为开放争论：有人主张更换木料后仍是原船，有人主张不是；谜题的力量来自两种日常标准的冲突
+      consensus_role: 问题的古典源头；本身不站队，但规定了后来形而上学必须解释的现象
+      evidence:
+        label: 古代传记中的哲学轶事，不是系统同一性理論
+        note: >-
+          Plutarch 的叙述目的是记忒修斯传说与雅典风俗，顺带提到哲学家争论；未给出论证细节或他自己的裁决。[1]
+          英译以 Perrin 的 Loeb 本为准，本次打开 Perseus 与 Lexundria 两处文本交叉核对；Perseus 作 “became a standing illustration”，Lexundria 脱漏冠词 a，引语采用 Perseus 文本。[1]
+      holders:
+      - name: Plutarch
+        identity: 《Parallel Lives》中 Theseus 的作者；英译采用 Bernadotte Perrin（1914）。[1]
+      argument: >-
+        文本说：忒修斯与少年们乘之安全返回的三十桨船，被雅典人保存到 Demetrius Phalereus 时代；他们不时取走旧木料，换上新而坚实的木料，于是这艘船成了哲学家讨论生长问题时的常设例证——有人宣称它仍是同一艘，有人宣称不是。[1]
+        关键不在航海考古学，而在：若持存允许逐步更换部分，「同一个」似乎可以与「没有任何原初物质」并存；若持存要求物质部分，则逐步更换最终毁掉原船。两种标准在日常生活中都有用法，于是出现持久分歧。
+        当代加强版再引入旧板重装船，使「部分标准」与「延续标准」对打，并凸出传递性压力。[2] 但那是后人对谜题的精确化；Plutarch 原文只记录「是／不是」两造，没有 Reassembly 情节。[1]
+      quotes:
+      - text: >-
+          The ship on which Theseus sailed with the youths and returned in safety, the thirty-oared galley, was preserved by the Athenians down to the time of Demetrius Phalereus. They took away the old timbers from time to time, and put new and sound ones in their places, so that the vessel became a standing illustration for the philosophers in the mooted question of growth, some declaring that it remained the same, others that it was not the same vessel.
+        text_zh: >-
+          忒修斯与那些少年乘之航行并安全返回的那艘船——三十桨船——被雅典人保存到 Demetrius Phalereus 的时代。他们不时取走旧木料，换上新而完好的木料，于是这艘船成了哲学家们在争论「生长」问题时的常设例证：有人宣称它仍是同一艘，有人宣称它已不是同一艘船。
+        attribution: Plutarch, Theseus 23.1, trans. Bernadotte Perrin
+        locator: Perseus Digital Library, Plutarch Theseus ch. 23 sec. 1
+        ref: 1
+    - position: 在严格哲学意义上，部分必须完全共有才同一，故换板后的船并不严格等于原船；日常说「还是那艘」只是宽松同一
+      consensus_role: 用双重意义化解悖论的经典分析策略之一（Chisholm）
+      evidence:
+        label: SEP 对 Chisholm 立场的转述与应用于忒修斯之船；非本次打开的 Chisholm 原书全文
+        note: >-
+          论证细节与术语以 Gallois & Kurtsal 的 SEP 条目 §4.3 为准；Chisholm 原著本次未打开，故不引其页码原句，只转述 SEP 已核对的概括，并引用 SEP 自己的句子。[2]
+      holders:
+      - name: Roderick Chisholm（经 SEP 转述）
+        identity: SEP 引其 1969a、1976 等；严格／宽松区分循 Bishop Butler。[2]
+      - name: Andre Gallois、Irem Kurtsal
+        identity: SEP 条目 Identity Over Time 作者。[2]
+      argument: >-
+        按 SEP 的转述：Chisholm 认为，若 a 与 b 没有全部相同的部分，则二者不可能在严格哲学意义上同一；因此较早的带柄杯与后来的无柄杯并不严格同一。[2]
+        但在宽松通俗意义上仍可说「还是那个杯」：由一串前后替代的对象（entia successiva）依次「顶替」日常所指。[2]
+        应用到忒修斯之船：我们觉得 Replacement 仍是原船，是因为心里想着宽松同一；觉得 Reassembly 够格，则是因为它与原初木板集合满足严格同一的部分要求。被刻画为相继存在者的「忒修斯之船」本身不是真实实体，而是从原船到 Replacement 的材料演替上的逻辑构造。[2]
+        这样一来，传递性不会在严格同一层面上被破坏，因为 Replacement 并不与原船严格同一。[2]
+      quotes:
+      - text: >-
+          According to Chisholm, the puzzles we have encountered stem from our conflating strict with loose and popular identity. In the case of Ship of Theseus, we find it intuitive to say that Replacement is the same as the original ship because we have in mind loose and popular identity. We also find Reassembly to be a good fit to be identical to the original since they share all the same parts and so pass the demands of strict identity.
+        text_zh: >-
+          据 Chisholm，我们遇到的这些谜题源于把严格同一性与宽松通俗的同一性混为一谈。在忒修斯之船的例子里，我们觉得直觉上可以说 Replacement 与原船是同一艘，因为我们心里想的是宽松通俗的同一性。我们也会觉得 Reassembly 很适合与原船同一，因为它们共享全部相同的部分，从而通过严格同一性的要求。
+        attribution: Andre Gallois and Irem Kurtsal, Identity Over Time
+        locator: SEP 条目 §4.3
+        ref: 2
+      - text: >-
+          The Ship of Theseus characterized as entia successiva is not real but a logical construction, in a succession of materials that go from the original to Replacement. ... Whatever Chisholm says about the putative identity of the original planks and Reassembly, however, it is clear how according to his view, transitivity of identity is not violated, since Replacement is not strictly identical with the original ship.
+        text_zh: >-
+          被刻画为相继存在者（entia successiva）的忒修斯之船并不是真实的，而只是从原船到 Replacement 的材料演替上的逻辑构造。……无论 Chisholm 对原初木板与 Reassembly 的所谓同一性持何说法，按他的观点，同一性的传递性如何不被违反是清楚的：因为 Replacement 与原船并不严格同一。
+        attribution: Andre Gallois and Irem Kurtsal, Identity Over Time
+        locator: SEP 条目 §4.3
+        ref: 2
+    - position: 四维主义把船视为贯穿时间、具有时间部分的对象；忒修斯案例中存在可多切分的 Y 形分支四维对象，从而改写「是不是同一艘」的提问方式
+      consensus_role: 当代持存形而上学中被广泛讨论的主流选项之一；另有阶段论变体
+      evidence:
+        label: SEP §4.5 的概念阐明，引用 Lewis、Heller、Sider、Hawley 等文献传统
+        note: >-
+          本次打开的是 SEP 综述，不是 Lewis《On the Plurality of Worlds》或 Sider《Four-Dimensionalism》全书；故引语仅取 SEP 原文，不伪造专著页码。[2]
+          SEP 也记载反对意见（如受 Frank Jackson 启发的论证）：四维主义似乎在纯形而上学层面预设宇宙物质在每一瞬间被「刷新」。[2]
+      holders:
+      - name: David Lewis 等经典四维主义者（经 SEP 转述）
+        identity: SEP §4.5 以 Lewis 1986 等为经典持存论代表；Heller 等被用于忒修斯 Y 形分支图景。[2]
+      - name: Theodore Sider、Katherine Hawley（阶段论）
+        identity: SEP 记载二者为阶段论／外显持存的主要辩护者（Hawley 2001, Sider 2002）。[2]
+      argument: >-
+        经典四维主义者会说：对象在时间上延展，正如在空间上延展；所谓「某时刻的船」是其时间部分。在忒修斯案例中，可借助无限制的分体组合原则，承认存在一个 Y 形分支的四维对象，可按不定多种方式切成四维真部分，其中不定数量的部分本身是船——例如「主干加更换支」与「仅主干」「仅更换支」。[2]
+        于是「换完板后还是不是原船」不再是一个非此即彼的三维实体标签战，而变成：你在用哪个四维部分、哪条历史路径来指称。
+        阶段论走得更远：日常谈及的对象就是阶段；说桌子十分钟后仍在，是因为现在的阶段与十分钟后的阶段有适当的对应体关系。[2]
+        SEP 强调：四维主义与 Chisholm 的宽松同一并不相同——四维主义下，任何持续一段时间的持存通常要求更短命的时间部分存在；Chisholm 的三维对象在无部分变化时并不需要更短命的三维对象。[2]
+      quotes:
+      - text: >-
+          Armed with the unrestricted mereological composition principle a four-dimensionalist can say that what there is, in the case of Theseus’ ship, is a Y branching object dividable in an indefinite number of ways into four dimensional proper parts an indefinite number of which are ships. For example the ship consisting of the stem together with the replacement branch has as two of its proper parts a ship consisting of just the stem, and one consisting of just the replacement branch (Heller 1984, 1990, 2000, Lewis 1986.)
+        text_zh: >-
+          掌握了无限制的分体组合原则后，四维主义者可以这样说：在忒修斯之船的情形中，存在着的是一个 Y 形分支对象，可用不定多种方式划分成四维真部分，其中不定数量的部分是船。例如，由主干与更换支共同组成的那艘船，其两个真部分可以是：仅由主干组成的船，以及仅由更换支组成的船。
+        attribution: Andre Gallois and Irem Kurtsal, Identity Over Time
+        locator: SEP 条目 §4.5
+        ref: 2
+      - text: >-
+          The best known example of an asymmetrical fission case is the Ship of Theseus. Over a long period all of the planks composing a certain ship are replaced one by one. Eventually a ship indiscernible from the original, but composed of entirely different planks, results. Call that later ship Replacement. As each plank is removed from the original ship it is used to construct a ship that is constituted from all and only the planks belonging to the original ship.
+        text_zh: >-
+          非对称裂变案例中最著名的例子就是忒修斯之船。在很长一段时间里，组成某艘船的全部木板被一块一块更换。最终得到一艘与原船无法分辨、却由完全不同的木板组成的船。把这艘后来的船叫做 Replacement。每当一块木板从原船上被取下，它就被用来建造一艘由且仅由原船木板构成的船。
+        attribution: Andre Gallois and Irem Kurtsal, Identity Over Time
+        locator: SEP 条目（Ship of Theseus 加强版设定段）
+        ref: 2
+    open_parts: >-
+      「严格物质部分」「历史／功能延续」「四维路径／阶段」等标准之间的选择，依赖更广的本体论承诺，没有实验室式的单一判决。[2]
+      旧板重装情节是现代精确化，不宜读回 Plutarch 原文。[1]
+      暂时同一性、相对同一性、构成论与阶段论等另外的分支，SEP 有专节，本题未逐一展开；任一完整立场还需处理雕像与泥团、人格裂变等姊妹谜题。[2]
+      语言直觉本身可被理论修正：不同理论会预测不同的「普通说话」该如何重新诠释。
+    references:
+    - id: 1
+      citation: 'Plutarch. Theseus 23.1. In Plutarch’s Lives, Vol. I, trans. Bernadotte Perrin. Cambridge, MA: Harvard University Press; London: William Heinemann, 1914. Perseus Digital Library.'
+      url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0067%3Achapter%3D23%3Asection%3D1'
+    - id: 2
+      citation: 'Gallois, A., & Kurtsal, I. Identity over time. In E. N. Zalta & U. Nodelman (Eds.), The Stanford Encyclopedia of Philosophy. https://plato.stanford.edu/entries/identity-time/'
+      url: https://plato.stanford.edu/entries/identity-time/

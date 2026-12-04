@@ -1,0 +1,141 @@
+- id: 2026-12-05-biz-agency
+  date: '2026-12-05'
+  category: business
+  title_zh: 为什么公司所有者与经营者的利益常常不一致？（委托—代理问题）
+  title_en: Why do the interests of owners and managers diverge? (The principal–agent problem)
+  commentary: >-
+    所有权与控制权一旦分离，激励就不自动对齐。这个问题把「公司治理」从口号变成可分析的契约与监督成本。
+  source_name: "Jensen & Meckling, “Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure”, Journal of Financial Economics 3 (1976)"
+  source_url: https://josephmahoney.web.illinois.edu/BA549_Fall%202018/Session%205/5_Jensen_Meckling%20%281976%29.pdf
+  author: Michael C. Jensen and William H. Meckling
+  source_type: curated
+  tags:
+  - 委托代理
+  - 公司治理
+  - 代理成本
+  - 契约
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-05'
+    consensus:
+      label: >-
+        在所有权与控制权分离的企业中，所有者与经营者目标不必一致，由此产生可分析的代理成本——这一点已成为公司金融与组织理论的标准框架；但代理理论应解释多广、经验上有多强，自提出起就有争议，不能把「代理问题总是主导一切组织现象」写成定论
+      note: >-
+        本题以本次打开的 Jensen 与 Meckling，《Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure》，Journal of Financial Economics 3 (1976): 305–360 为经典定义来源。本次核对的是 University of Illinois 课程站点托管的期刊扫描 PDF（PII 0304-405X(76)90026-X；56 页）；作者当时署 University of Rochester。[1]
+        任务给定的 SFU 镜像 https://www.sfu.ca/~wainwrig/Econ400/jensen-meckling.pdf 本次返回 403，故 source_url 改用已打开的 Illinois 副本；另打开 SJSU Stable 镜像作对照，正文定义一致。
+        概念史补充：本次打开 Ross，《The Economic Theory of Agency: The Principal’s Problem》，American Economic Review 63(2) (1973): 134–139（gwern.net 托管 PDF）。[2]
+        组织理论侧评估：本次打开 Eisenhardt，《Agency Theory: An Assessment and Review》，Academy of Management Review 14(1) (1989): 57–74（Stanford University；SJSU Stable／JSTOR 扫描 PDF）。[3]
+    summary: >-
+      Jensen 与 Meckling 把代理关系定义为一种契约：一个或多个委托人聘用代理人代其提供服务，并授予部分决策权。若双方都是效用最大化者，就有理由相信代理人不会总按委托人的最佳利益行事。[1]
+      委托人可通过激励与监督限制偏离，代理人有时也会支出保证（bonding）费用；但在零成本下通常无法保证最优决策。监督支出、保证支出，以及仍无法消除的福利损失（剩余损失），合称为代理成本。[1]
+      现代公司中股东与经理的关系被他们视为纯粹代理关系；「所有权与控制权分离」随之被放进这一成本框架里分析，并延伸到外部股权与债务融资如何内生地影响所有权结构。[1]
+
+
+      Ross 更早地把代理写成决策领域中「一方代表另一方」的普遍契约结构，并讨论报酬安排如何协调双方。[2]
+      Eisenhardt 则在管理学语境中评估这一理论：肯定它在信息系统、结果不确定性、激励与风险等方面提供独特洞见，并认为在与其他视角结合时经验上站得住；同时也记录了自提出以来的两极评价——有人视为组织理论的基础，有人斥为狭隘甚至「危险」。[3]
+    definitions:
+    - term: 代理关系（agency relationship）
+      text: >-
+        Jensen 与 Meckling 的定义：一个或多个委托人聘用另一人（代理人）代其提供服务，并涉及授予部分决策权的契约关系。[1]
+    - term: 代理成本（agency costs）
+      text: >-
+        监督支出（委托人）＋保证支出（代理人）＋剩余损失（在最优监督与保证之后，代理人决策与委托人福利最大化决策之间仍存的福利差额的货币等价）。[1]
+    - term: 委托—代理问题（principal–agent problem）
+      text: >-
+        当代理人的行动或信息不可被委托人无成本地完全观察／控制时，如何设计契约与激励，使代理人的选择尽量符合委托人目标；Ross 将其作为代理理论的核心「委托人问题」来讨论。[2]
+    milestones:
+    - year: '1973'
+      name: "Ross 发表《The Economic Theory of Agency: The Principal’s Problem》"
+      explanation: >-
+        American Economic Review 63(2): 134–139。把代理关系形式化为委托人选择报酬安排、代理人选择行动的决策问题，并强调例子几乎无处不在。[2]
+    - year: '1976'
+      name: Jensen 与 Meckling 定义代理成本并连接企业所有权结构
+      explanation: >-
+        Journal of Financial Economics 3: 305–360。把代理成本三维分解，并分析外部股权与债务如何产生代理成本、由谁承担。[1]
+    - year: '1989'
+      name: Eisenhardt 对代理理论作组织理论评估与综述
+      explanation: >-
+        Academy of Management Review 14(1): 57–74。归纳贡献、争议与可检验命题，建议在具有合作结构的问题上纳入代理视角。[3]
+    views:
+    - position: 所有者与经营者利益之所以常常不一致，是因为现代公司把决策权委托给并不拥有全部剩余索取权的经理；只要双方效用最大化，偏离就具有系统动机，而纠正偏离必须支付监督、保证与剩余损失等代理成本
+      consensus_role: 公司金融中关于所有权—控制权分离的经典分析框架；后续大量治理、薪酬与资本结构研究以此为起点
+      evidence:
+        label: 概念定义与比较静态的理论论文，辅以对外部股权／债务代理成本的模型分析；不是单一随机对照实验
+        note: >-
+          Jensen 与 Meckling 明确从亚当·斯密关于合股公司经理「管理他人钱财」的评论切入，把分离问题写成代理成本的特例。[1]
+          文中关于谁承担代理成本、市场如何把预期偏离折进证券价格的论证，属于理论推导；其经验强度取决于后续公司金融文献，而不是该文本身的计量结果。[1]
+      holders:
+      - name: Michael C. Jensen
+        identity: 1976 年论文作者之一；当时署 University of Rochester, Rochester, NY。[1]
+      - name: William H. Meckling
+        identity: 共同作者；当时同样署 University of Rochester。[1]
+      argument: >-
+        若经理只拥有企业的一部分股权，增加在职消费或偷懒的私人收益，其成本却由全体股东分担，目标函数就不会与外部股东自动重合。[1]
+        Jensen 与 Meckling 的关键步骤，是把这种冲突从道德指责改写成可加总的成本：委托人会花钱监督，代理人有时会花钱自证，而世界仍留下一块叫剩余损失的缺口。[1]
+        一旦成本被定义，所有权结构就不再是外生标签：发行多少外部股权、多少债务，都会改变代理成本的形态与归属，从而进入企业理论的核心。[1]
+        这一观点解释的是「为何不一致是常态、以及市场与契约如何部分内化它」，而不是断言经理总在作恶，或任何治理工具都能把成本降到零。[1]
+      quotes:
+      - text: >-
+          We define an agency relationship as a contract under which one or more persons (the principal(s)) engage another person (the agent) to perform some service on their behalf which involves delegating some decision making authority to the agent. If both parties to the relationship are utility maximizers, there is good reason to believe that the agent will not always act in the best interests of the principal.
+        text_zh: 我们将代理关系定义为一种契约：一个或多个委托人聘用另一人（代理人）代其提供某种服务，并涉及授予代理人部分决策权。若关系双方都是效用最大化者，就有充分理由相信代理人不会总按委托人的最佳利益行事。
+        attribution: Michael C. Jensen and William H. Meckling, Theory of the Firm
+        locator: Journal of Financial Economics 3 (1976)，§1.4 Agency costs，印刷页码第 308 页；本次打开 Illinois 托管扫描 PDF
+        ref: 1
+      - text: >-
+          We define agency costs as the sum of: (1) the monitoring expenditures by the principal, (2) the bonding expenditures by the agent, (3) the residual loss.
+        text_zh: 我们将代理成本定义为下列各项之和：（1）委托人的监督支出；（2）代理人的保证支出；（3）剩余损失。
+        attribution: Michael C. Jensen and William H. Meckling, Theory of the Firm
+        locator: Journal of Financial Economics 3 (1976)，§1.4，印刷页码第 308 页；定义措辞对照本次打开的 Illinois 期刊扫描与 SJSU Stable 镜像核对
+        ref: 1
+    - position: 委托—代理冲突是契约理论中的一般「委托人问题」：关键不只是经理不听话，而是在信息不对称与行动不可无成本观察时，如何设计报酬与控制；其适用范围远大于公司经理，但也因此必须说明何时代理视角最有解释力
+      consensus_role: 经济学与组织理论中的一般化表述；与 Jensen–Meckling 的公司金融应用互补
+      evidence:
+        label: Ross 的短篇理论论文定义代理并提出委托人问题；Eisenhardt 综述其在多学科中的应用、争议与命题
+        note: >-
+          Ross 开篇即称代理例子几乎普遍存在于合同安排之中。[2]
+          Eisenhardt 记录代理理论既被赞为组织理论基础，也被批评为琐碎、非人化甚至危险，并主张它在与互补视角结合时尤其有经验效力。[3]
+          本次打开的是综述与经典理论文，并不替代对「股权激励是否总有效」等后续计量争论的逐项裁决；未打开的具体薪酬—绩效研究不在此编造效应量。[3]
+      holders:
+      - name: Stephen A. Ross
+        identity: "《The Economic Theory of Agency: The Principal’s Problem》作者；AER 1973。本次打开的 PDF 元数据作者栏为 Stephen A. Ross。[2]"
+      - name: Kathleen M. Eisenhardt
+        identity: 1989 年 AMR 综述作者；文中署 Stanford University。[3]
+      argument: >-
+        Ross 的表述帮助说明：所有者—经理只是代理关系的一个实例；雇佣、监管等契约都有「一方代表另一方决策」的结构。[2]
+        由此，利益不一致不必诉诸性格缺陷，而可来自信息与激励的结构——委托人看不到的行动、双方对风险的不同态度、以及费用表如何依赖世界状态与产出。[2]
+        Eisenhardt 则提醒管理研究者：代理理论有两派文献与多重解读，既不要把它夸成万能革命，也不要用漫画式批评一次性打发；更有成效的做法是在具有合作结构的问题里认真纳入激励、风险与信息不对称。[3]
+        对「利益为何不一致」的回答因而有两层：一层是 Jensen–Meckling 的公司所有权结构；一层是更一般的契约设计问题。后者同时打开了批评空间——若理论过度聚焦股价或自利假设，可能忽略权力、信任与其他组织机制。[3]
+      quotes:
+      - text: >-
+          We will say that an agency relationship has arisen between two (or more) parties when one, designated as the agent, acts for, on behalf of, or as representative for the other, designated the principal, in a particular domain of decision problems. Examples of agency are universal.
+        text_zh: 当两方（或更多方）中的一方——称为代理人——在特定决策问题领域中为另一方——称为委托人——行事、代表其行事或作为其代表时，我们就说他们之间产生了代理关系。代理的例子普遍存在。
+        attribution: "Stephen A. Ross, The Economic Theory of Agency: The Principal’s Problem"
+        locator: American Economic Review 63(2) (1973)，开篇定义，本次打开 PDF 约第 134–135 页对应文本
+        ref: 2
+      - text: >-
+          Agency theory is an important, yet controversial, theory. … Its proponents argue that a revolution is at hand … Its detractors call it trivial, dehumanizing, and even "dangerous" (Perrow, 1986, p. 235).
+        text_zh: 代理理论是一个重要却有争议的理论。……支持者声称一场革命即将到来……批评者则称它琐碎、非人化，甚至「危险」。
+        attribution: "Kathleen M. Eisenhardt, Agency Theory: An Assessment and Review"
+        locator: Academy of Management Review 14(1) (1989)，第 57 页；本次打开 SJSU Stable／JSTOR 扫描 PDF
+        ref: 3
+    open_parts: >-
+      经典理论解释了不一致的动机与成本分类，但并未一劳永逸地规定「何种治理或薪酬合同在何种企业中最能降低代理成本」。
+      Eisenhardt 已指出文献存在争议与范围之争；股权激励、董事会监督、债务约束等工具的净效果，取决于后续经验研究，且结果随时期与样本而变——本次未打开那些计量论文的全文，故不报告未核对的系数或「激励无效／有效」的笼统裁决。[3]
+      行为动机是否总可用效用最大化与冲突偏好刻画、非自利与程序正义因素应占多大比重，仍是代理理论边界上的开放争论；此处仅能记录争议存在，而不能用未打开的文献代替证据。[3]
+    references:
+    - id: 1
+      citation: >-
+        Jensen, M. C., & Meckling, W. H. (1976). Theory of the firm: Managerial behavior, agency costs and ownership structure. Journal of Financial Economics, 3(4), 305–360.
+        本次打开并据以核对引文的扫描 PDF（Illinois 课程站点托管）：https://josephmahoney.web.illinois.edu/BA549_Fall%202018/Session%205/5_Jensen_Meckling%20%281976%29.pdf
+        任务原列 SFU 镜像本次 HTTP 403，未采用。另打开 SJSU Stable 镜像对照：https://strategy.sjsu.edu/www.stable/pdf/Jensen%20%26%20Meckling%2C%20Journal%20of%20Finacial%20Economics%2C%201976.pdf
+      url: https://josephmahoney.web.illinois.edu/BA549_Fall%202018/Session%205/5_Jensen_Meckling%20%281976%29.pdf
+    - id: 2
+      citation: >-
+        Ross, S. A. (1973). The economic theory of agency: The principal’s problem. American Economic Review, 63(2), 134–139.
+        本次打开：https://gwern.net/doc/economics/mechanism-design/1973-ross.pdf
+      url: https://gwern.net/doc/economics/mechanism-design/1973-ross.pdf
+    - id: 3
+      citation: >-
+        Eisenhardt, K. M. (1989). Agency theory: An assessment and review. Academy of Management Review, 14(1), 57–74.
+        本次打开：https://strategy.sjsu.edu/www.stable/pdf/Eisenhardt,%20K.%20M.,%201989,%20The%20Academy%20of%20Management%20Review%2014(1)%2057-74.pdf （JSTOR 扫描副本；Stable URL http://www.jstor.org/stable/258191）
+      url: https://strategy.sjsu.edu/www.stable/pdf/Eisenhardt,%20K.%20M.,%201989,%20The%20Academy%20of%20Management%20Review%2014(1)%2057-74.pdf
