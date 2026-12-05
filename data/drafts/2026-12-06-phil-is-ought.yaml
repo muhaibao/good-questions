@@ -1,0 +1,162 @@
+- id: 2026-12-06-phil-is-ought
+  date: '2026-12-06'
+  category: philosophy
+  title_zh: 从「是什么」能够推出「应当怎样」吗？（休谟法则）
+  title_en: 'Can an “ought” be derived from an “is”? (Hume’s law)'
+  commentary: >-
+    从描述世界的句子滑到规定行为的句子，几乎是道德论证的日常动作。休谟逼问的不是禁止开口，而是这一滑步有没有被说明——问题的锋刃在于「说明」要有多严格。
+  source_name: 'Hume, A Treatise of Human Nature, Book III, Part I, Section I'
+  source_url: https://www.gutenberg.org/files/4705/4705-h/4705-h.htm
+  author: David Hume
+  source_type: curated
+  tags:
+  - 休谟法则
+  - 是与应当
+  - 元伦理学
+  - 道德哲学
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-06'
+    consensus:
+      label: >-
+        休谟在《人性论》中指出，道德体系常从「是／不是」未加说明地转到「应当／不应当」，并认为这一新关系如何能从完全不同的前提「演绎」出来，看起来完全不可设想。二十世纪主流把这段话读成一条普遍的逻辑禁令（「休谟法则」）；更认知主义的释读则认为这是对休谟的过度引申。争论属于规范与元伦理学，不存在实验结算
+      note: >-
+        休谟原文本次对照打开了两个公开文本：任务指定的 Project Gutenberg EBook #4705 HTML，以及 Hume Texts Online 的同一节（标为 T 3.1.1.27，SBN 469–70）。引语按 Hume Texts Online 的十八世纪拼写逐字抄录；Gutenberg 本将 remark'd、surpriz'd、perceiv'd 等写作 remarked、surprized、perceived，不以 Gutenberg 拼写冒充原刊本。[1][2]
+        后续诠释以 Rachel Cohon 撰写的斯坦福哲学百科「Hume’s Moral Philosophy」为综述（首次发布 2004-10-29；实质性修订标为 2026-11-22；archinfo 建议引用即将归档的 Winter 2026 版）。SEP 明确把该段称为极具争议的文本，并区分「主导的二十世纪解读」与「更认知主义的解读」；SEP 是综述，不当成休谟原文。[3]
+        形式方面打开了 Gillian Russell, “How to Prove Hume’s Law”, Journal of Philosophical Logic（2021；开放获取 CC BY 论文，St Andrews 仓储 PDF）。该文把休谟法则精确化为「纯描述前提永不蕴涵规范结论」的一种有限制版本，并证明它是更一般的「蕴涵屏障」定理的特例；文中讨论了若干形式反例，但 MacIntyre 1959、Searle 1964 等经典论文本次未能打开全文，故不引其页码或未核原文。[4]
+    summary: >-
+        在《人性论》第三卷第一章第一节末尾，休谟说他几乎在所有遇到的道德体系里都看到同一种转换：作者先按通常方式推理，确立上帝的存在，或对人事作出观察；然后突然不再使用「是」与「不是」这类命题联结，而几乎只看到与「应当」或「不应当」相连的命题。他认为「应当」表达了一种新的关系或断言，必须被注意并得到解释；同时必须给出理由，说明这种新关系如何能从与之完全不同的前提中「演绎」出来——这在他看来几乎完全不可设想。稍加注意，就会推翻一切庸俗的道德体系，并让我们看到：德与恶的区分并非仅仅建立在对象的关系上，也不是由理性知觉到的。[1][2]
+        这段话出现在「道德区分并非源于理性」这一节的收束处。休谟要反驳的是：单靠理性、靠观念的比较，就能分辨道德善恶。紧接着的第二节把讨论转向道德感：德与恶是由它们所引起的印象或情感来标记的。[1][2]
+        SEP 指出，很少有休谟段落引发过更多诠释争议。主导的二十世纪解读（条目举 Mackie 1980、Flew 1976 为例）认为，休谟是在说：任何「应当」判断都不能从一套只用「是」来表达的前提中被正确推出，而庸俗道德体系犯的正是这种逻辑谬误；这一说法通常被再推进一步：任何伦理或评价结论都不能从纯事实前提中有效推出。包括 R. M. Hare 在内的一些哲学家把这条逻辑命题称为「休谟法则」。[3]
+        另一些更认知主义的解释者认为，该段并没有做上述那些事。有人把它读成只是进一步支持「道德性质不能单靠演证理性辨识」，而不排除伦理评价可以是可靠的或然推理的结论；也有人（条目举 Sturgeon、Cohon 2008、Radcliffe 2018/2022）把它读成关于德与恶之「最初发现」的论点：要形成德、恶观念，不能只从非道德前提单靠理性推论，而必须有情感上的赞成与不赞成。按后一读法，一旦道德概念已由先前的道德情感经验获得，行动者就可以从关于性格特质如何影响旁观者情感的因果、事实前提，推出某些具体的道德结论；他们并指出，休谟自己在著作中经常做这类推论。[3]
+        在形式层面上，Russell 2021 把「休谟法则」精确化为一种有限制的蕴涵屏障，并证明它与「不能从特称推出全称」「不能从过去推出未来」等不那么有争议的屏障同属一类定理；屏障在「除非」条件被满足时失效，而文献中一些形式反例正落在这些特例里。换言之，即便把休谟法则读成逻辑命题，它也不是「任何带 ought 的句子都绝对推不出来」，而是：在规范结论的真值可被规范变换动摇、而前提不被同样动摇时，推论失败——除非前提已经把这类变换的空间收窄到结论不再变动。[4]
+    definitions:
+    - term: 休谟法则（Hume’s Law）
+      text: >-
+        二十世纪元伦理学中的常用名称，指「不能从是推出应当」，或更准确地说：纯描述前提永不蕴涵规范结论。名称来自《人性论》T 3.1.1.27 那段观察；休谟本人并未使用「休谟法则」一词。SEP 把它列为对休谟原文的一种（有争议的）解读；Russell 则把它当作可被精确化的非形式哲学论题。[3][4]
+    - term: 是／应当转换（is–ought transition）
+      text: >-
+        休谟所描述的写作现象：道德论著从只用「是／不是」联结的命题，未加说明地转到与「应当／不应当」相连的命题。「应当」在他看来表达了一种新的关系或断言，需要解释其如何能从完全不同的前提演绎出来。[1][2]
+    - term: 演证理性与或然推理
+      text: >-
+        在对休谟该段的一种认知主义释读中，要点被限定为：道德性质不能单靠演证理性（对观念关系的必然推理）来辨识；这并不自动排除伦理评价成为可靠的或然（因果、事实）推理之结论的可能。这一区分来自 SEP 对诠释分歧的综述，不是休谟在该段使用的现成标题。[3]
+    milestones:
+    - year: '1739–1740'
+      name: 《人性论》第三卷中的是／应当段落
+      explanation: >-
+        A Treatise of Human Nature, Book III, Part I, Section I 收束处（Hume Texts Online：T 3.1.1.27，SBN 469–70）。休谟提出对未加说明的是—应当转换的观察，并将其与「德恶之分不是单由理性知觉」的论题连在一起。[1][2]
+    - year: '二十世纪中后期'
+      name: 「休谟法则」作为一条逻辑论题被命名与推广
+      explanation: >-
+        据 SEP，主导解读把该段读成普遍的逻辑禁令，R. M. Hare 等人称之为 Hume’s Law。MacIntyre 1959、Searle 1964 等经典论文是这一争论的重要文本，但本次未能打开其全文，细节以 SEP 的综述为准。[3]
+    - year: '2021'
+      name: Russell 对休谟法则的限制性证明
+      explanation: >-
+        Gillian Russell 在 Journal of Philosophical Logic 发表 “How to Prove Hume’s Law”，把该法则作为更一般的「有限制的普遍屏障定理」的特例来证明，并分析若干形式反例。[4]
+    views:
+    - position: 从只用「是」表达的前提，不能有效推出「应当」判断——这是对休谟该段的主导解读，也是作为逻辑论题的「休谟法则」
+      consensus_role: >-
+        SEP 称为二十世纪的主导诠释，并被 Hare 等人为之命名；它在元伦理学中影响极大，但并非对休谟原意的无争议读法
+      evidence:
+        label: 休谟原段加上 SEP 对主导诠释的综述；未打开 Mackie、Flew、Hare 的原书／原论文
+        note: >-
+          休谟原句要求解释「应当」这种新关系如何能从完全不同的前提中被演绎出来，并称之为几乎完全不可设想。把它读成一条普遍的推论禁令，是一种有文本抓手、但也有跳跃的解释：休谟批评的是他当时见到的体系没有给出这一解释，而不是以现代形式语义写出一条元定理。[1][2][3]
+          SEP 还转述 Francis Snare 的观察：在这种读法下，休谟必须假定没有任何纯事实命题本身就是评价性的，因为他并未为此论证。[3]
+          Mackie 1980、Flew 1976、Hare 的原著本次未打开，故「主导解读」的归属以 SEP 为准，不转写未核页码的引语。
+      holders:
+      - name: David Hume
+        identity: >-
+          《人性论》（1739–40）作者。本题所据为 Book III, Part I, Section I 的公开文本。[1][2]
+      - name: Rachel Cohon
+        identity: >-
+          斯坦福哲学百科「Hume’s Moral Philosophy」条目作者；条目页脚将其联系邮箱与个人主页指向 University at Albany (albany.edu)。不臆造其现职头衔。[3]
+      argument: >-
+        休谟的关键步骤有两层。第一，他指出「应当」引入了一种新的关系或断言，与前面那些「是／不是」命题不是同一种联结；既是新关系，就不能在未加说明的情况下被当成已经由前提给出。第二，他把这一观察收束到整节的论题上：稍加注意，就会看到德与恶的区分并非仅仅建立在对象的关系上，也不是由理性知觉到的。[1][2]
+        主导的二十世纪解读把第一层推广为逻辑法则：评价结论不能从纯事实前提有效推出；若有人做出这种推论，就犯了逻辑谬误。SEP 并提到一种更强的连带读法：若道德判断根本不陈述事实、也没有真值（非认知主义），那么它们当然不能从任何命题前提中被推出——是／应当段落只是把这一点写明白。[3]
+        即便接受这一逻辑读法，它约束的也是「不额外加入规范前提或评价性桥接原则时的演绎」。日常道德论证几乎总是默运着「痛苦是坏的」「承诺应当被遵守」一类背景规范；休谟法则（若成立）要求把这些前提摊开，而不是证明规范言说不可能。
+      quotes:
+      - text: >-
+          In every system of morality, which I have hitherto met with, I have always remark'd, that the author proceeds for some time in the ordinary way of reasoning, and establishes the being of a God, or makes observations concerning human affairs; when of a sudden I am surpriz'd to find, that instead of the usual copulations of propositions, is, and is not, I meet with no proposition that is not connected with an ought, or an ought not. This change is imperceptible; but is, however, of the last consequence. For as this ought, or ought not, expresses some new relation or affirmation, 'tis necessary that it shou'd be observ'd and explain'd; and at the same time that a reason should be given, for what seems altogether inconceivable, how this new relation can be a deduction from others, which are entirely different from it.
+        text_zh: >-
+          在我迄今遇到的每一个道德体系中，我总是注意到：作者先按通常方式推理一段时间，确立上帝的存在，或对人事作出观察；然后我突然惊讶地发现，日常那种以「是」与「不是」来联结命题的做法不见了，我碰到的命题几乎无一不与「应当」或「不应当」相连。这一转变难以察觉，却至关紧要。因为这个「应当」或「不应当」表达了一种新的关系或断言，就必须被注意并得到解释；同时必须给出理由——而这看起来几乎完全不可设想——说明这一新关系如何能从与之完全不同的其他命题中演绎出来。
+        attribution: 'David Hume, A Treatise of Human Nature, T 3.1.1.27 (SBN 469–70)'
+        locator: >-
+          Hume Texts Online https://davidhume.org/texts/t/3/1/1 ，段落号 T 3.1.1.27，SBN 469–70；拼写按该本（remark'd, surpriz'd, 'tis, shou'd, observ'd, explain'd）。同一段落亦见于 Project Gutenberg EBook #4705 HTML，但拼写有现代化，不以彼为本引语。
+        ref: 1
+    - position: 把该段读成普遍的「休谟法则」，可能是过度解读；其要点更可能是：德与恶的最初发现不能单靠理性从非道德前提推出，而必须有情感的输入
+      consensus_role: >-
+        SEP 所称「更认知主义」的当代释读之一，与主导的逻辑禁令读法明显对立；是关于休谟原意的诠释之争，不是已被文本「唯一决定」的结论
+      evidence:
+        label: SEP 对诠释文献的综述；Cohon 等原书本次未另开
+        note: >-
+          这一观点的文献归属（Sturgeon、Cohon 2008、Radcliffe 2018/2022）以 SEP §5 为准。条目正文将 Sturgeon 写作「Sturgeon 1001」，显为年份笔误，本题不采用该年份，也不假装打开了 Sturgeon 原文。[3]
+          支持这一读法的文本线索包括：该段正收束于「德恶之分不是由理性知觉」；以及休谟在其他地方确实从事实陈述过渡到具体道德结论。后者是 SEP 转述的观察，须回到休谟全书才能逐条核对。
+      holders:
+      - name: Rachel Cohon
+        identity: >-
+          SEP 该条目作者，并在 §5 将自己 2008 年的著作列为这一「最初发现」释读的代表之一。[3]
+      argument: >-
+        若把休谟的目标限定在反驳道德理性主义——即反驳「单靠理性、靠观念比较就能分辨善恶」——则该段不必承担一条关于一切评价推论的元逻辑定理。SEP 列举的一种读法是：它只是给「道德性质不能由演证理性辨识」再提供支持，而把「伦理评价可否成为或然推理的结论」留下不表。[3]
+        另一种读法更具体：人不是仅仅推理自己已经发现的抽象关系与因果关系，就得到了德与恶的观念；必须对这类信息作出赞成与不赞成的情感回应。要点是概念的起源，而不是禁止一切从「是」到具体「应当」的推理。一旦道德概念已经通过先前的道德情感经验到位，就可以根据性格特质在合宜的旁观者那里引起何种情感这类事实前提，推出某些特殊的道德结论。[3]
+        这一释读的吸引力在于，它使休谟不必被写成与他自己后来的写法简单打架。它的代价是：二十世纪称为「休谟法则」的那条干净的逻辑禁令，可能并不是休谟在那一页想要完成的工作。逻辑问题仍然可以单独讨论，只是不应再理所当然地挂在休谟名下。[3]
+      quotes:
+      - text: >-
+          But as authors do not commonly use this precaution, I shall presume to recommend it to the readers; and am persuaded, that this small attention wou'd subvert all the vulgar systems of morality, and let us see, that the distinction of vice and virtue is not founded merely on the relations of objects, nor is perceiv'd by reason.
+        text_zh: >-
+          可是作者通常并不采取这一预防，所以我冒昧向读者推荐它；并且我相信，这一点点注意就会推翻一切庸俗的道德体系，并让我们看到：德与恶的区分并非仅仅建立在对象的关系上，也不是由理性知觉到的。
+        attribution: 'David Hume, A Treatise of Human Nature, T 3.1.1.27 (SBN 469–70)'
+        locator: Hume Texts Online，T 3.1.1.27，SBN 469–70（拼写 wou'd、perceiv'd 按该本）
+        ref: 1
+    - position: 即使把休谟法则当作逻辑命题，它也只在有限制的意义上成立：存在形式反例，但可被纳入「除非」条款，而不必放弃屏障本身
+      consensus_role: >-
+        当代哲学逻辑中的一种精确化方案（以 Russell 2021 为代表）；它回应的是形式反例，并不自动裁定休谟的历史原意
+      evidence:
+        label: 开放获取的同行评议论文全文
+        note: >-
+          打开的是 University of St Andrews 仓储中的 CC BY 正式发表 PDF（DOI: 10.1007/s10992-021-09643-3）。论文自陈休谟法则在逻辑与元伦理学中都有争议，其目标是给出统一的、有限制的证明，使其他较无争议的屏障之「常识地位」能够支持休谟法则。[4]
+          文中分析的是 Mavrodes 以及 Prior 型等形式反例，不是 Searle 关于制度性事实与承诺的经典论证；后一类文本本次未打开，故不把 Russell 的定理写成已经覆盖「许诺产生义务」那一类实质伦理学反例。
+      holders:
+      - name: Gillian Russell
+        identity: >-
+          2021 年论文署名：澳大利亚天主教大学（ACU）墨尔本 Dianoia Institute of Philosophy，兼英国圣安德鲁斯大学 Arché Research Center in Philosophy。[4]
+      argument: >-
+        Russell 把休谟法则表述为非正式的哲学论题：人「不能从是得到应当」，或「纯描述前提永不蕴涵规范结论」，其名称来自《人性论》著名段落（她按 T 3.1.1 引用）。她强调这只是更普遍的「蕴涵屏障」现象之一例，其他例子——不能从特称推全称、不能从现在推未来、不能从实然推必然——往往被当作哲学常识，争议小得多。[4]
+        她证明的「有限制的普遍屏障定理」大意是：若前提集在某种模型关系 R 下保持真值，而结论可被 R 打破，则前提并不蕴涵结论——除非所有使前提为真的模型，其 R 相关模型也都已使结论为真。应用到规范逻辑，R 可以是「规范变换」：应当句的真值会对这类变换敏感，纯粹的是句则否。于是我们会觉得结论可以在前提仍真时变假。[4]
+        限制条款处理的正是那些著名的形式反例：一旦前提已经把可变范围收窄到结论不再浮动——例如从「必然 p」推出「将来 p」，或在适当理解下从「不可能 p」推出「并非应当 p」——直觉动机失效，屏障也就按「除非」让路。Russell 认为这不是特设修补，而是与屏障之所以看起来合理的那种直觉相一致的自然限度。[4]
+        对原问题而言，这意味着：若问「能不能从是推出应当」，一个负责任的形式回答不是简单的「永远不能」，而是「在规范结论仍可能被规范变换单独动摇时不能；当前提已经封死了这类变换，形式上的反例可以成立」。至于休谟本人是否在主张这样一条元定理，仍要回到上一观点中的文本之争。[3][4]
+      quotes:
+      - text: >-
+          Hume’s Law is a name for the informal philosophical thesis that one “can’t get an ought from an is” or, less snappily, that purely descriptive premises never entail normative conclusions.
+        text_zh: >-
+          「休谟法则」是对如下非正式哲学论题的名称：人「不能从是得到应当」；说得不那么干脆一点，即纯描述前提永不蕴涵规范结论。
+        attribution: 'Gillian Russell, “How to Prove Hume’s Law” (2021)'
+        locator: 所打开的 CC BY PDF，§1 Introduction 首段
+        ref: 4
+      - text: >-
+          Having recognised such exceptions, and the way the motivating argument for the barriers fails for them, we can incorporate them into the barriers via the unless clause. Since this meshes with the special cases where the intuitive motivations fail, the result is not ad hoc, but rather a natural and motivated limit on Hume’s Law and its fellow barriers.
+        text_zh: >-
+          在认识到这些例外、以及屏障的直觉动机在这些情形中如何失效之后，我们可以通过「除非」条款把它们纳入屏障。由于这与直觉动机失效的那些特例相吻合，结果并不是特设的，而只是对休谟法则及其同类屏障的一种自然且有动机的限制。
+        attribution: 'Gillian Russell, “How to Prove Hume’s Law” (2021)'
+        locator: 所打开的 CC BY PDF，文末结论段（References 之前）
+        ref: 4
+    open_parts: >-
+      休谟该段的原意——普遍逻辑禁令、仅针对演证理性，还是关于道德概念的起源——仍是诠释争议，没有单一的文本结算。[3]
+      MacIntyre 1959、Searle 1964 等主张在某些语境（如承诺、制度性事实）可以从是推出应当的经典论文，本次未能打开全文，不能代替第一手核对来复述其推导。
+      Russell 的定理精确化了演绎屏障，但并不自动处理带有评价性事实、厚伦理概念或隐含规范前提的实质推论；这些仍是元伦理学中的开放问题。[4]
+    references:
+    - id: 1
+      citation: >-
+        Hume, David. A Treatise of Human Nature, Book III, Part I, Section I. Hume Texts Online, paragraph T 3.1.1.27 (SBN 469–70). https://davidhume.org/texts/t/3/1/1 . Quotations follow this text’s spelling.
+      url: https://davidhume.org/texts/t/3/1/1
+    - id: 2
+      citation: >-
+        Hume, David. A Treatise of Human Nature. Project Gutenberg EBook #4705, HTML text. https://www.gutenberg.org/files/4705/4705-h/4705-h.htm (plain text also opened: https://www.gutenberg.org/files/4705/4705-0.txt). This public-domain text contains the same paragraph with modernized spellings (e.g., remarked, surprized, perceived) and no Selby-Bigge page numbers.
+      url: https://www.gutenberg.org/files/4705/4705-h/4705-h.htm
+    - id: 3
+      citation: >-
+        Cohon, Rachel. “Hume’s Moral Philosophy.” The Stanford Encyclopedia of Philosophy (Winter 2026 Edition, forthcoming archive), Edward N. Zalta & Uri Nodelman (eds.). Live entry opened at https://plato.stanford.edu/entries/hume-moral/ (first published 29 Oct 2004; substantive revision 22 Nov 2026). Archinfo requests citation of https://plato.stanford.edu/archives/win2026/entries/hume-moral/ once archived. Used as a review, not as Hume’s own text.
+      url: https://plato.stanford.edu/entries/hume-moral/
+    - id: 4
+      citation: >-
+        Russell, Gillian. (2021). How to prove Hume’s Law. Journal of Philosophical Logic, 51(3), 603–632. https://doi.org/10.1007/s10992-021-09643-3 . Open-access CC BY PDF opened from the University of St Andrews repository: https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/24418/Russell_2021_JoPL_HowToProveHumesLaw_CC.pdf?isAllowed=y&sequence=1
+      url: https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/24418/Russell_2021_JoPL_HowToProveHumesLaw_CC.pdf?isAllowed=y&sequence=1

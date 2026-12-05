@@ -1,0 +1,230 @@
+- id: 2026-12-06-sci-info
+  date: '2026-12-06'
+  category: science
+  title_zh: 黑洞蒸发时，落入其中的信息会消失吗？（黑洞信息悖论）
+  title_en: Is information lost when a black hole evaporates? (The black hole information paradox)
+  commentary: >-
+    量子力学要求封闭系统的演化保持幺正，霍金的半经典计算却似乎把纯态变成热辐射。问题的尖锐处不在「黑洞很奇怪」，而在两种都极成功的理论在视界处无法同时按字面成立。
+  source_name: >-
+    Almheiri, Hartman, Maldacena, Shaghoulian & Tajdini, “The entropy of Hawking radiation”, arXiv:2006.06872v1 (journal version: Reviews of Modern Physics 93, 035002 (2021))
+  source_url: https://arxiv.org/pdf/2006.06872
+  author: Ahmed Almheiri, Thomas Hartman, Juan Maldacena, Edgar Shaghoulian, Amirhossein Tajdini
+  source_type: curated
+  tags:
+  - 黑洞信息悖论
+  - 霍金辐射
+  - Page曲线
+  - 量子引力
+  - 岛屿公式
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-06'
+    consensus:
+      label: >-
+        霍金辐射本身已被广泛接受为半经典引力的可靠预言；信息是否在蒸发中丢失，则长期存在尖锐分歧。近十年的岛屿公式与副本虫洞计算，在特定引力模型中给出与幺正蒸发相符的 Page 曲线，但多数权威综述仍标明：这还不是对真实四维蒸发黑洞的完全关闭
+      note: >-
+        本题原拟以 Hawking, Physical Review D 14, 2460–2473 (1976) 为起点。本次打开的是 APS 摘要页，全文 PDF 需机构或付费登录，故不从记忆补写正文或页码；1975 年 Communications in Mathematical Physics《Particle Creation by Black Holes》亦未能打开全文（Project Euclid / Springer 受阻，CaltechAUTHORS 为 metadata-only，仅核对其摘要）。[2][6]
+        写作的主要依据是本次打开的 Almheiri、Hartman、Maldacena、Shaghoulian 与 Tajdini 的综述 arXiv:2006.06872v1（2020-06-11；期刊版为 Rev. Mod. Phys. 93, 035002 (2021)，期刊版正文未打开），以及 Page 1993、Page 2013 与 AMPS（arXiv:1207.3123v4）全文。[1][3][4][5]
+        该综述开篇即把霍金的主张概括为：黑洞会摧毁量子信息，宇宙的冯·诺依曼熵会因形成与蒸发而增加；同时指出九十年代以来弦论对「非常特定的引力理论」的结果表明信息会出来，而 2020 年前沿的细粒熵计算与霍金结果不同、并与幺正演化一致。[1]
+        同一综述第 11.2 节明确限制其范围：成功复现 Page 曲线并不等于已经从引力描述算出密度矩阵或 S 矩阵的单个矩阵元；欧氏路径积分应计入哪些鞍点并不清楚；有的引力理论也许包含副本虫洞并使黑洞幺正蒸发，有的也许并不如此。[1]
+    summary: >-
+        半经典计算表明，黑洞像热体一样发出霍金辐射并逐渐蒸发。若把黑洞之外看成普通量子系统，蒸发结束后似乎只剩下近热的辐射。霍金在 1976 年论文的摘要中主张：部分信息落入洞中，最终态须用密度矩阵而非纯态描述，黑洞形成与蒸发过程因此没有普通的 S 矩阵，而需要一个把初态密度矩阵映到末态密度矩阵的「超散射」算符。[2]
+        Almheiri 等人的综述把这一主张称为「霍金信息悖论」：它反对他们所谓的「核心教义」（central dogma）——从外部看，黑洞是自由度数目为面积除以 4G_N 的量子系统，并在时间演化下保持幺正。[1]
+        若蒸发整体是幺正的，辐射的细粒（冯·诺依曼）熵就不应单调增至热熵，而应先升后降，在黑洞消失时回到零；这条先升后降的曲线现在常被称为 Page 曲线，其峰值时刻称为 Page 时间。[1][3][4]
+        困难在于：霍金成对产生的图像里，逃逸粒子与落入内部的伙伴纠缠，辐射的纠缠熵似乎会一直增长，直到超过剩余黑洞的热力学熵，从而与「外部看起来像普通量子系统」相冲突。Almheiri 等强调，这一冲突在 Page 时间即已出现，那时黑洞仍然很大，因而不能简单推给普朗克尺度的未知物理；该论证对霍金过程的小修正也是稳健的，若有解决，应是引力耦合 G_N 的非微扰效应。[1]
+        2012 年 AMPS 进一步论证：若坚持辐射最终为纯态、近视界低能有效场论仍然有效、且落入者在视界处无异常，三者不能同时成立；他们把「落入者在视界被烧掉」（防火墙）列为或许最保守的出路。[5]
+        2019 年前后，引力细粒熵公式被推广到霍金辐射（岛屿公式）：在辐射区之外，还可以计入黑洞内部的一个「岛屿」区域，取广义熵的极值／极小。Almheiri 等综述表明，无岛屿贡献给出上升的霍金曲线，岛屿贡献在 Page 时间后占优并给出下降，从而辐射熵与黑洞熵由同一条 Page 曲线描述，与幺正蒸发一致。[1]
+        综述同时划出未关闭的部分：目前算出的是熵（密度矩阵的一个标量函数），而不是辐射的精确量子态或单个 S 矩阵元；推导依赖欧氏路径积分，副本虫洞是否计入因理论而异；最受控的情形是截断面位于 AdS 边界，真实渐近平坦蒸发黑洞的推广仍有待更完整的理解。[1]
+    definitions:
+    - term: 霍金辐射（Hawking radiation）
+      text: >-
+        在弯曲时空量子场论的半经典计算中，形成中的黑洞向外发出近热谱粒子，其温度由视界表面重力决定；辐射带走能量，黑洞质量下降并可能最终消失。1975 年论文全文本次未打开，上述定性表述依据 1975 文的 CaltechAUTHORS 摘要、1976 文 APS 摘要，以及 Almheiri 等综述对七十年代结果的转述。[1][2][6]
+    - term: 核心教义（central dogma）
+      text: >-
+        Almheiri 等综述中的工作假说：从外部看，黑洞可描述为自由度数目等于视界面积除以 4G_N 的量子系统，并在时间演化下保持幺正。它只约束「从外面看」的描述，本身先不对内部作断言。[1]
+    - term: Page 曲线（Page curve）
+      text: >-
+        若黑洞由纯态坍缩形成并完全幺正蒸发，远区霍金辐射的细粒熵应先增大、后减小，并在黑洞消失时回到零。Almheiri 等在术语表中把它定义为：在距离若干史瓦西半径的假想球面之外，扣除真空贡献后，细粒熵随时间的图像。[1][4]
+    - term: 岛屿公式（island formula）
+      text: >-
+        计算霍金辐射细粒熵的引力公式：在辐射区之外允许计入一个位于黑洞内部的岛屿，辐射的精确熵等于岛屿边界面积项与「辐射加岛屿」在半经典态上的冯·诺依曼熵之和，并对岛屿的位置与形状取极值／极小。左边是完整理论中辐射的熵，右边用的是半经典描述中的态，两者不是同一个态。[1]
+    milestones:
+    - year: '1975–1976'
+      name: 霍金辐射与可预测性崩溃
+      explanation: >-
+        1975 年《Particle Creation by Black Holes》给出粒子创生与蒸发的半经典图像（本次仅打开 CaltechAUTHORS 摘要，未核全文）。1976 年《Breakdown of Predictability in Gravitational Collapse》（Phys. Rev. D 14, 2460）在摘要中主张最终态为密度矩阵、过程没有 S 矩阵，并引入超散射算符；全文 PDF 本次未打开。[2][6]
+    - year: '1993'
+      name: Page 论信息回到辐射与子系统平均熵
+      explanation: >-
+        Page 在《Information in Black Hole Radiation》（Phys. Rev. Lett. 71, 3743；arXiv: hep-th/9306083）中把「信息随大部分辐射出来并给出 S 矩阵」列为当时仍在积极讨论的主要选项之一，并论证信息一开始可能极慢或被摊得很开。同年度的《Average Entropy of a Subsystem》（Phys. Rev. Lett. 71, 1291；arXiv: gr-qc/9305007）给出随机纯态中较小子系统的平均熵公式，后来常被用作 Page 曲线的量子信息背景。[3][7]
+    - year: '2012–2013'
+      name: AMPS 防火墙论证
+      explanation: >-
+        Almheiri、Marolf、Polchinski 与 Sully 的《Black Holes: Complementarity or Firewalls?》（arXiv:1207.3123v4；JHEP 02, 062 (2013)）论证：辐射为纯态、近视界低能有效场论、落入者无异常，三者不能同时成立。[5]
+    - year: '2019–2021'
+      name: 岛屿公式与霍金辐射熵综述
+      explanation: >-
+        将引力细粒熵方法推广到辐射本身（综述中记为文献 [3,4] 等），在模型中复现与幺正性相符的 Page 曲线。Almheiri 等 2020 年 arXiv 综述（2021 年 RMP）系统整理了公式、纠缠楔与副本虫洞，并列出仍未解决的问题。[1]
+    views:
+    - position: 霍金主张蒸发摧毁量子信息：最终辐射是混合态，过程没有把初态纯态映到末态纯态的 S 矩阵
+      consensus_role: >-
+        这是悖论的历史起点，也是半经典计算最直接的读法；在当代量子引力讨论中，它更多被当作必须回应的论证，而不是已被普遍接受的结论
+      evidence:
+        label: 1976 年论文摘要与后来综述、评述中的转述；非本次核对的 1976 年全文
+        note: >-
+          本次打开了 APS 摘要页，可核对其关于密度矩阵、无 S 矩阵与超散射算符的表述，但不能引用或转述摘要以外的定理、公式或页码。[2]
+          Page 1993 与 Almheiri 等综述对霍金主张的概括与摘要一致，并补上「宇宙冯·诺依曼熵因此增加」这一后来常用的信息论表述；后者出自综述，不是本次从 1976 年正文核出的原句。[1][3]
+      holders:
+      - name: S. W. Hawking
+        identity: >-
+          1976 年 APS 摘要页署名：剑桥大学应用数学与理论物理系（DAMTP），兼加州理工学院；文内注明其为加州理工 Sherman Fairchild Distinguished Scholar。[2]
+      - name: Don N. Page
+        identity: >-
+          1993 年论文署名：加拿大阿尔伯塔大学物理系、CIAR Cosmology Program 与 Theoretical Physics Institute。[3]
+      argument: >-
+        霍金辐射的半经典图像是成对创生：一个粒子可能逃到无穷远，另一个落入洞中。观察者对「隐藏表面」只有质量、角动量、电荷一类有限信息。1976 年摘要据此提出「无知原理」，并称该原理适用于量子蒸发：因为部分信息沿落入的伙伴消失在洞里，最终情况要用密度矩阵来代表，而不能用纯量子态；黑洞形成与蒸发因此没有 S 矩阵，而需要把初态密度矩阵映到末态密度矩阵的超散射算符。[2]
+        Page 在 1993 年把霍金的提议转述为：黑洞最终完全消失，留下的辐射态像精确的热态一样是混合的；信息永久沉入黑洞，不存在把初态纯态带到末态纯态的 S 矩阵。[3]
+        Almheiri 等把同一主张表述为：黑洞会摧毁量子信息，宇宙的冯·诺依曼熵会因形成与蒸发而增加。若接受这一图景，悖论就不一定是「矛盾」，而可以看成量子引力的一种特性——前提是放弃「从外面看，黑洞是普通的幺正量子系统」。[1]
+      quotes:
+      - text: >-
+          Because part of the information about the state of the system is lost down the hole, the final situation is represented by a density matrix rather than a pure quantum state. This means there is no S matrix for the process of black-hole formation and evaporation.
+        text_zh: >-
+          因为系统状态的一部分信息沿洞落下而失去，最终情形要用密度矩阵而非纯量子态来代表。这意味着黑洞形成与蒸发过程没有 S 矩阵。
+        attribution: S. W. Hawking, abstract of “Breakdown of Predictability in Gravitational Collapse” (1976)
+        locator: APS 摘要页（Phys. Rev. D 14, 2460 (1976)）；全文 PDF 未打开，引语仅取自摘要
+        ref: 2
+      - text: >-
+          Hawking proposed [2] that the black hole would eventually disappear completely and that the resulting state of radiation, like a precisely thermal state, would be mixed. In other words, information would be permanently lost down the black hole, and there would be no S matrix to take an initial pure state to a final pure state.
+        text_zh: >-
+          霍金提议，黑洞最终将完全消失，所留下的辐射态会像精确的热态一样是混合的。换言之，信息将永久沉入黑洞，也不存在把初态纯态带到末态纯态的 S 矩阵。
+        attribution: Don N. Page, “Information in Black Hole Radiation” (1993)
+        locator: 'arXiv:hep-th/9306083v2 正文第 2 页（对应 PRL 71, 3743）'
+        ref: 3
+    - position: 从外部看，黑洞应是普通的幺正量子系统，信息随霍金辐射回到外界；若如此，辐射细粒熵应走先升后降的 Page 曲线
+      consensus_role: >-
+        弦论／规范—引力对偶出现后，在量子引力研究者中成为被广泛追求、也有具体模型证据的保守选项；但「核心教义」本身仍是假说，而非已由实验裁定的定律
+      evidence:
+        label: 综述对弦论证据的转述，加上 Page 在幺正假定下的熵计算；不是对真实蒸发黑洞的直接观测
+        note: >-
+          Almheiri 等写道，九十年代弦论为「非常特定的引力理论」提供了精确研究手段，结果强烈暗示信息的确出来；但当时的理解需要时空几何并不显然的对偶。[1]
+          Page 1993 将「信息随大部分辐射出来并给出 S 矩阵」称为某种意义上最保守、也是他主张优先追求的选项。[3]
+          Page 2013 在「快速混洗」等假定下，对只发射光子与引力子的大的非旋转黑洞给出辐射熵随时间的数值近似，并讨论文献中所谓 Page 时间；这些是条件性计算，不是对霍金过程的独立实验验证。[4]
+      holders:
+      - name: Don N. Page
+        identity: >-
+          2013 年论文署名：加拿大阿尔伯塔大学物理系（4-183 CCIS）。[4]
+      - name: Ahmed Almheiri; Thomas Hartman; Juan Maldacena; Edgar Shaghoulian; Amirhossein Tajdini
+        identity: >-
+          综述 arXiv:2006.06872v1 署名：Almheiri 与 Maldacena 当时在普林斯顿高等研究院（Institute for Advanced Study）；Hartman、Shaghoulian 与 Tajdini 当时在康奈尔大学物理系。[1]
+      argument: >-
+        「核心教义」把黑洞从外面看成面积／4G_N 个自由度的幺正量子系统。它解释了黑洞热力学最简单的一面，也得到弦论中某些特殊黑洞熵计算的支持；但教义中的自由度与哈密顿量在引力描述里并不显然。[1]
+        若整个过程幺正，初态为纯态的黑洞完全蒸发后，辐射也应回到纯态，其冯·诺依曼熵必须先增后减并在结束时回到零。Page 2013 开篇即如此陈述；在该文采用的假定下，辐射熵的峰值约出现在蒸发时间的 53.81%，此时黑洞已失去约 40.25% 的原贝肯斯坦—霍金熵，剩余黑洞的贝肯斯坦—霍金熵与辐射熵相等。Page 并提醒：把 Page 时间说成「黑洞已放出一半初始贝肯斯坦—霍金熵」在光子与引力子的情形并不精确。[4]
+        Almheiri 等指出，霍金式的单调上升曲线在 Page 时间就会超过剩余黑洞的热力学熵，从而与核心教义冲突；那时黑洞仍然很大。因此，幺正阵营必须在半经典引力里找到一种非微扰修正，使辐射熵在 Page 时间后开始下降。[1]
+      quotes:
+      - text: >-
+          If a black hole starts in a pure quantum state and evaporates completely by a unitary process, the von Neumann entropy of the Hawking radiation initially increases and then decreases back to zero when the black hole has disappeared.
+        text_zh: >-
+          若黑洞从纯量子态开始，并经由幺正过程完全蒸发，则霍金辐射的冯·诺依曼熵起初增加，并在黑洞消失时再降回零。
+        attribution: Don N. Page, “Time Dependence of Hawking Radiation Entropy” (2013)
+        locator: 'arXiv:1301.4995v3 摘要'
+        ref: 4
+      - text: >-
+          As seen from the outside, a black hole can be described in terms of a quantum system with Area/(4GN ) degrees of freedom, which evolves unitarily under time evolution.
+        text_zh: >-
+          从外部看，黑洞可以用一个自由度为 Area/(4G_N) 的量子系统来描述，并在时间演化下保持幺正。
+        attribution: Almheiri, Hartman, Maldacena, Shaghoulian & Tajdini (2020 review), “Central Dogma”
+        locator: 'arXiv:2006.06872v1 第 13 页，§3 框中定义'
+        ref: 1
+    - position: 仅有「信息出来」并不足够——纯态辐射、近视界有效场论与落入者无异常难以同时成立；防火墙是其中一种出路
+      consensus_role: >-
+        2012 年后被广泛讨论的张力论证；「落入者被烧掉」并非唯一被接受的解，但三者不能同时按原样成立这一点影响了随后十年的讨论
+      evidence:
+        label: AMPS 思想实验论文全文；是理论论证，不是实验
+        note: >-
+          本次打开 arXiv:1207.3123v4 全文。论文把自己的三条命题既连到黑洞互补性公理，也注明即使不使用这一标签，这三条仍被广泛持有。[5]
+          Almheiri 等 2020 年综述的附录 A 从岛屿／纠缠楔的角度给出与 AMPS 不同的回应：放弃「内部也由描述外部黑洞的同一批自由度来描述」，从而把内部伙伴与早期辐射认同，并声称视界可以保持光滑。这是后来的一种解读，不是 AMPS 原文的结论。[1]
+      holders:
+      - name: Ahmed Almheiri; Donald Marolf; Joseph Polchinski; James Sully
+        identity: >-
+          arXiv:1207.3123v4 署名：Almheiri、Marolf 与 Sully 当时在加州大学圣巴巴拉分校物理系；Marolf 与 Polchinski 兼 Kavli Institute for Theoretical Physics（KITP, UCSB）。[5]
+      argument: >-
+        AMPS 从规范／引力对偶得到「信息由霍金辐射带走」的强证据，同时指出一种流行图像：外部观察者看到信息由视界或近视界的复杂动力学放出，而落入者在视界处遇不到任何特殊之物。纯度、信息从视界发出、落入者无「戏剧」，被纳入黑洞互补性的公理。[5]
+        他们论证，仅靠最小热化时间并不足以在考虑自然产生的霍金对时挽救互补性。若外部观察者的经验如所假定，落入者就必须在视界遇到高能量子；否则，就需要一种延伸到宏观距离（约史瓦西半径）的新颖、且很可能非局域的动力学。[5]
+        因此，幺正阵营在主张「信息会出来」之后，仍须说明近视界的有效场论与等效原理是否以及如何被修正。防火墙把代价放在落入者一侧；岛屿方案则试图在不引入防火墙的情况下，靠重新划分「谁编码了内部」来化解明显非法的量子态。两种回应都改变了原初那幅「外面有信息、里面无事发生」的简单分工。[1][5]
+      quotes:
+      - text: >-
+          We argue that the following three statements cannot all be true: (i) Hawking radiation is in a pure state, (ii) the information carried by the radiation is emitted from the region near the horizon, with low energy effective field theory valid beyond some microscopic distance from the horizon, and (iii) the infalling observer encounters nothing unusual at the horizon. Perhaps the most conservative resolution is that the infalling observer burns up at the horizon.
+        text_zh: >-
+          我们论证以下三项不能同时为真：（i）霍金辐射处于纯态；（ii）辐射所携带的信息从近视界区域发出，且在距视界某个微观距离之外低能有效场论仍然有效；（iii）落入的观察者在视界处遇不到任何异常。或许最保守的解决是：落入者在视界被烧掉。
+        attribution: 'Almheiri, Marolf, Polchinski & Sully, “Black Holes: Complementarity or Firewalls?” (2013)'
+        locator: 'arXiv:1207.3123v4 摘要'
+        ref: 5
+    - position: 岛屿公式在特定引力模型中给出与幺正蒸发相符的辐射熵（Page 曲线），但还没有把真实蒸发黑洞的信息问题完全关闭
+      consensus_role: >-
+        2019 年以来计算辐射熵的主流新方法，被这篇 RMP／arXiv 综述系统陈述；作者自己把「算出了熵」与「算出了精确量子态」区分开来
+      evidence:
+        label: 权威综述对岛屿公式、副本虫洞及其限制的整理；计算在可控制模型中完成
+        note: >-
+          打开的是 arXiv:2006.06872v1，不是 2021 年 RMP 排印稿；页码按该 PDF。[1]
+          综述强调：公式的成功并不给出密度矩阵或黑洞 S 矩阵的单个矩阵元；欧氏路径积分的鞍点选择与积分围道并不清楚；最理解得好的是截断位于 AdS 边界的情形。[1]
+          因此，不宜把「Page 曲线已被算出」写成「渐近平坦的真实蒸发黑洞已经在操作意义上被证明幺正」。
+      holders:
+      - name: Ahmed Almheiri; Thomas Hartman; Juan Maldacena; Edgar Shaghoulian; Amirhossein Tajdini
+        identity: >-
+          同前，arXiv:2006.06872v1：IAS 与 Cornell。[1]
+      argument: >-
+        岛屿公式把引力细粒熵方法从黑洞推广到辐射：精确的辐射熵由岛屿边界的面积项加上半经典态上「辐射∪岛屿」的冯·诺依曼熵给出，并对岛屿取极值／极小。无岛屿的贡献重现霍金式的上升；岛屿贡献在形成后某一时刻出现，并在 Page 时间后给出下降。黑洞与辐射的细粒熵因此由同一条曲线描述。[1]
+        这之所以能与「内部似乎应与辐射纠缠、熵应继续增长」相容，是因为计入岛屿后，被追踪的区域已经包含了那些内部伙伴；从纠缠楔的角度看，Page 时间之后的内部（或部分内部）属于辐射的编码区域。[1]
+        但综述第 11.2 节把成功的含义说得很窄：几何给出了正确的熵，也就是密度矩阵某个函数的迹；我们仍然不知道如何不借助全息对偶、直接从引力描述提取 S 矩阵或 ρ 的单个矩阵元。「我们讨论了如何计算霍金辐射的熵，但没有讨论如何计算它的精确量子态。」而信息问题的一种提法正是：为何不同初态似乎导致相同的末态。[1]
+        作者还写道：有的引力理论也许包含副本虫洞鞍点并且黑洞幺正蒸发，有的理论中它们不贡献于路径积分，核心教义失败，霍金的图像反而准确（他们怀疑后者不会是完全自洽的理论）。对渐近平坦时空中有限距离处的假想截断面，核心教义是否适用、应当走多远，也还没有完全理解。[1]
+        因此，近年来的进展是：在一类可计算的引力模型里，辐射熵不再被迫追随霍金的单调曲线，而可以与幺正性一致。它还没有给出一部可对真实蒸发黑洞逐态验算的「信息如何出来」的完整操作手册。
+      quotes:
+      - text: >-
+          The final result differs from Hawking’s result and is consistent with unitary evolution.
+        text_zh: >-
+          最终结果与霍金的结果不同，并且与幺正演化一致。
+        attribution: Almheiri, Hartman, Maldacena, Shaghoulian & Tajdini (2020 review)
+        locator: 'arXiv:2006.06872v1 第 3 页，§1'
+        ref: 1
+      - text: >-
+          It is possible that some theories of gravity include replica wormhole saddles and black holes evaporate unitarily, while in other theories of gravity they do not contribute to the path integral, the central dogma fails, and Hawking’s picture is accurate. (We suspect that the latter would not be fully consistent theories.)
+        text_zh: >-
+          有可能某些引力理论包含副本虫洞鞍点，并且黑洞以幺正方式蒸发；而在另一些引力理论中，它们并不对路径积分有贡献，核心教义失败，霍金的图像是准确的。（我们怀疑后者不会是完全自洽的理论。）
+        attribution: Almheiri, Hartman, Maldacena, Shaghoulian & Tajdini (2020 review)
+        locator: 'arXiv:2006.06872v1 第 38–39 页，§11.2'
+        ref: 1
+    open_parts: >-
+      霍金 1975、1976 年论文全文本次未能打开，半经典推导的公式细节与原文页码须回到期刊 PDF。[2][6]
+      岛屿公式算出的是辐射熵，不是精确量子态或单个 S 矩阵元；如何不借助全息对偶、直接从引力描述读出这些矩阵元，被综述列为重要的未解问题。[1]
+      欧氏路径积分应计入哪些鞍点、围道如何选取，仍不清楚；副本虫洞是否出现，可能取决于具体的引力理论。[1]
+      最受控的推导环境是 AdS 边界上的截断；对渐近平坦、截断面离黑洞有限距离的现实蒸发过程，核心教义的适用范围仍待澄清。[1]
+      AMPS 张力的「正确」解法——防火墙、内部与早期辐射的认同、或其他非局域动力学——在解释层面上仍有分歧。[1][5]
+    references:
+    - id: 1
+      citation: >-
+        Almheiri, A., Hartman, T., Maldacena, J., Shaghoulian, E., & Tajdini, A. (2020). The entropy of Hawking radiation. arXiv:2006.06872v1 [hep-th]. Journal version: Reviews of Modern Physics, 93, 035002 (2021); the RMP typography was not opened in this writing, and page numbers follow the arXiv v1 PDF.
+      url: https://arxiv.org/pdf/2006.06872
+    - id: 2
+      citation: >-
+        Hawking, S. W. (1976). Breakdown of predictability in gravitational collapse. Physical Review D, 14, 2460–2473. https://doi.org/10.1103/PhysRevD.14.2460 . Only the APS abstract page was opened; the full PDF is paywalled and was not used for quotations beyond the abstract.
+      url: https://journals.aps.org/prd/abstract/10.1103/PhysRevD.14.2460
+    - id: 3
+      citation: >-
+        Page, D. N. (1993). Information in black hole radiation. Physical Review Letters, 71, 3743–3746. arXiv:hep-th/9306083v2.
+      url: https://arxiv.org/pdf/hep-th/9306083
+    - id: 4
+      citation: >-
+        Page, D. N. (2013). Time dependence of Hawking radiation entropy. Journal of Cosmology and Astroparticle Physics, 2013(09), 028. arXiv:1301.4995v3.
+      url: https://arxiv.org/pdf/1301.4995
+    - id: 5
+      citation: >-
+        Almheiri, A., Marolf, D., Polchinski, J., & Sully, J. (2013). Black holes: Complementarity or firewalls? Journal of High Energy Physics, 2013(02), 062. arXiv:1207.3123v4.
+      url: https://arxiv.org/pdf/1207.3123
+    - id: 6
+      citation: >-
+        Hawking, S. W. (1975). Particle creation by black holes. Communications in Mathematical Physics, 43(3), 199–220. https://doi.org/10.1007/BF02345020 . Full text could not be opened (publisher / Project Euclid blocked; CaltechAUTHORS record is metadata-only). Abstract used only as opened on the CaltechAUTHORS page.
+      url: https://authors.library.caltech.edu/records/2wsvj-qrt68
+    - id: 7
+      citation: >-
+        Page, D. N. (1993). Average entropy of a subsystem. Physical Review Letters, 71, 1291–1294. arXiv:gr-qc/9305007v2.
+      url: https://arxiv.org/pdf/gr-qc/9305007

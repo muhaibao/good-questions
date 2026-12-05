@@ -1,0 +1,134 @@
+- id: 2026-12-06-phil-repugnant
+  date: '2026-12-06'
+  category: philosophy
+  title_zh: 只因为人数足够多，一个每个人都只是勉强活得下去的世界，会比一个较小但人人幸福的世界更好吗？（令人反感的结论）
+  title_en: Can a world of enough lives barely worth living be better than a smaller world of very happy people? (The repugnant conclusion)
+  commentary: >-
+    只要承认「更好」可以按值得过的生活来加总，人数就能把质量压过临界点。这个问题逼出的不是一个怪异算例，而是人口伦理里许多各自合理的直觉难以同时成立。
+  source_name: 'Stanford Encyclopedia of Philosophy, “The Repugnant Conclusion”（以 Parfit 的原初表述为问题来源，SEP 作权威综述入口）'
+  source_url: https://plato.stanford.edu/entries/repugnant-conclusion/
+  author: Derek Parfit（问题提出者）；SEP 条目作者 Gustaf Arrhenius, Jesper Ryberg, Torbjörn Tännsjö
+  source_type: curated
+  tags:
+  - 令人反感的结论
+  - 人口伦理
+  - 功利主义
+  - 帕菲特
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-06'
+    consensus:
+      label: >-
+        总功利主义会推出「令人反感的结论」，这一点在文献中几乎没有争议；Parfit 本人认为该结论不可接受，许多哲学家同意。但如何避免它而不陷入同样难以接受的其他结论，尚无被广泛接受的消解。这是规范伦理学中的理论之争，不是实证结算
+      note: >-
+        本题以斯坦福哲学百科 Gustaf Arrhenius、Jesper Ryberg 与 Torbjörn Tännsjö 撰写的「The Repugnant Conclusion」条目为主要依据（首次发布 2006-02-16；实质性修订标为 2017-01-16；archinfo 推荐引用 Spring 2026 版；本次同时打开了现行页与 https://plato.stanford.edu/archives/spr2026/entries/repugnant-conclusion/ ，正文一致）。[1]
+        条目开篇按 Parfit 1984 给出原初表述，并写明：Parfit 认为该结论不可接受，许多哲学家同意；然而「要找到一种避免该结论、又不蕴涵其他同样违反直觉之结论的理论，出人意料地困难」，从而使之成为现代伦理学的核心挑战之一。[1]
+        曾尝试打开 Parfit, “Overpopulation and the Quality of Life”（philpapers.org/archive/PAROAT-4.pdf）以及可合法获取的《Reasons and Persons》全文，均未成功（PhilPapers 返回 403）。因此不引用未打开原书的页码；Parfit 的原初表述与「纯粹增添悖论」、平均功利主义的反例等，凡写明出处者，皆按 SEP 所引转述，并标明未核原书。[1]
+    summary: >-
+        按 SEP 所引 Parfit 1984 年的原初表述：对任何至少有一百亿人、且生活质量都非常高的可能人口，必定存在某个可设想的、规模大得多的人口，在其他条件相同的情况下，其存在会更好，即使其成员的生活都只是勉强值得过。[1]
+        总功利主义把最好的结果定义为：使「使生活值得过的东西」的总量最大（SEP 引 Parfit 1984 p. 387）。于是，A 中人人过着很好的生活，Z 中人数多得多但每个人的生活只是勉强值得过；只要 Z 的总福利更高，Z 就比 A 更好。这就是令人反感的结论。SEP 提醒，Sidgwick 已接近承认功利主义在人口问题上应追求幸福总量的最大，而不是平均幸福的最大（条目引 Sidgwick 1907 p. 418）；但把该结论的重要性及其难以避免性带到当代讨论中心的，是 Parfit。[1]
+        Parfit 还给出一条不直接从「最大化总量」起步的思路，即「纯粹增添悖论」（Mere Addition Paradox）。从高质量的平等人口 A，经「纯粹增添」得到 A+（原有的人同样好，并加上一些生活仍值得过、只是稍差的人）；再比较与 A+ 人数相同、平均福利略高于 A+ 因而也更平等的 B。若增添值得过的生命并不使结果变糟，且 B 在平均、总量与平等上都优于 A+，则在可比较的前提下 B 优于 A；如此反复，最终得到所有人只有极低正福利的 Z 优于 A。由看似可靠的步骤推出荒谬结论，这本身就是悖论。[1]
+        Parfit 在《Reasons and Persons》中提出的挑战，是找到一种行善理论（他称为 theory X）：能处理非同一性问题，不导致令人反感的结论，并能阻断纯粹增添悖论，同时又不陷入其他不可接受的结论。SEP 写明，Parfit 自己的结论是他并未成功找到这样的理论。[1]
+        条目把随后的应对大致分为八类：改写福利加总规则、质疑福利的比较与度量、按时间或模态区别计算福利、修订「值得过的生活」概念、拒绝「更好」的传递性、诉诸福利以外的价值、接受不存在令人满意的人口伦理，以及接受该结论本身。平均功利主义能避免该结论，却会推出「一个稍微更幸福的孤独者优于许多幸福的人」，以及关于受苦生命的更难接受的推论；拒绝传递性则可能要求大幅度修改实践推理的逻辑。条目并介绍了不可能性结果：在一组看似合理的充分性条件上，可以证明不存在同时满足它们的人口伦理。因此，问题至今没有被广泛接受的消解。[1]
+    definitions:
+    - term: 令人反感的结论（the Repugnant Conclusion）
+      text: >-
+        Parfit 的原初表述（据 SEP 所引 1984，未核原书页码）：对任何至少一百亿人、人人生活质量极高的可能人口，都存在某个可设想的大得多的人口，在其他条件相同下会更好，即使其成员的生活都只是勉强值得过。[1]
+    - term: 总功利主义（total utilitarianism）
+      text: >-
+        一种把最好结果等同于「使生活值得过的东西」之总量最大的观点。在人数可变的比较中，质量上的任何损失原则上都可以被足够的人数增益所补偿，从而推出令人反感的结论。[1]
+    - term: 纯粹增添悖论（Mere Addition Paradox）
+      text: >-
+        Parfit 的一步步论证：从高质量人口 A，经「纯粹增添」得到并非更糟的 A+，再得到在平均福利与平等上都更好的 B，从而 B 优于 A；反复应用后得到低福利大人口 Z 优于 A。若每一步都显得合理，而结论却令人反感，即成悖论。[1]
+    - term: 非同一性问题（the Non-Identity Problem）
+      text: >-
+        当选择会影响「谁将存在」时，不能再把理由简单说成「同一个未来的人会过得更好」。SEP 转述：Parfit 倾向「无差别观点」（No-Difference View），即身份的改变不应改变答案；而总功利主义是捕捉这一观点的一种直截了当的方式，却因此通向令人反感的结论。[1]
+    milestones:
+    - year: '1907'
+      name: Sidgwick 接近承认总量与平均的分歧
+      explanation: >-
+        SEP 引 The Methods of Ethics（1907）第 418 页：按功利主义原则，人口应被鼓励增长到幸福总量达到最大的那一点，而不是平均幸福最大的那一点。本次未打开 Sidgwick 原书，页码仅按 SEP 转引。[1]
+    - year: '1984'
+      name: Parfit《Reasons and Persons》将问题置于当代论域中心
+      explanation: >-
+        据 SEP：Parfit 给出原初表述，展开非同一性问题、纯粹增添悖论，并寻求能同时避免这些困难的 theory X；他自己承认尚未找到。全书本次未打开。[1]
+    - year: '2000–2011'
+      name: 人口伦理的不可能性结果
+      explanation: >-
+        SEP 介绍 Arrhenius 等提出的证明：不存在同时满足一组看似合理的充分性条件的人口伦理；并提到比「令人反感的结论」更难接受的「非常令人反感的结论」。这些证明的原文本次未另开，转述以 SEP 为准。[1]
+    views:
+    - position: 总功利主义——以及一条不直接从「最大化总量」出发的纯粹增添推理——会推出令人反感的结论，而这一结论很难被轻轻避开
+      consensus_role: >-
+        关于「总原则会推出该结论」近乎共识；关于该结论不可接受，是 Parfit 与许多哲学家的立场，但并非所有人都拒绝接受它
+      evidence:
+        label: 权威百科对 Parfit 论证结构的综述；未打开《Reasons and Persons》全书
+        note: >-
+          原初表述与纯粹增添的步骤（A、A+、B，并延伸至 Z）按 SEP §1 转述。SEP 给出的 Parfit 1984 页码（如 p. 367、p. 387、p. 451）是条目的引证，不是本次对原书的核对。[1]
+          「很难避开」的判断，来自 SEP 对论证力度及其后续变体的评估，以及 Parfit 自称未找到 theory X 的转述。
+      holders:
+      - name: Derek Parfit
+        identity: >-
+          该问题的原初表述者；SEP 以其 1984 年《Reasons and Persons》为主要文献，并讨论非同一性问题、无差别观点与 theory X。本次未打开原书，履历与机构头衔不以记忆补写。[1]
+      - name: Gustaf Arrhenius; Jesper Ryberg; Torbjörn Tännsjö
+        identity: >-
+          斯坦福哲学百科「The Repugnant Conclusion」条目的三位作者。页脚给出 Arrhenius 的联系域名为 iffs.se、Tännsjö 为 philosophy.su.se；不据此臆造现职头衔。[1]
+      argument: >-
+        总功利主义的推理是直接的：若价值是值得过的生活之总量，则一个由极多「略高于值得过门槛」的生命组成的世界，可以在总量上超过一个较小但人人极幸福的世界。图示中的 Z 尽管每人质量远低于 A，却可以因人数而更好。[1]
+        纯粹增添悖论的压力在于，它试图不预先接受「人数可以任意补偿质量」。增添一些生活仍值得过的人（A+），看起来至少不比原来更糟；再把福利摊得更平均且略提高平均水平（B），又很难否认 B 优于 A+。若「更好」可比较且传递，反复操作就会走到 Z。要挡住结论，就必须否定其中某一步：或否认纯粹增添无害，或否认 B 优于 A+，或否认传递性，或否认这些人口是完全可比较的。[1]
+        SEP 还强调，把问题看成「只跟功利主义者有关」是一种错觉。只要承认在其他条件相同的情况下福利至少有分量——即使同时承认权利、承诺等约束——在承诺与权利不被用来直接裁决 A 与 Z 的场合，就仍然要面对这个结论。[1]
+      quotes:
+      - text: >-
+          For any possible population of at least ten billion people, all with a very high quality of life, there must be some much larger imaginable population whose existence, if other things are equal, would be better even though its members have lives that are barely worth living.
+        text_zh: >-
+          对任何至少有一百亿人、且生活质量都非常高的可能人口，必定存在某个可设想的、规模大得多的人口，在其他条件相同的情况下，其存在会更好，即使其成员的生活都只是勉强值得过。
+        attribution: 'Derek Parfit (1984), as quoted in the Stanford Encyclopedia of Philosophy entry “The Repugnant Conclusion”'
+        locator: >-
+          SEP 条目开篇引语，标注为 Parfit 1984，未给出原书页码；《Reasons and Persons》本次未打开，故不补页码
+        ref: 1
+    - position: 主要的回避策略都能挡住该结论，但各自带有被广泛视为很难接受的代价
+      consensus_role: >-
+        SEP 据文献整理出的标准地形图：回避是可能的，但「无痛回避」尚未出现；没有哪一种策略被普遍接受为最终方案
+      evidence:
+        label: SEP §2 对八类策略及其反例的综述
+        note: >-
+          平均原则的反例（「一个稍幸福的孤独者」「略减的折磨乘以巨大人数」）以及拒绝传递性的代价，均按 SEP 转述，并注明其引用的 Parfit 1984 第 19 章、Temkin、Broome 等原文本次未打开。[1]
+          八类策略无法在本题中逐一展开；以下只讨论文献中最常被当作第一反应的几条，及其已被指出的代价。
+      holders:
+      - name: Gustaf Arrhenius; Jesper Ryberg; Torbjörn Tännsjö
+        identity: >-
+          同上，作为把各类回避策略及其代价做成地形图的综述作者。[1]
+      argument: >-
+        最容易想到的替代是平均功利主义：只最大化每个人的平均福利。这样 A 优于 Z，纯粹增添的第一步也被挡住。但 SEP 指出，这一原则在哲学文献中并未获得多少接受，因为它会推出：对任何由很好的生命组成的人口，都存在一个更好的人口，其中只有一个人，其福利只高出一点（Parfit 1984 第 19 章，据 SEP）。更剧烈的是：对一个过着极度负面生活（如持续折磨）的孤独者，也可以有一个「更好」的人口，其中数百万人过着只稍轻一点的负面生活。在讨论不值得过的生活时完全不顾总量，很难被接受；此外，平均原则仍可能推出与令人反感的结论非常相似的结果。[1]
+        可变价值原则试图在人口很小时表现得像总原则、在人口很大且福利很低时表现得像平均原则，从而避免该结论；它是一种「妥协理论」，但也因此必须说明价值随人数变化的规则本身是否任意，以及能否避开其他反例。[1]
+        更激进的策略是否认「更好」的传递性，从而截断从 A 到 B 再到 Z 的链条（SEP 举 Temkin、Persson、Rachels）。代价是：传递性常常被视为「更好」之意义与逻辑的一部分；放弃它可能要求大幅度修改实践推理的观念。另一些人则引入应得、平等等额外价值。SEP 以 Feldman 的「正义主义」为例指出，这类方案是否真正满足原表述中的「其他条件相同」，本身就有争议：若把其他价值也计入 ceteris paribus，结论可能并未被真正面对，而只是被移出了比较的范围。[1]
+        因此，回避并非做不到，但目前每条路都要牺牲一种许多人不愿放弃的直觉——关于总量、关于平均值、关于「更好」的逻辑，或关于「其他条件相同」究竟排除了什么。
+    - position: 或许不存在同时避开该结论及其他不可接受推论的令人满意的人口伦理；另一个选项是接受该结论，并解释我们的反感从何而来
+      consensus_role: >-
+        条目明确记录的两种认真立场：不可能性／悲观，以及接受该结论；两者都有文献代表，但都没有成为新的共识
+      evidence:
+        label: SEP §2.7–2.8 的综述，含对 Arrhenius 不可能性证明与接受派论证的转述
+        note: >-
+          Arrhenius 2000b、2011 等证明的技术细节本次未打开原文，只依据 SEP 对其结构与所留下选项的说明。[1]
+          「非常令人反感的结论」亦按 SEP 转述：即便有人接受普通的令人反感的结论，也不被迫接受那个把高福利人口与「极低正福利加上极负福利（可任意悲惨）」人口相比较的更强结论。[1]
+      holders:
+      - name: Gustaf Arrhenius
+        identity: >-
+          SEP 条目共同作者；条目将其不可能性证明（2000b, 2011）及对「非常令人反感的结论」的讨论，列为人口伦理悲观前景的形式化表达。[1]
+      - name: Torbjörn Tännsjö; Jesper Ryberg
+        identity: >-
+          SEP 条目共同作者；在「接受该结论」一节中，条目将 Tännsjö 以及 Ryberg 等列为主张反感来自对大数或对「勉强值得过的生活」之误解的文献代表。这是综述中的归类，不是对其全部著作的独立定论。[1]
+      argument: >-
+        SEP 写到，Parfit 虽然没找到 theory X，却似乎并未放弃它可以被找到的希望（条目引 1984 p. 451，未核原书）。另一些人则更为悲观，并把这种悲观写成定理：不存在同时满足一组看似合理的充分性条件的人口伦理。Arrhenius 认为，这样的定理留下三个选项：放弃定理所依赖的某些条件；走向道德怀疑；或设法消解证明的重要性——而没有一个是轻松的选择。[1]
+        相反的道路是接受令人反感的结论。一条理由是理论压力：若没有任何合理理论能避开它，或拒绝它就要否定纯粹增添悖论中那些很难放弃的前提，则直觉可能应当让路（SEP 举 Tännsjö 2002、Holtug 2004、Huemer 2008）。另一条理由是：反感来自我们的直觉受到了误导，例如难以想象极为巨大的人数，或把「勉强值得过」误想成悲惨生活；一旦理解到这种生活并非可怕、甚至可能与一种正常而有保障的生活相距不那么远，结论就失去了刺痛（SEP 举 Mackie、Tännsjö、Ryberg 等；并指向 Temkin、Pummer 的批评）。[1]
+        即便采取接受策略，SEP 也提醒这未必结束困境：还存在不把「避开令人反感的结论」当作充分性条件、却使用更难接受的「非常令人反感的结论」的不可能性结果。要真正「驱魔」，还必须说明为何对后一结论的直觉同样不可靠——条目称这在许多人看来是相当高的要求。[1]
+        于是，问题仍然敞开：是修正加总规则，是修正「更好」的逻辑，是接受一个起初令人反感的含义，还是承认人口伦理在目前的直觉约束下没有完备理论。没有哪一条已经取得广泛同意。
+    open_parts: >-
+      《Reasons and Persons》与 Parfit「Overpopulation and the Quality of Life」全文本次未能合法打开，精细的文本争论（包括原初表述的准确页码、theory X 的技术细节）须回到原书。[1]
+      不可能性定理依赖哪些充分性条件、放弃其中哪一条代价最小，属于技术文献中的开放争论；本题只按 SEP 转述其存在与所留下的选项。
+      「勉强值得过的生活」应如何理解、大数是否系统性地扭曲直觉、传递性是否可以放弃，均无共识。
+      尚不存在被广泛接受的、既能避开令人反感的结论（以及更强的相关结论）、又不陷入其他同样难以接受之后果的人口伦理。[1]
+    references:
+    - id: 1
+      citation: >-
+        Arrhenius, Gustaf, Jesper Ryberg, and Torbjörn Tännsjö. “The Repugnant Conclusion.” The Stanford Encyclopedia of Philosophy (Spring 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.). https://plato.stanford.edu/archives/spr2026/entries/repugnant-conclusion/ (live entry also opened: https://plato.stanford.edu/entries/repugnant-conclusion/ ; first published 16 Feb 2006; substantive revision 16 Jan 2017; last modified 8 Jan 2026 according to archinfo). Parfit’s Reasons and Persons (1984) and “Overpopulation and the Quality of Life” were not opened; the opening quotation of Parfit 1984 is taken from this SEP entry and is not assigned an unverified book page.
+      url: https://plato.stanford.edu/entries/repugnant-conclusion/

@@ -1,0 +1,137 @@
+- id: 2026-12-06-ai-causal
+  date: '2026-12-06'
+  category: ai
+  title_zh: 机器学习模型是在学习因果关系，还是只是在拟合相关？
+  title_en: Do machine learning models learn causal structure, or only correlations?
+  commentary: >-
+    预测做对了，只说明模型抓住了数据里的共现；一旦问「如果我们动手改变这个世界，接下来会发生什么」，统计拟合本身给不出答案。这个问题把机器学习的成功放到因果阶梯上衡量，而不是用准确率直接代替因果理解。
+  source_name: 'Pearl, “The Seven Tools of Causal Inference, with Reflections on Machine Learning”, Communications of the ACM 62(3), 2019'
+  source_url: https://cacm.acm.org/research/the-seven-tools-of-causal-inference-with-reflections-on-machine-learning/
+  author: Judea Pearl
+  source_type: curated
+  tags:
+  - 因果关系
+  - 机器学习
+  - 因果阶梯
+  - 干预
+  - 表示学习
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-06'
+    consensus:
+      label: >-
+        在因果推断传统中，把问题分成关联、干预与反事实三层，并主张仅优化观测数据性质的学习系统停留在第一层——这一点有清晰的形式依据；但「当代机器学习模型是否已经（或能够）学到因果结构」并不是机器学习界的共识，因果表示学习仍是一项开放的研究纲领
+      note: >-
+        本题主文献为 Judea Pearl 2019 年 3 月发表于 Communications of the ACM 第 62 卷第 3 期第 54–60 页的文章。任务所列 UCLA 转载 URL 本次打开后是该文 CACM 网页的浏览器打印 PDF；正文以本次打开的 CACM 官方 HTML 文章为准，并与该打印 PDF 核对。Pearl 在文末署名：University of California, Los Angeles 的计算机科学与统计学教授，Cognitive Systems Laboratory 主任。[1]
+        第二组文献打开 Bernhard Schölkopf、Francesco Locatello 等人 2021 年 2 月 22 日的 arXiv:2102.11107v1《Towards Causal Representation Learning》（24 页）。Crossref 显示其后以 “Toward Causal Representation Learning” 发表于 Proceedings of the IEEE 109(5): 612–634（2021 年 5 月），但本次未打开 IEEE 排印本，摘句与页码均以 arXiv v1 为准。[2]
+        因此，本文把 Pearl 的层次论写成因果推断一侧的权威框架，把 Schölkopf 等人的综述写成连接深度学习实践的研究议程，而不把任一立场写成整个机器学习共同体已经接受的结论。
+    summary: >-
+      Pearl 认为，机器学习近年的成功抬高了人们对自主系统的期望，但适应性（或稳健性）、可解释性以及因果理解这三道障碍仍然横在「人类水平智能」之前。他主张，对因果联系的理解是达到人类水平智能的必要（但非充分）条件：系统需要一个简明、模块化的环境表征，并能够以想象的方式改写它，从而回答「如果我使它发生会怎样」（干预）以及「如果我当时另做选择会怎样」（反事实）这类问题。在他看来，这类问题无法由纯统计模式运作的系统提出，更无法由其回答；而他认为今日大多数学习机器正是如此运作的。[1]
+      他给出三层因果层级（亦常称因果阶梯）。第一层是关联：只涉及由「裸数据」定义的统计关系，例如观察到顾客买牙膏会提高其也买牙线的概率；这类问题不需要因果信息，可以用条件概率从观测数据直接推断，他认为回答它们是现行机器学习方法的标志。第二层是干预：不只是看见事物如何，而是改变我们所看见的，例如「如果把价格加倍会发生什么」——这一问题不能仅由销售数据回答，因为它涉及顾客对新定价的反应，未必重复过去涨价时的市场条件。第三层是反事实，处理「如果我当时做得不同」这类回溯性问题；它位于顶层，是因为能回答反事实的模型也能回答干预与观测问题。该层级是约束性的：第 i 层的问题，只有在具备更高层（或同层）信息时才能回答。[1]
+      Pearl 进一步列出七项他认为超出「关联式」学习系统之能力、而可由因果建模工具完成的任务，包括以图模型编码并检验因果假设、用 do 演算处理混杂、把反事实算法化、中介分析、适应性与外部效力、缺失数据，以及因果发现。他特别警告：不能因为深度学习用交叉验证去减少过拟合，就说它不再是「曲线拟合」；只要系统优化的是观测数据的某种性质、并且不参照数据之外的世界，它就回到第一层及其全部限制。[1]
+      这并不等于说机器学习共同体已经同意「模型只是在拟合相关」。Schölkopf 等人从另一侧出发：机器学习与图因果这两个领域原是分开发展的，现在开始相互借用。他们指出，因果文献多半假定因果变量已经给定；对人工智能与因果而言，一个中心问题因此是因果表示学习——从低层观测中发现高层因果变量。他们把现行深度学习的许多成功概括为在适当采集的独立同分布（i.i.d.）数据上的大规模模式识别，并认为机器学习常常把干预、域偏移与时间结构当作需要工程掉的干扰，而在 i.i.d. 设定之外的泛化，需要的不是变量之间的单纯统计关联，而是底层因果模型。这是一项仍在展开的研究纲领，用来说明缺口在哪里、什么方向值得做，而不是宣称今日的深度网络已经学到了因果结构。[2]
+    definitions:
+    - term: 因果阶梯／三层因果层级（ladder of causation / causal hierarchy）
+      text: >-
+        Pearl 把因果信息按所能回答的问题分成三层：1. 关联（Association）、2. 干预（Intervention）、3. 反事实（Counter-factual）。层级性在于：第 i 层的问题只有在可获得更高层（j > i）信息时才能回答。[1]
+        对一般读者而言：看见两件事一起出现，不等于知道「如果我们改变其中一件」会怎样，更不等于知道「假如当时没有那样做」会发生什么。
+    - term: 关联、干预与反事实
+      text: >-
+        关联层只调用由观测数据定义的统计关系，如条件概率与条件期望。[1]
+        干预层涉及改变我们所看到的，典型问题是「如果我们把价格加倍会怎样」；Pearl 强调它通常不能仅由既有销售数据回答。[1]
+        反事实层是回溯性的「如果我当时另做选择会怎样」，并且在 Pearl 的层级中位于最高层，能够回答它的模型也能回答干预与观测问题。[1]
+    - term: 关联式／统计模式的学习（associational / statistical, model-blind learning）
+      text: >-
+        Pearl 用来描述主要在观测数据上优化拟合或预测的系统；脚注中亦列举 “model-free”“model-blind”“black-box”“data-centric”，以及 Darwiche 所谓的「函数拟合」。[1]
+        关键限制不在于模型是否复杂，而在于它是否只使用数据内部的性质、不参照数据之外的世界机制。[1]
+    - term: 因果表示学习（causal representation learning）
+      text: >-
+        Schölkopf 等人的界定：从低层观测中发现高层因果变量。他们指出，多数因果工作从「因果变量已给定」这一前提出发，因而如何得到这些变量成为人工智能与因果的一个中心问题。[2]
+        通俗地说：经典因果推断常常一开始就假定我们已有「治疗、预后、混杂因素」这类变量；深度网络面对的却是像素、词元或传感器读数。把后者变成前者，正是这条研究路线要做的事，而不是已经交付的结果。
+    milestones:
+    - year: '2019'
+      name: Pearl 在 CACM 发表关于因果推断七工具与机器学习的反思
+      explanation: >-
+        Communications of the ACM 62(3): 54–60（署日期 March 1, 2019）。把三层因果层级与七项因果工具对到机器学习的稳健性、可解释性与因果理解问题，并主张现行多数学习机器运行在纯统计模式。[1]
+    - year: '2021'
+      name: Schölkopf 等人提出并综述因果表示学习
+      explanation: >-
+        arXiv:2102.11107v1，2021 年 2 月 22 日，标题为 Towards Causal Representation Learning。Schölkopf 与 Locatello 为共同第一作者（† equal contribution）；Bauer 与 Ke 亦同等贡献（?）。该文把从低层观测中发现高层因果变量写成连接因果推断与现代机器学习的中心问题。其后的 IEEE 排印本本次未打开。[2]
+    views:
+    - position: >-
+        现行大多数机器学习系统运行在关联层：它们擅长从观测数据中提取统计关系，但不能仅凭这些关系回答干预或反事实问题；层次之间的障碍是形式上的，并不因模型更大或正则化更巧妙而消失
+      consensus_role: >-
+        因果推断传统中的主流形式框架（Pearl 的层级论）；它被用来批评「把预测成功等同于因果理解」，但不是机器学习从业者整体已经接受的实践共识
+      evidence:
+        label: 权威期刊上的概念与方法论文，依据因果层级的形式区分；不是一项比较「模型是否学到因果」的大规模实证结算
+        note: >-
+          Pearl 把回答关联层问题写成现行机器学习方法的标志，并以定价干预为例说明第二层问题不能仅由销售数据回答。[1]
+          脚注 b 明确回应「深度学习因减少过拟合而不再只是曲线拟合」这一可能辩护：只要系统优化观测数据的某种性质且不参照数据之外的世界，就回到第一层。[1]
+          七项工具被他写成关联式系统无法触及、而因果建模已经（或能够）完成的任务；这是对方法能力边界的判断，并预设了因果图或结构模型等额外假设，而不是对某一种神经网络的实验测量。[1]
+          文中关于「大多数学习机器」的概括，是作者对其时主流实践的判断，不宜写成已经用调查数据核实过的学科共识。
+      holders:
+      - name: Judea Pearl
+        identity: >-
+          2019 年 CACM 文章作者，署名为 University of California, Los Angeles 的计算机科学与统计学教授，Cognitive Systems Laboratory 主任。[1]
+      argument: >-
+        相关可以支撑预测：买牙膏的人更常买牙线，模型学会这件事，在相似的数据分布上就会显得「很准」。可一旦真正改动价格、实施方案或对某个个体问「若当时没有用药会怎样」，需要的就不是更精细的曲线，而是关于世界如何被行动改变的假设。[1]
+        Pearl 的层次论把这一点说成能力上的分界，而不是程度问题：在只有关联信息时，干预与反事实问题不仅难，而且在原则上无法提出完备答案。因此，把「模型在测试集上表现好」直接读成「模型学会了因果关系」，是把第一层的成功误当成更高层的能力。[1]
+      quotes:
+      - text: >-
+          Questions at this layer, because they require no causal information, are placed at the bottom level in the hierarchy. Answering them is the hallmark of current machine learning methods.
+        text_zh: 这一层的问题因为不需要因果信息，被放在层级的底层。回答这些问题，是现行机器学习方法的标志。
+        attribution: 'Judea Pearl, “The Seven Tools of Causal Inference, with Reflections on Machine Learning,” Communications of the ACM 62(3), 2019'
+        locator: >-
+          CACM 官方 HTML 文章 “The Three-Level Causal Hierarchy” 一节（期刊 62(3): 54–60；本次未获得带期刊页码的排印 PDF，故不标具体印刷页）
+        ref: 1
+      - text: >-
+          As long as our system optimizes some property of the observed data, however noble or sophisticated, while making no reference to the world outside the data, we are back to level-1 of the hierarchy, with all the limitations this level entails.
+        text_zh: 只要我们的系统优化的是观测数据的某种性质——无论这一目标多么高尚或精巧——并且不参照数据之外的世界，我们就回到了层级的第一层，以及这一层所带来的全部限制。
+        attribution: 'Judea Pearl, 2019, footnote b'
+        locator: CACM 官方 HTML 文章脚注 b
+        ref: 1
+    - position: >-
+        从低层观测中学习高层因果变量（因果表示学习）是弥合「经典因果假定变量已给定」与「深度学习从原始数据学习表征」的关键开放问题；今日多数成功仍主要是 i.i.d. 数据上的大规模模式识别，而不是已经完成的因果结构学习
+      consensus_role: >-
+        连接因果推断与深度学习的代表性研究纲领（2021 年综述所表述的议程），不是一项已经证实「现代网络会自动发现因果结构」的经验结论
+      evidence:
+        label: 综述与议程性预印本（其后有 IEEE 期刊版本，但本次未打开排印本）
+        note: >-
+          Schölkopf 等人在摘要中把因果表示学习定义为从低层观测中发现高层因果变量，并写明多数因果工作以因果变量已给定为前提。[2]
+          引言将机器学习相对动物智能的一个关键短处，指向分布外／跨问题的泛化，并认为机器学习常常忽视干预、域偏移与时间结构，把它们当作需要工程掉的干扰；与此相应，他们认为当时机器学习的多数成功可归结为在适当采集的独立同分布数据上的大规模模式识别。[2]
+          文中亦转述并赞同这样的论点：在 i.i.d. 设定之外良好泛化，需要学习的不是变量间的单纯统计关联，而是底层因果模型。[2]
+          这支持「当前主流实践与因果结构学习之间存在缺口」，但不提供「所有深度模型都只学到虚假相关」或「加入某一种因果模块后问题已经解决」的结算性证据。文中讨论的 disentanglement、域适应与科学应用，是研究方向与已有尝试，需按各自实验分别评估。
+      holders:
+      - name: Bernhard Schölkopf, Francesco Locatello, Stefan Bauer, Nan Rosemary Ke, Nal Kalchbrenner, Anirudh Goyal, and Yoshua Bengio
+        identity: >-
+          arXiv:2102.11107v1 所列作者与当时单位：Schölkopf 为 Max-Planck Institute for Intelligent Systems（Tübingen）；Locatello 为 ETH Zurich 计算机系与该研究所，并注明部分工作完成于在 Google Research Amsterdam 实习期间；Bauer 为 Max-Planck Institute for Intelligent Systems；Ke 与 Goyal 为 Mila 与 University of Montreal；Kalchbrenner 为 Google Research Amsterdam；Bengio 为 Mila、University of Montreal，CIFAR Senior Fellow。Schölkopf 与 Locatello 为同等贡献。[2]
+      argument: >-
+        即使接受 Pearl 的层次论，实践上的下一个问题也不是反复宣布「相关不是因果」，而是：在像素与词元的世界里，因果变量从哪里来？Schölkopf 等人把这写成因果表示学习的任务——让模型学到的表征对应可被干预、可被重用的机制，而不仅仅是在固定分布上好用的统计特征。[2]
+        他们同时给出一个冷静的对照：若训练与测试大致来自同一分布，大规模模式识别可以极为成功；可一旦环境被干预、域发生移动，只抓住关联的系统就会暴露出脆弱。把因果结构「学出来」因此是为了迁移与稳健，而不是一项已经完成的升级。[2]
+        所以，对「模型是在学因果还是只在拟合相关」较准确的回答应当是分层的：在 Pearl 的意义上，标准的预测训练本身不保证越过关联层；在 Schölkopf 等人的意义上，越过这一层需要专门的表示学习研究，而不是假定规模扩大会自动给出因果模型。[1][2]
+      quotes:
+      - text: >-
+          This also applies in the opposite direction: we note that most work in causality starts from the premise that the causal variables are given. A central problem for AI and causality is, thus, causal representation learning, the discovery of high-level causal variables from low-level observations.
+        text_zh: 反过来也同样适用：我们注意到，多数因果工作从因果变量已经给定这一前提出发。因此，对人工智能与因果而言，一个中心问题便是因果表示学习，即从低层观测中发现高层因果变量。
+        attribution: 'Schölkopf, Locatello, Bauer, Ke, Kalchbrenner, Goyal, and Bengio, “Towards Causal Representation Learning,” arXiv:2102.11107v1'
+        locator: arXiv v1 第 1 页，Abstract（据左栏文本逐字核对；该页为双栏排版）
+        ref: 2
+      - text: >-
+          This shortcoming is not too surprising, given that machine learning often disregards information that animals use heavily: interventions in the world, domain shifts, temporal structure — by and large, we consider these factors a nuisance and try to engineer them away. In accordance with this, the majority of current successes of machine learning boil down to large scale pattern recognition on suitably collected independent and identically distributed (i.i.d.) data.
+        text_zh: 这一不足并不太令人惊讶，因为机器学习常常忽视动物大量使用的信息：对世界的干预、域偏移、时间结构——总的来说，我们把这些因素当作干扰并试图用工程手段去掉。与此相应，当前机器学习的多数成功，可归结为在适当采集的独立同分布（i.i.d.）数据上的大规模模式识别。
+        attribution: 'Schölkopf et al., arXiv:2102.11107v1'
+        locator: arXiv v1 第 1 页，§I Introduction（左栏文本；行末断词已按原词恢复为 accordance，未增删字词）
+        ref: 2
+    open_parts: >-
+      大规模预训练模型是否在无明确因果假设的情况下仍学到了部分可迁移的、类似机制的表征，是正在进行的经验争论；本题未打开主张「已经学会因果」或专测捷径／虚假相关的实验论文，故不把任何一方写成已有定论。
+      强化学习、实验设计与某些数据增强会引入干预或准干预信息，它们如何改变 Pearl 对「纯统计模式」的判断，需要按具体训练信号分析，而不能一概而论。[1][2]
+      因果表示的可识别性、以及学到的「机制」在何种干预下仍然稳定，仍是 Schölkopf 等人标明的开放研究问题；IEEE 正式出版文本与 arXiv v1 若有修订，应以打开的版本为准，本次未核对排印本。[2]
+    references:
+    - id: 1
+      citation: >-
+        Pearl, Judea. “The Seven Tools of Causal Inference, with Reflections on Machine Learning.” Communications of the ACM 62, no. 3 (2019): 54–60. https://doi.org/10.1145/3241036 . 本次打开并据以摘句的是 CACM 官方 HTML：https://cacm.acm.org/research/the-seven-tools-of-causal-inference-with-reflections-on-machine-learning/ 。任务所列 https://ftp.cs.ucla.edu/pub/stat_ser/r475-cacm-reprint.pdf 本次打开后为同一篇文章的网页打印 PDF（无期刊内页码），已与官方 HTML 核对。作者署名：professor of computer science and statistics and director of the Cognitive Systems Laboratory, University of California, Los Angeles.
+      url: https://cacm.acm.org/research/the-seven-tools-of-causal-inference-with-reflections-on-machine-learning/
+    - id: 2
+      citation: >-
+        Schölkopf, Bernhard, Francesco Locatello, Stefan Bauer, Nan Rosemary Ke, Nal Kalchbrenner, Anirudh Goyal, and Yoshua Bengio. “Towards Causal Representation Learning.” arXiv:2102.11107v1 [cs.LG] (22 February 2021). https://doi.org/10.48550/arXiv.2102.11107 . 本次打开 PDF：https://arxiv.org/pdf/2102.11107 （v1，24 页）。Crossref 记录其后以 “Toward Causal Representation Learning” 发表于 Proceedings of the IEEE 109, no. 5 (May 2021): 612–634, https://doi.org/10.1109/JPROC.2021.3058954 ；IEEE 排印本本次未打开，故不使用其页码或未核表述。
+      url: https://arxiv.org/pdf/2102.11107

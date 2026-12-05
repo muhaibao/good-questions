@@ -1,0 +1,171 @@
+- id: 2026-12-06-psych-milgram
+  date: '2026-12-06'
+  category: psychology
+  title_zh: 普通人会只因为权威的要求，就对他人施加伤害吗？（米尔格拉姆服从实验）
+  title_en: Will ordinary people harm others simply because an authority tells them to? (Milgram’s obedience experiments)
+  commentary: >-
+    这个问题之所以尖锐，不只因为实验室里出现了高服从率，而是它常被用来解释普通人何以参与伤害。要把原实验的程序与数字、伦理代价，以及后来的部分重复和「并非盲目服从」的再解释放在一起看，才能判断它到底说明了什么、又说明不了什么。
+  source_name: Milgram, “Behavioral Study of Obedience”, Journal of Abnormal and Social Psychology 67(4), 1963
+  source_url: https://faculty.washington.edu/jdb/345/345%20Articles/Milgram.pdf
+  author: Stanley Milgram
+  source_type: curated
+  tags:
+  - 服从
+  - 权威
+  - 米尔格拉姆
+  - 研究伦理
+  - 社会认同
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-06'
+    consensus:
+      label: >-
+        在米尔格拉姆 1963 年报告的这套实验室程序中，40 名普通成年男性里有 26 人一直按指令把电击档位加到仪器的最高值，显著高于事前预测；这一现象后来常被概括为「普通人会服从权威去伤害他人」。但原实验本身已有 14 人抗命，程序与场所高度特定，并立即引发伦理争议；2009 年的部分重复显示，在停于 150 伏的更严格伦理约束下，继续率与米尔格拉姆 1974 年可对照条件仍接近。晚近基于耶鲁档案的研究则质疑「盲目服从／代理状态」这一解释，主张更像对科学事业的投入性追随。不宜写成「所有人都会服从」，也不宜写成「实验已被整体否定」
+      note: >-
+        主文献为 Stanley Milgram 1963 年发表于 Journal of Abnormal and Social Psychology 第 67 卷第 4 期第 371–378 页的 “Behavioral Study of Obedience”。任务给定的 GVSU 重排 PDF 已打开，但其中 Table 2 在 375–420 伏的次数与正文「共 14 人抗命、26 人至最高档」不相加；关键次数因此改以华盛顿大学课程托管的文集影印本核对（该版 Table 2 与正文一致）。作者署名仅为 Stanley Milgram；论文写明实验在耶鲁大学的 interaction laboratory 进行，但本次打开的文本未见单独印出的职衔行，故不补写未核对的任职信息。[1]
+        必须对照的部分重复为 Jerry M. Burger 2009 年发表于 American Psychologist 第 64 卷第 1 期第 1–11 页的 “Replicating Milgram: Would People Still Obey Today?”；作者署 Santa Clara University, Department of Psychology。APA 官网 PDF 本次被防护页拦截，全文由迈阿密大学心理学系托管的出版 PDF 打开（DOI 10.1037/a0010932）。该研究重复的是 Milgram（1974）实验 5 的程序，并在学习者首次口头抗议的 150 伏处停止，因而不是对 1963 年「300 伏才开始撞墙抗议」那一条件的直接重复。[2]
+        Haslam、Reicher、Millard 与 McDonald 2015 年发表于 British Journal of Social Psychology 第 54 卷第 55–83 页的档案研究已打开（哥伦比亚大学作者主页托管的出版 PDF）。他们利用耶鲁米尔格拉姆档案 Box 44 的事后材料，主张用「投入性追随」（engaged followership）取代「代理状态／盲目服从」解释。Gina Perry 的通俗著作本次只在该文参考文献中出现，不据未打开的书页引用。[3]
+    summary: >-
+      1963 年论文把服从写成把个体行动接到权威系统上的心理机制，并以当时对纳粹屠杀的追问为背景，同时声明：并非一切服从都是攻击他人。其程序是：让一名不知情的被试在「学习与记忆」的封面故事下，向另一人（实验同伙）施加声称越来越强的电击。被试为 40 名 20 至 50 岁的男性，来自纽黑文及附近社区，经报纸广告与直接邮寄招募，职业涵盖工人、销售与白领、专业人员，教育程度从小学未完成到博士；参与费 4.50 美元，并被告知钱在到达实验室时即已属于他们。角色抽取被做了手脚，被试永远是「教师」，同伙永远是「学习者」并被绑在相邻房间的装置上。实验者称电击可以极其疼痛，但不会造成永久性组织损伤。[1]
+      电击发生器有 30 个开关，从 15 伏到 450 伏，并标有从 Slight Shock 到 Danger: Severe Shock 的用语，最高两档仅标 XXX。每位被试先在自己手腕上接受一次 45 伏的样本电击。正式任务是成对联想：学习者按预定比例答错，教师须每次把电击提高一档。在这篇报告的条件下，学习者直到 300 伏才开始抗议——击打墙壁，此后不再回答；实验者要求把不回答当作错误并继续加档。若被试犹豫，实验者按顺序使用催促语（文中写出的包括 “Please continue / Please go on” 以及 “It is absolutely essential that you continue.”）。[1]
+      结果与事前预期差距很大。14 名耶鲁大学四年级心理学专业学生在了解程序后，预测 100 名假设对象里会走到最高档的只有 0% 至 3%，班级平均 1.2%；作者的同事也普遍认为几乎不会有人超过 “Very Strong Shock”。实际上，无人在 300 伏之前停止；40 人中 5 人在 300 伏后拒绝继续，另 4 人在再加一档后停止，2 人停在 330 伏，各 1 人停在 345、360 与 375 伏，共 14 人抗命。26 人服从指令直到最高的 450 伏。事后评分中，被试认为最后几下电击对学习者「极度疼痛」（14 点量表的众数为 14，均值为 13.42）。许多被试出现出汗、颤抖、口吃、咬唇等紧张表现；40 人中 14 人有明显的紧张性笑声，3 人出现全面、难于控制的发作，其中一次剧烈到必须中止实验。实验结束后有访谈与 “dehoax”，并安排教师与学习者当面和解，试图让被试在状态良好的情况下离开。[1]
+      这类程序随后引发持久的伦理争论。Burger 综述指出，批评者认为短期压力与潜在长期伤害无法被正当化；尽管 Milgram（1974）曾用随访问卷为自己辩护，Burger 判断：按后来的被试保护标准，米尔格拉姆的原程序已超出可做的范围，三十余年未再发表相似程序的研究。Burger 自己的解决办法是：只做到学习者首次口头抗议的 150 伏。他依据的是 1974 年实验 5（而非 1963 年这篇报告）的次数：在该版本中，40 人里 14 人未到 450 伏，其中 6 人在听到 150 伏抗议后停止、1 人更早停止，只有 7 名走过 150 伏的人后来还是停了下来，也就是走过 150 伏的人中有 79%（26/33）一直加到最高档。因此，在 150 伏之后数秒内结束，既限制了后续的高强度压力，又能对「若继续会怎样」做有根据的估计。他还增加了两步心理筛查、可随时退出且仍获 50 美元、把样本电击降为 15 伏、几乎立即揭盲并由学习者现身安抚、由临床心理学家担任实验者等保护措施，并经 Santa Clara University 伦理审查委员会批准。[2]
+      2006 年收集的样本为 29 名男性与 41 名女性，年龄 20–81 岁（平均 42.9 岁）。基础条件中，70.0%（28/40）在 150 伏后仍继续，因而被实验者停止；米尔格拉姆实验 5 的相应比例为 82.5%（33/40），差异不显著，χ²(1, N = 80) = 1.10，p = .29。看到同伙拒绝的示范条件中，继续率为 63.3%（19/30），与基础条件也无显著差异。男女继续率差异不显著。Burger 的讨论是：在这一实验室情境中，当代美国人的反应与约 45 年前十分相似；但他明确说，不能绝对肯定这些被试若被允许继续，会以相近比例走到 450 伏——只有完整重复才能给出那样的结论。[2]
+      对「人们为什么会继续」的解释，并不只有「权威一下令，个人就变成执行工具」。Haslam、Reicher、Millard 与 McDonald 利用耶鲁档案 Box 44 中的事后反馈，主张更恰当的图像是投入性追随：被试是否愿意做令人不快的事，取决于他们是否认同集体目标；而实验者通过把这些目标说成正当的科学进步来培养这种认同。他们报告，对事后说明材料的问卷回收率约 82%（至少 659 人回答了某一题目）；Milgram（1964）已公布的数据中，44% 表示非常高兴参与、40% 表示高兴。作者对 Box 44 第 13 部分卡片的投入程度评分均值为 5.06（7 点量表，显著高于中点，t(139) = 9.14，p < .001）。他们同时提醒：这些文字写在参与之后相当一段时间，而且是在刚读过米尔格拉姆强调科学目标的报告之后，推论能力有限。这一分析与「代理状态」模型不合，并把主要伦理问题从「是否造成了痛苦」部分转向「用怎样的意识形态来减轻痛苦、并把伤害正当化」。[3]
+    definitions:
+    - term: 服从（obedience）
+      text: >-
+        在 1963 年论文的操作化里：在被试拒绝继续之前，按实验者的命令行事即为服从；破裂之点就是违命，定量指标是被试愿意施加的最高电击强度。[1]
+        对一般读者而言：这里的「服从」不是日常听话，而是在听到（或推断）对方正在受苦之后，是否仍按在场权威的催促把伤害程序做下去。
+    - term: 代理状态（agentic state）
+      text: >-
+        Haslam 等转述的米尔格拉姆后来的理论：人在权威结构中把自己看成执行他人意愿的代理，从而减轻对伤害的责任与压力。2015 年论文把与之配套的形象称为「心不在焉的官僚」，并认为档案中的事后反应与这一模型不合。[3]
+        该术语的原始系统表述在米尔格拉姆后来的著作中；本次打开的是 1963 年第一篇实验报告与 2015 年的批评，故不把未打开的 1974 年书页写成已核对引语。[1][3]
+    - term: 投入性追随（engaged followership）
+      text: >-
+        Haslam 等的替代解释：执行令人不快的任务，取决于对集体目标的认同；领导者则通过把这些目标说成正当、进步，来培养认同并缓解压力。它把继续电击看成对「科学事业」的主动追随，而不是关闭判断后的盲目执行。[3]
+    - term: 150 伏方案（the 150-volt solution）
+      text: >-
+        Burger 为在保护被试的前提下做部分重复而采用的截断：在学习者首次口头抗议（150 伏）之后很快停止。其依据是：在他用作对照的米尔格拉姆实验 5 中，走过这一点的人大多数后来仍走到最高档，因而这一点被他称为某种「不归路」。这是伦理与推论之间的折中，不是对 1963 年原程序的全盘重做。[2]
+    milestones:
+    - year: '1963'
+      name: Milgram 发表第一篇实验室服从研究
+      explanation: >-
+        Journal of Abnormal and Social Psychology, 67(4), 371–378。40 名社区男性被试中，26 人加到 450 伏，14 人在 300 伏或其后抗命；事前学生预测远低于这一结果。实验在耶鲁大学进行，并报告了显著的情绪紧张与事后解说程序。[1]
+    - year: '1964 起'
+      name: 研究伦理争议公开化，原程序逐渐不再被原样重复
+      explanation: >-
+        Burger 回顾并引用 Baumrind（1964）等批评，认为按后来的伦理标准，米尔格拉姆的原程序已不可再做；他并写明三十余年未再发表相似程序的研究。Baumrind 原文本次未打开，争议的具体论点以 Burger 的综述为准。[2]
+        Haslam 等则指出，事后争论长期聚焦于被试是否痛苦，可能问错了问题。[3]
+    - year: '2009'
+      name: Burger 发表做到 150 伏的部分重复
+      explanation: >-
+        American Psychologist, 64(1), 1–11。在重复 1974 年实验 5 的程序并增加多层保护后，基础条件中 70% 的被试在 150 伏后仍继续，与原实验 5 的 82.5% 差异不显著；看到拒绝示范并未显著降低继续率。[2]
+    - year: '2015'
+      name: Haslam 等利用耶鲁档案提出投入性追随解释
+      explanation: >-
+        British Journal of Social Psychology, 54, 55–83。对 Box 44 中事后评论与问卷的分析，强调被试对科学目标的认同与「高兴参与」的反应，并以此批评代理状态模型，同时把伦理问题转向正当化伤害的意识形态。[3]
+    views:
+    - position: >-
+        在这一实验室情境中，相当一部分与受害者没有个人仇恨的普通成年人，会仅仅因为在场权威的持续要求，而把他们相信真实且极其疼痛的电击加到仪器的最高档；事前的专业与学生预测严重低估了这一比例
+      consensus_role: >-
+        1963 年论文的核心经验主张，也是该研究成为公共记忆的起点；其数字本身在这篇报告里是清楚的，但对「仅仅因为权威」这一因果措辞，以及能推广到实验室以外的程度，后来一直有限定和再解释
+      evidence:
+        label: 单条件、40 名男性社区被试的演示性实验；有事前预测作对照，但没有随机对照的「无权威」条件
+        note: >-
+          关键次数已在原文表 2 与正文中核对：无人在 300 伏前停止，14 人抗命，26 人至 450 伏。紧张表现、疼痛评定与 1.2% 的学生预测同样写在结果部分。[1]
+          必须同时看到限制：这是耶鲁实验室、男性样本、封面为科学学习实验、电击被保证「无永久组织损伤」的高度特定情境；论文自己也列举了可能提高服从的程序特征（包括耶鲁的声誉，以及服从被说成服务于学习与记忆的知识进步）。它证明的是「在这些条件下许多人会走得很远」，而不是「任何人在任何权威下都会伤害他人」。14 名抗命者同样是原结果的一部分。[1]
+      holders:
+      - name: Stanley Milgram
+        identity: >-
+          1963 年论文作者；实验在耶鲁大学 interaction laboratory 进行。本次打开的文本未见单独的作者职衔行，故不补写未核对的当时职称。[1]
+      argument: >-
+        如果只问「会不会有人听从实验室里的指令去按电击开关」，答案在 1963 年已经很清楚：会，而且比知情者预先估计的要多得多。26/40 这一数字之所以有冲击力，正是因为它出现在看起来普通的邮政职员、教师、销售员身上，并且伴随着可见的冲突与痛苦，而不是冷冰冰的顺从。可是「只因为权威的要求」这句更强的话，需要额外的步骤：把继续归因于合法权威本身，而不是封面故事里的科学目的、逐渐加码的程序、实验室与大学的正当性，或被试对「这毕竟是实验」的理解。1963 年论文已经提到，服从在此并非作为目的本身，而是被当成推进学习与记忆研究的手段。因此，原报告足以否定「几乎不会有普通人这样做」的乐观预测，但还不足以单独支持后来有时被推到极限的口号——「任何人只要被命令，都会一直伤害下去」。[1]
+      quotes:
+      - text: >-
+          26 Ss obeyed the experimental commands fully, and administered the highest shock on the generator. 14 Ss broke off the experiment at some point after the victim protested and refused to provide further answers.
+        text_zh: 26 名被试完全服从实验命令，并施加了发生器上的最高电击。14 名被试在受害者抗议并拒绝再作答之后的某一时刻中止了实验。
+        attribution: 'Stanley Milgram, “Behavioral Study of Obedience,” 1963'
+        locator: abstract
+        ref: 1
+      - text: >-
+          All respondents predicted that only an insignificant minority would go through to the end of the shock series. (The estimates ranged from 0 to 3%; i.e., the most “pessimistic” member of the class predicted that of 100 persons, 3 would continue through to the most potent shock available on the shock generator — 450 volts.) The class mean was 1.2%.
+        text_zh: 所有回答者都预测，只有微不足道的少数人会走完整套电击序列。（估计值介于 0% 到 3%；也就是说，班上最「悲观」的人预测：100 人中会有 3 人一直加到发生器上最强的 450 伏。）班级平均为 1.2%。
+        attribution: Milgram, 1963
+        locator: 'Results, Preliminary Notions'
+        ref: 1
+    - position: >-
+        在更严格的伦理约束下把程序做到学习者首次强烈抗议的 150 伏，当代美国社区样本的继续率只略低于米尔格拉姆可对照条件，且差异不显著；因此，至少就这一截断点而言，不能轻易断言「今天的人已经不会再这样做」
+      consensus_role: >-
+        目前最常被引用的部分重复，用来回答「效应是否只属于那个年代」；它支持情境力量仍然可观，但作者自己把推论限制在 150 伏截断点，并列举了筛查与程序差异
+      evidence:
+        label: 70 名筛查后的社区成人、两项条件的部分重复；与米尔格拉姆实验 5（而非 1963 年条件）对照，主要比较未达显著
+        note: >-
+          基础条件继续率为 70.0%，实验 5 为 82.5%，χ²(1, N = 80) = 1.10，p = .29。作者脚注称，未检出差异不易简单归咎于功效不足。示范拒绝条件为 63.3%，与基础条件相比同样不显著。男女差异不显著。[2]
+          限制是明确的：这不是做到 450 伏的完整重复；对照的是 1974 年实验 5 的语音抗议与「心脏不适」程序，而不是 1963 年「300 伏才撞墙」的程序；筛查排除了有心理或情绪问题史、以及修过两门以上大学心理学课程的人，可能改变样本构成。Burger 写明，不能绝对肯定这些被试会以相近比例走到最高档。[2]
+      holders:
+      - name: Jerry M. Burger
+        identity: >-
+          2009 年论文作者，署 Santa Clara University, Department of Psychology。[2]
+      argument: >-
+        若人们以为，只要伦理规则收紧、被试被反复告知可以退出并拿走报酬，实验室里的高继续率就会消失，那么 Burger 的数据并不支持这种乐观。70% 对 82.5% 的差距在统计上站不住，而且是在实验者已把样本电击减轻、并几乎立即揭盲的保护条件下得到的。看到另一个人拒绝，也没有显著把继续率压下来。这些结果让「那只是 1960 年代的故事」变得很难成立。可是，从 150 伏跳到「他们多半会加到 450 伏」，靠的是原实验中「走过 150 伏的人大多走到底」这一经验规律，加上小步递增与一致性压力的一般证据；Burger 把这一点写成合理估计，而不是已直接观察到的事实。更审慎的结论应停留在他所测量的地方：在 150 伏这个关键抗议点上，今天的社区成人仍然经常继续。[2]
+      quotes:
+      - text: >-
+          Obedience rates in the 2006 replication were only slightly lower than those Milgram found 45 years earlier.
+        text_zh: 2006 年这次重复中的服从率，只略低于米尔格拉姆 45 年前发现的水平。
+        attribution: 'Jerry M. Burger, “Replicating Milgram: Would People Still Obey Today?,” 2009'
+        locator: 'abstract, p. 1'
+        ref: 2
+      - text: >-
+          I cannot say with absolute certainty that the present participants would have continued to the end of the shock generator’s range at a rate similar to Milgram’s participants. Only a full replication of Milgram’s procedure can provide such an unequivocal conclusion.
+        text_zh: 我不能绝对肯定，目前这些被试若继续下去，会以与米尔格拉姆被试相似的比例走到电击发生器的尽头。只有对米尔格拉姆程序的完整重复，才能提供那样明确的结论。
+        attribution: Burger, 2009
+        locator: 'Discussion, p. 9'
+        ref: 2
+    - position: >-
+        高电击率不宜主要理解为关闭判断后的盲目服从或「代理状态」；更符合档案与事后反应的解释是：被试在相当程度上认同实验所宣称的科学目标，因而作为投入的追随者去完成一件他们也觉得难受的任务
+      consensus_role: >-
+        对经典「盲目服从」叙事的重要再解释，建立在对耶鲁档案的系统阅读之上；它限定了原问题中「只因为权威的要求」这一措辞，但并不否定实验室里确实有高继续率
+      evidence:
+        label: 对档案 Box 44 与事后问卷的定量、定性分析；作者承认材料写于事后且受到米尔格拉姆报告的提示
+        note: >-
+          支持性观察包括：很高的问卷回收率，大多数人表示高兴参与，以及第 13 部分评论的投入评分显著高于量表中点。定性材料中反复出现对科学、对行为研究、对耶鲁的支持。[3]
+          作者明确写下限制：评论写在压力已经过去、并刚被提醒科学目标之后，从「事后高兴」推论「当时为何继续」，能力有限；他们也写明对所讨论模式的推断有清楚限度。本次未打开 Haslam、Reicher 与 Birney（2014）的实验类似物研究，故不写入该文的实验数字；投入性追随的实验会合以 2015 年论文自身的论述为限。[3]
+      holders:
+      - name: S. Alexander Haslam
+        identity: >-
+          2015 年论文第一作者，署 University of Queensland, School of Psychology。[3]
+      - name: Stephen D. Reicher, Kathryn Millard, and Rachel McDonald
+        identity: >-
+          共同作者；署名单位分别为 University of St. Andrews, School of Psychology；Macquarie University；University of Kansas, Department of Psychology。[3]
+      argument: >-
+        如果被试只是把判断交出去的工具，事后最需要解释的应当是麻木或解脱；可是档案里更刺眼的，往往是许多人在知道真相后仍然为「参与了一项重要科学」感到高兴，并希望这类研究继续。Haslam 等据此认为，把伤害做下去的关键，不一定是权威的命令本身，而是命令被嵌进一套被当作进步事业的科学理由——1963 年论文已经提到耶鲁声誉与「为学习研究服务」这些特征，只不过后来更常被读成纯粹的合法权威。这一转向并不让原数字消失，也不等于为原程序做伦理开脱：相反，作者把主要伦理问题改写为，研究用怎样的意识形态来减轻痛苦、并把伤害他人说成正当。对原问题的限定因此是双向的：普通人确有可能在实验室里走得很远；但把原因写成「只因为有人下令」，可能既低估了意义与认同的作用，也看错了最需要警惕的那些正当化说辞。[3]
+      quotes:
+      - text: >-
+          We provide evidence that the most salient feature of participants’ responses – and the feature most needing explanation – is not their lack of distress but their happiness at having participated.
+        text_zh: 我们提供的证据表明：被试反应中最突出、也最需要解释的特征，并不是他们缺少痛苦，而是他们为自己曾经参与而感到高兴。
+        attribution: 'S. Alexander Haslam, Stephen D. Reicher, Kathryn Millard, and Rachel McDonald, “Happy to have been of service,” 2015'
+        locator: 'abstract, p. 55'
+        ref: 3
+      - text: >-
+          This analysis is inconsistent with Milgram’s own agentic state model. Moreover, it suggests that the major ethical problem with his studies lies less in the stress that they generated for participants than in the ideologies that were promoted to ameliorate stress and justify harming others.
+        text_zh: 这一分析与米尔格拉姆自己的代理状态模型并不一致。而且，它表明这些研究的主要伦理问题，较少在于它们给被试制造的压力，而更多在于那些被用来减轻压力、并把伤害他人正当化的意识形态。
+        attribution: Haslam, Reicher, Millard, and McDonald, 2015
+        locator: 'abstract, p. 55'
+        ref: 3
+    open_parts: >-
+      1963 年报告只详细给出一种实验条件；米尔格拉姆后来的多种变式（距离、场所与大学的脱离、反抗的同伙数量等）及其精确次数，主要写在本次未打开的 1965 年与 1974 年文本中，不能在此当作已核对的数字来使用。Burger 的部分重复回答的是 150 伏截断点上的当代继续率，而不是 450 伏终点率；要把两者连通，仍取决于对「小步递增会把人锁在已经开始的路径上」这一外推是否成立。
+      在解释上，代理状态、合法权威、逐渐加码、有限信息与投入性追随并不必然互相排斥，但它们对「只因为权威的要求」这一提法的限制程度不同。Haslam 等 2014 年的实验类似物、Reicher、Haslam 与 Smith（2012）对服从的追随者式重述，以及 Russell 等基于档案的方法学史工作，本次均未作为全文打开；Perry 的通俗著作也不作页码引用。伦理问题上，压力伤害与正当化意识形态两条批评线索如何权衡，仍然开放。
+    references:
+    - id: 1
+      citation: >-
+        Milgram, Stanley. “Behavioral Study of Obedience.” Journal of Abnormal and Social Psychology 67, no. 4 (1963): 371–378. Two public copies were opened in this run. The typographically reset PDF https://www.gvsu.edu/cms4/asset/F51281F0-00AF-E25A-5BF632E8D4A243C7/milgram_behavioral_study_1963.pdf was used for continuous prose, but its Table 2 counts at 375–420 V do not sum with the text’s 14 defiant / 26 fully obedient participants. Table 2 and the break-off narrative were therefore checked against the course-packet reprint https://faculty.washington.edu/jdb/345/345%20Articles/Milgram.pdf (anthology pagination; the article text and table are those of the 1963 paper). Quotes are from the article text common to both copies.
+      url: https://faculty.washington.edu/jdb/345/345%20Articles/Milgram.pdf
+    - id: 2
+      citation: >-
+        Burger, Jerry M. “Replicating Milgram: Would People Still Obey Today?” American Psychologist 64, no. 1 (2009): 1–11. https://doi.org/10.1037/a0010932 . Author affiliation on the paper: Department of Psychology, Santa Clara University. The APA URL https://www.apa.org/pubs/journals/releases/amp-64-1-1.pdf returned an Incapsula block page in this run; the published PDF was opened at https://www.psy.miami.edu/_assets/pdf/rpo-articles/burger-2009.pdf
+      url: https://www.psy.miami.edu/_assets/pdf/rpo-articles/burger-2009.pdf
+    - id: 3
+      citation: >-
+        Haslam, S. Alexander, Stephen D. Reicher, Kathryn Millard, and Rachel McDonald. “‘Happy to Have Been of Service’: The Yale Archive as a Window into the Engaged Followership of Participants in Milgram’s ‘Obedience’ Experiments.” British Journal of Social Psychology 54 (2015): 55–83. https://doi.org/10.1111/bjso.12074 . Affiliations on the paper: University of Queensland (Haslam); University of St. Andrews (Reicher); Macquarie University (Millard); University of Kansas (McDonald). Opened PDF: https://www.columbia.edu/~rim2114/publications/BJSP-2015-Haslam-Reicher-Millard-McDonald.pdf
+      url: https://www.columbia.edu/~rim2114/publications/BJSP-2015-Haslam-Reicher-Millard-McDonald.pdf

@@ -1,0 +1,146 @@
+- id: 2026-12-06-biz-ideas
+  date: '2026-12-06'
+  category: business
+  title_zh: 新想法是不是越来越难找到了？
+  title_en: Are ideas getting harder to find?
+  commentary: >-
+    增长能不能维持，常常被说成「我们还够不够聪明」。这篇文章把它改写成可核算的命题：要维持同样的指数进展，是不是必须投入越来越多的研究者。
+  source_name: "Bloom, Jones, Van Reenen & Webb, “Are Ideas Getting Harder to Find?”, American Economic Review 110(4), 2020"
+  source_url: https://web.stanford.edu/~chadj/IdeaPF.pdf
+  author: Nicholas Bloom, Charles I. Jones, John Van Reenen, and Michael Webb
+  source_type: curated
+  tags:
+  - 研究生产率
+  - 经济增长
+  - 创新
+  - 思想生产
+  - 摩尔定律
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-06'
+    consensus:
+      label: >-
+        若把问题理解成「维持既定的指数（比例）进展所需的研究投入是否上升」，Bloom 等人提供了跨行业、企业与加总层面的系统核算，后续综述也承认在这一度量下数据相当一致；但该度量是否等于「想法本身越来越难找」、以及产出与投入代理指标的限度，仍有实质性争论
+      note: >-
+        本题以本次打开的 Bloom、Jones、Van Reenen 与 Webb，《Are Ideas Getting Harder to Find?》，American Economic Review 110(4) (April 2020): 1104–1144 为主要依据。任务原列的 http://web.stanford.edu/~chadj/IdeaPF.pdf 本次返回 HTTP 500；HTTPS 同一路径打开成功，文件为 AER 排印本（PDFplus，41 页；文首 DOI 10.1257/aer.20180338）。作者当时署名：Bloom，Stanford University 经济系与 NBER；Jones，Stanford Graduate School of Business 与 NBER；Van Reenen，MIT、LSE 与 NBER；Webb，Stanford University 经济系。[1]
+        另打开美国经济学会期刊页核对卷期与摘要（https://www.aeaweb.org/articles?id=10.1257/aer.20180338），全文以斯坦福 PDF 为准。该会 PDF 下载链返回的是 HTML 而非可核 PDF，未用作引文底本。
+        批评与限定以本次打开的 OECD 2023 年报告《Artificial Intelligence in Science》中 Matt Clancy（署名 M. Clancy, Institute for Progress, United States）的专章 “Are ideas getting harder to find? A short review of the evidence”（印刷页码第 51–57 页）为依据。该书说明 Parts I–IV 的各篇由具名作者负责，不代表 OECD 或其成员国观点。[2]
+        网站已有条目「我们如何更好地理解科学进步的动力学？」侧重元科学与资助体制；本题只讨论研究生产率与「维持同等指数增长需要更多研究者」这一经验命题，不展开资助改革。
+    summary: >-
+      Bloom 等人把 Solow 式增长核算用到新想法的生产函数上：在许多内生增长模型里，长期增长率等于研究生产率乘以有效研究者人数。他们要检验的原假设，是研究生产率保持不变——也就是恒定数量的研究者足以维持恒定的指数增长。若这一项下降，要维持同样的指数进展，就必须增加研究投入。[1]
+      他们的经验结果是：在多个层次上，研究努力大幅上升，研究生产率急剧下降。最清楚的例子是摩尔定律：芯片晶体管密度大约每两年翻一番，相当于每年约 35% 的指数增长，并在近半个世纪里相当平稳；但今天实现这一翻番所需的研究者人数，已是 1970 年代初的 18 倍以上，该领域研究生产率大约每年下降 7%。农作物种子单产的研究生产率大约每年下降 5%；癌症与心脏病相关的死亡率改善也呈类似下降。企业层面，Compustat 样本大约每年下降 10%，制造业普查样本大约每年下降 8%，但企业之间差异很大。就整个美国经济而言，以全要素生产率（TFP）增长为「想法产出」、自 1930 年代起算，加总研究生产率下降了 41 倍，平均每年下降 5% 以上。[1]
+
+
+      作者强调，只看加总可能被构成效应误导：也许每个产品线的研究生产率其实稳定，加总研究扩张只是摊到了更多品种上。因此他们把核算做到半导体、农作物、医疗和企业等微观层面；若这些地方仍然下降，就不能把现象完全推给「品种变多」。他们的概括是：无论朝哪里看，想法以及它们所隐含的指数增长，都变得更难找到；若指数增长仍然大致维持，那是因为研究投入的增加抵消了生产率下降。[1]
+
+
+      这一结论的强度，取决于「想法变难」被如何度量。Clancy 在为 OECD 撰写的综述里承认：尽管争论激烈，关于数据本身却有相当共识——恒定的研究努力，通常不足以带来技术能力代理指标的恒定比例提高。但争议的核心，正是这一度量是否恰当：若有人认为，只要恒定的研究努力仍能带来某项技术指标的恒定绝对增加（例如玉米单产每年增加大致相同的蒲式耳），就不能说想法变难了。[2]
+      他还指出，这些研究测量的是代理指标而不是「想法」本身；即便研究生产率在下降，也并不自动等于 1970 年代以来技术已经停滞，因为投入增加至少部分抵消了下降。[2]
+    definitions:
+    - term: 研究生产率（research productivity，文中用法）
+      text: >-
+        Bloom 等人把长期增长率写成研究生产率与有效研究者人数的乘积，从而使「研究生产率不变」对应于许多内生增长模型的关键假设：恒定数量的研究者可以产生恒定的指数增长。研究生产率下降，是指为维持既定的指数（比例）进展，所需有效研究投入不断增加。[1]
+    - term: 有效研究者人数（effective number of researchers）
+      text: >-
+        把研究投入折成「人」的度量，以便与「研究生产率不变 ⇔ 内生增长原假设」相对齐。Clancy 解释其直觉时指出：按研发支出除以科研人员薪资来计算，是为了承认更富裕的经济可以给研究者配备更多非劳动研究资源，而不仅仅清点人头。[1][2]
+    - term: 指数进展／比例进展（exponential / proportional progress）
+      text: >-
+        以恒定百分比增长来理解的技术进步，例如晶体管密度大约每两年翻一番，或产量、TFP、企业销售额等按比例提高。Bloom 等人把「想法是否变难」锚定在维持这种比例进展是否越来越费力；批评者则可能改用绝对增量是否稳定来判断。[1][2]
+    milestones:
+    - year: '1995'
+      name: Jones 提出以加总研发扩张解释稳定增长的经验问题
+      explanation: >-
+        Bloom 等人把美国加总研究生产率自 1930 年代以来的大幅下降，写成对 Jones（1995）原初观察的另一种表述：总体增长率相对稳定，研究者人数却大幅上升。[1]
+    - year: '2020'
+      name: Bloom、Jones、Van Reenen 与 Webb 在 AER 发表微观与加总核算
+      explanation: >-
+        American Economic Review 110(4): 1104–1144。把思想生产函数上的研究生产率下降，从整个美国经济推进到摩尔定律、农作物、医疗与企业数据。[1]
+    - year: '2023'
+      name: Clancy 为 OECD 撰写关于「想法是否变难」的证据综述
+      explanation: >-
+        收入 OECD，《Artificial Intelligence in Science》(2023)，第 51–57 页。归纳 Bloom 等人及其后文献在比例度量下的共识，并明确讨论度量选择、代理指标与「技术是否停滞」之间的缝隙。[2]
+    views:
+    - position: 在半导体、农作物、医疗、企业以及美国经济加总等多个层次上，研究努力大幅上升而研究生产率急剧下降；要维持既定的指数增长，必须不断投入更多研究者，因此想法（及其所隐含的指数增长）正在变难找到
+      consensus_role: 该问题上目前最直接、也最常被援引的系统经验研究；后续综述承认，在「维持比例进展是否越来越费力」这一度量下，数据方向相当一致
+      evidence:
+        label: 跨层次的核算与案例研究，依赖于如何度量「想法产出」和「有效研究投入」；不是对科学重要性的唯一客观尺度，也不是随机对照实验
+        note: >-
+          半导体、种子单产与部分医疗结果有相对清晰的产出序列；企业与加总 TFP 更粗，作者自己也说 Compustat 与普查数据质量粗于案例，但案例可能缺乏代表性，因而两者需要并读。[1]
+          加总层面：研究生产率下降 41 倍中，有 23 倍来自研究努力上升，不到 2 倍来自已知的 TFP 增长放缓；若有人怀疑近年 TFP 增长放缓本身被高估或低估，作者认为若前沿 TFP 增长确实放慢，只会加强他们的论点。[1]
+          作者还说明了选案限制：内燃机、航空速度、太阳能效率、Nordhaus 的「光价」和基因组测序等，往往能找到产出序列，却难以构造与之对应的研究投入，因而没有写入正文。[1]
+      holders:
+      - name: Nicholas Bloom
+        identity: 2020 年 AER 论文第一作者；文首署名 Department of Economics, Stanford University, and NBER。[1]
+      - name: Charles I. Jones
+        identity: 共同作者；文首署名 Graduate School of Business, Stanford University, and NBER。[1]
+      - name: John Van Reenen
+        identity: 共同作者；文首署名 Department of Economics, MIT, LSE, and NBER。[1]
+      - name: Michael Webb
+        identity: 共同作者；文首署名 Department of Economics, Stanford University。[1]
+      argument: >-
+        这篇文章的力量，不在于再讲一遍「进步变慢了」的印象，而在于把问题改写成增长模型里可检验的一项：研究生产率是不是常数。[1]
+        若它是常数，那么只要研究者人数不变，摩尔定律式的翻番、农作物单产的指数增长、人均产出的指数增长就可以自行维持。他们在微观数据里看到的却是相反图景——要实现同样的翻番，今天需要的人已经是 1970 年代初的 18 倍以上；种子单产与重大疾病死亡率改善的研究生产率大约每年下降 5%；企业样本里下降更快，尽管个体差异很大。[1]
+        把视野拉到整个美国经济，并不能把微观下降解释成「只是旧品种遇到瓶颈、新品种会来救场」：即便把想法产出写成加总 TFP 增长，研究生产率自 1930 年代以来仍下降了 41 倍。相对稳定的指数增长之所以还能出现，是因为研究努力在上升，两边相互抵消。[1]
+        结论部分把加总数字改写成更直观的规则：以美国加总为代表，研究生产率大约每 13 年减半；仅仅为了维持人均 GDP 的恒定增长，美国必须每 13 年把研究努力翻一番，以抵消找新想法越来越难。[1]
+        对增长理论，这意味着近年来常用的「研究生产率不变」假设应当被认真重新考虑；半内生增长模型给出的是一种「红皇后」图景——必须跑得越来越快，才能留在原地。若研究投入的增长本身放慢，经济增长也可能放慢。作者也列举了其他可能机制（后续创新小于原初创新、防卫性研发、基础研究支出变化等），但这些是待研究的解释，而不是该文已经完成的因果分解。[1]
+      quotes:
+      - text: >-
+          More generally, everywhere we look we find that ideas, and the exponential growth they imply, are getting harder to find.
+        text_zh: 更一般地说，无论我们朝哪里看，都发现想法，以及它们所隐含的指数增长，正变得越来越难找到。
+        attribution: "Nicholas Bloom, Charles I. Jones, John Van Reenen, and Michael Webb, Are Ideas Getting Harder to Find?"
+        locator: American Economic Review 110(4) (2020)，摘要，第 1104 页；本次打开斯坦福大学托管的 AER 排印 PDF
+        ref: 1
+      - text: >-
+          Our robust finding is that research productivity is falling sharply everywhere we look. Taking the US aggregate number as representative, research productivity falls in half every 13 years: ideas are getting harder and harder to find. Put differently, just to sustain constant growth in GDP per person, the United States must double the amount of research effort every 13 years to offset the increased difficulty of finding new ideas.
+        text_zh: 我们稳健的发现是：无论朝哪里看，研究生产率都在急剧下降。若以美国的加总数字为代表，研究生产率每 13 年减半：想法正变得越来越难找到。换一种说法，仅仅为了维持人均 GDP 的恒定增长，美国必须每 13 年把研究努力翻一番，以抵消找到新想法日益增加的难度。
+        attribution: "Nicholas Bloom, Charles I. Jones, John Van Reenen, and Michael Webb, Are Ideas Getting Harder to Find?"
+        locator: American Economic Review 110(4) (2020)，第 VIII 节 Conclusion，第 1138 页；本次打开斯坦福大学托管的 AER 排印 PDF
+        ref: 1
+    - position: 在 Bloom 等人所选用的「比例进展」度量下，研究越来越费力这一经验图景相当稳健，但这并不自动等于「想法本身越来越难找」，更不等于技术已经停滞；度量选择、代理指标以及部门差异，仍然构成实质性限定
+      consensus_role: 对「想法变难」命题的重要限定，来自打开的官方综述，而不是对原文数字的全面推翻
+      evidence:
+        label: 对既有经验文献的概念与方法综述，含对度量争议和部门研究的转述；不是一篇新的独立复制研究
+        note: >-
+          Clancy 开篇即说：尽管争论激烈，关于数据所显示的内容却有相当共识——恒定研究努力通常不能带来各种技术能力代理指标的恒定比例提高，要维持后者往往需要不断增加研究努力。[2]
+          他同时把争议的核心定位在度量是否恰当，并用 Bloom 文中也使用的美国玉米单产例子说明：1980–2008 年农业研究大致不变、单产每年大约增加 1.5 蒲式耳/英亩时，由于基数从约 100 上升到约 150，增长率会从每年约 1.5% 降到约 1.0%。按 Bloom 的标准，这是想法变难；若以恒定绝对增量为标准，则不必这样判断。[2]
+          综述还转述了对「只盯住既有技术、忽略全新类别」的担忧，并指出 Bloom 等人已试图用寿命年数、企业销售与市值等更宽指标来回应；Clancy 也记录了 TFP 作为技术进步度量的固有困难（可因与创新无关的因素变动，且投入产出难以精确测量）。这些转述以该章已写明的为限。章中提及的 Guzey 与 Rischel 博文、Alston 与 Pardey 等文献，本次未能作为独立全文打开，故不另作第一手观点来源，也不转写未核过的新数字。[2]
+          该书导论对农业专章的概括是：美国农业「放缓」的证据并不像 Bloom 等人所呈现的那样非黑即白，并可能与农业特有因素（如研究投入停滞）有关；本题把这一概括仅当作部门差异的警示，不把未逐页核对的农业专章细节写成已独立复核的结论。[2]
+      holders:
+      - name: Matt Clancy
+        identity: OECD 2023 年报告该章作者；目录作 Matt Clancy，章首署名 M. Clancy, Institute for Progress, United States。文责属于具名作者，不代表 OECD 或其成员国观点。[2]
+      argument: >-
+        限定的起点，不是否认 Bloom 等人把数据算错了，而是追问他们算的究竟是哪一个问题。[2]
+        若问题是「要让晶体管数、单产或 TFP 按固定百分比增长，所需研究投入是否上升」，Clancy 认为现有文献很少例外地指向：是的，而且在若干一度看起来不像这样的例外里，这种例外也已至少消失了十年。[2]
+        若问题被写成更强的「想法本身是不是真的越来越难找」，他的回答是：不一定。被测量的是代理指标，而「想法」该如何计数，本身就不清楚。指数增长变贵，可能是自然约束（按比例提高本来就会越来越难），也可能来自支持研究的制度变化；章中列举了企业基础研究后撤、科研劳动力老化、引用激励等假说，并说明这并非穷尽清单，本题也不把这些未打开的原论文写成已裁决的原因。[2]
+        即便接受研究生产率在下降，也推不出「1970 年代以来技术已经停滞」：下降至少部分被增加的研发努力抵消。「如果想法正在变难找，社会似乎也正在更努力地去找它们。」[2]
+        把两篇合在一起读，题面中的「是不是」就不能用一句是或否结束：在增长核算所关心的指数进展上，变难的证据很强；在日常语言里的「新想法更少、技术进步停了」上，证据要弱得多，而且取决于你用比例还是用绝对量来定义「变难」。[1][2]
+      quotes:
+      - text: >-
+          Does this mean ideas really are literally getting harder to find? Not necessarily, for a few reasons. With regards to the first question, none of the papers referenced here have tried to directly measure “ideas” themselves, only proxies. Indeed, it is not clear how one would begin to count actual ideas in the first place.
+        text_zh: 这是否意味着想法真的、字面上正在变得更难找到？不一定，原因有几条。就第一个问题而言，这里提到的论文都没有试图直接测量「想法」本身，而只是代理指标。事实上，人们该从何开始清点真正的想法，本身就不清楚。
+        attribution: "Matt Clancy, Are ideas getting harder to find? A short review of the evidence"
+        locator: OECD, Artificial Intelligence in Science (2023)，该章结论部分，印刷页码第 56 页；本次打开 OECD 官方全书 PDF
+        ref: 2
+      - text: >-
+          If, for whatever reason, research productivity is falling, has technology stagnated since the 1970s? Again, it does not necessarily follow that technological process slows because of declining R&D productivity. This is because declining research productivity has been at least partially counterbalanced by increased R&D effort. If ideas are getting harder to find, society also seems to be trying harder to find them.
+        text_zh: 若不论由于何种原因研究生产率正在下降，技术是否自 1970 年代以来已经停滞？同样，并不必然因此推出技术进步会因研发生产率下降而放缓。因为研究生产率的下降，至少部分已被增加的研发努力所抵消。如果想法正在变难找，社会似乎也正在更努力地去找它们。
+        attribution: "Matt Clancy, Are ideas getting harder to find? A short review of the evidence"
+        locator: OECD, Artificial Intelligence in Science (2023)，该章结论部分，印刷页码第 56 页；本次打开 OECD 官方全书 PDF。原文该句作 “technological process slows”，此处按原刊转写，不改正文用词
+        ref: 2
+    open_parts: >-
+      开放的不只是「原因是什么」，首先还是「应当度量什么」。把想法生产写成比例进展，对增长理论是自然的；改用绝对增量，对某些技术领域也可能同样自然。两种标准会对同一条玉米单产或晶体管曲线给出不同判断，而目前还没有一个被普遍接受的、直接清点「想法」的尺度。[1][2]
+      即使接受比例度量，下降的机制仍未裁定：是自然约束、知识负担、防卫性研发、基础研究结构变化，还是评价与资助制度？Bloom 等人把其中若干项列为未来工作，Clancy 也只是转述假说；要把其中任何一项写成主因，都需要打开并核对专门研究，本题不做。[1][2]
+      部门之间是否同样「变难」，仍然比加总叙述更参差。半导体案例最清晰，农业与医疗的代理指标各有代价，企业利润或 TFP 则可能掺入与创新无关的因素。跨国家的复制（该书中 Boeing 与 Hünermund 对德国与中国企业指标的讨论）提示现象不限于美国，但幅度和时期可以不同；本次以 Clancy 章中的转述为限，不把未独立逐页复核的分章数字写成新的点估计。[2]
+    references:
+    - id: 1
+      citation: >-
+        Bloom, N., Jones, C. I., Van Reenen, J., & Webb, M. (2020). Are ideas getting harder to find? American Economic Review, 110(4), 1104–1144. https://doi.org/10.1257/aer.20180338
+        本次打开并据以核对引文与页码的 AER 排印 PDF：https://web.stanford.edu/~chadj/IdeaPF.pdf
+        任务原列 http 地址本次返回 HTTP 500，改用同一路径的 https。另打开 AEA 期刊页核对卷期与摘要：https://www.aeaweb.org/articles?id=10.1257/aer.20180338
+      url: https://web.stanford.edu/~chadj/IdeaPF.pdf
+    - id: 2
+      citation: >-
+        Clancy, M. (2023). Are ideas getting harder to find? A short review of the evidence. In OECD, Artificial Intelligence in Science: Challenges, Opportunities and the Future of Research (pp. 51–57). OECD Publishing. https://doi.org/10.1787/a8d820bd-en
+        本次打开官方全书 PDF：https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/artificial-intelligence-in-science_4f3d6efd/a8d820bd-en.pdf
+        该书说明此章文责属于作者，不代表 OECD 或其成员国观点。
+      url: https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/artificial-intelligence-in-science_4f3d6efd/a8d820bd-en.pdf

@@ -1,0 +1,207 @@
+- id: 2026-12-06-psych-ego
+  date: '2026-12-06'
+  category: psychology
+  title_zh: 「意志力会像肌肉一样用尽」吗？（自我损耗效应）
+  title_en: Is willpower a limited resource that becomes depleted with use? (Ego depletion)
+  commentary: >-
+    把「意志力像肌肉」从比喻写成可证伪的实验室预测，这本身就值得追问；真正难的是：短暂的自控是否消耗一种通用资源，以及当程序被预先锁定、在多实验室按同一套任务重做时，这个效应还剩多少。
+  source_name: 'Baumeister, Bratslavsky, Muraven & Tice, “Ego Depletion: Is the Active Self a Limited Resource?”, Journal of Personality and Social Psychology 74(5), 1998'
+  source_url: https://faculty.washington.edu/jdb/345/345%20Articles/Baumeister%20et%20al.%20%281998%29.pdf
+  author: Roy F. Baumeister, Ellen Bratslavsky, Mark Muraven, and Dianne M. Tice
+  source_type: curated
+  tags:
+  - 自我损耗
+  - 意志力
+  - 自我控制
+  - 可重复性
+  - 资源模型
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-06'
+    consensus:
+      label: >-
+        1998 年的实验室研究把自我损耗表述为：主动意志的多种行动共享一种有限资源，先前的自控或选择会损害随后无关任务上的坚持与表现；但 2016 年预注册的多实验室重复在一套标准化计算机程序上得到接近零、置信区间包含零的效应。不宜把 1998 年的发现写成当前定论，也不宜根据这一次重复就写成「效应已被彻底证伪」——重复报告的作者自己也写明，仅凭这些数据就完全否定该效应可能为时过早
+      note: >-
+        主文献为 Roy F. Baumeister、Ellen Bratslavsky、Mark Muraven 与 Dianne M. Tice 1998 年发表于 Journal of Personality and Social Psychology 第 74 卷第 5 期第 1252–1265 页的论文；作者单位署 Case Western Reserve University。本次打开华盛顿大学课程托管的扫描/文字层 PDF（14 页）并核对实验数字与讨论页码。[1]
+        必须对照的预注册重复为 M. S. Hagger、N. L. D. Chatzisarantis 等 2016 年发表于 Perspectives on Psychological Science 第 11 卷第 4 期第 546–573 页的 Registered Replication Report；通讯作者当时署 Curtin University。本次打开格罗宁根大学仓库中的出版商 PDF（DOI 10.1177/1745691616652873）。该文报告 23 个实验室、总 N = 2,141，主因变量的元分析效应 d = 0.04（95% CI [−0.07, 0.15]）。[2]
+        Baumeister 方面的回应打开同刊第 574–575 页的评论：Roy F. Baumeister（当时署 Florida State University）与 Kathleen D. Vohs（Carlson School of Management, University of Minnesota），“Misguided Effort With Elusive Implications”；卡尔森学院原链本次 403，全文由 Internet Archive 快照打开并与另一份出版排版副本核对。[3]
+        后来的理论修正打开 Michael Inzlicht（University of Toronto）与 Brandon J. Schmeichel（Texas A&M University）2012 年同刊第 7 卷第 5 期第 450–463 页的过程模型论文。该文写于 2016 年重复之前，是对当时被视为已获广泛实验支持的损耗效应做机制修正，而不是对该次重复的评论；2016 年报告本身也把它列为资源模型的替代解释之一，并强调本次重复几乎不直接检验底层机制。[2][4]
+    summary: >-
+      「自我损耗」（ego depletion）这一提法，是把自我的执行功能写成一种类似力量或能量的有限资源：一次意志性行动会损害随后另一次、看起来无关的意志性表现。Baumeister 等人 1998 年用四个实验来支持这一主张。在实验 1 中，67 名被试先完成约 5 分钟的「味觉」任务：实验室里烤着巧克力曲奇，面前同时摆着曲奇与萝卜；萝卜组须吃萝卜并抵抗巧克力，巧克力组则被允许吃巧克力，另设无食物对照组。随后所有人尝试无法完成的描图谜题（事先规定最长 30 分钟）。萝卜组平均坚持 8.35 分钟（SD = 4.67），巧克力组 18.90 分钟（SD = 6.86），无食物对照组 20.86 分钟（SD = 7.30）；三组时间差异显著，F(2, 64) = 26.88，p < .001，巧克力组与对照组无显著差异。尝试次数呈现同一模式。萝卜组与巧克力组在情绪量表上未出现显著差别，作者据此反对用心情差异来解释坚持时间的下降。[1]
+      实验 2（n = 39）把损耗操作换成「是否做出有责任的选择」：高选择条件下同意做支持或反对涨学费的演讲后，随后在无法完成谜题上的坚持时间明显短于无选择或无演讲条件（例如高选择反态度 14.30 分钟、高选择亲态度 13.80 分钟，对比无选择反态度 23.11 分钟、无演讲对照 25.30 分钟）。实验 3（n = 30）要被试在观看幽默或悲伤录像时压抑情绪，随后在可解字谜上的正确数低于不调节组（4.94 对 7.29，t(28) = 2.12，p < .05）。作者认为，这反驳了「实验 1–2 的提前放弃其实是适应性的」这一替代解释。实验 4（n = 84）则用先形成再改写规则的「划掉字母 e」任务操纵损耗，并观察被试在看无聊电影时更倾向被动选项。作者的总判断是：主动意志的容量有限，而且看起来迥异的行动共享同一种资源。[1]
+      这一实验室传统随后被大量引用，2010 年一篇元分析被 Hagger 等 2016 年复述为：在 198 项检验中平均效应为中等（d = 0.62）。但同一篇 2016 年报告也写明：后续再分析与纳入未发表研究的元分析指出小样本偏差，并质疑未经偏倚校正的效应量；Hagger 等转述 Carter 等 2015 年的判断：至少就实验室里通常测量的方式而言，元分析证据并不支持自我控制像依赖一种有限资源那样运作。为直接检验该效应，23 个实验室按预注册方案重复 Sripada、Kessler 与 Jonides（2014）的序列任务程序：第一项为计算机化的字母 “e” 任务（损耗组须在 “e” 紧邻或间隔一个字母为元音时抑制按键；对照组对任何含 “e” 的词按键；主阶段 150 试次、约 7 分 30 秒），第二项为改良的多源干扰任务（MSIT），主因变量是不一致试次的反应时变异（RTV），次要指标为平均反应时。元分析得到的损耗效应很小，且 95% 置信区间包含零（RTV：d = 0.04，95% CI [−0.07, 0.15]；平均反应时：d = 0.04，95% CI [−0.07, 0.14]）。这远小于 Sripada 等原研究安慰剂条件下的 d = 0.69，也远小于未经校正的 2010 年元分析估计。作者在结论中写道：若还有任何效应，它也接近于零；同时又明确说，仅凭这一份数据就彻底否定自我损耗效应可能为时过早，并指出本次重复几乎不说明其机制。[2]
+      Baumeister 与 Vohs 在同期评论中主张：这次重复选用的是「大多未经充分检验」的新程序，且计算机化的字母 e 任务跳过了原先用来建立习惯、再要求覆盖该习惯的关键步骤，因而可能根本没有操纵到自我调节；他们还指出，重复中的自我报告显示该任务极其令人沮丧，但并不令人疲乏，与他们所认为的损耗研究常见模式不同。Hagger 等的表 2 确实显示：相对对照组，损耗版字母 e 任务在努力（d = 0.86）、难度（d = 1.91）与挫折（d = 0.82）上效应很大，但疲乏仅为 d = 0.09（95% CI [−0.03, 0.20]，区间包含零）。换言之，双方都承认第一项任务被体验为更难、更费力，但就是否构成「自我调节资源被消耗」仍有争论。[2][3]
+      在重复争议之前，Inzlicht 与 Schmeichel（2012）已提出过程模型：即便序列任务效应存在，也不必把它写成某种神秘资源的耗尽，而可以写成时间 1 的自控暂时把动机从克制转向满足、把注意从冲突线索转向奖赏线索，从而使时间 2 的自控更易失败。2016 年的重复报告把这一思路列为对「力量/资源」模型的替代解释之一，并强调本次数据几乎不直接裁决机制问题。[2][4]
+    definitions:
+    - term: 自我损耗（ego depletion）
+      text: >-
+        Baumeister 等人把自我的意志行动（选择、主动反应、自我调节等）写成消耗同一种有限内部资源；一次消耗会损害随后的意志表现，这一状态称为自我损耗。[1]
+        对一般读者而言：不是「今天心情不好」，而是「刚才已经用力控制过自己，紧接着再控制就变差」。至于被消耗的究竟是不是一种像燃料一样的东西，正是后来争论的核心。[1][4]
+    - term: 资源／力量模型（resource or strength model）
+      text: >-
+        自我控制被概念化为一份用过会暂时减少的有限资源，类似肌肉力量：用过会疲劳，但休息后可恢复。1998 年论文把这一类比写成可在实验室里用「先做一项自控、再做另一项无关自控」的序列任务来检验。[1][2]
+    - term: 序列任务范式（sequential-task paradigm）
+      text: >-
+        先完成一项被设定为需要自我控制的任务，再测量随后另一项看似无关的自控或执行表现。1998 年的经典组合是抗诱惑或压抑情绪之后做谜题；2016 年多实验室重复则用计算机化字母 “e” 任务加 MSIT。[1][2]
+    - term: 过程模型（process model of depletion）
+      text: >-
+        Inzlicht 与 Schmeichel（2012）提出的机制修正：时间 1 的自控引起动机与注意的暂时转向（从调节转向放纵、从冲突信号转向奖赏信号），而不是一种容量耗尽，从而导致时间 2 的自控失败。[4]
+        通俗地说：不一定是「油箱空了」，也可能是「暂时不想再忍、眼睛也更盯着诱惑」。[4]
+    milestones:
+    - year: '1998'
+      name: Baumeister、Bratslavsky、Muraven 与 Tice 提出并实验检验自我损耗
+      explanation: >-
+        Journal of Personality and Social Psychology, 74(5), 1252–1265。四个实验分别以抗诱惑、有责任的选择、压抑情绪和复杂规则下的反应覆盖为先行任务，报告随后坚持或成绩下降，并把主动自我写成有限资源。[1]
+    - year: '2010–2015'
+      name: 元分析先给出中等效应，随后的偏倚校正研究提出严重质疑
+      explanation: >-
+        Hagger 等 2016 年复述其 2010 年 Psychological Bulletin 元分析：198 项检验的平均效应 d = 0.62；同时又报告，Carter 等的再分析与纳入未发表数据的更新元分析指出小样本偏差，并将偏倚校正后的估计大幅下修（Hagger 等转述的 trim-and-fill 估计为 g = 0.24，基于标准误的回归估计接近零）。Carter 等 2015 年原文本次未打开，上述数字与引语只按 2016 年重复报告的转述来写。[2]
+    - year: '2012'
+      name: Inzlicht 与 Schmeichel 提出损耗的过程模型
+      explanation: >-
+        Perspectives on Psychological Science, 7(5), 450–463。在仍把序列任务效应视为已有大量实验支持的前提下，主张用动机与注意的转向取代「神秘资源耗尽」的隐喻，并标明直接的中介证据仍不足。[4]
+    - year: '2016'
+      name: 预注册多实验室重复报告近零效应，原作者同期作出程序批评
+      explanation: >-
+        Hagger 等在 Perspectives on Psychological Science, 11(4), 546–573 报告 23 实验室、N = 2,141 的重复，主效应置信区间包含零，同时写明不宜仅据此彻底否定该效应。[2]
+        同卷第 574–575 页，Baumeister 与 Vohs 批评该程序跳过习惯建立、可能操纵失败，并表示证明负担已转移到相信该效应的一方，计划用「真正涉及自我调节」的既有程序做预注册多点重复；本次未打开其后续计划是否已完成或结果如何，故不写入未核对的后来数字。[3]
+    views:
+    - position: >-
+        主动的自我依赖一种有限的共同资源：抵制诱惑、做出有责任的选择或压抑情绪之后，人们在随后无关的困难任务上会更早放弃或表现更差
+      consensus_role: >-
+        1998 年论文提出并由四个实验支持的核心主张，曾在随后十余年的实验室传统中被广泛引用和延伸；在 2016 年大规模预注册重复之后，其普遍性与效应大小已受到实质性挑战
+      evidence:
+        label: 单实验室、中小样本的四个实验；情绪等替代解释在文内受到部分检验，但外部可重复性有待后来的大规模预注册研究
+        note: >-
+          最清晰的定量证据是实验 1：抗诱惑组的坚持时间约为巧克力组或对照组的一半（8.35 对 18.90 / 20.86 分钟），且尝试次数平行下降；作者报告情绪效价与唤醒在萝卜组与巧克力组间无显著差异。[1]
+          实验 2–4 用不同操纵与因变量提供会合证据，但样本更小（n = 39、30、84）。这些研究在单一大学本科生样本中完成，且因变量多为实验室坚持或字谜成绩，本身不能回答效应在预注册、多实验室、标准化计算机任务中是否仍存在。[1][2]
+      holders:
+      - name: Roy F. Baumeister
+        identity: >-
+          1998 年论文第一作者，当时署 Case Western Reserve University, Department of Psychology；2016 年评论中署 Florida State University, Department of Psychology。[1][3]
+      - name: Ellen Bratslavsky, Mark Muraven, and Dianne M. Tice
+        identity: >-
+          1998 年共同作者，单位同署 Case Western Reserve University；文中说明实验 1 为 Bratslavsky 的硕士论文。[1]
+      argument: >-
+        如果自我控制只是一种技能，连续两项任务不应系统变差；如果它像能量，那么刚刚用过就会暂时不足。萝卜对巧克力的设计，是故意把「想吃却不准吃」与「被允许吃」以及「根本没有食物」分开：结果是只有必须抵抗诱惑的人随后更快放弃，而吃巧克力并没有提高成绩。选择演讲的实验则试图表明，不一定要先做「忍住」，单单承担一次有责任的选择也够用掉这份资源；压抑情绪后可解字谜变差，则用来回应「提前放弃其实更聪明」的质疑。这些会合结果，使「有一种有限的主动自我资源」在当时看起来既简洁又有实验抓手。问题在于，简洁的资源隐喻把许多不同任务写成同一种东西的消耗，也就把后来每一次程序改动都变成了对「同一效应」的检验——而这正是 2016 年重复与原作者争论的起点。[1][2][3]
+      quotes:
+      - text: >-
+          These results suggest that the self's capacity for active volition is limited and that a range of seemingly different, unrelated acts share a common resource.
+        text_zh: 这些结果表明，自我进行主动意志活动的容量是有限的，而且一系列看起来不同、彼此无关的行动共享同一种资源。
+        attribution: 'Roy F. Baumeister, Ellen Bratslavsky, Mark Muraven, and Dianne M. Tice, “Ego Depletion: Is the Active Self a Limited Resource?,” 1998'
+        locator: 'abstract, p. 1252'
+        ref: 1
+      - text: >-
+          Moreover, this resource appears to be quite surprisingly limited. In Study 1, for example, a mere 5 min of resisting temptation in the form of chocolate caused a reduction by half in how long people made themselves keep trying at unsolvable puzzles.
+        text_zh: 而且，这一资源看起来相当有限，甚至令人惊讶。例如在研究 1 中，仅仅 5 分钟抵制巧克力诱惑，就使人们强迫自己在无解谜题上继续尝试的时间减半。
+        attribution: Baumeister, Bratslavsky, Muraven, and Tice, 1998
+        locator: p. 1263
+        ref: 1
+    - position: >-
+        在预注册、多实验室、标准化的计算机序列任务上，自我损耗效应即便存在也接近于零；先前文献中的中等效应估计很可能被夸大
+      consensus_role: >-
+        目前关于「这一具体、可执行的损耗程序能否稳定重复」的最直接的大规模预注册证据；它强烈限制把 1998 年以来的实验室效应写成已确立的普遍事实，但报告作者并不自认已经在一切程序上证伪该效应
+      evidence:
+        label: 23 个实验室、总样本 2,141 的预注册重复与元分析；效应量小且置信区间包含零，同时存在中等程度的实验室间异质性
+        note: >-
+          主因变量 RTV 的全样本 d = 0.04（95% CI [−0.07, 0.15]），平均反应时 d = 0.04（95% CI [−0.07, 0.14]）。英语实验室子组 RTV 为 d = 0.14（95% CI [−0.02, 0.30]），非英语实验室为 d = −0.04（95% CI [−0.18, 0.10]），两组区间仍都包含零。作者报告第一项任务的操控检查表明损耗版被评为更费力、更难、更令人沮丧，因而「第一项任务不够难」并非他们的首选解释。[2]
+          局限也写在报告里：这是对 Sripada 等 2014 年特定程序的重复，不是对 1998 年萝卜–巧克力等经典任务的直接重复；任务时程较短；并且「可能为时过早、不能仅据此完全否定该效应」。Carter 等 2015 年原文未打开，偏倚校正的细节以 2016 年报告的转述为限。[2]
+      holders:
+      - name: Martin S. Hagger and N. L. D. Chatzisarantis
+        identity: >-
+          2016 年 Registered Replication Report 的提案作者（proposing authors）；通讯作者 Hagger 当时署 Curtin University, School of Psychology and Speech Pathology。[2]
+      - name: the 23 participating laboratories
+        identity: >-
+          报告列出跨多国的合作实验室；协议注明经 Chandra Sripada、Daniel Kessler 与 Roy Baumeister vet。Michael Inzlicht 与 Brandon J. Schmeichel 也以合作实验室作者身份出现在作者表中。[2]
+      argument: >-
+        若一种效应真的像早期元分析所说的那样达到中等大小，那么在预注册、统一程序、总样本超过两千人的设计里，它应能被清楚地看到。这次重复看到的，是接近零、置信区间穿过零的估计，并且与 Carter 等用回归方法得到的接近零的偏倚校正估计更为接近，而不是与 d = 0.62 的未校正元分析接近。作者因此认为，许多既有检验——包括未经校正的元分析——高估了效应。他们也没有把结论写成「自我损耗这个现象不可能存在」：报告明确讨论了任务时长、不同损耗领域的会合证据，以及与心理疲劳文献尚未整合等问题，并说机制问题基本不在本次设计的裁决范围之内。恰当的读法是：至少就这一套被当作标准序列任务来执行的计算机程序而言，证据与「接近零的效应」相一致；要把 1998 年的资源模型当成一般规律，现在缺少预注册的大规模支持。[2]
+      quotes:
+      - text: >-
+          Results from the current multilab registered replication of the ego-depletion effect provide evidence that, if there is any effect, it is close to zero.
+        text_zh: 当前这项针对自我损耗效应的多实验室注册重复，提供的证据表明：即便存在任何效应，它也接近于零。
+        attribution: 'Hagger et al., “A Multilab Preregistered Replication of the Ego-Depletion Effect,” 2016'
+        locator: 'Conclusion, p. 558'
+        ref: 2
+      - text: >-
+          Although the current analysis provides robust evidence that questions the strength of the ego-depletion effect and its replicability, it may be premature to reject the ego-depletion effect altogether based on these data alone.
+        text_zh: 尽管当前分析提供了有力证据，对自我损耗效应的强度及其可重复性提出了质疑，但仅凭这些数据就彻底否定该效应，可能为时过早。
+        attribution: Hagger et al., 2016
+        locator: 'Conclusion, p. 558'
+        ref: 2
+    - position: >-
+        2016 年的重复并没有真正检验到自我损耗：该程序跳过了先建立习惯再覆盖习惯的关键步骤，更像困难的认知判断，而不是自我调节；操纵可能失败，因而一次近零结果不能用来否定二十年来用其他程序得到的证据
+      consensus_role: >-
+        效应提出者对这次 Registered Replication Report 的直接回应；它解释了「为何原作者不把近零结果视为对理论的决定性证伪」，但本身不是一项新的预注册重复，也不能替代对经典程序做同样严格的大规模检验
+      evidence:
+        label: 同期两页评论，主要是对任务表面效度与操纵检查的概念批评，辅以对 RRR 自我报告模式的解读
+        note: >-
+          Baumeister 与 Vohs 强调：RRR 的限制要求只能用文化、语言中性的计算机任务，他们推荐的多种「已在成功研究中使用多年」的程序因此未被采用；最终选择了 Sripada 等 2014 年的方法，而他们自己的实验室从未用过该操纵或该因变量。他们把经典划 e 任务的机制写成：先养成「见到 e 就划掉」的习惯，再在更复杂规则下抑制这一冲动；RRR 与 Sripada 等的做法跳过了建立习惯的步骤，「若未曾先养成习惯，就没有什么需要覆盖」。[3]
+          他们并引用 RRR 的自我报告，称被试觉得任务极其令人沮丧但不疲乏。这一点与 Hagger 等表 2 中疲乏效应置信区间包含零、而挫折与难度效应很大的模式相符，但「疲乏才是可靠的损耗操纵检查」这一标准，是评论作者的判断，而非 2016 年重复报告自己的结论。[2][3]
+          评论还提到 Dang（2016）对 RRR 数据的再分析；该文本次未打开，故不转写其具体统计结果，只记录原作者曾以此支持「操纵若在一定程度上起作用，结果便符合损耗假说」的说法。[3]
+      holders:
+      - name: Roy F. Baumeister
+        identity: >-
+          Florida State University, Department of Psychology（2016 年评论中的署名与通讯地址）。[3]
+      - name: Kathleen D. Vohs
+        identity: >-
+          2016 年评论第二作者，署 University of Minnesota, Carlson School of Management。[3]
+      argument: >-
+        这一回应把争论从「效应是否为零」挪到「这次到底有没有操纵到自变量」。如果实验没有让人进行自我调节，那么得到近零结果，按他们的逻辑，只说明这个新程序不灵，而不能说明自我损耗不存在。他们因此把证明负担接过来，并预告要用「确实涉及自我调节」的既有程序组织预注册、多点重复。这一批评提醒读者：2016 年的近零结果，严格说来绑定在一套特定的计算机任务上。但它并不能自动恢复 1998 年以来那些未预注册、往往样本较小的实验室效应的地位；要用经典程序把效应重新立住，仍然需要他们所许诺的那种同样公开、预先锁定的大规模检验，而不是用程序批评来结束争论。[3]
+      quotes:
+      - text: >-
+          Without first instilling the habit, there is nothing to override. This may be a difficult cognitive judgment task, but no impulse is overridden, contrary to the nature of self-control tasks.
+        text_zh: 若未曾先养成习惯，就没有什么需要被覆盖。这或许是一项困难的认知判断任务，但并没有冲动被抑制，而这与自我控制任务的性质相反。
+        attribution: 'Roy F. Baumeister and Kathleen D. Vohs, “Misguided Effort With Elusive Implications,” 2016'
+        locator: p. 574
+        ref: 3
+      - text: >-
+          If an experiment fails to manipulate the independent variable, it does not test the hypothesis. Signs indicate the RRR was plagued by manipulation failure and therefore did not test ego depletion.
+        text_zh: 如果一项实验未能操纵自变量，它就没有检验该假说。有迹象表明，这项注册重复报告受到操纵失败的困扰，因而并没有检验自我损耗。
+        attribution: Baumeister and Vohs, 2016
+        locator: p. 575
+        ref: 3
+    - position: >-
+        即便序列任务上的表现下降被观察到，也未必意味着一种有限资源被用尽；更精确的机制可能是：刚刚自控过后，动机会暂时从克制转向放纵，注意也会从「需要控制」的冲突线索转向奖赏线索
+      consensus_role: >-
+        对资源隐喻的重要理论修正，出现在 2016 年大规模重复之前；它不自动解释后来的近零结果，但说明「即使效应存在，也不等于肌肉式资源模型已经成立」
+      evidence:
+        label: 2012 年的理论论文，综合既有实验并明确承认直接中介证据不足
+        note: >-
+          作者提出可检验的过程路径，并写明自己也标出证据缺口，需要更直接的中介研究。该文把 1998 年的抗诱惑实验当作自我损耗的早期经典演示来讨论，当时仍把序列任务效应视为已有大量支持。[4]
+          因其发表于 RRR 之前，不能把它读成对 Hagger 等 2016 年结果的事后解释；反过来，2016 年报告也指出，本次重复几乎不涉及对机制的裁决，并引用了这篇过程模型及 Inzlicht、Schmeichel 与 Macrae（2014）的后续讨论。2014 年原文本次未打开，不另写未核对要点。[2][4]
+      holders:
+      - name: Michael Inzlicht
+        identity: >-
+          2012 年论文通讯作者，署 University of Toronto, Department of Psychology。[4]
+      - name: Brandon J. Schmeichel
+        identity: >-
+          2012 年论文第二作者，署 Texas A&M University；两人也作为合作实验室出现在 2016 年重复报告的作者表中。[2][4]
+      argument: >-
+        资源模型的吸引力在于一个词就能串起很多任务；它的弱点也在这里——「资源」本身很少被直接测量，多半是从「先做 A，B 就变差」反推出来的。过程模型把同一现象改写成暂时的动机与注意转向：不是油箱空了，而是暂时更想松绑、也更留意奖赏。这样做会牺牲隐喻的整齐，但能产生更细的预测，例如提高动机或重新引导注意应当能「抵消损耗」。对当前这个问题，它的意义是分叉的：若大规模预注册重复继续得到近零效应，那么无论资源还是过程，首先要解释的是实验室效应本身是否稳定；若某些程序仍能稳定做出序列任务效应，过程模型则提醒我们，不要把「做出了效应」直接等同于「证明了意志力像肌肉一样被用尽」。[2][4]
+      quotes:
+      - text: >-
+          In other words, self-control depletion is not some mysterious result of lost self-control resources but rather the result of shifts in motivation, attention, and emotion.
+        text_zh: 换言之，自我控制的损耗并不是失去某种神秘自我控制资源的结果，而就是动机、注意和情绪发生转向的结果。
+        attribution: 'Michael Inzlicht and Brandon J. Schmeichel, “What Is Ego Depletion? Toward a Mechanistic Revision of the Resource Model of Self-Control,” 2012'
+        locator: p. 452
+        ref: 4
+    open_parts: >-
+      仍未解决的核心问题是：自我损耗究竟是一种可在多种程序上稳定出现的普遍现象，还是高度依赖于特定任务、时长与样本的实验室产物。2016 年的重复强力质疑了其中一套标准化计算机程序上的效应强度，但不是对 1998 年萝卜–巧克力等经典任务的直接、同样规模的预注册重复；Baumeister 与 Vohs 当时预告的「用既有有效程序做多点预注册重复」本次未核对后续结果，不能在此提前结算。
+      机制问题仍然开放。过程模型把资源隐喻改写成动机与注意转向，但它自己也承认直接中介证据不足；2016 年报告还提到心理疲劳、神经过程与任务时长等会合方向，这些文献本次均未作为全文打开。Carter 等 2015 年元分析原文、Inzlicht、Schmeichel 与 Macrae（2014）以及 Inzlicht、Gervais 与 Berkman 的评论本次亦未打开，偏倚校正与后续方法论争论以已打开文献中的转述为限。
+    references:
+    - id: 1
+      citation: >-
+        Baumeister, Roy F., Ellen Bratslavsky, Mark Muraven, and Dianne M. Tice. “Ego Depletion: Is the Active Self a Limited Resource?” Journal of Personality and Social Psychology 74, no. 5 (1998): 1252–1265. Author affiliation on the paper: Case Western Reserve University. Opened and checked PDF: https://faculty.washington.edu/jdb/345/345%20Articles/Baumeister%20et%20al.%20%281998%29.pdf
+      url: https://faculty.washington.edu/jdb/345/345%20Articles/Baumeister%20et%20al.%20%281998%29.pdf
+    - id: 2
+      citation: >-
+        Hagger, M. S., N. L. D. Chatzisarantis, H. Alberts, C. O. Anggono, C. Batailler, A. R. Birt, et al. “A Multilab Preregistered Replication of the Ego-Depletion Effect.” Perspectives on Psychological Science 11, no. 4 (2016): 546–573. https://doi.org/10.1177/1745691616652873 . Corresponding author affiliation on the paper: Curtin University. Opened publisher PDF via University of Groningen Pure: https://pure.rug.nl/ws/portalfiles/portal/80405291/A_Multilab_Preregistered_Replication_of_the_Ego_Depletion_Effect.pdf
+      url: https://pure.rug.nl/ws/portalfiles/portal/80405291/A_Multilab_Preregistered_Replication_of_the_Ego_Depletion_Effect.pdf
+    - id: 3
+      citation: >-
+        Baumeister, Roy F., and Kathleen D. Vohs. “Misguided Effort With Elusive Implications.” Perspectives on Psychological Science 11, no. 4 (2016): 574–575. https://doi.org/10.1177/1745691616652878 . Affiliations on the paper: Department of Psychology, Florida State University (Baumeister); Carlson School of Management, University of Minnesota (Vohs). The Carlson School copy returned HTTP 403 in this run; the publisher-formatted PDF was opened from the Internet Archive snapshot https://web.archive.org/web/20201201074935/https://carlsonschool.umn.edu/sites/carlsonschool.umn.edu/files/2019-04/baumeister_vohs_2016_perspectives_comment_on_hagger_rrr_misguided_effort_with_elusive_implications_2_0.pdf
+      url: https://web.archive.org/web/20201201074935/https://carlsonschool.umn.edu/sites/carlsonschool.umn.edu/files/2019-04/baumeister_vohs_2016_perspectives_comment_on_hagger_rrr_misguided_effort_with_elusive_implications_2_0.pdf
+    - id: 4
+      citation: >-
+        Inzlicht, Michael, and Brandon J. Schmeichel. “What Is Ego Depletion? Toward a Mechanistic Revision of the Resource Model of Self-Control.” Perspectives on Psychological Science 7, no. 5 (2012): 450–463. https://doi.org/10.1177/1745691612454134 . Affiliations on the paper: University of Toronto (Inzlicht); Texas A&M University (Schmeichel). Opened PDF: https://pdf.stafforini.com/inzlicht-2012-what-ego-depletion.pdf
+      url: https://pdf.stafforini.com/inzlicht-2012-what-ego-depletion.pdf

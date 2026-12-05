@@ -1,0 +1,173 @@
+- id: 2026-12-06-biz-commons
+  date: '2026-12-06'
+  category: business
+  title_zh: 「公地悲剧」是不可避免的吗？
+  title_en: Is the tragedy of the commons inevitable?
+  commentary: >-
+    它把一句几乎变成口号的隐喻拆回到可检验的制度假设：过度利用来自「开放进入且缺乏治理」，还是来自资源本身「公有」？答案取决于规则，而不是标签。
+  source_name: "Hardin, “The Tragedy of the Commons”, Science 162(3859), 1968"
+  source_url: https://faculty.lsu.edu/kharms/files/hardin_1968.pdf
+  author: Garrett Hardin
+  source_type: curated
+  tags:
+  - 公地悲剧
+  - 公共池塘资源
+  - 治理
+  - 集体行动
+  - 制度
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-06'
+    consensus:
+      label: >-
+        在开放进入、使用者无法有效沟通并形成规则的条件下，理性自利容易导致公共池塘资源被过度利用——这一点与经典模型一致，争议不大；但把「公地悲剧」写成凡属共有就必然毁灭、因而只能在私有化与中央管制之间二选一，这一更强命题已被大量田野、元分析与实验文献否定或大幅限定
+      note: >-
+        本题以本次打开的 Hardin，《The Tragedy of the Commons》，Science, New Series, Vol. 162, No. 3859 (13 December 1968): 1243–1248 为经典表述来源。任务原列 Garrett Hardin Society 的 PDF 在未加浏览器 User-Agent 时返回 HTTP 406，加上后可打开，但是 The Social Contract 2001 年重排本，页码不是 Science 原刊；Science 官方 DOI 页本次遇到 Cloudflare 验证（HTTP 403）。故 source_url 采用已打开的 Louisiana State University 课程站点托管 JSTOR 扫描 PDF（Stable URL http://www.jstor.org/stable/1724745；文首注明 Accessed 14/09/2010）。作者注记写明当时身份为 University of California, Santa Barbara 的 biology 教授。[1]
+        反驳与修正以本次打开的 Ostrom 2009 年 12 月 8 日诺贝尔奖演讲全文为主要依据（官方 PDF，印刷页码第 408–444 页）；演讲中系统回顾了她对 Hardin 模型的限定、公共池塘资源的元分析、设计原则，以及尼泊尔灌溉与跨国民间森林监测等后续证据。[2]
+        《Governing the Commons》(1990) 本次打开的是 Cambridge University Press 官方书目页与 2015 年 Canto Classics 重印本的官方 frontmatter（版权页标明 First published 1990），其中有出版社对全书论旨与案例类型的正式摘要，但不是 1990 年原书正文，故不从该书正文引用或标注原书页码。[3]
+        瑞典皇家科学院经济科学奖委员会 2009 年 10 月 12 日的 Scientific Background《Economic Governance》提供官方综述，用以核对「开放进入」与「共有产权治理」的概念区分，以及委员会对 Ostrom 贡献的概括；其中个别设计原则的表述是委员会转述，不代替演讲或原书。[4]
+    summary: >-
+      Hardin 把「公地悲剧」写成一类没有技术解的问题：在向所有人开放的牧场上，每个理性牧人增加一头牲口的收益几乎完全归自己，过牧的损失却由全体分担，于是每个人都被锁定在「再增加一头」的逻辑里，冲向有限世界中的毁灭。「公地中的自由，给所有人带来毁灭。」[1]
+      他随后把同一逻辑延伸到污染、公海渔业、国家公园，并主张出路不是靠良心呼吁，而是「相互同意的相互强制」，以及在食物采集等方面逐步放弃开放进入的公地。需要看清的是：他的模型假设是「向所有人开放」的牧场，以及各自最大化私利、没有另设进入、配额或监督规则的决策环境；文中并没有系统考察已经存在的共同体治理安排。[1]
+
+
+      Ostrom 并不否认在某些条件下会出现过度利用，但反对把 Hardin 的特殊设定写成一切共有资源的命运。她指出，许多人把公共池塘资源误当成「无主财产」，因而以为只能由官员从外部施加新规则；而人类学、经济史与政治学中其实早已积累了小到中等规模资源由使用者长期自我治理的案例。[2]
+      在诺奖演讲中，她汇报了团队对既有案例的元分析、实验室实验，以及后来在尼泊尔灌溉系统和国际林业资源与制度（IFRI）网络中的比较研究：在能够沟通、制定边界与分配规则、并实施监测与制裁的条件下，使用者常常可以组织起来，而且农民自管的灌溉系统、有当地监测的森林，并不必然比政府直接管理更差；有时还显著更好。[2]
+      官方书目摘要把《Governing the Commons》的核心命题写成：与「公地悲剧」命题相反，公共池塘问题有时由自愿组织而非强制国家解决。[3] 奖委员会则把开放进入（使用者不断进入直到最后一个进入者的边际收益等于其边际成本）视为早期形式化分析的特殊情形，并强调 Ostrom 反对「共有产权治理必然意味着悲剧」。[4]
+      因此，比较准确的表述不是「悲剧从不发生」，而是：悲剧在开放进入且缺乏制度时很容易出现；它不是共有资源的必然命运，但其避免取决于能否形成合宜的规则、监测与多层治理，而在大规模、低沟通、高异质性的环境中，失败仍然常见。[2][4]
+    definitions:
+    - term: 公地悲剧（tragedy of the commons）
+      text: >-
+        Hardin 用来描述开放进入之公共资源上的系统后果：每个理性使用者把增加利用的收益内部化，把拥挤或耗竭的成本外部化，从而被锁定在过度利用直至毁灭的路径上。[1]
+    - term: 公共池塘资源（common-pool resource, CPR）
+      text: >-
+        Ostrom 所用的资源类型概念：排除他人使用很难，但一个人的消耗会减少他人可消耗的数量。地下水、灌溉系统、渔场、森林与全球大气都被她列为重要例子；它可以属于政府、私人、共同体，也可以无主，因而不能把「资源的物理属性」直接等同于「某种产权」。[2]
+    - term: 开放进入（open access）
+      text: >-
+        使用者可以不断进入、直到最后进入者的私人边际收益等于其私人边际成本的情形。奖委员会把它明确区别于「由使用者创设并执行规则的共有产权治理」；Hardin 的牧场「向所有人开放」，在分析上更接近前者。[1][4]
+    - term: 设计原则（design principles）
+      text: >-
+        Ostrom 从长期存续与失败的资源制度中归纳出的一组深层规律性条件，而不是使用者当时口头上的设计蓝图。演讲中列出的更新清单包括：清晰的使用者与资源边界、规则与地方条件及成本收益相匹配、受影响者可参与修改规则、对使用者与资源本身的监测、分级制裁、低成本冲突解决、外部承认使用者自订规则的权利，以及在与更大系统相连时的多层嵌套治理。[2]
+    milestones:
+    - year: '1968'
+      name: Hardin 发表《The Tragedy of the Commons》
+      explanation: >-
+        Science 162(3859): 1243–1248。以「向所有人开放的牧场」说明理性自利如何导致毁灭，并将问题归入「没有技术解」的一类，主张相互同意的相互强制。[1]
+    - year: '1990'
+      name: Ostrom 出版《Governing the Commons》
+      explanation: >-
+        副标题 The Evolution of Institutions for Collective Action。官方摘要称：在批判把国家或市场当作唯一出路的政策分析之后，她用经验材料考察公共池塘问题何时被满意或不满意地解决，并表明自愿组织有时可以解决问题。[3]
+    - year: '2009'
+      name: Ostrom 因经济治理研究获诺贝尔经济学奖并发表奖演讲
+      explanation: >-
+        2009 年 12 月 8 日的奖演讲系统回顾多中心治理、公共池塘资源的元分析与实验、设计原则，以及灌溉与森林方面的后续证据；同年奖委员会发布官方 Scientific Background。[2][4]
+    views:
+    - position: 只要资源向所有人开放、使用者各自最大化私利且没有另设约束，公地悲剧就是该系统的必然逻辑；教育或良心不足以扭转，出路是放弃这种开放自由，并以相互同意的相互强制（或封闭、私有化等安排）取而代之
+      consensus_role: 环境与资源问题中流传最广的经典隐喻和起点模型；其「开放进入下的激励结构」仍被广泛使用，但其「因而必然只能靠私有化或中央管制」的政策推论已不再是共识
+      evidence:
+        label: 一篇以思想实验和加总逻辑为主的经典论文，不是对既有共同体治理的系统经验检验
+        note: >-
+          Hardin 把牧场写成「向所有人开放」，并明确从每位理性牧人的私人损益相加推出「再增加一头」的占优选择；这是模型内部的必然性，不是对全世界共有牧场的抽样证明。[1]
+          文中对国家公园、公海和污染的讨论是同一逻辑的类推，并夹有他关于人口与「生育自由」的规范性主张。后者属于作者的政策延伸，不能当成已被后来资源治理文献证实的经验定律；本题只取其资源利用模型，不把那些人口主张写成定论。[1]
+      holders:
+      - name: Garrett Hardin
+        identity: 1968 年 Science 论文作者；文首作者注记写明当时为 University of California, Santa Barbara 的 biology 教授。[1]
+      argument: >-
+        Hardin 的关键步骤，是把道德指责改写成一种加总结构：增加一头牲口的正效用几乎是 +1，因过牧而来的负效用却只是 −1 的一个分数；每个理性牧人因此会继续增加牲口，而所有人都这样想时，有限世界的结局就是毁灭。[1]
+        这一推论要成立，依赖于他一开始就写下的场景——牧场向所有人开放——以及决策者之间没有边界规则、配额、监测或制裁。他后文讨论国家公园「对所有人开放、没有限度」，以及公海仍受「公地哲学」支配，其实是在重复同一假设，而不是证明所有称为「公地」的地方都没有制度。[1]
+        他给出的对策也与此一致：食物采集的公地悲剧已在很大程度上被私有财产或类似安排挡住；污染则尚未走得同样远；而他推荐的强制，是「由受影响的多数相互同意的相互强制」，不是单纯寄望于责任宣传。[1]
+        因此，若问「悲剧是否不可避免」，Hardin 的答案是：在他所写的那种开放进入系统里，是的。这个答案的力量和限度是同一件事——它把激励结构写清楚了，却把「使用者能否自己建立规则」留在了模型之外。[1]
+      quotes:
+      - text: >-
+          The tragedy of the commons develops in this way. Picture a pasture open to all. It is to be expected that each herdsman will try to keep as many cattle as possible on the commons.
+        text_zh: 公地悲剧以这样的方式展开。设想一片向所有人开放的牧场。可以预期，每个牧人都将试图在公地上尽可能多地放养牲口。
+        attribution: "Garrett Hardin, The Tragedy of the Commons"
+        locator: Science 162(3859) (13 December 1968)，第 1244 页右栏；本次据 LSU 托管的 JSTOR 期刊扫描页核对照片原文
+        ref: 1
+      - text: >-
+          Adding together the component partial utilities, the rational herdsman concludes that the only sensible course for him to pursue is to add another animal to his herd. And another; and another. . . . But this is the conclusion reached by each and every rational herdsman sharing a commons. Therein is the tragedy. Each man is locked into a system that compels him to increase his herd without limit—in a world that is limited. Ruin is the destination toward which all men rush, each pursuing his own best interest in a society that believes in the freedom of the commons. Freedom in a commons brings ruin to all.
+        text_zh: 把各部分效用加总后，理性牧人得出结论：对他而言唯一明智的做法，就是再给自己的畜群增加一头牲口。然后再增加一头；再增加一头……但这是共享一块公地的每一个理性牧人都会得出的结论。悲剧正在于此。每个人都被锁定在一个迫使他无限增加畜群的系统中——而这个世界是有限的。毁灭，就是所有人各自追求私利、同时又信奉公地自由的社会，共同奔赴的终点。公地中的自由，给所有人带来毁灭。
+        attribution: "Garrett Hardin, The Tragedy of the Commons"
+        locator: Science 162(3859) (13 December 1968)，第 1244 页右栏；本次据 LSU 托管的 JSTOR 期刊扫描页核对照片原文（含破折号与省略号的原刊标点）
+        ref: 1
+    - position: 公地悲剧并非共有资源的必然命运；在能够沟通、设边界、订规则并监测制裁的条件下，使用者常常可以自组织治理，其效果并不自动逊于把资源交给政府或变成私产
+      consensus_role: 此后公共池塘资源与集体行动研究的主流修正框架；2009 年诺贝尔经济学奖的核心贡献之一
+      evidence:
+        label: 对既有案例的元分析、实验室实验，以及灌溉与森林方面的大规模比较研究；不是对全球所有资源的随机样本，也不能理解为「自组织总是成功」
+        note: >-
+          演讲回顾：为建立可比编码，研究团队筛选了 500 多项案例研究，才得到一套同时记录行动者、策略、资源状况与实际规则的较小样本；其中包括 44 个近岸渔民子群体和 47 个灌溉系统（由 Tang、Schlager 等分析）。[2]
+          关于政府与农民管理灌溉系统的具体高绩效比例，演讲中给出的分组数字内部不能完全自洽，故此处不转写那些百分比，而采用后来在尼泊尔建立、并扩展到 229 个灌溉系统的比较发现：在控制环境差异后，农民自管系统在工程状况、农尾水量与农业生产力上显著更好，且这一方向在扩展样本中再次得到确认。[2]
+          IFRI 森林研究中，Hayes（2006）比较 163 片森林（76 片法定政府保护地，87 片用于多种用途的公共、私人或共同体林地），官方保护地与其他林地的森林密度没有统计差异；Gibson、Williams 与 Ostrom（2005）对 178 个森林使用者群体的分析则显示，监测水平与森林密度评估显著相关。[2]
+          《Governing the Commons》的原书章节与逐页论据本次未打开，相关论旨以官方 frontmatter 摘要与演讲中作者对 1990 年一书的自述为限。[2][3]
+      holders:
+      - name: Elinor Ostrom
+        identity: 2009 年诺贝尔经济学奖得主；奖演讲署名 Workshop in Political Theory and Policy Analysis, Indiana University，以及 Center for the Study of Institutional Diversity, Arizona State University。CUP 官方 frontmatter 介绍 1990 年该书作者时，写作 Indiana University 政治学教授、该 Workshop 的联合主任。[2][3]
+      argument: >-
+        Ostrom 把 Hardin 的牧场重新放回它真正所属的位置：那是「向所有人开放」的公共池塘，预测与囚徒困境中的「无人合作」相一致；它能够抓住某些戏剧性的过度捕捞或过牧，却不应被写成所有共有资源的唯一结局。[2]
+        田野与元分析要回答的，不是「是否存在成功案例」——成功案例已经挑战了「使用者不可能解决自己的过度利用问题」这一预设——而是成功与失败各自依赖什么结构。[2]
+        她的答案是制度性的。在所有自组织系统中，使用者都建立了谁可进入的边界规则、如何分配资源单位的选择规则，以及对违规者的监测与地方制裁；设计原则所概括的，正是这些长期存续制度相对于失败制度的规律性条件。Cox、Arnold 与 Villamayor-Tomás（2009）评估了 100 多项检验这些原则的研究，其中三分之二确认：稳健的资源系统通常具备其中大多数原则，失败的则不然。[2]
+        尼泊尔灌溉与 IFRI 森林研究把这一点推得更具体：关键往往不是「政府所有还是共同体所有」这种总标签，而是治理安排是否契合地方生态、规则如何随时间调整、使用者是否认为规则合法且公平，以及当地是否真正投入监测。[2]
+        官方书目摘要用一句话收束 1990 年那本书的经验教训：与公地悲剧命题相反，公共池塘问题有时由自愿组织解决。[3] 这不是否认悲剧，而是把「不可避免」改写成一个有条件的命题。[2][3]
+      quotes:
+      - text: >-
+          Garrett Hardin’s (1968) portrayal of the users of a common-pool resource – a pasture open to all – being trapped in an inexorable tragedy of overuse and destruction has been widely accepted since it was consistent with the prediction of no cooperation in a Prisoner’s Dilemma or other social dilemma games.
+        text_zh: 加勒特·哈丁（1968）把公共池塘资源的使用者——一片向所有人开放的牧场——描绘为陷入过度利用与毁灭的、不可逃脱的悲剧；这一刻画被广泛接受，因为它与囚徒困境或其他社会困境博弈中「无人合作」的预测相一致。
+        attribution: "Elinor Ostrom, Beyond Markets and States: Polycentric Governance of Complex Economic Systems"
+        locator: 2009 年 12 月 8 日诺贝尔奖演讲，本次打开的官方 PDF 印刷页码第 417 页
+        ref: 2
+    - position: 即使自组织是可能的，悲剧也并未从经验世界中消失；在无法相互识别与沟通、不能形成规范与制裁的「稀疏」环境中，Hardin 式预测仍得到支持，而许多群体确实失败了，简单的私有化、国有化或一刀切分权同样可能失败
+      consensus_role: Ostrom 传统内部的限定，也是把「并非不可避免」误读成「总会自行解决」时最容易被忽略的部分
+      evidence:
+        label: 演讲中对实验与失败案例的概括，以及奖委员会对开放进入模型适用条件的官方陈述；不是对全球或大气等大规模资源的完整新估计
+        note: >-
+          Ostrom 在演讲中引用她与 Gardner、Walker 1994 年的结论：当个人彼此不认识、无法有效沟通、因而不能发展出协议、规范与制裁时，非合作博弈中理性个人模型的加总预测得到可观支持。[2]
+          她随后明确警告不能过度乐观，并指出许多群体曾经努力却失败，文献指针是 Dietz、Ostrom 与 Stern（2003）；简单地把资源交给政府、私有化或更晚近的分权，也可能失败。[2]
+          本次未打开 Dietz 等人 2003 年 Science 论文及《Governing the Commons》失败案例各章的全文，故不编造那些个案的细节或成功率数字；只记录作者本人在演讲中承认的限度。[2]
+          奖委员会把早期形式化模型的「过度利用成为唯一均衡」放在「至少在使用者只互动一期」等限制性假设下理解，并区分开放进入与使用者自创治理，这与演讲的限定方向一致。[4]
+      holders:
+      - name: Elinor Ostrom
+        identity: 同上；此处依据其奖演讲中对失败、实验条件与政策处方限度的陈述。[2]
+      - name: Economic Sciences Prize Committee of the Royal Swedish Academy of Sciences
+        identity: 2009 年 10 月 12 日 Scientific Background《Economic Governance》的编写者；官方综述，不是独立的新田野研究。[4]
+      argument: >-
+        若把第二观点读成「共同体总会管好公地」，那就和把 Hardin 读成「共有必毁灭」一样越出了证据。[2]
+        实验与理论要表明的是条件性：Hardin 的逻辑在稀疏环境里仍然有力——人们不相识、谈不成、也惩罚不了的时候，开放进入的加总结果可以很接近悲剧。[2]
+        田野则补充另一面：即便有自组织的可能，规模、商业价值、对资源的生存依赖、外部权威是否承认当地规则，都会改变成功概率。Chhatre 与 Agrawal（2008）对 152 片森林变化的分析发现，更可能再生的森林往往是中小规模、生存依赖较低、商业价值较低、当地执行强、且有集体行动去改善林分的那些；这本身就暗示，大型、高价值、高压力的资源更不容易单靠当地安排稳住。[2]
+        演讲把全球大气列为极其重要的公共池塘资源之一，并把多层嵌套治理列为与更大社会—生态系统相连时的设计原则；奖委员会也指出，大规模合作往往需要从较小群体逐步向上堆积，一开始就形成大集团而不先有小集团，更为困难。[2][4]
+        因此，仍然常见悲剧的地方，常常不是「名字叫公地」，而是进入无法限制、监测成本很高、使用者无法沟通，或治理层级与资源规模不相称的地方。不可避免的，是这种激励结构，不是「共有」这个词。[2][4]
+      quotes:
+      - text: >-
+          On the other hand, we cannot be overly optimistic and presume that dilemmas will always be solved by those involved. Many groups have struggled and failed (Dietz, Ostrom, and Stern 2003). Further, simple policy prescriptions to turn over resources to a government, to privatize, or more recently to decentralize, may also fail.
+        text_zh: 另一方面，我们也不能过于乐观，以为困境总是会被当事者自己解决。许多群体曾经努力却失败了。而且，把资源交给政府、加以私有化，或更晚近地加以分权——这些简单的政策处方也同样可能失败。
+        attribution: "Elinor Ostrom, Beyond Markets and States: Polycentric Governance of Complex Economic Systems"
+        locator: 2009 年 12 月 8 日诺贝尔奖演讲，本次打开的官方 PDF 印刷页码第 429 页
+        ref: 2
+    open_parts: >-
+      小到中等规模、使用者相对稳定且能监测的资源，已有较强证据表明自组织可以、而且有时确实避免了悲剧；但何种资源、在何种规模和异质性上，悲剧仍然是常见结局，还没有被单一公式写死。[2][4]
+      全球大气、公海和跨界水体常被列为更困难的一端：设计原则要求嵌套治理与外部承认，可这些条件在超国家尺度上更难满足。演讲提到了大气作为公共池塘资源的重要性，但本次打开的文本并没有提供一套已完成的全球气候治理成败估计，故不能把「全球公地必然悲剧／必然可自组织」写成已核对结论。[2]
+      《Governing the Commons》第 5 章专门分析制度失败与脆弱性，本次只打开了官方摘要与演讲中的概述，尚未按原书页码核对这些失败个案；要把「失败有多常见」说得更精确，需要回到那些章节以及后续元分析的全文。[2][3]
+    references:
+    - id: 1
+      citation: >-
+        Hardin, G. (1968). The tragedy of the commons. Science, 162(3859), 1243–1248.
+        本次打开并据以核对引文与印刷页码的 JSTOR 扫描 PDF（Louisiana State University 课程站点托管）：https://faculty.lsu.edu/kharms/files/hardin_1968.pdf
+        另打开 Garrett Hardin Society 重排本对照文字（The Social Contract, Fall 2001；非原刊页码）：https://www.garretthardinsociety.org/articles_pdf/tragedy_of_the_commons.pdf
+        任务原列 Science 官方 DOI 页本次遇 Cloudflare 验证，未采用为引文底本。
+      url: https://faculty.lsu.edu/kharms/files/hardin_1968.pdf
+    - id: 2
+      citation: >-
+        Ostrom, E. (2009, December 8). Beyond markets and states: Polycentric governance of complex economic systems. Prize Lecture.
+        本次打开诺贝尔官方 PDF（本文件印刷页码第 408–444 页）：https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf
+      url: https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf
+    - id: 3
+      citation: >-
+        Ostrom, E. (1990/2015). Governing the commons: The evolution of institutions for collective action. Cambridge University Press.（2015 年 Canto Classics 重印；版权页标明 First published 1990）
+        本次打开的是剑桥大学出版社官方书目页与官方 frontmatter PDF，不是 1990 年原书全文：
+        https://www.cambridge.org/core/books/governing-the-commons/7AB7AE11BADA84409C34815CC288CD79
+        https://assets.cambridge.org/97811075/69782/frontmatter/9781107569782_frontmatter.pdf
+      url: https://assets.cambridge.org/97811075/69782/frontmatter/9781107569782_frontmatter.pdf
+    - id: 4
+      citation: >-
+        Economic Sciences Prize Committee of the Royal Swedish Academy of Sciences. (2009, October 12). Scientific Background on the Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2009: Economic Governance.
+        本次打开：https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2009.pdf
+      url: https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2009.pdf
