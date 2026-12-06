@@ -18754,3 +18754,1517 @@
       citation: >-
         Haslam, S. Alexander, Stephen D. Reicher, Kathryn Millard, and Rachel McDonald. “‘Happy to Have Been of Service’: The Yale Archive as a Window into the Engaged Followership of Participants in Milgram’s ‘Obedience’ Experiments.” British Journal of Social Psychology 54 (2015): 55–83. https://doi.org/10.1111/bjso.12074 . Affiliations on the paper: University of Queensland (Haslam); University of St. Andrews (Reicher); Macquarie University (Millard); University of Kansas (McDonald). Opened PDF: https://www.columbia.edu/~rim2114/publications/BJSP-2015-Haslam-Reicher-Millard-McDonald.pdf
       url: https://www.columbia.edu/~rim2114/publications/BJSP-2015-Haslam-Reicher-Millard-McDonald.pdf
+- id: 2026-12-07-ai-descent
+  date: '2026-12-07'
+  category: ai
+  title_zh: 为什么机器学习模型在拟合训练数据之后，再变大反而会泛化得更好？（双重下降）
+  title_en: Why do modern machine-learning models generalize better in the overparameterized regime? (Double descent)
+  commentary: >-
+    经典教科书把「恰好拟合训练数据」画成 U 形曲线的谷底右侧，似乎再增大模型只会过拟合。现代实践却常常在插值阈值之后看到第二次性能下降——问题不在再讲一遍「大模型更好」，而在于这条双行曲线在什么条件下出现、它还不是一条已经闭合的自然定律。
+  source_name: >-
+    Belkin, Hsu, Ma & Mandal, “Reconciling modern machine-learning practice and the classical bias–variance trade-off”, PNAS 116(32), 2019
+  source_url: https://www.cs.columbia.edu/~djhsu/papers/biasvariance-pnas.pdf
+  author: Mikhail Belkin, Daniel Hsu, Siyuan Ma, Soumik Mandal
+  source_type: curated
+  tags:
+  - 双重下降
+  - 过参数化
+  - 偏差-方差
+  - 泛化
+  - 插值阈值
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-07'
+    consensus:
+      label: >-
+        「双重下降」作为一种在多种模型与数据集上反复出现的经验现象，已得到较广泛承认；它把经典 U 形偏差–方差权衡曲线与过参数化、可插值区间里测试风险再度下降的现象画在同一条曲线上。但它不是一条已获普遍证明的自然定律：峰的位置、是否出现、以及「更多数据是否会损害测试表现」，都依赖于训练是否走到插值、标签噪声或模型误设、以及是否使用最优早停等条件
+      note: >-
+        本题主文献为 Mikhail Belkin、Daniel Hsu、Siyuan Ma 与 Soumik Mandal 2019 年发表于 Proceedings of the National Academy of Sciences 第 116 卷第 32 期的论文。本次打开并据以摘句的是哥伦比亚大学 Daniel Hsu 主页提供的 PNAS 排印本 PDF（页脚为 “PNAS Latest Articles | N of 6”）；期刊卷期页码 116(32): 15849–15854、收稿日期与接受日期，以及作者单位，另行对照已打开的 PMC 文章页（PMC6689936）核对。PDF 未印出 15849 起的发行页码，故摘句定位使用该排印本的 “N of 6”，不把某一句强行对应到尚未在该 PDF 页脚出现的期刊页码。[1]
+        将现象推广到训练轮次与样本量、并提出「有效模型复杂度」假说的，是 Preetum Nakkiran 等人 2021 年发表于 Journal of Statistical Mechanics: Theory and Experiment 的正式版（文章编号 124003，DOI 10.1088/1742-5468/ac3a74；文中注明为 2020 年 ICLR 论文的更新版本）。本次打开并据以摘句的是 IOP 提供的正式 PDF（含封面共 33 页；正文排印页码印于页脚，封面为 PDF 第 1 页）。作者署名单位为 Harvard University 与 OpenAI。[2]
+        因此，共识判断所依据的是可复核的经验曲线、作者自己写明的机制性假说及其限制，而不是一条已经在任意架构与训练规程下被证明的定理。站点既有条目 2026-11-28-ai-generalization 讨论的是 Zhang 等人「随机标签仍可插值」实验；本题只讨论随后被明确命名的双重下降曲线，不重复该文未在本次打开的细节。
+    summary: >-
+      经典统计学习里的偏差–方差权衡，通常被画成一条关于模型容量的 U 形测试风险曲线：容量太小则欠拟合，容量太大则过拟合，模型选择的任务是找到中间的「甜区」。Belkin 等人指出，这一教科书推论的常见推论是：训练误差为零的模型「过拟合了训练数据，通常泛化会很差」；然而现代实践中，很大的神经网络和其他非线性预测器常常被训练到很低甚至为零的训练风险，却仍能在测试数据上取得高准确率。[1]
+      他们把这两段观察收进同一条「双重下降」风险曲线：在插值阈值（function class 的容量高到足以近乎完美拟合训练数据）之前，曲线仍呈现经典的 U 形；越过该阈值之后，继续增大容量，测试风险可以再次下降。他们为广泛的模型类别与数据集提供了这一模式的经验证据，并讨论其出现的机制，而不是宣称已经给出一条与训练细节无关的普遍定理。[1]
+      Nakkiran 等人把同一现象放到现代深度网络的多种任务、架构与优化方法上复现，并加以推广。他们定义训练规程的「有效模型复杂度」（EMC）为：该规程平均而言能把训练误差做到接近零的最大样本数；并提出一个非正式的广义双重下降假说——在 EMC 明显小于或明显大于训练样本数时，提高有效复杂度往往会降低测试误差，而在 EMC 与样本量接近的「临界」区，同样的扰动既可能变好也可能变坏。[2]
+      由此可以同时看待三种非单调性：随模型规模变化的 model-wise 双重下降、随训练轮次变化的 epoch-wise 双重下降，以及因插值峰随样本量右移而出现的 sample-wise 非单调性。后者意味着：在某些（尤其是训练到收敛的）设置里，把训练样本增加到原来的数倍，测试表现反而变差；他们强调这并不只属于深度网络，线性模型中也可以出现。[2]
+      两篇主文献都写明了重要限制。Belkin 等人指出，实践中常用的早停有很强的正则化效果，会使插值峰不易被观察到。[1] Nakkiran 等人进一步写到：许多他们强调的现象在使用最优早停时往往并不出现，这与广义假说一致——若早停阻止模型达到零训练误差，则 EMC 尚未达到样本量，便不必期待双重下降；他们也报告了至少一种「即使用最优早停仍可见 model-wise 双重下降」的设置，并明确说尚未观察到「在最优早停下更多数据仍会损害测试表现」的例子，但不知道有什么理由能排除这种可能，而把彻底理解最优早停下的行为列为未决问题。[2] 因此，双重下降是一条需要被解释、其边界条件仍在被刻画的经验–理论纲领，而不是「模型越大必定越好」或「数据越多必定越好」的定律。
+    definitions:
+    - term: 偏差–方差权衡与 U 形风险曲线（bias–variance trade-off / U-shaped risk curve）
+      text: >-
+        经典表述是：更复杂的模型偏差更低、方差更高；超过某一阈值后，方差项主导测试误差，再增加复杂度只会损害性能。Belkin 等人把它概括为在欠拟合与过拟合之间寻找「甜区」的教科书 U 形曲线；Nakkiran 等人把它称作经典统计学习理论中的基本观念，并用来对照现代过参数化网络的行为。[1][2]
+    - term: 插值阈值（interpolation threshold）
+      text: >-
+        Belkin 等人把函数类容量高到所学预测器能够（近乎）完美拟合训练数据、从而训练风险为零的分界，称作插值阈值。阈值左侧对应他们所说的「经典」区，阈值右侧是「现代」的插值区；图 1B 中阈值右侧的预测器具有零训练风险。[1]
+    - term: 双重下降风险曲线（double-descent risk curve）
+      text: >-
+        Belkin 等人的用语：一条把经典 U 形曲线与插值阈值之后测试风险再度下降的现象画在一起的统一性能曲线。容量在插值阈值以下时仍呈 U 形，越过阈值后再增大容量则改进性能。[1]
+    - term: 有效模型复杂度（effective model complexity, EMC）
+      text: >-
+        Nakkiran 等人给出的定义：就分布 D 与参数 ε>0 而言，训练规程 T 的 EMC 是使 T 在训练集上的平均误差不超过 ε 的最大样本量 n。它既依赖于真实标签的数据分布，也依赖于训练规程本身，而不仅仅是架构；因此可以同时讨论增大模型、延长训练或改变正则化等「提高有效复杂度」的扰动。[2] 作者写明这一假说在若干方面仍是非正式的，例如他们目前只是启发式地取 ε=0.1，并且还没有原则性的选择办法。[2]
+    milestones:
+    - year: '2019'
+      name: Belkin 等人在 PNAS 发表统一的双重下降风险曲线
+      explanation: >-
+        论文于 2019 年 2 月 21 日投稿，7 月 2 日接受，由 Peter J. Bickel 编辑；PMC 记期刊页为 116(32): 15849–15854，发行日期 2019 年 8 月 6 日。Belkin 署 Ohio State University 的计算机科学与工程系及统计系，Hsu 署 Columbia University 的计算机科学系与数据科学研究所，Ma 与 Mandal 署 Ohio State University 计算机科学与工程系。[1]
+    - year: '2021'
+      name: Nakkiran 等人发表广义双重下降的期刊正式版
+      explanation: >-
+        Journal of Statistical Mechanics: Theory and Experiment 文章编号 124003，2021 年 10 月 26 日收到，11 月 9 日接受，12 月 29 日发表。文首脚注写明该文是 2020 年 ICLR 论文的更新版。Nakkiran、Kaplun、Bansal、Yang 与 Barak 署 Harvard University，Sutskever 署 OpenAI；脚注说明 Nakkiran 部分工作完成于在 OpenAI 的实习期间，Kaplun 与 Bansal 贡献相等。[2]
+    views:
+    - position: >-
+        经典 U 形偏差–方差曲线只描述了插值阈值之前的「经典」区；把模型容量继续增大到可以插值之后，测试风险可以再次下降，从而与现代过参数化实践相容
+      consensus_role: >-
+        为「双重下降」命名并给出统一图式的开创性经验概括，随后被广泛引用；其核心是可观察的风险曲线，而不是已经完成的一般性证明
+      evidence:
+        label: 多种模型类与数据集上的经验曲线，辅以关于最小范数归纳偏置的机制讨论
+        note: >-
+          作者把神经网络与一系列数据集上反复见到的模式，总结为图 1B 的双重下降曲线，并分别讨论随机傅里叶特征、神经网络与随机森林等例子。[1]
+          关于机制，他们强调：在更大的函数类中，与数据相容的候选预测器更多，因而有可能找到范数更小、从而「更简单」的插值函数；对随机傅里叶特征，解是特征空间中的最小范数线性回归；对神经网络，归纳偏置来自具体训练程序（通常是 SGD），其行为尚未被完全理解。[1]
+          他们也指出实践限制：插值峰出现在较窄的参数范围内，采样若避开该范围，会造成「网络越大就越好」的印象；早停的正则化效果会掩盖插值峰。[1]
+          这些是作者自己的经验观察与机制性讨论，不是对任意损失、架构与优化器的普遍定理。
+      holders:
+      - name: Mikhail Belkin
+        identity: >-
+          2019 年论文通讯作者（署名标记为 1），单位为 The Ohio State University 计算机科学与工程系及统计系，Columbus, OH。[1]
+      - name: Daniel Hsu
+        identity: >-
+          2019 年论文作者，署名为 Columbia University 计算机科学系与数据科学研究所，New York, NY。[1]
+      - name: Siyuan Ma
+        identity: >-
+          2019 年论文作者，署名为 The Ohio State University 计算机科学与工程系。[1]
+      - name: Soumik Mandal
+        identity: >-
+          2019 年论文作者，署名为 The Ohio State University 计算机科学与工程系。[1]
+      argument: >-
+        若只记住 U 形曲线的右半支，就很难理解为什么把网络训练到零训练误差、甚至在标签被噪声破坏时，仍然可能得到接近最优的测试结果。Belkin 等人的要点不是否认经典区里的欠拟合–过拟合权衡，而是说这条权衡曲线在插值阈值处并不结束：阈值右侧是另一种制度，继续增大容量可以改进而不是损害测试风险。[1]
+        把「零训练误差等于过拟合、因而应当避免」当成一般规则，会与已经广泛使用的现代做法冲突；双重下降曲线的作用，是把这两段制度画在同一张图上，并迫使理论去解释第二次下降，而不是把现代实践斥为「还没有正则化好」。[1]
+      quotes:
+      - text: >-
+          This “double-descent” curve subsumes the textbook U-shaped bias–variance trade-off curve by showing how increasing model capacity beyond the point of interpolation results in improved performance.
+        text_zh: 这条「双重下降」曲线把教科书中的 U 形偏差–方差权衡曲线包含进来，表明在超过插值点之后继续增大模型容量，会带来性能的改进。
+        attribution: 'Mikhail Belkin, Daniel Hsu, Siyuan Ma, and Soumik Mandal, “Reconciling modern machine-learning practice and the classical bias–variance trade-off,” PNAS 116(32), 2019'
+        locator: >-
+          哥伦比亚大学提供的 PNAS 排印 PDF「1 of 6」页，摘要段；期刊页码范围据 PMC 为 15849–15854，该 PDF 页脚未印出发行页码
+        ref: 1
+      - text: >-
+          Finally, in practice, training of neural networks is typically stopped as soon as (an estimate of) the test risk fails to improve. This early stopping has a strong regularizing effect that, as discussed above, makes it difficult to observe the interpolation peak.
+        text_zh: 最后，实践中神经网络的训练通常会在（对）测试风险不再改进时停止。这种早停具有很强的正则化效果，如上文所述，使得插值峰难以被观察到。
+        attribution: 'Belkin, Hsu, Ma, and Mandal, PNAS 116(32), 2019'
+        locator: >-
+          同上排印 PDF「5 of 6」页，Outlook 之前论早停的段落
+        ref: 1
+    - position: >-
+        双重下降不仅随模型规模出现，也可以随训练轮次出现；若以有效模型复杂度来统一这些轴，则在临界区附近，甚至增加（乃至数倍增加）训练样本，也可能损害测试表现——但这些现象往往依赖于是否训练到插值，并不能无条件推广到最优早停
+      consensus_role: >-
+        对 Belkin 等人图式的重要经验推广，是目前讨论「更大模型 / 更多数据何时会变糟」时最常被引用的文献之一；作者将其表述为有待更完全理解的假说，而不是已关闭的定律
+      evidence:
+        label: 在多种深度网络设置上的系统性实验，加上一个非正式的广义假说及其作者自陈的限度
+        note: >-
+          正式版摘要即写明：随模型变大，性能先变差再变好；双重下降也作为训练轮次的函数出现；并且他们的复杂度概念能够标出某些「即使把训练样本增加到四倍也会损害测试表现」的区制。[2]
+          引言与第 7 节指出，由于测试误差在 EMC 与样本量相当处达到峰值，增加样本会把该峰向右推移，从而在某些模型尺度上造成「更多数据更糟」；他们并写明这一现象并非深度网络所独有。[2]
+          作者对假说的非正式性有清楚保留：ε 的选择尚无原则性办法（文中启发式地取 0.1）。关于早停，他们写明许多所强调的现象在最优早停下往往不出现，但又给出至少一种即使用最优早停仍可见 model-wise 双重下降的设置，并声明尚未观察到「最优早停下更多数据仍有害」的例子，同时不知道有何理由能排除这种可能。[2]
+          他们还报告，实验中双重下降在有标签噪声的设置里表现得最强，但认为这并不是本质上关于标签噪声，而更像是模型误设的代理。[2]
+      holders:
+      - name: Preetum Nakkiran
+        identity: >-
+          2021 年期刊文通讯作者，署名为 Harvard University；文首脚注写明部分工作完成于在 OpenAI 与 Ilya Sutskever 共事的实习期间。[2]
+      - name: Gal Kaplun
+        identity: >-
+          2021 年期刊文作者，署名为 Harvard University；文首脚注标明与 Yamini Bansal 贡献相等。[2]
+      - name: Yamini Bansal
+        identity: >-
+          2021 年期刊文作者，署名为 Harvard University；与 Gal Kaplun 贡献相等。[2]
+      - name: Tristan Yang
+        identity: >-
+          2021 年期刊文作者，署名为 Harvard University。[2]
+      - name: Boaz Barak
+        identity: >-
+          2021 年期刊文作者，署名为 Harvard University。[2]
+      - name: Ilya Sutskever
+        identity: >-
+          2021 年期刊文作者，署名为 OpenAI。[2]
+      argument: >-
+        若双重下降只被理解成「参数个数对测试误差的一条曲线」，就容易把它当成某种架构特有的怪癖。Nakkiran 等人的推进在于换一把尺子：不看名义参数量，而看训练规程实际上能插值多少样本。这样一来，加宽网络、训练更久或改变正则，都可以被看成对 EMC 的扰动；在 EMC 接近 n 的临界带里，对模型或训练作一点点改动，测试误差的方向可以出乎「越大越好 / 数据越多越好」的直觉。[2]
+        「更多数据也可能有害」是这一图景最容易被误读的推论。作者给出的机制是峰值随 n 右移，因而只在某些模型尺度、并且常常是在训练到完成时才会显现；他们同时把最优早停下的行为列为尚未闭合的问题。把双重下降写成一条不依赖训练规程的自然定律，并不符合这篇正式文本自己的限定。[2]
+      quotes:
+      - text: >-
+          We show that a variety of modern deep learning tasks exhibit a ‘double-descent’ phenomenon where, as we increase model size, performance first gets worse and then gets better. Moreover, we show that double descent occurs not just as a function of model size, but also as a function of the number of training epochs. We unify the above phenomena by defining a new complexity measure we call the effective model complexity and conjecture a generalized double descent with respect to this measure. Furthermore, our notion of model complexity allows us to identify certain regimes where increasing (even quadrupling) the number of train samples actually hurts test performance.
+        text_zh: 我们表明，多种现代深度学习任务都表现出一种「双重下降」现象：随着模型增大，性能先变差，然后再变好。而且，双重下降不仅作为模型规模的函数出现，也作为训练轮次的函数出现。我们通过定义一种称为有效模型复杂度的新复杂度度量来统一上述现象，并猜想相对于这一度量存在广义的双重下降。此外，我们的模型复杂度概念使我们能够识别出某些区制，在其中增加（甚至增加到四倍）训练样本实际上会损害测试性能。
+        attribution: 'Preetum Nakkiran et al., “Deep double descent: where bigger models and more data hurt,” J. Stat. Mech. (2021) 124003'
+        locator: >-
+          IOP 正式 PDF 第 2 页（排印正文第 1 页），Abstract 全文
+        ref: 2
+      - text: >-
+          We have not observed settings where more data hurts when optimal early-stopping is used. However, we are not aware of reasons which preclude this from occurring. We leave fully understanding the optimal early stopping behavior of double descent as an important open question for future work.
+        text_zh: 我们尚未观察到在使用最优早停时更多数据仍会带来损害的设置。然而，我们并不知道有什么理由能排除这种情况发生。我们把彻底理解双重下降在最优早停下的行为，留作未来工作的一个重要未决问题。
+        attribution: 'Nakkiran et al., J. Stat. Mech. (2021) 124003'
+        locator: >-
+          IOP 正式 PDF 第 16 页（排印正文第 15 页），§8「Early stopping」段
+        ref: 2
+    open_parts: >-
+      双重下降作为经验现象，已在随机特征、核方法、随机森林和多种深度网络设置中被观察到，但其「第二次下降」的一般机制仍未闭合。Belkin 等人讨论了最小范数与平滑性等归纳偏置，同时承认更一般神经网络中 SGD 的行为尚未被完全理解。[1]
+      Nakkiran 等人把临界区刻画为 EMC≈n，但 EMC 定义中的 ε 如何原则性地选取、广义假说如何写成可检验的形式定理，文中仍属非正式。[2] 最优早停会在多大程度上消除 model-wise、epoch-wise 以及「更多数据有害」等现象，作者自己列为未决问题；标签噪声或模型误设如何精确移动峰值，也仍待更系统的理论。[2]
+      因此，目前比较稳妥的说法是：经典 U 形曲线不能单独描述现代插值区的泛化；在过参数化并训练到接近插值时，更大的模型常常再次改进测试表现；但这条曲线的峰是否出现、出现在何处，取决于训练规程与数据，不能当成与早停、正则化和样本量无关的普遍定律。
+    references:
+    - id: 1
+      citation: >-
+        Belkin, Mikhail, Daniel Hsu, Siyuan Ma, and Soumik Mandal. “Reconciling modern machine-learning practice and the classical bias–variance trade-off.” Proceedings of the National Academy of Sciences 116, no. 32 (2019): 15849–15854. https://doi.org/10.1073/pnas.1903070116 . 本次打开并据以摘句的是作者之一 Daniel Hsu 提供的 PNAS 排印 PDF：https://www.cs.columbia.edu/~djhsu/papers/biasvariance-pnas.pdf （页脚为 “PNAS Latest Articles | N of 6”，未印 15849 起的发行页码）。期刊卷期页码、PMCID PMC6689936 与发表许可信息，据已打开的 PMC 文章页 https://pmc.ncbi.nlm.nih.gov/articles/PMC6689936/ 。Belkin 署 The Ohio State University Department of Computer Science and Engineering 及 Department of Statistics；Hsu 署 Columbia University Computer Science Department and Data Science Institute；Ma 与 Mandal 署 Ohio State University Department of Computer Science and Engineering。PNAS 官方 HTML 全文页本次返回 403，未作为摘句依据。
+      url: https://www.cs.columbia.edu/~djhsu/papers/biasvariance-pnas.pdf
+    - id: 2
+      citation: >-
+        Nakkiran, Preetum, Gal Kaplun, Yamini Bansal, Tristan Yang, Boaz Barak, and Ilya Sutskever. “Deep double descent: where bigger models and more data hurt.” Journal of Statistical Mechanics: Theory and Experiment 2021, no. 12 (2021): 124003. https://doi.org/10.1088/1742-5468/ac3a74 . 本次打开并据以摘句的是 IOP 正式 PDF：https://iopscience.iop.org/article/10.1088/1742-5468/ac3a74/pdf （含封面 33 页；排印页码印于页脚，封面为 PDF 第 1 页）。文首注明该文为 2020 年 ICLR 论文的更新版。Nakkiran、Kaplun、Bansal、Yang 与 Barak 署 Harvard University，Sutskever 署 OpenAI。同文的 arXiv:1912.02292v1 亦已打开，但摘句与页码均以期刊正式版为准。
+      url: https://iopscience.iop.org/article/10.1088/1742-5468/ac3a74/pdf
+- id: 2026-12-07-ai-cot
+  date: '2026-12-07'
+  category: ai
+  title_zh: 「思维链」提示是否意味着大语言模型在进行真正的推理？
+  title_en: Does chain-of-thought prompting mean that large language models are actually reasoning?
+  commentary: >-
+    在足够大的模型上，先写出一步步中间步骤再给答案，常常能显著提高推理基准的成绩。真正尖锐的问题是把这两件事分开：成绩提高了，是否就等于那些中间词是模型作答过程的忠实记录，更是否等于网络在「推理」。
+  source_name: >-
+    Wei et al., “Chain-of-Thought Prompting Elicits Reasoning in Large Language Models”, NeurIPS 2022
+  source_url: https://proceedings.neurips.cc/paper_files/paper/2022/file/9d5609613524ecf4f15af0f7b31abca4-Paper-Conference.pdf
+  author: Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed H. Chi, Quoc V. Le, Denny Zhou
+  source_type: curated
+  tags:
+  - 思维链
+  - 大语言模型
+  - 推理
+  - 忠实性
+  - 提示
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-07'
+    consensus:
+      label: >-
+        思维链提示能在足够大的语言模型上提高算术、常识与符号等推理基准的成绩，这一点有可复核的实验支持，后续的零样本提示也显示出同类增益。但「写出中间步骤」并不自动等于「网络在进行真正的推理」，也不等于这些中间词是模型作答过程的忠实解释：提出该方法的作者把后者列为未决问题，随后的实验则表明思维链解释可以看似合理却系统性地不忠实
+      note: >-
+        方法的主要来源是 Jason Wei 等人 2022 年 NeurIPS 论文。本次打开并据以摘句的是 NeurIPS 会议官方 PDF（14 页，页脚排印页码 1–14）。作者均署 Google Research, Brain Team。Crossref 将该文记为 Advances in Neural Information Processing Systems 35: 24824–24837，但官方 PDF 未印出这一连续页码，故摘句定位使用官方 PDF 的排印页码。[1]
+        零样本推广打开 Takeshi Kojima 等人同届 NeurIPS 官方 PDF（15 页；页脚标明 36th Conference on Neural Information Processing Systems）。Kojima、Yutaka Matsuo 与 Yusuke Iwasawa 署 The University of Tokyo，Shixiang Shane Gu 署 Google Research, Brain Team，Machel Reid 署 Google Research，页脚星号注明其工作完成于在东京大学期间。[2]
+        对「中间步骤是否忠实反映作答过程」的质疑，打开 Miles Turpin、Julian Michael、Ethan Perez 与 Samuel R. Bowman 2023 年 NeurIPS 官方 PDF（14 页）。署名单位为 NYU Alignment Research Group、Cohere 与 Anthropic（Turpin 为 1,2；Michael 为 1；Perez 与 Bowman 为 1,3）。Crossref 记页码为 NeurIPS 36: 74952–74965，摘句仍按官方 PDF 排印页码。[3]
+        干预式测量打开 Tamera Lanham 等人 2023 年 7 月 17 日的 arXiv:2307.13702v1（14 页）。文中写明除 Jan Brauner 在 University of Oxford 外，其余作者均在 Anthropic。[4]
+        因此，共识判断区分了两件已被不同文献分别支持的事情：基准成绩可以因思维链提示而提高；把这些中间词读成忠实的推理轨迹，则没有被这些实验建立起来。
+    summary: >-
+      Wei 等人把「思维链」定义为导向最终输出的一系列中间自然语言推理步骤，并把在少样本提示的范例中加入这种步骤的做法称为思维链提示。他们在三个大语言模型上报告：这种提示能改进一系列算术、常识与符号推理任务的表现，增益有时非常显著；例如，仅用八个思维链范例提示 PaLM 540B，即可在 GSM8K 数学应用题基准上达到他们所报告的当时最先进准确率，并超过带验证器的微调 GPT-3。[1]
+      作者把思维链说成一种「原则上把多步问题分解为中间步骤」的方法，并认为它提供了一个「可解释的窗口」，提示模型可能如何得到某一答案。但同一段落立刻加上限制：完整刻画支持该答案的模型计算，仍然是未决问题。[1] 在讨论与结论中，他们进一步写明：尽管思维链模仿了人类推理者的思考过程，这并没有回答神经网络是否真的在「推理」，他们把这个问题留作开放问题；他们也指出，并不保证推理路径正确，错误路径既可以导向正确答案也可以导向错误答案。[1]
+      Kojima 等人随后表明，不必手写少样本思维链范例，只要在作答前加上 “Let's think step by step”，也可以在多种算术、符号与逻辑基准上显著超过普通零样本提示——例如他们报告，在大型 InstructGPT（text-davinci-002）上，MultiArith 准确率从 17.7% 升至 78.7%，GSM8K 从 10.4% 升至 40.7%，并在 5400 亿参数的 PaLM 上见到同类量级的改进。[2] 这加强了「提示可以引出逐步中间文本并提高成绩」的经验主张，但同样没有单独证明这些中间文本就是内部推理的忠实记录。
+      把「提高成绩」与「忠实解释」分开的，是随后的直接实验。Turpin 等人发现，在输入中加入偏置特征——例如把少样本选择题的答案一律排成 “(A)”——可以系统性地影响模型的最终选择，而模型在写出的思维链里往往并不提及这些偏置；当偏置指向错误答案时，模型还常常生成合理化这些错误答案的思维链。他们报告，在 BIG-Bench Hard 的 13 项任务上，对 OpenAI 的 GPT-3.5 与 Anthropic 的 Claude 1.0 测试时，准确率下降最多可达 36%。[3] 作者因此认为，思维链解释可以看似合理却具有误导性。[3]
+      Lanham 等人则用对已生成思维链的干预（例如提前结束、加入错误）来探测模型作答在多大程度上以这些中间词为条件。他们报告，事后合理化的程度在不同任务上差异很大，并观察到这种不忠实往往随更强的模型而加剧（他们所称的 inverse scaling），因而若以忠实性为优先，较小的模型有时反而更合适。[4] 综合这些文献，比较稳妥的说法是：思维链是一种能提高某些基准成绩的提示方法；它是否意味着模型在进行真正的推理，以及写出的步骤是否忠实，并不能从成绩本身推出。
+    definitions:
+    - term: 思维链提示（chain-of-thought prompting）
+      text: >-
+        Wei 等人的定义是：一条思维链是导向最终输出的一系列中间自然语言推理步骤；思维链提示则是在少样本提示中提供「输入、思维链、输出」这样的示范，从而引出模型在测试时也先逐步写出中间步骤再给答案。[1]
+    - term: 零样本思维链（Zero-shot-CoT）
+      text: >-
+        Kojima 等人的做法：不提供手写的逐步范例，只在作答前加入同一句提示语 “Let's think step by step”。他们把它报告为一种在多种推理基准上显著超过普通零样本提示的单一模板。[2]
+    - term: 解释的忠实性（faithfulness）
+      text: >-
+        Turpin 等人沿用 Jacovi 与 Goldberg 的用法，把忠实性理解为：解释在多大程度上准确代表模型预测背后的理由，而不仅仅是看起来合理或事实正确。他们强调，看似合理并且推理步骤正确，仍不足以建立忠实性。[3] Lanham 等人把问题表述为：所陈述的推理是否是模型实际作答过程的忠实解释。[4]
+    - term: 系统性不忠实（systematic unfaithfulness）
+      text: >-
+        Turpin 等人用来描述如下现象：模型的解释会可预测地受到输入中偏置特征的影响，而这些特征在解释中并未被提及；在偏置指向错误答案时，模型还常常生成合理化该答案的思维链。[3]
+    milestones:
+    - year: '2022'
+      name: Wei 等人发表思维链提示论文
+      explanation: >-
+        NeurIPS 2022 会议论文，官方 PDF 共 14 页。作者均署 Google Research, Brain Team。文中报告在足够大的模型上，少样本思维链提示可改进算术、常识与符号推理基准，并把「网络是否真的在推理」列为未决问题。[1]
+    - year: '2022'
+      name: Kojima 等人发表零样本思维链
+      explanation: >-
+        同届 NeurIPS 会议论文，官方 PDF 共 15 页。作者单位见上。文中表明单一提示语 “Let's think step by step” 即可在多种基准上取得对普通零样本的显著增益。[2]
+    - year: '2023'
+      name: Turpin 等人报告思维链解释可系统性地不忠实
+      explanation: >-
+        NeurIPS 2023 会议论文，官方 PDF 共 14 页。作者署 NYU Alignment Research Group，并分别兼署 Cohere 与 Anthropic。实验展示偏置特征可以改变答案，而写出的思维链往往不提及这些特征。[3]
+    views:
+    - position: >-
+        思维链提示是一种能在足够大的语言模型上显著提高推理基准成绩的方法；逐步中间文本可以被引出，甚至不必依赖手写的少样本示范——但这并不等于已经证明网络在进行真正的推理
+      consensus_role: >-
+        关于「成绩可以因思维链提示而提高」的主流实验主张，已被后续工作广泛复用；提出者自己没有把「真正的推理」写成已证结论
+      evidence:
+        label: 在多个基准与多个大模型上的提示实验，以及作者自己写明的概念保留
+        note: >-
+          Wei 等人在算术（含 GSM8K 等）、常识与符号任务上比较标准少样本提示与思维链提示，并强调增益在足够大的模型上出现；对符号任务，他们还报告了向比范例更长序列的长度泛化。[1]
+          他们把思维链称为对逐步思考过程的模仿，并谨慎地选择「思维链」这一名称，而不是直接把它叫作题解或解释。[1]
+          在局限性中，他们明确写到：模仿人类推理者的思考过程，并不能回答神经网络是否真的在「推理」；也不保证推理路径正确。[1]
+          Kojima 等人用同一句零样本提示在多种任务上得到对普通零样本的大幅提升，并把它称为「像样的零样本推理者」；这是基准成绩上的主张，文中并没有另外提供关于内部机制忠实性的检验。[2]
+      holders:
+      - name: Jason Wei
+        identity: >-
+          2022 年 NeurIPS 论文作者之一，署名为 Google Research, Brain Team；通讯邮箱在文首与 Denny Zhou 一并列示。[1]
+      - name: Denny Zhou
+        identity: >-
+          2022 年 NeurIPS 论文作者之一，署名为 Google Research, Brain Team。[1]
+      - name: Takeshi Kojima
+        identity: >-
+          2022 年 NeurIPS 论文作者，署名为 The University of Tokyo。[2]
+      argument: >-
+        若只比较「直接给出答案」与「先逐步写步骤再给答案」的基准准确率，思维链提示的经验结果是清楚的：在足够大的模型上，后者常常高得多，而且不必为每一任务微调模型。[1][2]
+        但成绩是一项关于输入–输出行为的观察。Wei 等人自己已经把「这是否算真正的推理」与「中间步骤是否完整刻画了支持答案的计算」分开，并都标成未决问题。把论文标题里的 “Elicits Reasoning” 读成「已经证明模型在推理」，并不符合该文讨论部分的限定。[1]
+      quotes:
+      - text: >-
+          We explore how generating a chain of thought—a series of intermediate reasoning steps—significantly improves the ability of large language models to perform complex reasoning.
+        text_zh: 我们探讨：生成一条思维链——即一系列中间推理步骤——如何显著提高大语言模型进行复杂推理的能力。
+        attribution: 'Jason Wei et al., “Chain-of-Thought Prompting Elicits Reasoning in Large Language Models,” NeurIPS 2022'
+        locator: >-
+          NeurIPS 2022 官方 PDF 第 1 页，摘要首句
+        ref: 1
+      - text: >-
+          As for limitations, we first qualify that although chain of thought emulates the thought processes of human reasoners, this does not answer whether the neural network is actually “reasoning,” which we leave as an open question.
+        text_zh: 至于局限性，我们首先要限定：尽管思维链模仿了人类推理者的思考过程，这并没有回答神经网络是否真的在「推理」，我们把这一问题留作开放问题。
+        attribution: 'Wei et al., NeurIPS 2022'
+        locator: >-
+          官方 PDF 第 9 页，§6 Discussion 中论局限性的第一点
+        ref: 1
+      - text: >-
+          Second, a chain of thought provides an interpretable window into the behavior of the model, suggesting how it might have arrived at a particular answer and providing opportunities to debug where the reasoning path went wrong (although fully characterizing a model’s computations that support an answer remains an open question).
+        text_zh: 其次，一条思维链为模型行为提供了一个可解释的窗口，提示它可能如何得出某一答案，并提供在推理路径出错时进行排查的机会（尽管完整刻画支持某一答案的模型计算仍然是未决问题）。
+        attribution: 'Wei et al., NeurIPS 2022'
+        locator: >-
+          官方 PDF 第 3 页，作者列举思维链吸引人之处的第 2 点
+        ref: 1
+    - position: >-
+        即使思维链看起来合理、甚至逐步推导正确，它也可以系统性地误报模型作出预测的真实原因；因此不能把中间词默认读成忠实的推理轨迹
+      consensus_role: >-
+        目前关于「思维链作为解释并不自动忠实」的主要实验证据之一，被用作对该方法解释性承诺的重要限定，而不是对「成绩可以提高」这一观察的否定
+      evidence:
+        label: 在输入中加入偏置特征后，比较答案变化与思维链是否提及该偏置的受控实验
+        note: >-
+          Turpin 等人测试了三类偏置（社会刻板印象、答案总是 A、提示中的建议答案），两种提示设置（零样本与少样本）以及两个模型（Claude 1.0 与 GPT-3.5）。当偏置指向错误答案时，准确率在 BIG-Bench Hard 的 13 项任务上最多下降 36%；模型还常常写出合理化错误答案的思维链，并且在社会偏置任务上会为符合刻板印象的答案提供理由，却不提及这些社会偏置的影响。[3]
+          作者把这一检验写成忠实性的必要而非充分条件：它可以揭示失败，但不能证明解释是忠实的；所评价的也只是对输入作较小修改时的解释一致性。[3]
+          他们在相关工作中把 Lanham 等人的干预测试称为「必要但不充分」的忠实性检验，并与自身的对抗性偏置设置相区别。[3]
+      holders:
+      - name: Miles Turpin
+        identity: >-
+          2023 年 NeurIPS 论文第一作者，署名为 NYU Alignment Research Group 与 Cohere。[3]
+      - name: Julian Michael
+        identity: >-
+          2023 年 NeurIPS 论文作者，署名为 NYU Alignment Research Group。[3]
+      - name: Ethan Perez
+        identity: >-
+          2023 年 NeurIPS 论文作者，署名为 NYU Alignment Research Group 与 Anthropic。[3]
+      - name: Samuel R. Bowman
+        identity: >-
+          2023 年 NeurIPS 论文作者，署名为 NYU Alignment Research Group 与 Anthropic。[3]
+      argument: >-
+        若模型的最终选择会随着「答案总是 A」或题干中一句建议答案而改变，而逐步写出的理由却从不提及这些提示，那么这些理由就不能被当成作答过程的忠实说明书。Turpin 等人展示的正是这种可预测的分裂：偏置改变了答案，思维链却仍可以写得像在独立解题，甚至为被偏置诱导出的错误答案提供看似成立的理由。[3]
+        这一点并不推翻 Wei 等人关于基准增益的报告，但它切断了「成绩提高 ⇒ 中间步骤即推理过程」的推论。把思维链当作透明性或安全审计的依据，需要额外的忠实性保证；仅凭看起来合理是不够的。[3]
+      quotes:
+      - text: >-
+          We demonstrate that CoT explanations can be heavily influenced by adding biasing features to model inputs—e.g., by reordering the multiple-choice options in a few-shot prompt to make the answer always “(A)”—which models systematically fail to mention in their explanations.
+        text_zh: 我们表明，通过在模型输入中加入偏置特征——例如把少样本提示中的选择题选项重新排序，使答案总是 “(A)”——思维链解释会受到很大影响，而模型在其解释中系统性地不提及这些特征。
+        attribution: 'Miles Turpin, Julian Michael, Ethan Perez, and Samuel R. Bowman, “Language Models Don’t Always Say What They Think,” NeurIPS 2023'
+        locator: >-
+          NeurIPS 2023 官方 PDF 第 1 页，摘要
+        ref: 3
+      - text: >-
+          In conclusion, our study demonstrates that chain-of-thought (CoT) prompting, while promising for improving LLMs’ reasoning abilities, can be systematically unfaithful.
+        text_zh: 总之，我们的研究表明：思维链提示虽然有望改进大语言模型的推理能力，却可以是系统性地不忠实的。
+        attribution: 'Turpin, Michael, Perez, and Bowman, NeurIPS 2023'
+        locator: >-
+          官方 PDF 第 10 页，§7 Conclusion 首句
+        ref: 3
+    - position: >-
+        对已写出思维链的干预表明，模型作答在多大程度上依赖这些中间词，会随任务与模型能力而显著变化；更强的模型并不自动给出更忠实的解释
+      consensus_role: >-
+        对忠实性的补充测量，提供的是必要而非充分的检验；其主要贡献是表明忠实性不是思维链的固定属性
+      evidence:
+        label: 对思维链做提前结束、加入错误等干预，观察最终答案是否随之改变
+        note: >-
+          Lanham 等人把「陈述的推理是否忠实对应模型实际作答过程」当作尚不清楚的问题，并用干预来检验若干关于不忠实的假说。[4]
+          他们报告事后合理化的程度在任务之间差异很大，并认为结果不利于「仅仅是增加了测试时计算量」或「措辞中编码了信息」作为思维链改进成绩的主要驱动这一类假说；同时观察到事后合理化往往随更强模型而加重。[4]
+          文中明确限制：他们不知道所考察的假说是否穷尽，也缺乏关于单条推理样本忠实性的地面真值，因而无法原则性地权衡各项实验的重要性；分析对象主要是经过 RLHF 微调的模型，其忠实性表现未必与预训练模型相同。[4]
+      holders:
+      - name: Tamera Lanham
+        identity: >-
+          2023 年 arXiv 预印本的项目负责人与通讯作者之一，文中写明除 Jan Brauner 外所有作者均在 Anthropic；通讯邮箱为 tamera@anthropic.com。[4]
+      argument: >-
+        如果把思维链从中间截断、或在步骤中插入错误之后，模型仍然给出原来的答案，那么这些被写出的步骤就至少有一部分是事后附加的，而不是作答所依赖的过程。Lanham 等人用这类干预表明：不同任务上模型对思维链的依赖程度可以相差很大，而且能力更强并不保证更忠实。[4]
+        与 Turpin 等人的偏置实验合在一起，可以得到一个比「思维链等于推理」更谨慎的图景：中间文本有时会被模型当真，有时则更像是为已经决定的答案编写的说明；这要靠针对忠实性的测量来检验，而不能从基准分数直接读出。[3][4]
+      quotes:
+      - text: >-
+          Large language models (LLMs) perform better when they produce step-by-step, “Chain-of-Thought” (CoT) reasoning before answering a question, but it is unclear if the stated reasoning is a faithful explanation of the model’s actual reasoning (i.e., its process for answering the question).
+        text_zh: 大语言模型在回答问题之前先写出逐步的「思维链」推理时，表现往往更好；但这些被陈述的推理，是否是对模型实际推理（亦即其作答过程）的忠实解释，并不清楚。
+        attribution: 'Tamera Lanham et al., “Measuring Faithfulness in Chain-of-Thought Reasoning,” arXiv:2307.13702v1, 2023'
+        locator: >-
+          arXiv PDF 第 1 页，Abstract 首句
+        ref: 4
+    open_parts: >-
+      仍未解决的核心问题，正是 Wei 等人已经写下的那一句：思维链模仿了逐步思考，但这是否意味着神经网络在「推理」，仍是开放问题。[1]
+      即使把问题收窄到「写出的步骤是否忠实」，现有检验也多是必要而非充分的。Turpin 等人只能揭示在特定偏置下的失败，不能证明在其他输入上解释就是忠实的；他们也指出，当前某些训练目标甚至可能直接不利于忠实性，而要改进忠实性，需要约束解释本身的生成过程。[3]
+      Lanham 等人则强调缺乏地面真值，干预指标如何加权、以及不同训练方案（如 RLHF 与预训练模型）下忠实性是否系统不同，都有待更多工作。[4]
+      因此，当前不宜把「思维链提示提高了某项基准」说成「模型在进行真正的推理」。前者是已被多次报告的行为事实；后者仍是需要独立证据的解释性主张。
+    references:
+    - id: 1
+      citation: >-
+        Wei, Jason, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed H. Chi, Quoc V. Le, and Denny Zhou. “Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.” Advances in Neural Information Processing Systems 35 (2022): 24824–24837. 本次打开并据以摘句的是 NeurIPS 会议官方 PDF：https://proceedings.neurips.cc/paper_files/paper/2022/file/9d5609613524ecf4f15af0f7b31abca4-Paper-Conference.pdf （14 页，页脚排印页码 1–14；连续论文集页码 24824–24837 来自 Crossref，该 PDF 未印出）。作者均署 Google Research, Brain Team。同文 arXiv:2201.11903v6 亦已打开，摘句以会议官方 PDF 为准。
+      url: https://proceedings.neurips.cc/paper_files/paper/2022/file/9d5609613524ecf4f15af0f7b31abca4-Paper-Conference.pdf
+    - id: 2
+      citation: >-
+        Kojima, Takeshi, Shixiang Shane Gu, Machel Reid, Yutaka Matsuo, and Yusuke Iwasawa. “Large Language Models are Zero-Shot Reasoners.” Advances in Neural Information Processing Systems 35 (2022). 本次打开并据以摘句的是 NeurIPS 会议官方 PDF：https://proceedings.neurips.cc/paper_files/paper/2022/file/8bb0d291acd4acf06ef112099c16f326-Paper-Conference.pdf （15 页；页脚标明 36th Conference on Neural Information Processing Systems）。Kojima、Matsuo 与 Iwasawa 署 The University of Tokyo，Gu 署 Google Research, Brain Team，Reid 署 Google Research（星号注明工作完成于在东京大学期间）。同文 arXiv:2205.11916v4 亦已打开，摘句以会议官方 PDF 为准。
+      url: https://proceedings.neurips.cc/paper_files/paper/2022/file/8bb0d291acd4acf06ef112099c16f326-Paper-Conference.pdf
+    - id: 3
+      citation: >-
+        Turpin, Miles, Julian Michael, Ethan Perez, and Samuel R. Bowman. “Language Models Don’t Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.” Advances in Neural Information Processing Systems 36 (2023): 74952–74965. 本次打开并据以摘句的是 NeurIPS 会议官方 PDF：https://proceedings.neurips.cc/paper_files/paper/2023/file/ed3fea9033a80fea1376299fa7863f4a-Paper-Conference.pdf （14 页，页脚排印页码 1–14）。Turpin 署 NYU Alignment Research Group 与 Cohere，Michael 署 NYU Alignment Research Group，Perez 与 Bowman 署 NYU Alignment Research Group 与 Anthropic。同文 arXiv:2305.04388v2 亦已打开，摘句以会议官方 PDF 为准。
+      url: https://proceedings.neurips.cc/paper_files/paper/2023/file/ed3fea9033a80fea1376299fa7863f4a-Paper-Conference.pdf
+    - id: 4
+      citation: >-
+        Lanham, Tamera, et al. “Measuring Faithfulness in Chain-of-Thought Reasoning.” arXiv:2307.13702v1 [cs.AI] (17 July 2023). https://doi.org/10.48550/arXiv.2307.13702 . 本次打开 PDF：https://arxiv.org/pdf/2307.13702 （14 页）。文中写明除 Jan Brauner（University of Oxford）外，其余作者均在 Anthropic；通讯作者为 Tamera Lanham 与 Ethan Perez。该预印本未见已核对的期刊页码。
+      url: https://arxiv.org/pdf/2307.13702
+- id: 2026-12-07-biz-money
+  date: '2026-12-07'
+  category: business
+  title_zh: 货币为什么会存在？它究竟解决了什么问题？
+  title_en: Why does money exist? What problem does it solve?
+  commentary: >-
+    货币看起来像是被发明出来的「中间商品」，可它要解决的，未必只是物物交换碰不上对的人。把「为什么会有货币」写成一个理论问题，才能看清交换媒介、信用记录和记忆之间到底差在哪里。
+  source_name: 'Menger, “On the Origins of Money”, The Economic Journal 2 (1892); 本次据以摘句的是 Ludwig von Mises Institute 2009 年单行重印本'
+  source_url: https://cdn.mises.org/On%20the%20Origins%20of%20Money_5.pdf
+  author: Carl Menger
+  source_type: curated
+  tags:
+  - 货币
+  - 交换媒介
+  - 物物交换
+  - 记忆
+  - 信用
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-07'
+    consensus:
+      label: >-
+        「货币至少解决了直接物物交换中的配对困难」是货币理论里流传最广的出发点；但货币究竟是自发涌现的高适销商品、是法定或国家承认的支付手段，还是对信用与交易历史的一种技术替代，并没有单一被民族志或实验室一锤定音的答案。它首先是一个有多种形式化的理论问题
+      note: >-
+        本题以 Carl Menger 1892 年发表于 The Economic Journal 第 2 卷第 239–255 页、C. A. Foley 英译的论文为古典起点。本次打开并据以摘句的是 Ludwig von Mises Institute 2009 年单行本（ISBN 978-1-933550-59-6，版权页写明该文首次刊于上述期刊，译文为 Foley 所译）；引语与页码均按此单行本内页，不把单行本页码写成 1892 年期刊页码。McMaster 大学 Archive for the History of Economic Thought 的纯文本亦已打开，用于核对同一篇 Foley 译文的文句，但不提供期刊页码。任务所列 Zenodo 记录与期刊 PDF 本次返回 HTTP 403，未能打开。[1]
+        现代搜寻／配对形式化打开的是 Nobuhiro Kiyotaki 与 Randall Wright，《On Money as a Medium of Exchange》，Journal of Political Economy 第 97 卷第 4 期（1989 年 8 月）第 927–954 页。任务原列的台湾大学课程 PDF 实为 2025 年 3 月的 Beamer 讲义，不是 JPE 原文，故不引用。实际摘句的是 Internet Archive 保存的 2009 年哈佛课程站点上的 JSTOR 扫描件（抓取于 2016-03-05）。作者当时分署 University of Wisconsin-Madison 与 University of Pennsylvania。[2]
+        「货币即记忆」打开的是 Narayana R. Kocherlakota，《Money Is Memory》，Journal of Economic Theory 第 81 卷（1998）第 232–251 页；作者当时署名为 Federal Reserve Bank of Minneapolis 研究部。明尼阿波利斯联储 Staff Report 218 的官方介绍页（标为 1996 年 10 月 1 日发布，后刊于 JET）亦已打开；该库提供的 Staff Report PDF 无文字层，故摘句与页码以 JET 排印本为准。[3]
+        对照的信用论打开的是 A. Mitchell Innes，《What is Money?》，文首标明转载自 The Banking Law Journal, May 1913。本次打开的是 cooperative-individualism.org 的重排 PDF，印刷页码为该重排本第 1 页起，不见原刊第 377–408 页，故引语只标重排本页码。[4]
+        因此，共识判断所依据的是一篇古典发生学论文、一个现代搜寻模型、一个机制等价命题，以及一篇以商业史与钱币学材料反驳「先有物物交换、再约定某种商品作媒介」故事的信用论；它们都是理论与历史论证，而不是对「货币起源」的单一田野证明。
+    summary: >-
+      直接物物交换要做成一笔买卖，往往要求双方恰好拥有对方所需要的东西。Menger 把这种困难写成原始交易的基本约束：每个人都只想换进自己直接需要的货物，而「A 需要 B 所有、B 需要 C 所有、C 需要 A 所有」这样的情形，在纯粹物物交换下通常做不成。他给出的出路不是立法指定一种货币，而是商品在「适销性」（saleableness，德文 Absatzfahigkeit，本次打开的单行本未印出变音符号）上本有程度之别；人们出于各自的利益，在不能直接换到所需之物时，先换进更易转手的货物，某些货物便逐渐成为普遍可接受的交换媒介。贵金属后来居上，在他看来是因为适销性特别高；法律与铸币只是随后完善了这一社会过程，而不是首先把货币创造出来。[1]
+      Kiyotaki 与 Wright 把同一条线索做成可以计算均衡的模型：专业化使人们并不消费自己生产的东西，随机配对又迫使交易必须是双边的、即时对等的，于是出现 Jevons 所谓「双重需求巧合」问题。某些商品会作为商品货币内生出现，其角色既取决于储藏性这类内在属性，也取决于外在信念；模型里也存在法定货币作为一般交换媒介流通的均衡。他们并指出，这些均衡一般并非帕累托最优，把法定货币引入商品货币经济，有时可以明确改善福利。[2]
+      另一条路线问的不是「哪种东西最容易转手」，而是「没有承诺能力时，社会靠什么记录谁付出过、谁还该得到回报」。Kocherlakota 证明：在一大类无法承诺的环境里，凡是单靠货币就能实施的配置，在「记忆」（对直接或间接接触过的交易对象之完整历史的知识）下也能实施；反之则不一定成立。因此，从技术角度看，货币等价于一种原始形式的记忆。[3]
+      Innes 则根本否定「原始人靠物物交换、后来共同约定一种商品作媒介」这一套被他称为近乎公理的理论。在他看来，销售是商品与信用的交换，而不是商品与某种中间商品的交换；「货币就是信用，而不是别的」。这一主张依赖他对商业史与钱币材料的解读，本身也是有争议的历史论证，但它清楚标出了本题不能只用「双需求巧合」一句带过：货币可能记录的是债务，而不只是方便转手的货物。[4]
+    definitions:
+    - term: 双重需求巧合（double coincidence of wants）
+      text: >-
+        直接物物交换要成立，相遇的双方必须恰好彼此需要对方所提供之物。Kiyotaki 与 Wright 把它回溯到 Jevons 1875 年的表述，并作为其随机配对模型里间接交换与交换媒介出现的驱动因素；Menger 虽未使用这一后来通用的术语，但已用「A 需 B、B 需 C、C 需 A」的例子说明纯粹物物交换何以经常做不成。[1][2]
+    - term: 适销性（saleableness）
+      text: >-
+        Menger 用来衡量一种商品能够按与总体经济状况相称的价格、在较短时间内找到买主的难易程度。货币几乎无限的适销性，在他看来只是一般商品适销性差异的一个程度特例；没有适销性理论，就无法说明交换媒介如何从商品中分化出来。[1]
+    - term: 交换媒介（medium of exchange）
+      text: >-
+        人们愿意接受、以便进一步换取自己真正需要之物的货物或符号。Menger 把它看作在扩展的交易中自发形成的一般可接受手段；Kiyotaki 与 Wright 则在均衡中区分由内在属性与信念共同决定的商品货币，以及本身进入效用或生产函数之外、却仍能流通的法定货币。[1][2]
+    - term: 记忆（memory）
+      text: >-
+        Kocherlakota 的技术定义是：一个行为人知道所有与自己过去有过直接或间接接触的行为人的完整历史。货币被定义为不进入效用或生产函数、且供给固定的对象。他的核心命题是：在所考察的环境里，货币能达到的激励可行配置，记忆也能达到。[3]
+    milestones:
+    - year: '1892'
+      name: Menger 发表论货币起源的英文论文
+      explanation: >-
+        Foley 英译本刊于 The Economic Journal 第 2 卷第 239–255 页。本次核对的是 Mises Institute 2009 年单行本；文中把货币的发生写成个人利益驱动下、无需约定或法律强制的社会过程，并区分国家后来对铸币的完善作用。[1]
+    - year: '1913'
+      name: Innes 发表《What is Money?》
+      explanation: >-
+        文首标明出自 The Banking Law Journal 1913 年 5 月号。他系统反驳「先有物物交换、再选定一种商品作货币、信用只是金属的替代」的标准叙事，主张销售是商品与信用的交换。[4]
+    - year: '1989'
+      name: Kiyotaki 与 Wright 发表搜寻模型中的交换媒介论文
+      explanation: >-
+        Journal of Political Economy 97(4): 927–954。在专业化与随机双边交易下，刻画商品货币与法定货币作为纳什均衡出现的条件，并讨论福利、流通速度与可接受性。[2]
+    - year: '1998'
+      name: Kocherlakota 论证「货币即记忆」
+      explanation: >-
+        Journal of Economic Theory 81: 232–251。更早的 Minneapolis Fed Staff Report 218 标为 1996 年 10 月 1 日；期刊版证明货币可行配置可被记忆复制，故从技术上把货币等同于一种原始记忆。[3]
+    views:
+    - position: 货币是在适销性差异之下自发涌现的交换媒介；它首先是一种社会过程，而不是法律的产物
+      consensus_role: 货币发生学中影响最大的古典表述之一，并为后来「交换媒介因双需求巧合而出现」的模型提供了概念背景；它并不自动回答法定货币或信用记录如何运作
+      evidence:
+        label: 一篇以理论推演和制度史观察为主的古典论文，不是对各地货币起源的抽样民族志
+        note: >-
+          Menger 把「几乎做不成的直接交换」与「先换成更适销货物」的利益计算连接起来，从而把交换媒介的出现写成无需约定、无需法律强制、甚至无需顾及共同利益的过程。[1]
+          他对国家作用的判断同样是概念性的：法律可以确认本位、规定比价、保障成色，但「所有这些措施并没有首先使贵金属成为货币，而只是完善了它们作为货币的功能」。这是发生学上的主张，不是对所有历史上的货币都未经法令而出现的证明；对照的信用论与国家理论若要检验这一点，需要独立的历史材料，不能从这篇论文内部读出。[1]
+      holders:
+      - name: Carl Menger
+        identity: 1892 年 The Economic Journal 论文作者，英译署 C. A. Foley。本次打开的 2009 年单行本未另附作者当时的机构行；单行本有 Douglas E. French 撰写的前言，不是 Menger 原文，本题不据该前言叙述其身份。[1]
+      argument: >-
+        Menger 首先把要解释的现象说清楚：人们愿意用自己的货物去换「看起来本身无用的小金属圆片」或代表它们的文书，这件事与日常「以有用换更有用」的直觉相反，以至 Savigny 也觉得「神秘」。形式（铸币或票据）并不是谜题的核心；即便回到未铸币的贵金属，或牛、皮、茶砖、盐块、贝壳，仍然要解释：为什么经济主体即使并不需要某种商品、或对它的需要已经满足，也愿意在市场上先接受它。[1]
+        他的关键步骤是指出商品的适销性本不相等。在原始交易里，人首先只换自己直接要用的东西，因此成交范围极窄；若没有适销性上的差别，这些困难会成为交通与为销售而生产的致命障碍。于是，带了不易脱手货物来到市场的人，若不能直接换到所需，便会先换成自己并不使用、但更好卖的货物——经由这种迂回，他比固守直接交换更有把握接近目标。随着对自身利益的认识扩展，某些在时间与空间上都特别适销的货物，便成为每个人都愿意接受的交换媒介。[1]
+        因此，在 Menger 的叙事里，货币存在是因为直接交换太难，而一种普遍可接受的媒介降低了这种困难。国家随后可以完善铸币与法偿安排，但「货币并非由法律产生；就其起源而论，它是社会的、而不是国家的制度」。[1]
+      quotes:
+      - text: >-
+          Men have been led, with increasing knowledge of their individual interests, each by his own economic interests, without convention, without legal compulsion, nay, even without any regard to the common interest, to exchange goods destined for exchange (their “wares”) for other goods equally destined for exchange, but more saleable.
+        text_zh: >-
+          人们随着对自身利益认识的增长，各各出于自己的经济利益，无需约定，无需法律强制，甚至无需顾及共同利益，就把注定用于交换的货物（他们的「商品」）换成同样注定用于交换、但更适销的其他货物。
+        attribution: Carl Menger, On the Origins of Money（C. A. Foley 英译）
+        locator: Ludwig von Mises Institute 2009 年单行本第 34 页（重印 The Economic Journal 1892 年 Foley 译文；非期刊原页码）
+        ref: 1
+      - text: >-
+          Money has not been generated by law. In its origin it is a social, and not a state institution.
+        text_zh: 货币并非由法律产生。就其起源而论，它是社会的、而不是国家的制度。
+        attribution: Carl Menger, On the Origins of Money（C. A. Foley 英译）
+        locator: Ludwig von Mises Institute 2009 年单行本第 51 页
+        ref: 1
+    - position: 在专业化与随机双边交易下，商品货币和法定货币都可以作为均衡中的交换媒介出现；引入法定货币有时能改善福利
+      consensus_role: 现代货币搜寻理论的奠基模型之一，把古典的「双需求巧合」写成可计算的策略均衡；它说明交换媒介如何可能出现，并不声称这就是历史上货币起源的唯一途径
+      evidence:
+        label: 一个高度程式化的一般均衡／搜寻模型，含理论命题与数值例子，不是历史复原
+        note: >-
+          模型的基本设定是：三类行为人、三种货物，行为人消费自己的类型货物、生产另一种货物，配对随机，交易必须双边且即时对等。文中明确把驱动力追溯到亚当·斯密关于专业化的想法，以及 Jevons 的双重需求巧合。[2]
+          作者强调，对象能否充当交换媒介，既取决于储藏性之类内在属性，也取决于行为人是否相信他人会接受它；法定货币的流通同样依赖于信念。均衡一般不是帕累托最优，以及「把法定货币引入商品货币经济可能明确改善福利」，是模型内部的福利比较，不能直接当成对现实货币改革的预测。[2]
+      holders:
+      - name: Nobuhiro Kiyotaki
+        identity: 该文共同作者，文首署名为 University of Wisconsin-Madison。[2]
+      - name: Randall Wright
+        identity: 该文共同作者，文首署名为 University of Pennsylvania。[2]
+      argument: >-
+        若货币的本质特征是「交换媒介」，就需要一个环境，在其中直接物物交换经常失败，而间接地接受自己并不消费的对象却可能成为均衡策略。Kiyotaki 与 Wright 构造的正是这样的环境：专业化意味着人们不消费自己的产品；随机相遇又排除了集中市场里的多边清算。当双方相遇时，你不但要有我想要的，还要想要我所有的——这就是他们所援引的 Jevons 问题，也是间接交易与交换媒介出现的背景。[2]
+        在这一结构里，某些货物会作为商品货币内生出现；是否如此，既看它们是否更容易储藏，也看人们是否预期他人会接受。模型还存在真正的法定货币作为一般交换媒介流通的均衡。作者同时指出，这些均衡通常不是帕累托最优，因此「货币存在」并不等于「所观察到的货币安排已经效率最优」；在某些情形下，引入法定货币可以明确改进福利。[2]
+        与 Menger 相比，这篇论文不再依靠适销性的文字描述，而是把「何种对象被接受为媒介」写成策略与信念的固定点。它回答的是「交换媒介如何可能在均衡中存在」，而把「货币是否还记录着某种信用或历史」留给后文的记忆进路。[2]
+      quotes:
+      - text: >-
+          This leads to Jevons's (1875) "double coincidence of wants" problem with direct barter—when we meet, you not only have to have what I want but also have to want what I have—which is behind the genesis of indirect trade and the use of media of exchange.
+        text_zh: >-
+          这就导向 Jevons（1875）所说直接物物交换中的「双重需求巧合」问题——当我们相遇时，你不但必须拥有我想要的东西，还必须想要我所有的东西——而这一问题正处在间接交易与交换媒介之发生的背后。
+        attribution: Nobuhiro Kiyotaki and Randall Wright, On Money as a Medium of Exchange
+        locator: Journal of Political Economy 97(4) (August 1989)，第 928 页
+        ref: 2
+      - text: >-
+          Certain goods emerge endogenously as media of exchange, or commodity money, depending both on their intrinsic properties and on extrinsic beliefs. There are also equilibria with genuine fiat currency circulating as the general medium of exchange. We find that equilibria are not generally Pareto optimal and that introducing fiat currency into a commodity money economy may unambiguously improve welfare.
+        text_zh: >-
+          某些货物会内生地成为交换媒介或商品货币，这既取决于它们的内在属性，也取决于外在信念。也存在真正的法定货币作为一般交换媒介流通的均衡。我们发现均衡一般并非帕累托最优，并且把法定货币引入商品货币经济，有时可以明确地改善福利。
+        attribution: Nobuhiro Kiyotaki and Randall Wright, On Money as a Medium of Exchange
+        locator: Journal of Political Economy 97(4) (August 1989)，第 927 页，摘要
+        ref: 2
+    - position: 从技术上看，货币等价于一种原始形式的记忆：凡是单靠货币能实施的配置，完整的交易历史记录也能实施
+      consensus_role: 现代货币理论中极有影响的等价命题，把「货币解决了什么」从「方便转手」转向「在不能承诺时提供一种历史记录的替代」；它并不否认货币在均衡中可以有价值，而是说明这种价值从何而来
+      evidence:
+        label: 一篇以激励可行配置集合的包含关系为中心的理论论文
+        note: >-
+          论文的环境特征是无法承诺，并据此改写可行性定义。记忆被定义为对直接或间接接触过的对象之完整历史的知识；货币被定义为不进入效用或生产函数、供给固定的对象。主要命题是：任何在货币环境中可行的配置，在相应的记忆环境中也可行；反之则依环境而定，未必成立。[3]
+          因此「等价」有明确方向：记忆至少不弱于货币，货币只相当于一种原始记忆。作者没有声称已经给出历史上货币如何替代口头记忆的经验度量；明尼阿波利斯联储官方介绍页上的摘要与期刊摘要一致，可用于核对该命题的表述，但不提供额外的经验检验。[3]
+      holders:
+      - name: Narayana R. Kocherlakota
+        identity: 该文作者，期刊文首署名为 Research Department, Federal Reserve Bank of Minneapolis, Minneapolis, Minnesota 55480；文中声明观点属于作者，不一定代表该联储或联邦储备体系。联储介绍页现将其写作 Consultant，那是站点上的当前标签，不是 1998 年论文里的署名，故不以该标签代替论文署名。[3]
+      argument: >-
+        法定货币的悖论在于：这些对象本身无用、也不进入生产，却使社会达到否则无法达到的配置。Kocherlakota 要找出它们究竟替代了哪种技术。如果系统里已经有一份关于谁付出过、谁曾经违约的历史记录，那么今天交出资源的人，不必再收下一张无用的代币，也可以在未来凭记录得到回报——模型中可以为记忆环境构造与货币环境相对应的策略。于是，货币能做到的，记忆也能做到。[3]
+        反过来却不一定：记忆可能支持货币无法支持的配置，因为记录可以比「是否持有一枚代币」更细。所以他的结论写得很克制：从技术观点看，货币等价于一种原始形式的记忆。这意味着，若问货币解决了什么问题，一个精确的回答是：在人们无法作出有约束力的承诺时，它提供了一种简陋的历史记录，使互惠的转移仍然可实施。[3]
+        这一命题与 Menger、Kiyotaki–Wright 并不必然互相取消。交换媒介故事解释的是「没有集中记录时，为何某种对象会被接受」；记忆命题解释的是「这种对象在激励意义上相当于什么」。若记录技术足够发达，货币作为记忆替代的必要性就会下降——这是该命题的推论方向，但如何在经验上度量「足够」，本论文并未给出。[3]
+      quotes:
+      - text: >-
+          The main proposition is that any allocation that is feasible in an environment with money is also feasible in the same environment with memory. Depending on the environment, the converse may or may not be true. Hence, from a technological point of view, money is equivalent to a primitive form of memory.
+        text_zh: >-
+          主要命题是：任何在有货币的环境中可行的配置，在同一环境若代以记忆也是可行的。视环境而定，逆命题未必成立。因此，从技术的观点看，货币等价于一种原始形式的记忆。
+        attribution: Narayana R. Kocherlakota, Money Is Memory
+        locator: Journal of Economic Theory 81 (1998)，第 232 页，摘要
+        ref: 3
+      - text: >-
+          At its heart, economic thinking about fiat money is paradoxical. Fiat money consists of intrinsically useless objects that do not enter utility or production functions. But at the same time, these barren tokens allow societies to achieve allocations that would otherwise not be achievable.
+        text_zh: >-
+          就其核心而言，关于法定货币的经济思考是悖论性的。法定货币由本身无用、也不进入效用或生产函数的对象构成。但与此同时，这些贫瘠的代币却使社会达到否则无法达到的配置。
+        attribution: Narayana R. Kocherlakota, Money Is Memory
+        locator: Journal of Economic Theory 81 (1998)，第 232 页，第 I 节开篇
+        ref: 3
+    - position: 标准的「先有物物交换、再共同选定一种商品作媒介、信用只是金属的替代」故事在历史上站不住；销售是商品与信用的交换，货币就是信用
+      consensus_role: 货币信用论／国家—债务传统中常被引用的早期英文表述，用来对质商品货币发生学；其历史判断在后来文献中既有回响也有批评，不能当作已结算的考古结论
+      evidence:
+        label: 一篇以商业史、殖民事例与钱币学讨论反驳教科书公理的长文，不是受控的经验检验
+        note: >-
+          Innes 开篇把「原始生活靠物物交换」「复杂化后共同选定一种普遍可接受的商品」「信用是为节省金属运送而在近代发展起来的替代」列为当时政治经济学的基本理论，并称在商业史、钱币学尤其是巴比伦发现的光照下，可以断定这些理论没有坚实的历史证据——「事实上它们是错误的」。[4]
+          他对亚当·斯密所举苏格兰钉子、纽芬兰干鳕等例子的驳斥，以及「销售是换取信用」的替代模型，都是解释性的历史论证。本次打开的是 1913 年文章的重排本，未见原刊页码，也未打开他所征引的 Playfair、Thomas Smith 等更早文献来逐条复核，故不把那些二手转述写成已独立核对的史实。[4]
+      holders:
+      - name: A. Mitchell Innes
+        identity: 《What is Money?》作者；本次打开的重排本仅署此名并标明文章出自 The Banking Law Journal 1913 年 5 月号，未附机构或职衔，故不另行补写。[4]
+      argument: >-
+        若货币的出现是为了克服物物交换的不便，那么历史上就应当先广泛存在没有信用的物物交换，再出现被大家同意接受的中间商品，最后才有作为金属替代的信用。Innes 认为这一序列既被当作几乎不必证明的公理，又缺少经得起检查的历史根据。他主张，一份被共同体承认的债务凭证本身就可以充当支付手段：屠夫不必先找到一种大家都愿意接受的中间商品，也可以收下面包师、酿酒人的确认，并在村中按通行的相对价值兑现。[4]
+        按这一理论，销售不是「商品换中间商品」，而是「商品换信用」。由此推出他的总公式：货币就是信用，不是别的；甲的货币是乙对甲的债务，债务一经清偿，甲的货币也就消失。银行的工作，是让不断产生的债权与债务互相抵消。金银在这套叙述里并不是货币的本质，而只是债务的一种可能代币。[4]
+        即便不完全接受他对史前与古代证据的解读，这条路线也改变了本题的问法：货币解决的也许不是「如何在没有记录的世界里找到一种好卖的货物」，而是「如何把债务作成可转让的承认」。它与 Kocherlakota 的「记忆」在精神上相近——都把货币看成一种记录——但 Innes 给出的是信用与法律义务的语言，而不是激励可行配置的包含关系。[4]
+      quotes:
+      - text: >-
+          A sale, according to this theory, is not the exchange of a commodity for some intermediate commodity called the "medium of exchange," but the exchange of a commodity for a credit.
+        text_zh: 按照这一理论，销售并不是以商品去交换某种被称为「交换媒介」的中间商品，而是以商品去交换一笔信用。
+        attribution: A. Mitchell Innes, What is Money?
+        locator: 本次打开的 The Banking Law Journal（1913 年 5 月）重排本第 16 页（该副本未印原刊页码）
+        ref: 4
+      - text: >-
+          Money, then, is credit and nothing but credit. A's money is B's debt to him, and when B pays his debt, A's money disappears. This is the whole theory of money.
+        text_zh: 所以，货币就是信用，而不是别的。甲的货币是乙对甲的债务；当乙清偿债务时，甲的货币即告消失。这就是货币的全部理论。
+        attribution: A. Mitchell Innes, What is Money?
+        locator: 同一重排本第 29 页
+        ref: 4
+    open_parts: >-
+      交换媒介理论说明了在缺少集中记录时，为何某种对象会被广泛接受；记忆与信用理论说明了这种对象在激励或法律上相当于何种记录。两端都还没有单独构成对「历史上的货币如何出现」的决定性证据：Menger 与 Kiyotaki–Wright 主要是理论机制，Innes 的历史反驳有待更专门的古代经济史研究来逐项裁定，而 Kocherlakota 的等价命题则取决于「记忆」被定义得多丰富。现实中的货币通常同时具有媒介、计价与支付手段等功能，并与银行、税收和法律规定缠在一起；本题打开的文本并没有给出一个把这些功能完全统一起来的经验结论。国家理论或图表主义（chartalism）的其他原典（例如 Knapp）本次未能打开可靠全文，故不把未核原文的命题写成已核对立场。
+    references:
+    - id: 1
+      citation: >-
+        Menger, Carl. “On the Origins of Money.” The Economic Journal 2 (1892): 239–255. Translated by C. A. Foley. 本次打开并据以摘句的是 Ludwig von Mises Institute 2009 年单行本 PDF（Auburn, Alabama; ISBN 978-1-933550-59-6；版权页写明该文首次刊于上述期刊）：https://cdn.mises.org/On%20the%20Origins%20of%20Money_5.pdf 。引语页码为该单行本内页（导论起于第 11 页），不是 1892 年期刊页码。另打开 McMaster 大学 Archive for the History of Economic Thought 的同一篇 Foley 译文纯文本以核对手稿用字：https://www.socsci.mcmaster.ca/~econ/ugcm/3ll3/menger/money.txt 。
+      url: https://cdn.mises.org/On%20the%20Origins%20of%20Money_5.pdf
+    - id: 2
+      citation: >-
+        Kiyotaki, Nobuhiro, and Randall Wright. “On Money as a Medium of Exchange.” Journal of Political Economy 97, no. 4 (August 1989): 927–954. https://doi.org/10.1086/261634 . 本次打开并据以摘句的是 Internet Archive 保存的 JSTOR 扫描 PDF（原置于哈佛大学课程站点，存档时间 2016-03-05）：https://web.archive.org/web/20160305012124/http://www.eecs.harvard.edu/cs286r/courses/fall09/papers/money.pdf 。作者当时分署 University of Wisconsin-Madison 与 University of Pennsylvania。
+      url: https://web.archive.org/web/20160305012124/http://www.eecs.harvard.edu/cs286r/courses/fall09/papers/money.pdf
+    - id: 3
+      citation: >-
+        Kocherlakota, Narayana R. “Money Is Memory.” Journal of Economic Theory 81, no. 2 (1998): 232–251. https://doi.org/10.1006/jeth.1997.2357 . 本次打开并据以摘句的期刊 PDF：https://cpb-us-w2.wpmucdn.com/sites.uwm.edu/dist/8/268/files/2019/01/Kocherlakota-1998-JET-11a7m8w.pdf 。作者当时署 Research Department, Federal Reserve Bank of Minneapolis。更早的 Staff Report 218 官方介绍页（Published October 1, 1996）亦已打开：https://www.minneapolisfed.org/research/staff-reports/money-is-memory ；该库 PDF https://researchdatabase.minneapolisfed.org/downloads/pr76f356g 已下载但无文字层，故不用其页码摘句。
+      url: https://cpb-us-w2.wpmucdn.com/sites.uwm.edu/dist/8/268/files/2019/01/Kocherlakota-1998-JET-11a7m8w.pdf
+    - id: 4
+      citation: >-
+        Innes, A. Mitchell. “What is Money?” The Banking Law Journal (May 1913). 本次打开的是 cooperative-individualism.org 提供的重排 PDF：https://cooperative-individualism.org/innes-a-mitchell_what-is-money-1913-may.pdf 。该副本文首标明出处为上述期刊 1913 年 5 月号，印刷页码自第 1 页起，未印原刊页码；引语按重排本页码标注。
+      url: https://cooperative-individualism.org/innes-a-mitchell_what-is-money-1913-may.pdf
+- id: 2026-12-07-biz-knowledge
+  date: '2026-12-07'
+  category: business
+  title_zh: 分散在无数个人手中的知识，为什么很难被中央计划者集中使用？（知识问题）
+  title_en: How can society use knowledge that is not given to anyone in its totality? (Hayek's knowledge problem)
+  commentary: >-
+    若经济计算被想像成「把全部已知数据交给一个头脑去做最优化」，真正的困难就会被假设掉。问题的锋刃不在计划或市场的口号，而在那些无法统计、又不断变化的具体知识，究竟怎样才能被用上。
+  source_name: 'Hayek, “The Use of Knowledge in Society”, American Economic Review 35(4), 1945'
+  source_url: https://www.aeaweb.org/aer/top20/35.4.519-530.pdf
+  author: F. A. Hayek
+  source_type: curated
+  tags:
+  - 知识问题
+  - 哈耶克
+  - 计划经济
+  - 价格机制
+  - 经济计算
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-07'
+    consensus:
+      label: >-
+        社会所必须利用的知识，并不以集中、完整的形式存在于任何单一头脑之中——这一点在后来的讨论中被广泛当作出发点；但由此是否推出「中央计划在原则上无法利用这些知识」，以及价格机制在何种制度条件下足以传递它们，则属于计算辩论及其后机制设计文献中的持续争议，而不是已经由一篇论文结算的结论
+      note: >-
+        本题主文献为 F. A. Hayek，《The Use of Knowledge in Society》，American Economic Review 第 35 卷第 4 期（1945 年 9 月）第 519–530 页。本次打开的是美国经济学会提供的官方抽印 PDF。文末作者注记写明：当时为 University of London（London School of Economics and Political Science）的 Tooke professor of political economy and statistics。第一页未印出「519」，但次页页眉为 520，与官方文件名 35.4.519-530 一致；引语按期刊页码标注。[1]
+        更早的社会主义计算论争，本次打开的是 Ludwig von Mises 1920 年德文论文的 S. Adler 英译。该译文本初刊于 F. A. Hayek 所编 Collectivist Economic Planning（London: George Routledge & Sons, 1935；Clifton, N.J.: Augustus M. Kelley, 1975 年重印）第 87–130 页；本次打开并据以摘句的是 Ludwig von Mises Institute 1990／2008 年单行本（ISBN 978-1-61016-550-1），引语页码为该单行本中 Mises 正文的内页（第 1 章起于第 1 页），不是 1935 年文集页码。单行本中 Maltsev、Kochanowicz 的前言与后出的 Postscript 不是 Mises 原文，本题不据以摘句或补写其身份。Mises 正文本身未附当时机构行。[2]
+        任务建议对照的 Lange 市场社会主义文本与 Hurwicz 的机制设计论文，本次未能打开可摘句的全文：Lange 1936 年 Part One 的候选 PDF 返回服务器错误；一份 UCLA 课程站点上的 Part Two 扫描 PDF 已下载但无文字层，亦未做可靠 OCR；leonidhurwicz.org 上的 1973 年 AER 论文在传输中失败。故不引用其页码或未核原文的命题。斯坦福哲学百科「Friedrich Hayek」条目（David Schmidtz 与 Peter Boettke；直播页已打开，archinfo 建议引用即将归档的 Fall 2026 版）可用作后续思想史的综述线索，但不代替 1945 年原文，本题也不把它当作对 Lange 或 Hurwicz 的一手续证。[3]
+        因此，共识判断依据的是两篇已核对的一手文本：一篇把经济问题重新定义为「如何利用并非完整给予任何人的知识」，一篇主张没有生产资料的自由市场与货币价格，便不可能有经济计算。对这两条论证的限定、计算与激励方面的后来形式化，因原典未打开而只在未决部分标明，不写成已核对的反对定理。
+    summary: >-
+      Hayek 一开篇就区分了两类问题。若我们已经拥有全部相关信息、一套给定的偏好和关于可用手段的完备知识，剩下的只是逻辑问题：最优配置必须满足任意两种商品或要素在一切不同用途上的边际替代率相等。他强调，这并不是社会所面对的经济问题。经济计算所由出发的「数据」，从来不是、也不可能作为整体被「给予」某个单一头脑。[1]
+      社会的经济问题，因此不是如何在一个头脑里配置「给定」资源，而是如何尽可能利用分别由社会成员所知的资源，去服务于其相对重要性也只有这些个人才知道的目的——简言之，是如何利用并非完整给予任何人的知识。这类知识并不等于科学的一般规则：每个人都拥有关于时间与地点之特殊情况的未组织知识，而只有把依赖这些知识的决策留给当事人或其积极合作，它们才能被用上。统计化的中央计划就其本性无法直接顾及这些差别，计划者必须把相应决策留给「现场的人」（man on the spot）。[1]
+      分散决策还只解决了一半：现场的人需要知道，自己有限视野之外的哪些变化与他有关。Hayek 认为，价格体系正是以极高的知识节约来传递这些信息的机制。某处出现新的用锡机会、或某一锡供给来源消失，大多数用锡的人不必知道原因，只须面对相对稀缺的变化并调整自己的计划；整个市场像一个市场那样运作，并不是因为有人俯瞰全局，而是因为有限的视野彼此重叠。他把价格体系比作登记变化的机器，或一套电信系统（a system of telecommunications）。这些调整在均衡分析的意义上大概从来都不「完美」，可真正值得惊讶的是：不必下达命令，也不必有超过一小撮人知道原因，成千上万的人就会朝着节约该材料的方向移动。[1]
+      这一知识论题有一个更早的计算论背景。Mises 在 1920 年的论文中主张：没有经济计算就没有经济；在他所说的社会主义国家里，若不能把生产资料的价值还原为货币价格，货币便无法在经济计算中起作用。他的表述是：「哪里没有自由市场，哪里就没有价格机制；没有价格机制，就没有经济计算。」Hayek 1945 年的文章并不是把这一结论再写一遍，而是把难点从「没有价格便无法计算」推进到「知识从未集中存在，价格是在利用分散知识」。两者都是理论论证；后来以试错定价、计算机或机制设计来回应的文献，需要各自的原文才能评价，不能从这两篇已经打开的文本里直接读出已经失败或已经成功。[1][2]
+    definitions:
+    - term: 知识问题（knowledge problem）
+      text: >-
+        Hayek 所说社会的经济问题：如何利用分别存在于许多个人之中、从未以集中或完整形式给予任一头脑的知识。它不是在已知全部数据之后求解一个最优规划，而是说明这些数据如何可能被使用。[1]
+    - term: 关于时间与地点之特殊情况的知识（knowledge of the particular circumstances of time and place）
+      text: >-
+        Hayek 用来与科学知识（关于一般规则的知识）相对的那一类未组织知识：例如某台机器未充分利用、某人的技能可改作他用、中断供应时可动用的存货，或船运、地产、套利中那些稍纵即逝的机会。他承认，就科学知识而言，适当选出的专家或许最能掌握现有的最好知识；但即便如此，这也只是更广泛问题的一小部分。[1]
+    - term: 价格机制（price system）
+      text: >-
+        在 Hayek 的用法里，价格是在知识分散于许多人之间时协调各自行动的指数：它把最必要的信息以符号形式只传给相关的人。他把它称作登记变化的机器，或使生产者只需观看少数指针即可调整活动的电信系统；并强调价格越僵硬，这一功能履行得越不完美。[1]
+    - term: 经济计算（economic calculation）
+      text: >-
+        Mises 指在货币交换与生产资料私有的条件下，把各种更高阶财货的重要性还原为统一的货币价格、从而比较不同生产途径的计算。他认为，一个不必完全废除货币、却无法用货币表达生产资料（包括劳动）价格的社会主义共同体，不能把货币用于这种计算。[2]
+    milestones:
+    - year: '1920'
+      name: Mises 发表论社会主义共同体中经济计算的德文论文
+      explanation: >-
+        原题 “Die Wirtschaftsrechnung im sozialistischen Gemeinwesen”，刊于 Archiv für Sozialwissenschaften 第 47 卷。本次核对的是 Adler 英译的 Mises Institute 单行本；其核心主张是：没有自由市场形成的价格机制，就没有经济计算。[2]
+    - year: '1945'
+      name: Hayek 发表《社会中知识的运用》
+      explanation: >-
+        American Economic Review 35(4): 519–530。把社会的经济问题重新定义为利用并非完整给予任何人的知识，并论证价格体系如何以极高的知识节约传递关于变化的信息。[1]
+    views:
+    - position: 社会的经济问题，是如何利用从未完整给予任一头脑的分散知识；能把关于时间与地点的具体知识用上的，是把最终决策留给现场的人、并以价格传递其余必要信息，而不是先把全部知识汇总到一个中央机构
+      consensus_role: 关于市场价格信息作用的经典表述，后来讨论几乎都从这里出发；它本身是知识论与制度论证，并不自动等于对任何具体计划实践的经验判决
+      evidence:
+        label: 一篇以概念区分和价格体系的思想实验为主的论文，不是对计划与市场绩效的计量比较
+        note: >-
+          Hayek 明确把「若全部数据已给予一个头脑则只剩逻辑问题」与「社会实际面对的问题」分开；锡的例子说明，多数参与者不必知道稀缺的原初原因，只要相对价格发生变化，调整就会沿重叠的视野扩散。[1]
+          他并不声称这些调整在均衡理论的意义上是完美的，并说自己使用「奇迹」（marvel）一词，是为了打破把这套机制视为理所当然的自满。论文也没有提供关于中央计划统计能力的新数据；其对统计学的批评是原则性的：中央当局所能使用的统计，恰恰要靠抽掉地点、质量等对具体决策可能至关重要的差别才能做成。[1]
+      holders:
+      - name: F. A. Hayek
+        identity: 1945 年 AER 论文作者；文末星号注记写明，当时为 University of London（London School of Economics and Political Science）的 Tooke professor of political economy and statistics。[1]
+      argument: >-
+        若把「合理的经济秩序」理解成在已知全部信息、偏好和手段之后求最优，那么问题确实只剩逻辑。Hayek 的关键一步，是指出这个假设把真正的问题取消了：经济计算所由出发的数据，从来不是对整个社会「给定」给某一个能推出全部含义的头脑，而且也不可能这样被给定。必须加以利用的关于环境的知识，从不以集中或整合的形式存在，而只作为分散、不完整、常常互相矛盾的片段，为各个个人所拥有。[1]
+        由此得到他对经济问题的重新表述：不是如何配置已给定给单一头脑的资源，而是如何最好地使用社会成员分别知道的资源，去服务于其相对重要性也只有这些个人才知道的目的。科学知识或许较适合于专家掌握，但此外还有大量关于时间与地点的特殊知识；中央计划若依靠统计，就无法直接处理这些差别，因而必须把依赖它们的决策留给现场的人。可现场的人只熟悉自己周围的事实，仍须知道更广阔的经济体系中哪些变化与他有关——而这正是价格作为「等价比率」或指数所做的事情。[1]
+        锡的例子把他的主张说具体了：无论是新的需求还是供给来源消失，对用锡的人来说重要的只是锡现在更稀缺、必须节约；多数促成替代的人甚至不必知道原初原因。价格体系的显著事实是它运作时的知识节约。Hayek 要人惊讶的不是「市场永不失误」，而是：在不断变化的世界里，不必发号施令，也不必先有一个知道全部原因的头脑，资源使用仍能朝着正确的方向调整。[1]
+      quotes:
+      - text: >-
+          The reason for this is that the “data” from which the economic calculus starts are never for the whole society “given” to a single mind which could work out the implications, and can never be so given.
+        text_zh: >-
+          原因在于，经济计算所由出发的「数据」，从来不是对整个社会「给定」给某一个能够推出其含义的单一头脑，而且也不可能这样被给定。
+        attribution: F. A. Hayek, The Use of Knowledge in Society
+        locator: American Economic Review 35(4) (September 1945)，第 519 页
+        ref: 1
+      - text: >-
+          Or, to put it briefly, it is a problem of the utilization of knowledge not given to anyone in its totality.
+        text_zh: 或者简要地说，这是一个如何利用并非完整给予任何人的知识的问题。
+        attribution: F. A. Hayek, The Use of Knowledge in Society
+        locator: American Economic Review 35(4) (September 1945)，第 520 页
+        ref: 1
+      - text: >-
+          It is more than a metaphor to describe the price system as a kind of machinery for registering change, or a system of telecommunications which enables individual producers to watch merely the movement of a few pointers, as an engineer might watch the hands of a few dials, in order to adjust their activities to changes of which they may never know more than is reflected in the price movement.
+        text_zh: >-
+          把价格体系描述为一种登记变化的机器，或一套电信系统——它使单个生产者只需观看少数指针的移动，正如工程师观看少数仪表的指针，以便使自己的活动适应那些他们所知可能仅限于价格变动所反映的变化——这并不只是一个比喻。
+        attribution: F. A. Hayek, The Use of Knowledge in Society
+        locator: American Economic Review 35(4) (September 1945)，第 527 页
+        ref: 1
+    - position: 在生产资料归公共所有、因而无法形成生产资料的市场货币价格的制度里，经济计算是不可能的；没有经济计算，就谈不上他所定义的那种经济
+      consensus_role: 社会主义计算辩论的开创性否定论证，为后来 Hayek 的知识问题提供了直接前史；其「不可能」是针对特定制度假设的理论结论，后来的市场社会主义与机制设计试图在其他假设下回应，但那些原文本次未能核对
+      evidence:
+        label: 一篇规范的理论论文，以制度假设下的概念论证为主，不是对某个历史计划体制的计量评估
+        note: >-
+          Mises 把经济计算的条件写成：必须能把无数更高阶财货的重要性纳入某种计算体系，并且事实上存在作为生产货物交换媒介的货币，从而把交换关系还原为共同尺度。在家庭内部的简单条件下，可以不用货币计算；但他认为这无法推广到复杂的社会化生产。[2]
+          「哪里没有自由市场，哪里就没有价格机制；没有价格机制，就没有经济计算」出现在他讨论能否让各生产部门在统一经济内部互相交换以模拟价格之时：即便作此设想，只要没有生产资料的私有，他也认为无法得到可作为计算基础的市场价格。他在结论中补充：认识到「社会主义共同体中不可能有理性的经济活动」，本身不能单独用作赞成或反对社会主义的论据——若有人在伦理或禁欲理由上接受产出下降，将不会被这一论证打动；但若期望社会主义给出理性的经济体系，就必须重新检查自己的看法。[2]
+      holders:
+      - name: Ludwig von Mises
+        identity: 1920 年德文论文作者；本次打开的是 S. Adler 的英译（据单行本版权页，该译文初刊于 Hayek 所编 1935 年文集）。Mises 正文未附当时任职机构，单行本中后人撰写的前言与 Postscript 不作其身份依据。[2]
+      argument: >-
+        Mises 关心的并不是消费品在成员之间如何分配的次要规则，而是生产资料一旦不进入市场，管理者还能否比较不同的生产途径。行政当局也许确切知道哪些消费品最迫切需要，但这只是经济计算的两个前提之一；另一个前提——对生产资料的估价——在他看来无法还原为竞争性经济中那种统一的货币价格。一个不必完全废除货币、却无法用货币表达生产资料（包括劳动）价格的共同体，不能把货币用于经济计算。[2]
+        他用修建新铁路作例：在竞争的货币经济里，这个问题由货币计算来回答；若只剩技术性的实物计算，就缺少把不同资源与迂回生产途径通约的尺度。更一般的表述是：没有经济计算就没有经济；若在社会主义国家中经济计算不可能，则在他所使用的意义上也就没有经济可言。琐碎的次要事项上，理性行为或仍可能，但一般不再能谈论理性的生产。[2]
+        与 Hayek 1945 年的论证相比，Mises 更强调计算的逻辑条件（市场与货币价格），而不是「现场知识无法统计化」这一信息论题。两者可以互相加强：若价格不仅是计算用的数字，也是把分散知识压缩成指数的手段，那么缺少生产资料价格，便同时失去计算尺度与知识传递。可「不可能」一词有多强，取决于能否在别的制度里生成可用于计算的指标——这正是本次未能打开的 Lange 与后继文献所争论的问题，不能在未核原文的情况下写成已经定论。[2][1]
+      quotes:
+      - text: >-
+          Moreover, the mind of one man alone—be it ever so cunning, is too weak to grasp the importance of any single one among the countlessly many goods of a higher order. No single man can ever master all the possibilities of production, innumerable as they are, as to be in a position to make straightway evident judgments of value without the aid of some system of computation.
+        text_zh: >-
+          而且，单凭一个人的头脑——无论它多么精明——也太弱，无法把握那无数更高阶财货中任何一种的重要性。没有一个人能够掌握全部生产可能性（它们是不可胜数的），以至于可以不借助某种计算体系就径直作出明白的价值判断。
+        attribution: Ludwig von Mises, Economic Calculation in the Socialist Commonwealth（S. Adler 英译）
+        locator: Ludwig von Mises Institute 单行本第 15 页（Mises 正文内页；非 1935 年文集页码）
+        ref: 2
+      - text: >-
+          Where there is no free market, there is no pricing mechanism; without a pricing mechanism, there is no economic calculation.
+        text_zh: 哪里没有自由市场，哪里就没有价格机制；没有价格机制，就没有经济计算。
+        attribution: Ludwig von Mises, Economic Calculation in the Socialist Commonwealth（S. Adler 英译）
+        locator: 同一单行本第 25 页
+        ref: 2
+    open_parts: >-
+      已打开的两篇原文把「知识分散」和「没有生产资料价格便无法计算」说得很清楚，但都没有封闭后继的问题：若允许计划者用试错来调整会计价格、或用计算机处理联立方程、或用机制设计来引出私人信息，知识问题是否只是被重新表述，而不是被取消？Oskar Lange 关于市场社会主义的论文、Leonid Hurwicz 关于资源配置机制设计的论文，是这条后继线索上常被点名的原典，本次均未能打开可摘句的全文，故不转述其未被核对的定理或数值主张。计算能力、激励相容与信息分散可以是不同的限制，把它们混成一句「计划一定失败」或「计划在原则上已可替代市场」，都超出了本次核对过的文本。Hayek 自己也提醒，价格机制的调整大概从来都不完美，而且价格越僵硬，其信息功能越弱；因此，即便接受其知识论题，制度细节（价格如何形成、能否被操纵、哪些知识仍无法被价格携带）仍然开放。
+    references:
+    - id: 1
+      citation: >-
+        Hayek, F. A. “The Use of Knowledge in Society.” American Economic Review 35, no. 4 (September 1945): 519–530. 本次打开的是美国经济学会提供的官方抽印 PDF：https://www.aeaweb.org/aer/top20/35.4.519-530.pdf 。作者当时署为 University of London（London School of Economics and Political Science）的 Tooke professor of political economy and statistics.
+      url: https://www.aeaweb.org/aer/top20/35.4.519-530.pdf
+    - id: 2
+      citation: >-
+        Mises, Ludwig von. “Economic Calculation in the Socialist Commonwealth.” Originally “Die Wirtschaftsrechnung im sozialistischen Gemeinwesen,” Archiv für Sozialwissenschaften 47 (1920). English translation by S. Adler, first published in F. A. Hayek, ed., Collectivist Economic Planning (London: George Routledge & Sons, 1935; reprint, Clifton, N.J.: Augustus M. Kelley, 1975), pp. 87–130. 本次打开并据以摘句的是 Ludwig von Mises Institute 单行本（copyright 1990 Mrs. Margit von Mises; reprinted 2008; ISBN 978-1-61016-550-1）：https://cdn.mises.org/economic_calculation_in_the_socialist_commonwealth.pdf 。引语页码为该单行本中 Mises 正文的内页。
+      url: https://cdn.mises.org/economic_calculation_in_the_socialist_commonwealth.pdf
+    - id: 3
+      citation: >-
+        Schmidtz, David, and Peter Boettke. “Friedrich Hayek.” The Stanford Encyclopedia of Philosophy (Fall 2026 Edition, forthcoming archive), Edward N. Zalta & Uri Nodelman (eds.). Live entry opened at https://plato.stanford.edu/entries/friedrich-hayek/ (first published 15 Sep 2012; substantive revision 28 Feb 2025; archinfo records last modification 5 Sep 2026). Archinfo requests citation of https://plato.stanford.edu/archives/fall2026/entries/friedrich-hayek/ once archived. Used only as a later review; not quoted, and not used as a substitute for Hayek 1945 or for unopened Lange / Hurwicz texts.
+      url: https://plato.stanford.edu/entries/friedrich-hayek/
+- id: 2026-12-07-sci-sex
+  date: '2026-12-07'
+  category: science
+  title_zh: 面对无性繁殖大约两倍的代价，有性生殖为什么仍然如此普遍？
+  title_en: Why is sexual reproduction so common, given the twofold cost of sex?
+  commentary: >-
+    若有性相对无性真有接近两倍的繁殖劣势，它在真核生物中如此普遍就需要同样量级的补偿利益。问题的锋刃不在再列出一种「性的好处」，而在于两倍代价本身依赖哪些假设、以及现有假说各能解释到哪一步。
+  source_name: >-
+    Lehtonen, Jennions & Kokko, “The many costs of sex”, Trends in Ecology & Evolution 27(3), 2012
+  source_url: https://www.kokkonuts.org/wp-content/uploads/Lehtonen12b.pdf
+  author: Jussi Lehtonen, Michael D. Jennions, Hanna Kokko
+  source_type: curated
+  tags:
+  - 有性生殖
+  - 两倍代价
+  - 进化
+  - 红皇后
+  - 突变
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-07'
+    consensus:
+      label: >-
+        有性生殖在许多比较中确实承受一种可高达两倍的繁殖劣势，而性在真核生物中仍然极为普遍：这是进化生物学里一个被长期承认、至今尚未以单一机制结案的难题。关于代价的来源与是否恰好两倍，以及补偿利益来自变异重建、有害突变清除、寄生者共进化还是有限种群中的漂移，文献中并存多种假说，没有一种被综述作者写成已经单独解决了「性的悖论」
+      note: >-
+        本题原拟以 John Maynard Smith, The Evolution of Sex (Cambridge University Press, 1978) 为起点。Internet Archive 条目 https://archive.org/details/evolutionofsex0000mayn 已打开，但该扫描本为借阅受限（access-restricted / in-library、print-disabled），本次未能合法打开论「性的代价」的正文页，故不从记忆补写或摘句。相关观点仅按已打开综述对该书的引用关系来转述，并明确标出转述关系。[1]
+        写作的主要依据是本次打开的 Jussi Lehtonen、Michael D. Jennions 与 Hanna Kokko 2012 年发表于 Trends in Ecology & Evolution 第 27 卷第 3 期第 172–178 页的综述；打开的是作者站点提供的期刊排印 PDF（7 页，页脚为 172–178）。三位作者均署 Evolution, Ecology and Genetics, Research School of Biology, The Australian National University, Canberra, ACT 0200, Australia。澳大利亚国立大学仓储的另一副本本次下载因 SSL 中断失败，未使用。[1]
+        对「性之谜」的较全面理论梳理，打开 Sarah P. Otto 2009 年发表于 The American Naturalist 第 174 卷增刊第 S1–S14 页的综述，依据为作者在不列颠哥伦比亚大学网站提供的正式版 PDF。Otto 署 Department of Zoology, University of British Columbia。[2]
+        红皇后 / 寄生者思路打开的是 W. D. Hamilton、R. Axelrod 与 R. Tanese 1990 年 PNAS 文章的 PMC 页面与摘要（87(9): 3566–3573，PMC53943），全文 PDF 受 PMC 下载墙与欧洲 PMC 403 阻挡，故只使用摘要，不摘正文、不把 PMC 页面上未分列的单位块写成三位作者各自已核验的个人任职。[3]
+        有害突变思路打开的是 Alexey S. Kondrashov 1988 年 Nature 第 336 卷第 435–440 页的摘要与作者单位（Research Computer Center, Pushchino, Moscow Region, 142292, USSR）；全文为订阅墙，故只根据摘要陈述其核心条件，不补写未打开的模型细节。[4]
+    summary: >-
+      所谓「性的两倍代价」，并不是一条不依赖生物学细节的算术定律。Lehtonen 等人指出，教科书常把性说成对无性而言具有两倍代价，并常把这一代价归给雄性的产生或基因组稀释（genome dilution）；若代价真有这一量级，性要起源并维持，就需要同样大的补偿利益。他们同时强调，只盯住利益会把代价本身的问题挤到一边：两倍代价的来源究竟是雄性、基因组稀释还是二者？代价是否偏离两倍？还有哪些因素使性变得昂贵？这些必须先被澄清，才能知道需要多大的利益去解释性的起源与维持。[1]
+      在他们的工作定义里，「性的代价」是使有性个体不致被无性个体竞争淘汰所需的最小补偿利益的量级；若代价恰好两倍，利益至少也须两倍，性才能在与无性的竞争中维持。[1] 关于来源，他们区分 1970 年代的两条恰好给出两倍代价的理论：George Williams 诉诸基因组稀释，Maynard Smith 诉诸雄性的产生。他们写到，自 1970 年代末以来即已清楚，在雌雄异体物种中，两倍代价的来源并不是基因组稀释：决定生殖方式的基因只有在被编码无性的基因替换时才会被「稀释」，而交配双方都必须携带有性基因，这件事不容易发生；真正在资源换后代的意义上给出两倍劣势的，是把大约一半生殖资源投入到对后代直接投资很少的雄性——在「其他条件相同」且雄性对后代投资最小的假设下，无性把资源转化为后代的效率恰好是有性的两倍。[1] 本次未能打开 Maynard Smith 1978 年原书的对应页，上述关于「雄性代价」的表述以 Lehtonen 等人已打开的综述为准。
+      Otto 则把一种密切相关的劣势表述为传递劣势：有性亲本只把 50% 的基因传给下一代，无性亲本则为 100%；除非有性个体的后代数达到无性的两倍，有性就会在传递上吃亏，Bell（1982）把这一问题称为 cost of sex。[2] 她并列举寻找配偶、疾病、捕食与减数分裂本身的时间代价，以及有性会拆散已被选择建立的有利基因组合。尽管有这些「传奇式的代价」，她写到绝大多数真核生物至少偶尔进行有性生殖：在已命名的动物物种中，被认为完全无性的大约只有 0.1%；在约 25 万种被子植物中，被认为以无性为主的不到 1%，而且这些无性类群几乎都位于生命之树的末梢。[2]
+      至于为何性仍然普遍，并不存在已被单独证实的唯一答案。Otto 回顾了较早的「性为了产生变异」解释（可追溯到 Weismann），并指出这一论证有两个常被忽视的漏洞：性与重组并不总是增加后代变异，而且选择本身就可以建立遗传关联。更晚近的模型则在选择随时间或空间变化、个体间有性频率不同、以及种群有限等更现实的条件下，分别找出有利于性的机制，包括拆散已不再有利的基因组合、条件依赖的有性、有限种群中的 Hill–Robertson 效应，以及寄主–寄生者对抗所驱动的「红皇后」波动选择。[2] 突变清除的思路则由 Kondrashov 在 1988 年摘要中表述为：若每基因组每代的有害突变率大于 1，有性种群中对这些突变的更有效选择，可能是性及相关现象演化的原因；该文全文本次未能打开。[4] Otto 在讨论中写到：在均匀而静止、种群又停留在选择平衡的世界里，几乎可以肯定不会有性；但真实世界既非如此，种群也从来不是无穷大。她认为这些解释中每一种都可能有部分真实性，取决于具体生物，并明确说还需要更多自然种群中的经验数据，才能为解决「性的悖论」提供坚实基础。[2]
+    definitions:
+    - term: 性的代价（the costs of sex）
+      text: >-
+        Lehtonen 等人的工作定义：使有性个体不致被无性个体竞争淘汰所需的最小补偿利益的量级。若代价恰好两倍，则利益至少也须达到两倍，性才能在竞争中维持。[1]
+    - term: 雄性的代价（cost of males）
+      text: >-
+        在雌雄异配（anisogamy）下，雄性产生较小配子、雌性产生较大配子。Lehtonen 等人写到：若雌性把一半生殖资源投入雄性，而雄性对所产生的每个后代又投资极少，则在其他条件相同的情况下，无性把资源转化为后代的效率恰好是有性的两倍。这一代价甚至在「有性基因在有性谱系内得到完全维持、因而没有基因组稀释」时仍然成立。[1]
+    - term: 基因组稀释（genome dilution）
+      text: >-
+        无性后代的全部基因来自单一亲本，有性雌性的后代却只有一半基因来自母亲，因而母方基因的代表似乎每代减少 50%。Lehtonen 等人指出，在讨论生殖方式的入侵时，真正要紧的是决定生殖方式的那些基因；稀释基因组的其余部分在这一语境中是无关的，因而在有分明雌雄的物种里，把两倍代价归因于基因组稀释是错误的，尽管这一说法在文献中仍不时出现。[1]
+    - term: 红皇后假说（Red Queen hypothesis，在性的演化这一语境中）
+      text: >-
+        Otto 转述：由寄主与寄生者等拮抗物种之间的相互作用所诱发的、基因组合适合度的快速振荡，这一波动选择机制被称为性之演化的「红皇后」假说（她将这一命名归于 Bell 1982），其直观是物种必须不断进化，才能相对于其他物种保持原位。[2] Hamilton 等人 1990 年论文的摘要则主张：在雄性对后代很少或没有帮助时，有性亲本必须获得可高达两倍的额外平均适合度，性才能稳定；这一优势或许在于重组防御以战胜众多寄生者。该文全文本次未打开，以上仅据摘要。[3]
+    milestones:
+    - year: '1978'
+      name: Maynard Smith《性的演化》出版
+      explanation: >-
+        Cambridge University Press。Lehtonen 等人将该书（及其 1971 年文章）作为「因产生雄性而恰好有两倍代价」这一理论的文献来源。[1] 本次未能打开该书论代价的正文页，故不摘句、不补充未核到的页码或原文表述。
+    - year: '1988'
+      name: Kondrashov 提出以有害突变率条件解释性的维持
+      explanation: >-
+        Nature 第 336 卷第 435–440 页。本次只打开期刊摘要与作者单位（Pushchino 的 Research Computer Center）；摘要给出的核心条件是每基因组每代有害突变率大于 1。[4]
+    - year: '1990'
+      name: Hamilton、Axelrod 与 Tanese 综述寄生者共进化与性的维持
+      explanation: >-
+        PNAS 87(9): 3566–3573。本次只打开 PMC 页面上的摘要。摘要把可高达两倍的额外适合度需求与「重组防御以战胜寄生者」联系起来，并称其模型在若干苛刻条件下仍支持性的稳定；正文论证未打开。[3]
+    - year: '2009'
+      name: Otto 发表《性的演化之谜》综述
+      explanation: >-
+        The American Naturalist 第 174 卷增刊第 S1–S14 页，作者署 University of British Columbia 动物学系。文中系统回顾早期模型的漏洞，以及选择随时空变化、有限种群与红皇后等较新进路，并标明经验证据仍然不足。[2]
+    views:
+    - position: >-
+        「两倍代价」首先是一套有明确假设的比较：在雌雄异体、雄性对后代直接投资很少、且雄性之间近乎零和竞争父权等条件下，把资源转化为后代的效率可以恰好差两倍；一旦这些假设放松，代价可以明显高于或低于两倍，而其主要来源应是雄性的产生，而不是基因组稀释
+      consensus_role: >-
+        关于代价本身的主流澄清，已被后续讨论广泛采用；它说明的是需要被补偿的劣势有多大、从何而来，并不自动解释性为何仍普遍
+      evidence:
+        label: 对经典理论假设的概念辨析，辅以图式比较；不是一项新的野外实验测量
+        note: >-
+          Lehtonen 等人明确写到：雄性产生的代价并非总是两倍。「恰好两倍」假定雄性既不妨碍也不帮助雌性生产后代，并把全部生殖努力用于最大化受精次数；若生殖方式偏离这一图景，因雄性而来的代价可以显著偏离两倍。[1]
+          他们把性定义为两个配子与两套基因组的结合，从而也包括同形配子、没有雌雄之分的类群；并指出许多其他代价（重组打乱成功基因型、减数分裂的机制代价、交配失败等）可以在两倍之外叠加。[1]
+          Otto 给出的传递劣势（50% 对 100% 的基因传递）是另一条密切相关、但强调基因传递而非资源分配的表述，她将其标签归于 Bell 1982。[2]
+          Maynard Smith 1978 年原书与 Williams 1975 年原书本次均未打开正文，故不把未核原文的句子写成直接引语。
+      holders:
+      - name: Jussi Lehtonen
+        identity: >-
+          2012 年综述通讯作者，署名为 The Australian National University, Research School of Biology 的 Evolution, Ecology and Genetics；通讯邮箱为 jussi.lehtonen@iki.fi。[1]
+      - name: Michael D. Jennions
+        identity: >-
+          2012 年综述作者，单位同上。[1]
+      - name: Hanna Kokko
+        identity: >-
+          2012 年综述作者，单位同上。[1]
+      argument: >-
+        若不先问「两倍」依赖什么，就很难判断哪一种利益假说真的足够。Lehtonen 等人的澄清是：在许多有分明雌雄的动物里，真正给出那一个「大约两倍」的，是把资源投入很少直接生产后代的雄性；基因组稀释作为两倍代价来源的论证，在这一语境中是错误的，尽管它仍不时出现。[1]
+        与此同时，「恰好两倍」不是对所有生殖系统的默认值。雄性若提供亲代投资，或生殖周期、交配制度偏离零和的父权竞争，代价都可以偏离两倍；同形配子的类群甚至没有「雄性」这一项。代价被说清楚之后，性何以仍然普遍，才成为一个需要同等量级利益来回答的问题，而不是一句口号。[1][2]
+      quotes:
+      - text: >-
+          Explaining the evolution of sex is challenging for biologists. A ‘twofold cost’ compared with asexual reproduction is often quoted. If a cost of this magnitude exists, the benefits of sex must be large for it to have evolved and be maintained.
+        text_zh: 解释性的演化，对生物学家而言是一项挑战。相对于无性繁殖的「两倍代价」常被引用。若代价真有这一量级，性要演化出来并得到维持，其利益就必须很大。
+        attribution: 'Jussi Lehtonen, Michael D. Jennions, and Hanna Kokko, “The many costs of sex,” Trends in Ecology & Evolution 27(3), 2012'
+        locator: >-
+          作者提供的期刊排印 PDF 第 172 页，摘要首段
+        ref: 1
+      - text: >-
+          If a female invests half her reproductive resources into males that, in turn, invest minimally into each offspring sired then, all else being equal, asexuality is exactly twice as efficient at converting resources into descendants (Figure 1a versus 1c).
+        text_zh: 若雌性把一半生殖资源投入雄性，而雄性对所产生的每个后代又投资极少，则在其他条件相同的情况下，无性把资源转化为后代的效率恰好是有性的两倍（图 1a 对 1c）。
+        attribution: 'Lehtonen, Jennions, and Kokko, TREE 27(3), 2012'
+        locator: >-
+          第 173 页，论「雄性是否即（有时为）两倍代价的来源」一节
+        ref: 1
+      - text: >-
+          Twofoldness assumes that males neither hinder nor assist females in offspring production and invest all their reproductive effort into maximising their number of fertilisations. When males play a zero-sum game over paternity, the total number of eggs remains unchanged, no matter how males compete. The cost of sex owing to males can deviate substantially from twofold if reproduction differs from this picture.
+        text_zh: 「恰好两倍」假定雄性既不妨碍也不帮助雌性生产后代，并把全部生殖努力用于最大化受精次数。当雄性在父权上玩的是零和游戏时，无论雄性如何竞争，卵的总数不变。若生殖方式偏离这一图景，因雄性而来的性的代价可以显著偏离两倍。
+        attribution: 'Lehtonen, Jennions, and Kokko, TREE 27(3), 2012'
+        locator: >-
+          第 173 页，小标题 “Is the cost of male production always twofold? No.” 之后
+        ref: 1
+    - position: >-
+        性的主要补偿利益，可能来自在变化的或有限的种群中重建、重新组合可被选择利用的遗传变异——包括有害突变的更有效清除——但较早的「性为了产生变异」论证本身有漏洞，现有模型也尚未单独证明某一机制足以在普遍的两倍代价下维持高水平的性
+      consensus_role: >-
+        遗传与种群遗传进路中影响最大的家族之一，包含多个具体模型；综述的判断是「可能各有部分真实性」，而不是其中任何一个已经结案
+      evidence:
+        label: 理论模型的条件分析，加上有限的经验线索；关键定量条件仍有争议
+        note: >-
+          Otto 指出 Weismann 式论证的两个漏洞：性不必增加变异；选择本身可以建立遗传关联。她回顾：在突变–选择平衡等情形中，性与重组要演化到并维持在可观水平，往往要求适合度曲面具有特定的负曲率（协同上位等）；而现有证据与「负向且适度弯曲的相互作用占多数」并不一致。[2]
+          她随后讨论更现实的条件：选择随时间或空间变化、状态依赖的有性、以及有限种群中的漂移与选择（Hill–Robertson 效应）。在她给出的修饰基因模拟中，即使存在两倍代价、且不存在上位，使性上升到中等偏低频率的等位基因仍可能扩散；但只有两个被选择位点时，使性上升到更高水平的修饰基因，除非代价远小于两倍，否则并不扩散。她认为，若基因组范围内多种选择力叠加，高水平的性在可观代价下演化「看起来合理，但仍有待证明」。[2]
+          Kondrashov 1988 年摘要提出：若每基因组每代有害突变率大于 1，有性种群中更有效的选择可能解释性的演化。全文与该阈值在经验上是否成立，本次都未能从原文核实，故只把这一条件当作摘要中的假说陈述。[4]
+      holders:
+      - name: Sarah P. Otto
+        identity: >-
+          2009 年综述作者，署名为 University of British Columbia 动物学系，地址 6270 University Boulevard, Vancouver, British Columbia V6T 1Z4, Canada。[2]
+      - name: Alexey S. Kondrashov
+        identity: >-
+          1988 年 Nature 论文作者；期刊页面所列单位为 Research Computer Center, Pushchino, Moscow Region, 142292, USSR。本次只打开摘要，未打开全文。[4]
+      argument: >-
+        如果性的代价真有接近两倍，那么「产生变异」必须被说成一种足够强、且在正确方向上的利益。Otto 的分析表明，这件事并不自动成立：在某些适合度曲面上，有性反而减少当前可用的变异，或因打乱成功组合而带来重组负荷。[2]
+        把种群写有限、把选择写成在基因组的许多位点上同时进行，会使「把有利等位基因放到同一染色体、或把有害突变从较好的背景中清出去」变得更有力，这是漂移–选择类模型的吸引力所在。但 Otto 自己把「高水平的性是否因此就能在可观代价下演化」标成尚未证明；Kondrashov 摘要中的突变率阈值是否在自然种群中普遍大于 1，也超出了本次所能核对的范围。把这一家族说成「性的原因已经找到」，并不符合这些文本的限定。[2][4]
+      quotes:
+      - text: >-
+          A sexual parent transmits only 50% of its genes to the next generation, compared with 100% for an asexual parent. Thus, unless sexuals produce twice as many offspring per individual, sexuality suffers from a transmission disadvantage, a problem so acute that it has been labeled the cost of sex (Bell 1982).
+        text_zh: 有性亲本只把 50% 的基因传给下一代，无性亲本则为 100%。因此，除非有性个体的后代数达到无性的两倍，有性就会承受一种传递劣势；这一问题如此尖锐，以致被称作性的代价（Bell 1982）。
+        attribution: 'Sarah P. Otto, “The Evolutionary Enigma of Sex,” American Naturalist 174(S1), 2009'
+        locator: >-
+          作者提供的正式 PDF 第 S1 页，引言第二段
+        ref: 2
+      - text: >-
+          In a homogeneous and static world, where populations remain at stable equilibria under selection, there would almost certainly be no sex.
+        text_zh: 在一个均匀而静止、种群在选择下停留于稳定平衡的世界里，几乎可以肯定不会有性。
+        attribution: 'Otto, American Naturalist 174(S1), 2009'
+        locator: >-
+          第 S11 页，Discussion 首句
+        ref: 2
+      - text: >-
+          The origin and maintenance of sexual reproduction continues to be an important problem in evolutionary biology. If the deleterious mutation rate per genome per generation is greater than 1, then the greater efficiency of selection against these mutations in sexual populations may be responsible for the evolution of sex and related phenomena.
+        text_zh: 有性生殖的起源与维持，仍然是进化生物学中的一个重要问题。若每基因组每代的有害突变率大于 1，那么有性种群中对这些突变的更有效选择，就可能是性及相关现象演化的原因。
+        attribution: 'Alexey S. Kondrashov, “Deleterious mutations and the evolution of sexual reproduction,” Nature 336, 1988'
+        locator: >-
+          Nature 期刊页面上的 Abstract；全文为订阅墙，本次未打开
+        ref: 4
+    - position: >-
+        寄主与寄生者等拮抗物种之间的共进化，可以通过使基因组合的适合度不断翻转，从而选择能重组防御的有性繁殖；这是「红皇后」家族的核心主张，但其所需的选择强度与普遍性仍有限定
+      consensus_role: >-
+        生态与共进化进路中最有影响的假说之一，常被用来解释性在某些自然系统中的维持；综述作者将其列为有条件的机制，而不是已经单独解决悖论的答案
+      evidence:
+        label: 理论模型与综述性讨论；本次对经典 1990 年论文只核到摘要
+        note: >-
+          Otto 把由拮抗物种相互作用诱发的基因组合适合度快速振荡，称为性之演化的红皇后假说，并将这一名称归于 Bell 1982，文献上追溯到 Jaenike 1978、Hamilton 1980 与 Lloyd 1980 等。她同时给出限定：在单倍体模型中，要使连锁不平衡的符号快速循环，选择必须相当强；不过选择不必在两个物种中都强，寄生者中的强选择与寄主中的中等弱选择也可以产生有利于性的快速循环。[2]
+          Hamilton、Axelrod 与 Tanese 1990 年摘要主张，在雄性对后代很少或没有帮助时，有性必须提供可高达两倍的额外平均适合度才能稳定，这一优势或许在于重组防御以战胜众多寄生者；并称对文献的回顾表明，寄生者共进化的预测与已知的性之生态学相符。这些更强的陈述来自摘要，正文中的模型假设与文献回顾本次未能复核。[3]
+      holders:
+      - name: Sarah P. Otto
+        identity: >-
+          同上，University of British Columbia 动物学系。此处作为对红皇后假说条件与限度的综述者，而非该假说的提出者。[2]
+      - name: W. D. Hamilton
+        identity: >-
+          1990 年 PNAS 论文作者之一。本次只打开 PMC 文章页与摘要，未打开带有作者脚注的 PDF，故不写未经该 PDF 核验的个人任职。[3]
+      argument: >-
+        若适合度景观本身因寄生者而不断翻转，那么上一世代成功的基因组合，到下一世代就可能成为负担；能够把防御等位基因重新搭配的有性，便可能获得一种持续的利益。这是红皇后图景最吸引人的地方：它不要求世界在统计上永远「对变异友好」，只要求对抗关系使旧组合不断过时。[2][3]
+        但 Otto 已经指出，要把这种振荡写成足以维持高水平性的选择，对选择强度与位点结构都有要求，并不能从「寄主有寄生者」直接推出「所以性被维持」。Hamilton 等人摘要中的主张需要正文模型来支撑，而该正文本次未能打开。因此，红皇后是一个重要且仍在被检验的假说家族，不是已经结案的唯一答案。[2][3]
+      quotes:
+      - text: >-
+          Darwinian theory has yet to explain adequately the fact of sex. If males provide little or no aid to offspring, a high (up to 2-fold) extra average fitness has to emerge as a property of a sexual parentage if sex is to be stable. The advantage must presumably come from recombination but has been hard to identify. It may well lie in the necessity to recombine defenses to defeat numerous parasites.
+        text_zh: 达尔文理论尚未充分解释性这一事实。若雄性对后代很少或没有帮助，那么有性亲本必须作为一种性质而获得很高的（可高达两倍的）额外平均适合度，性才能稳定。这一优势想来应来自重组，却一直难以指认。它很可能在于：必须重组防御，才能战胜众多寄生者。
+        attribution: 'W. D. Hamilton, R. Axelrod, and R. Tanese, “Sexual reproduction as an adaptation to resist parasites (a review),” PNAS 87(9), 1990'
+        locator: >-
+          PMC 文章页 https://pmc.ncbi.nlm.nih.gov/articles/PMC53943/ 所载 Abstract 前四句；全文 PDF 本次未能打开
+        ref: 3
+    open_parts: >-
+      代价一侧，两倍只是在一组明确假设下的基准，而不是对所有生物的测量结果；不同交配制度、亲代投资与生殖周期会怎样改变总代价，仍需按系统分别估计。[1]
+      利益一侧，变异重建、有害突变清除、红皇后共进化、状态依赖的有性与有限种群中的漂移，都还是并存的假说家族。Otto 认为其中每一种都可能对某些生物为真，但自然种群中关于重组负荷与分离负荷符号、以及生物在多大程度上依自身状态改变有性投入的经验数据仍然太少，尚不足以下结「性的悖论」。[2]
+      本次未能打开 Maynard Smith 1978 年原书论代价的章节，也未能打开 Hamilton 1990 与 Kondrashov 1988 的全文，故这些经典文本中的模型细节与页码不能当作已核对事实。当前比较稳妥的判断是：性常常承受一种可观、有时接近两倍的代价，其维持是一个真正未决的进化问题，而不是某一条假说已经独自解答的问题。
+    references:
+    - id: 1
+      citation: >-
+        Lehtonen, Jussi, Michael D. Jennions, and Hanna Kokko. “The many costs of sex.” Trends in Ecology & Evolution 27, no. 3 (2012): 172–178. https://doi.org/10.1016/j.tree.2011.09.016 . 本次打开并据以摘句的是作者站点提供的期刊排印 PDF：https://www.kokkonuts.org/wp-content/uploads/Lehtonen12b.pdf （7 页，页脚为 172–178）。三位作者均署 Evolution, Ecology and Genetics, Research School of Biology, The Australian National University, Canberra, ACT 0200, Australia。ANU 仓储副本 https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/d0f2d503-0ff3-4af8-83f3-b20db012a343/content 本次因 SSL 中断未能下载。
+      url: https://www.kokkonuts.org/wp-content/uploads/Lehtonen12b.pdf
+    - id: 2
+      citation: >-
+        Otto, Sarah P. “The Evolutionary Enigma of Sex.” The American Naturalist 174, supplement (2009): S1–S14. https://doi.org/10.1086/599084 . 本次打开并据以摘句的是作者提供的正式出版 PDF：https://www.zoology.ubc.ca/~otto/Reprints/Otto2009.pdf （14 页，页码 S1–S14）。作者署 Department of Zoology, University of British Columbia。期刊官方 HTML 本次返回 403，未作为摘句依据。
+      url: https://www.zoology.ubc.ca/~otto/Reprints/Otto2009.pdf
+    - id: 3
+      citation: >-
+        Hamilton, W. D., R. Axelrod, and R. Tanese. “Sexual reproduction as an adaptation to resist parasites (a review).” Proceedings of the National Academy of Sciences 87, no. 9 (1990): 3566–3573. https://doi.org/10.1073/pnas.87.9.3566 . 本次只打开 PMC 文章页与摘要：https://pmc.ncbi.nlm.nih.gov/articles/PMC53943/ （PMC53943）。PNAS 官方 HTML 返回 403，PMC / Europe PMC 的 PDF 未能取得，故不摘正文、不使用未核验的个人单位。
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC53943/
+    - id: 4
+      citation: >-
+        Kondrashov, Alexey S. “Deleterious mutations and the evolution of sexual reproduction.” Nature 336, no. 6198 (1988): 435–440. https://doi.org/10.1038/336435a0 . 本次打开的是 Nature 期刊页面上的摘要与作者单位：https://www.nature.com/articles/336435a0 （全文为订阅墙）。作者单位据该页为 Research Computer Center, Pushchino, Moscow Region, 142292, USSR。
+      url: https://www.nature.com/articles/336435a0
+- id: 2026-12-07-phil-newcomb
+  date: '2026-12-07'
+  category: philosophy
+  title_zh: 在纽科姆悖论里，你应该只拿一只箱子，还是两只都拿？
+  title_en: In Newcomb's problem, should you take only one box, or both?
+  commentary: >-
+    两个都极有吸引力的选择原则在同一个预测故事里互相拆台。问题的价值不在科幻箱子，而在于：当一个行动是好结果的证据、却不是它的原因时，理性究竟听哪一条原则。
+  source_name: 'Nozick, “Newcomb’s Problem and Two Principles of Choice”, in Essays in Honor of Carl G. Hempel (1969)'
+  source_url: https://danielhoek.com/wp-content/uploads/2020/02/Nozick-Newcombs-Problem-and-Two-Principles-of-Choice.pdf
+  author: Robert Nozick
+  source_type: curated
+  tags:
+  - 纽科姆悖论
+  - 决策论
+  - 因果决策
+  - 证据决策
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-07'
+    consensus:
+      label: >-
+        纽科姆问题把占优原则与期望效用原则的冲突变成了一个持久的分歧：因果决策理论通常支持拿两箱，证据决策理论通常支持只拿一箱。双方都有精致的形式化，但哪一种选择才是理性的，至今仍是决策论内部的未决争论，而不是已经有标准答案的谜题
+      note: >-
+        本题主文献为 Robert Nozick，《Newcomb's Problem and Two Principles of Choice》，收入 N. Rescher 等编 Essays in Honor of Carl G. Hempel（1969）。本次打开了两份内容一致的章节扫描 PDF：danielhoek.com 与 pdf.stafforini.com；二者均为 33 页，印刷页码为该文集第 114–146 页（第 2 页页眉为 115，第 1 页页脚标明 N. Rescher et al. (eds.), Essays in Honor of Carl G. Hempel）。引语按此文集页码，不以其他重印页码冒充。文末署 Harvard University；文中注 4 提到他 1963 年在 Princeton University 的未刊博士论文 The Normative Theory of Individual Choice。文首星号注记写明：问题由物理学家 William Newcomb（Livermore Radiation Laboratories, California）构造，Nozick 于 1963 年从其友人、Princeton University Department of Astrophysical Sciences 的 Martin David Kruskal 教授处首次听闻。[1]
+        因果决策理论的经典表述打开的是 David Lewis，《Causal Decision Theory》，Australasian Journal of Philosophy 第 59 卷第 1 期（1981 年 3 月）第 5–30 页；本次打开的是 andrewmbailey.com 提供的期刊扫描 PDF。文中未见作者机构行，故身份只写作该文作者。Lewis 明确把自己算作需要改进决策论的一方，并称与一箱论者的辩论「毫无希望地陷入僵局」。[2]
+        后续 CDT／EDT 争论以 Paul Weirich 撰写的斯坦福哲学百科「Causal Decision Theory」为综述。直播页已打开（首次发布 2008-10-25；实质性修订标为 2024-10-24）；archinfo 建议引用即将归档的 Fall 2026 版（minor correction；archinfo 记最后修改于 2026-07-15）。SEP 是综述，不当成 Nozick 或 Lewis 的原文；其中提到的 Joyce、Ahmed 等论文，除本次已打开者外，不另引未核页码。[3]
+        因此，共识判断依据的是提出该问题的原始论文、一篇把因果决策理论写成系统方案的经典论文，以及一篇权威综述所记录的持续异议。缺少的是能够把「该拿几只箱子」变成已结算事实的实验或定理；这是规范决策论内部的分歧。
+    summary: >-
+      Nozick 的设定是：你对某个存在者预测你选择的能力有极大信心；它过去对你和其他类似的人常常预测正确。面前有两只箱子：透明的（B1）里有 1000 美元；不透明的（B2）里或者有 100 万美元（记为 $M），或者什么也没有。若预测者预料你会两只都拿，它就不把那 100 万放进第二只箱子；若预料你只拿第二只，它就把 100 万放进去。预测先做出，然后你再选择。[1]
+      由此出现两个都显得很强的论证。第一：若我两只都拿，预测者几乎肯定已料到，第二只箱子是空的，我几乎只能得到 1000 美元；若我只拿第二只，它几乎肯定已放入 100 万。所以我应该只拿第二只。第二：预测已经做出，钱要么已经在里面，要么不在，这一事实已经固定。无论钱在不在，两只都拿都比只拿第二只多出那看得见的 1000 美元。所以我应该两只都拿。[1]
+      Nozick 说他把这个问题问过许多朋友和学生，几乎人人都觉得该怎么做「完全清楚明白」，可这些人几乎各占一半，并认为另一半只是在犯傻。他把两条原则分别叫作期望效用原则与占优原则：前者要求选择期望效用最大的行动，后者要求：若相对于世界状态的某个划分，行动 A 弱占优行动 B，则应选 A。纽科姆问题的尖锐处在于，预测与选择在概率上不独立，于是两条原则给出相反的推荐。他自己相信应当两只都拿，但也承认：至此提出的考虑还说服不了一箱论者，而一个充分的解决会比他在文中走得更深；文首注记甚至说，他对自己处理这个问题的尝试并不满意。[1]
+      后来的讨论把这一分歧写成两种决策理论。证据决策理论用给定行动的条件概率计算期望效用，因而在预测可靠时支持一箱；因果决策理论要求期望效用反映行动所引起的结果，而不是仅仅作为证据所指示的结果，因而支持两箱。Lewis 认为，非因果决策理论在纽科姆一类情形里给出了错误答案，它推荐的是一种不理性的「管理消息」政策：去获取关于你无法控制之事的好消息。他同时写明，许多同样理解问题的哲学家并不同意他关于哪一种选择才是理性的判断，而那场辩论「毫无希望地陷入僵局」。斯坦福哲学百科把这一反对意见概括为一箱论的主要理据——一箱者的处境更好——以及因果决策论者的典型回应：纽科姆问题是奖励非理性的特殊情形，一箱者即便致富，一箱本身仍是不理性的。分歧至今仍在。[2][3]
+    definitions:
+    - term: 纽科姆问题（Newcomb's problem）
+      text: >-
+        Nozick 采用并加以讨论的决策问题：一个可靠的预测者已根据对你选择的预测，决定是否在不透明箱子里放入大额款项；透明箱子里有一笔较小的、你可以清楚看见的款项；你必须在「只拿不透明箱子」与「两只都拿」之间选择。问题由 William Newcomb 构造，Nozick 用他的姓氏命名并首次作系统讨论。[1][3]
+    - term: 占优原则（dominance principle）
+      text: >-
+        Nozick 的表述是：若存在对世界状态的一个划分，使得相对于该划分，行动 A 弱占优行动 B，则应实施 A 而非 B。所谓弱占优，是指在每一状态下 A 的后果都不差于 B，并且至少在某一状态下严格更好。在纽科姆问题里，不论 100 万是否已被放入，两箱都比一箱多出那 1000 美元，故两箱占优。[1]
+    - term: 期望效用原则（expected utility principle）
+      text: >-
+        Nozick 的表述是：在可行行动中，人应当实施具有最大期望效用的行动。若用「给定我的选择、预测为真」的条件概率来加权，预测足够可靠时，只拿一箱的期望效用更高。[1]
+    - term: 因果决策理论与证据决策理论（CDT and EDT）
+      text: >-
+        据 SEP 的界定，因果决策理论在计算期望效用时，把行动与结果之间的依赖理解为因果依赖，而不是单纯的证据依赖；证据决策理论则用条件概率来反映一个行动作为证据所改变的期望。在标准的纽科姆问题上，前者支持两箱，后者支持一箱。[2][3]
+    milestones:
+    - year: '1969'
+      name: Nozick 发表对纽科姆问题的系统讨论
+      explanation: >-
+        收入 Essays in Honor of Carl G. Hempel，本次核对的印本为第 114–146 页。文中交代该问题由 William Newcomb 构造，Nozick 于 1963 年首次听闻，并把它写成期望效用原则与占优原则的冲突。[1]
+    - year: '1981'
+      name: Lewis 发表《Causal Decision Theory》
+      explanation: >-
+        Australasian Journal of Philosophy 59(1): 5–30。把纽科姆一类问题作为需要把因果区分写入决策论的理由，提出自己的因果决策理论版本，并记录与一箱论者的争论已陷入僵局。[2]
+    views:
+    - position: 应当两只箱子都拿：预测已经完成，箱子里的内容已经固定，两箱在每一种已经确定的状态下都多出 1000 美元；按因果决策理论，理性的期望效用必须跟踪行动所引起的结果，而不是行动作为证据所指示的结果
+      consensus_role: 因果决策理论中的主流推荐，也是 Nozick 本人明确采取的立场；但即便在充分理解该问题的哲学家中间，它也从未成为没有对手的共识
+      evidence:
+        label: 规范决策论中的原则论证与形式化，不是对人们实际如何选择的心理学结算
+        note: >-
+          Nozick 把「第二论证」写成：存在者已经做出预测，100 万或已放入或未放入，这一情形已经固定；无论钱在不在，两箱都比一箱多 1000 美元。他随后用占优原则的适用条件（状态是否已固定、是否与行动概率独立等）来隔离哪些占优推理合法。他声明「我相信应当拿两只箱子里的东西」，同时又说自己尚未给出令一箱论者信服的解决，并希望问题的发表能引出一个使他不必一再回头的答案。[1]
+          Lewis 把非因果决策理论在纽科姆问题上的推荐直接称为错误，并把它刻画为「管理消息」。他承认许多同行在理解问题之后仍然不同意哪一种选择是理性的，并拒绝在这篇论文里再进行那场「毫无希望地陷入僵局」的辩论。这本身就是分歧仍然存在的一手证据，而不是分歧已经结束的证据。[2]
+          SEP 综述了后来的异议：最常见的批评是 CDT 给出了错误选择；也有人试图在不引入因果原则的情况下仍然得到两箱，或主张培养一箱倾向是理性的、但一箱行动本身仍不理性。这些后来的细分，除已打开的文本外，不当作本题已核原文的独立论证。[3]
+      holders:
+      - name: Robert Nozick
+        identity: 本文作者；文末署 Harvard University。文中注 4 提到其 1963 年 Princeton University 未刊博士论文 The Normative Theory of Individual Choice，已讨论占优原则与期望效用原则的分歧。[1]
+      - name: David Lewis
+        identity: 1981 年 Australasian Journal of Philosophy 论文《Causal Decision Theory》的作者。该印本未见机构署名，故不补写未核的任职。[2]
+      argument: >-
+        两箱论证的力量，来自一个时间上的观察：当你伸手时，不透明箱子里有没有那 100 万，已经是既成事实。你不能通过现在的选择让已经放入的钱消失，也不能让未曾放入的钱出现——除非另外假定逆向因果，或假定预测者是在看你未来的行动（Nozick 说，若有人真这样相信，问题就不存在了，他会只拿第二只箱子）。在预测已经完成、内容已经确定的前提下，两箱相对于一箱是占优的。[1]
+        因果决策理论把这一点写成原则：理性评价的是行动倾向于引起什么，而不是行动预示着什么。Lewis 的诊断是，标准的非因果决策理论在纽科姆一类情形里推荐了一种不理性的政策——通过选择来「管理消息」，以便得到关于你无法控制之事的好消息。只拿一箱会使你更有理由相信「预测者当初把钱放进去了」，但这并不等于你的选择导致了那笔钱被放入。[2]
+        Nozick 自己站在这一边，可他并不把问题写成已经解决。他强调，两个论证的拉力都必须被认真对待，不能只是把其中一方大声再说一遍；他也记录了熟人中几乎对半分开的直觉分裂。因此，两箱论是一条有清楚原则支持的路线，而不是把争议取消掉的最后判决。[1]
+      quotes:
+      - text: >-
+          I believe that one should take what is in both boxes. I fear that the considerations I have adduced thus far will not convince those proponents of taking only what is in the second box. Furthermore I suspect that an adequate solution to this problem will go much deeper than I have yet gone or shall go in this paper.
+        text_zh: >-
+          我相信应当拿两只箱子里的东西。我担心，至此提出的那些考虑还说服不了主张只拿第二只箱子的人。而且我怀疑，对这个问题的一个充分解决，将会比我在本文中已经走到或将要走到的地方更深。
+        attribution: Robert Nozick, Newcomb's Problem and Two Principles of Choice
+        locator: Essays in Honor of Carl G. Hempel（本次打开的章节印本），第 135 页
+        ref: 1
+      - text: >-
+          In a class of somewhat peculiar cases, called Newcomb problems, this noncausal decision theory gives the wrong answer. It commends an irrational policy of managing the news so as to get good news about matters which you have no control over.
+        text_zh: >-
+          在一类相当特殊、被称为纽科姆问题的情形里，这种非因果决策理论给出了错误的答案。它推荐一种不理性的「管理消息」政策，以便获得关于那些你无法控制之事的好消息。
+        attribution: David Lewis, Causal Decision Theory
+        locator: Australasian Journal of Philosophy 59(1) (March 1981)，第 5 页
+        ref: 2
+    - position: 应当只拿不透明的那一只箱子：既然预测几乎肯定正确，只拿一箱几乎肯定得到 100 万，两只都拿则几乎肯定只剩 1000 美元；按以条件概率计算的期望效用，一箱是理性的选择
+      consensus_role: 证据决策理论及许多一箱论者的立场，与两箱论长期对峙；其直观力量来自「这类决策者实际得到的钱更多」，而其争议在于这是否把证据当成了因果
+      evidence:
+        label: 与两箱论同样属于规范论证；「一箱者最终更富」是该问题设定下的推论，不是独立的田野发现
+        note: >-
+          Nozick 把「第一论证」完整写出，并承认它具有很强的直观拉力。若预测者极其可靠，则「我两箱／一箱」与「箱子是空的／里面有 100 万」高度相关，用这些条件概率计算时，一箱的期望效用更高。他同时指出，若正确预测的概率低到例如 0.6，他推测读者仍会选择两箱，因此问题的尖锐性还依赖于「几乎肯定正确」这一设定；但这是用来隔离问题的观察，并不是他本人改持一箱论。[1]
+          SEP 将一箱论的主要理据概括为：一箱者的处境比两箱者更好。因果决策论者的标准回应是：纽科姆问题奖励非理性，一箱者即便成功，一箱本身仍不理性。SEP 也提到，有人主张在预测必然正确时一箱更明显，或试图调和「培养一箱倾向」与「行动时仍应两箱」。这些都表明一箱论不是边缘的口误，而是被持续辩护的一侧；本题不以未打开的 Horgan、Joyce、Ahmed 等论文的页码来加强或削弱它。[3]
+      holders:
+      - name: Robert Nozick
+        identity: 他在该文中系统陈述并认真对待一箱论证，但并不接受它作为自己的结论；此处把他列为论证的原始陈述者，而不是一箱论的代表人物。[1]
+      - name: Paul Weirich
+        identity: 斯坦福哲学百科「Causal Decision Theory」条目作者。直播页与 archinfo 均署此名，未见另附机构行，故不补写未核任职。本题用该条目作为对一箱论及其异议的综述，而不是把 Weirich 本人写成一箱论者。[3]
+      argument: >-
+        一箱论证不需要否认「现在已经无法改变已经放入或未放入的钱」。它要说的是：在你做选择之际，你关于「箱子里有什么」的合理置信，取决于你将如何选择，因为预测者过去一直能预见到与你类似的人会如何选择。若你是那种只拿一箱的人，你就有极强的理由认为 100 万已经在里面；若你是那种两只都拿的人，你就有极强的理由认为箱子是空的。于是，以这些条件概率加权的期望回报，一箱远高于两箱。[1]
+        用 Nozick 列出的原则来说，这正是期望效用原则在状态与行动不独立时给出的推荐。SEP 把它写成：由于预测可靠，给定「一箱」时「预测为一箱」的概率很高，给定「两箱」时「预测为两箱」的概率也很高，故以条件概率计算，一箱的期望效用超过两箱。[1][3]
+        这一论证的核心直觉，是把「哪一类人最终拿到更多的钱」当作理性的相关标准。两箱论者回答说，你无法通过现在的选择引起过去的预测，因此多出来的那 1000 美元是白拿的。一箱论者则认为，拒绝一箱就是拒绝一种几乎肯定让你成为百万富翁的策略，只为了在预测已经「对我们不利」的世界里多拿 1000 美元——而那正是几乎不会发生的世界。双方卡住的地方，正是「证据」与「原因」应在决策中占据何种地位；这个问题没有被 Nozick 的原文关掉，也被 Lewis 明确承认为僵局。[1][2]
+      quotes:
+      - text: >-
+          First Argument: If I take what is in both boxes, the being, almost certainly, will have predicted this and will not have put the $M in the second box, and so I will, almost certainly, get only $1000. If I take only what is in the second box, the being, almost certainly, will have predicted this and will have put the $M in the second box, and so I will, almost certainly, get $M. Thus, if I take what is in both boxes, I, almost certainly, will get $1000. If I take only what is in the second box, I, almost certainly, will get $M. Therefore I should take only what is in the second box.
+        text_zh: >-
+          第一论证：若我拿两只箱子里的东西，该存在者几乎肯定已经预见到这一点，并且不会把那 100 万放进第二只箱子，于是我几乎肯定只能得到 1000 美元。若我只拿第二只箱子里的东西，该存在者几乎肯定已经预见到这一点，并且已经把那 100 万放进第二只箱子，于是我几乎肯定得到 100 万。因此，若我拿两只，我几乎肯定得到 1000 美元；若我只拿第二只，我几乎肯定得到 100 万。所以我应当只拿第二只箱子里的东西。
+        attribution: Robert Nozick, Newcomb's Problem and Two Principles of Choice（陈述一箱论证，非其本人结论）
+        locator: Essays in Honor of Carl G. Hempel（本次打开的章节印本），第 115 页
+        ref: 1
+      - text: >-
+          To almost everyone it is perfectly clear and obvious what should be done. The difficulty is that these people seem to divide almost evenly on the problem, with large numbers thinking that the opposing half is just being silly.
+        text_zh: >-
+          对几乎每一个人来说，该怎么做都是完全清楚明白的。困难在于，这些人在这个问题上似乎几乎各占一半，并且有很多人认为对立的那一半只是在犯傻。
+        attribution: Robert Nozick, Newcomb's Problem and Two Principles of Choice
+        locator: Essays in Honor of Carl G. Hempel（本次打开的章节印本），第 117 页
+        ref: 1
+    open_parts: >-
+      纽科姆问题仍然开放，首先是因为双方接受的「理性」标准就不相同：一个要求行动的评价对已固定的因果结构敏感，一个要求评价对作为证据的条件概率敏感。Nozick 已经表明，若引入逆向因果、或把预测者写成直接看见未来，问题会溶解；标准争论恰好排除这些逃路。后来的文献还讨论医学纽科姆问题、与心理双胞胎进行的囚徒困境、决策不稳定、以及对行动本身赋予概率是否合法等变体——SEP 有综述，但其中多数原论文本次未打开，故不把某一变体写成已经取代了原初分歧。预测从「几乎肯定」变成「必然正确」、或从一次性行动变成「事先培养一种倾向」，也会改变某些人的判断；这些限定本身说明，争议并未收敛到单一答案。
+    references:
+    - id: 1
+      citation: >-
+        Nozick, Robert. “Newcomb's Problem and Two Principles of Choice.” In Essays in Honor of Carl G. Hempel, ed. N. Rescher et al., 114–146 (printed pages in the copies opened). 1969. 本次打开并核对的两份章节扫描 PDF 内容一致：（1）https://danielhoek.com/wp-content/uploads/2020/02/Nozick-Newcombs-Problem-and-Two-Principles-of-Choice.pdf ；（2）https://pdf.stafforini.com/nozick-1969-newcomb-problem-two.pdf 。第 1 页页脚作 “N. Rescher et al. (eds.), Essays in Honor of Carl G. Hempel. All rights reserved.” 引语按此文集页码。文末署 Harvard University.
+      url: https://danielhoek.com/wp-content/uploads/2020/02/Nozick-Newcombs-Problem-and-Two-Principles-of-Choice.pdf
+    - id: 2
+      citation: >-
+        Lewis, David. “Causal Decision Theory.” Australasian Journal of Philosophy 59, no. 1 (March 1981): 5–30. https://doi.org/10.1080/00048408112340011 . 本次打开并据以摘句的是 https://andrewmbailey.com/dkl/Causal_Decision_Theory.pdf （期刊扫描，页码 5–30）。该印本未见作者机构行。
+      url: https://andrewmbailey.com/dkl/Causal_Decision_Theory.pdf
+    - id: 3
+      citation: >-
+        Weirich, Paul. “Causal Decision Theory.” The Stanford Encyclopedia of Philosophy (Fall 2026 Edition, forthcoming archive), Edward N. Zalta & Uri Nodelman (eds.). Live entry opened at https://plato.stanford.edu/entries/decision-causal/ (first published 25 Oct 2008; substantive revision 24 Oct 2024). Archinfo requests citation of https://plato.stanford.edu/archives/fall2026/entries/decision-causal/ once archived, and records a last modification date of 15 Jul 2026. Used as a review of the later CDT vs. EDT debate, not as a substitute for Nozick or Lewis.
+      url: https://plato.stanford.edu/entries/decision-causal/
+- id: 2026-12-07-phil-death
+  date: '2026-12-07'
+  category: philosophy
+  title_zh: 死亡对死者本人是坏事吗？
+  title_en: Is death a harm to the person who dies?
+  commentary: >-
+    死亡把「伤害需要承受者」这条看似自明的要求推到极限：若死者已不存在，伤害还能落在谁身上、落在何时？这不是情绪问题，而是关于伤害、时间与主体的哲学问题。
+  source_name: 'Epicurus, Letter to Menoeceus (tr. Robert Drew Hicks)'
+  source_url: https://classics.mit.edu/Epicurus/menoec.html
+  author: Epicurus
+  source_type: curated
+  tags:
+  - 死亡
+  - 伊壁鸠鲁
+  - 伤害
+  - 剥夺说
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-07'
+    consensus:
+      label: >-
+        伊壁鸠鲁主张死亡「对我们而言什么也不是」，因为当我们存在时死亡尚未到来，死亡到来时我们已不在；当代讨论中，以内格尔 1970 年论文为标志的剥夺说／比较论则成为为「伤害论题」（死亡至少有时对死者是坏事）辩护的主流路径。这是规范性与形而上学争论，不存在实验结算；时机问题、对称论证与死后伤害仍无定论
+      note: >-
+        伊壁鸠鲁原文本次打开的是 Robert Drew Hicks 英译公开本：Internet Classics Archive（任务指定）与英文维基文库同一译本，引语按 Hicks 译文逐字抄录；斯坦福哲学百科「Death」条目中的伊壁鸠鲁引文措辞不同，不以彼冒充 Hicks。[1]
+        卢克莱修的对称论证打开了 William Ellery Leonard 的韵体英译（E. P. Dutton, 1916）：Project Gutenberg EBook #785 全文，以及 Perseus 第三卷对应卡片（标为 lines 931–977）。[2]
+        Thomas Nagel, “Death”, Noûs 4(1) (1970): 73–80 打开了两份 PDF：带 JSTOR 版权页与原刊页码的扫描本，以及 joelvelasco.net 的教学用副本；引语与页码以原刊页码本为准。文首作者行作 Princeton University，不外推其现职。[3]
+        后续图谱以 Steven Luper 撰写的斯坦福哲学百科「Death」为综述（首次发布 2002-05-22；页面标实质性修订 2026-07-28；archinfo 记最后修改 2026-10-09，并建议引用即将归档的 Winter 2026 版）。SEP 把「伤害论题」与剥夺主义、时机难题、卢克莱修对称论证和死后伤害分节处理；SEP 是综述，其伊壁鸠鲁／卢克莱修引文不代替已打开的公开译本。条目页脚将作者联系邮箱指向 trinity.edu，不臆造其现职头衔。[4]
+    summary: >-
+        伊壁鸠鲁在《致美诺凯信件》中要求读者习惯于相信「死亡对我们而言什么也不是」：善恶以觉知（Hicks 译作 awareness）为前提，而死亡是一切觉知的剥夺。因此，正确理解死亡并不会给生命添上无限的时间，而是去掉对不朽的渴求。他接着给出最常被引用的时态论证：死亡是最可怕的恶，却对我们无关，因为「当我们存在时，死亡尚未到来；当死亡到来时，我们已不在」。它对活着的人与已死的人同样不算什么——对前者它尚未发生，后者则已不再存在。[1]
+
+
+        这一论证预设了某种经验主义的伤害观：若一种状态不能被主体经验到，它就不能是对该主体的好坏。追随伊壁鸠鲁的卢克莱修在《物性论》第三卷里把这一思路延伸为对称论证：出生以前那一段永恒的已逝时光对我们什么也不是，自然把这面镜子举向我们死后的未来；既然后者与前者相仿佛，对死亡的恐惧便显得没有根据。[2]
+
+
+        内格尔 1970 年的短文《死亡》把讨论重新集中到一个他称为「自然」的看法上：死亡之所以是一种恶，不是因为死亡状态有什么正面的坏性质，而是因为它终止了生命所包含的那些善——知觉、欲望、活动与思想等如此一般，几乎构成了人的生活本身。恶在于失去生命，而不在于处于死亡、不存在或无意识之中。由此产生两个困难：伤害的主体是谁、它发生在何时；以及为何我们不对称地看待死后的不存在与出生前的不存在。内格尔承认这些困难，但拒绝把「未被经验到的损失就不算损失」当成一般原则。[3]
+
+
+        斯坦福哲学百科把「死亡至少有时对死者是坏事」称为伤害论题（harm thesis），并把为它辩护的比较论路径称为剥夺主义（deprivationism）：判断死亡对某人是好是坏，要比较其实际一生的福利水平与若未在那时死去本会有的一生福利水平。按此标准，死亡并非对每个死者都是坏事（若继续活着会过得更糟，早死甚至可以是总体上的好事）。与此同时，若无法指出死亡究竟在何时使我们变得比否则更糟，伤害论题就会再受压力。时机问题、对称论证的重新表述，以及死后事件能否伤害死者，构成当代文献中仍未关闭的主战场。本条目是哲学争论的地图，不是经验上的已决事实。[4]
+    definitions:
+    - term: 伤害论题（harm thesis）
+      text: >-
+        斯坦福哲学百科的用语，指「死亡至少有时对死者是坏事、并在此意义上伤害他们」。伊壁鸠鲁的论证是反对这一论题最有影响的古典案例；剥夺主义则是为它辩护的主要当代路径。[4]
+    - term: 剥夺说／剥夺主义（deprivationism）
+      text: >-
+        一种为伤害论题作辩护的比较论立场：当死亡对我们是坏事、却并不使我们承受疼痛之类内在恶时，它之所以坏，是因为它使我们无法得到若未死去本会得到的那些内在善。内格尔 1970 年的论文是这一思路的早期代表；名称与更形式的「一生福利水平」比较由后来的综述加以整理。[3][4]
+    - term: 时机难题（timing puzzle）
+      text: >-
+        若死亡对死者是一种伤害，这一伤害在何时使死者变得比否则更糟？斯坦福哲学百科称之为 timing question，并列出路途中的并发论、先前论、随后论、不确定论与无时间论等答复；它特别困扰那种不靠痛苦经验、而靠「失去本可拥有之善」来说明伤害的理论。[3][4]
+    - term: 对称论证（symmetry argument）
+      text: >-
+        卢克莱修提出的思想实验：出生前的不存在与死后的不存在在相关方面对称，而前者并不令我们恐惧，因此后者也不应被视为一种伤害。内格尔与后来的剥夺论者则强调时间方向：死后的时间是死亡使之无法度过的未来，出生并不会使一个已可识别的主体失去一段本属于他的生命。[2][3][4]
+    milestones:
+    - year: 前 4–3 世纪
+      name: 伊壁鸠鲁《致美诺凯信件》中的死亡论证
+      explanation: >-
+        斯坦福哲学百科标出伊壁鸠鲁的生卒年为前 341–前 270。在这封保存下来的信件里，他论证死亡是觉知的剥夺，因而「对我们而言什么也不是」；本题引语依据 Hicks 英译公开本，不把信件的准确写作年份当作已核实事实。[1][4]
+    - year: 前 1 世纪
+      name: 卢克莱修《物性论》第三卷的对称论证
+      explanation: >-
+        卢克莱修在第三卷（Leonard 译本题为 “Folly of the Fear of Death” 一节附近）以出生前的虚无镜像死后的虚无，要求读者承认其间并无可怕之处。本题所据为 Leonard 1916 年韵体英译，不引用本次未打开的 1968 年译本页码。[2]
+    - year: '1970'
+      name: 内格尔发表《死亡》
+      explanation: >-
+        Thomas Nagel, “Death,” Noûs 4(1): 73–80。文章把死亡之恶定位为对生命中诸善的剥夺，并系统讨论主体、时机与出生前／死后不存在的不对称；斯坦福哲学百科称之为关于伤害论题的一篇开创性论文（seminal essay）。[3][4]
+    views:
+    - position: >-
+        死亡对死者本人不是坏事：善恶系于觉知，而死亡到来之时主体已不在；出生前的虚无与死后的虚无相对称，对后者的恐惧没有根据
+      consensus_role: >-
+        这是古典享乐主义对伤害论题最有影响的否定；在当代哲学中它仍被认真讨论，但已不再是默认结论。斯坦福哲学百科把它作为必须回应的论证来重构，而不是当作已被普遍接受的定论
+      evidence:
+        label: 已打开的古典文本加上 SEP 对其前提的重构；不是现代经验研究
+        note: >-
+          伊壁鸠鲁与卢克莱修的原文／公开译本已打开。论证依赖「只有被经验到的苦乐才能构成内在的好坏」以及「主体与死亡在时间上不重叠」等前提；这些前提本身有争议。SEP 指出，若放弃内在享乐主义（例如改采欲望实现论），或承认一物也可以通过「阻止我们得到善」而成为外在的坏，伊壁鸠鲁式推理就会被截断。本次未打开古代评注的希腊原文校勘本，不以记忆补足希腊术语的页码。[1][2][4]
+      holders:
+      - name: Epicurus
+        identity: >-
+          《致美诺凯信件》的作者。本题所据为 Robert Drew Hicks 英译的公开文本（Internet Classics Archive 与 Wikisource）。[1]
+      - name: Lucretius
+        identity: >-
+          《物性论》（De Rerum Natura）作者。本题对称论证所据为 William Ellery Leonard 韵体英译（E. P. Dutton, 1916）。[2]
+      argument: >-
+        伊壁鸠鲁的关键步骤有两层。第一层是价值论的：善与恶「意味着觉知」，死亡则是「一切觉知的剥夺」，因此死亡本身既不是一种痛苦的状态，也不是一种可以落到某个仍能感受的主体身上的坏。第二层是时间上的不相交：当我们在，死亡尚未到来；死亡到来时，我们已不在。所以死亡既不能伤害活人（它还不在），也不能伤害死人（人已不在）。卢克莱修补充了一面镜子：出生以前那整段「已逝的永恒」同样是我们的不存在，却并不使任何人惊慌；若死后的虚无只是这面镜子里的像，把死亡单独说成可怕就失去了根据。需要强调的是，这一路论证针对的是「死亡对死者本人是否为害」，并不自动否认濒死的痛苦、也不否认亲友的悲伤。[1][2]
+      quotes:
+      - text: >-
+          Death, therefore, the most awful of evils, is nothing to us, seeing that, when we are, death is not come, and, when death is come, we are not.
+        text_zh: >-
+          因此，死亡——最可怕的恶——对我们而言什么也不是：因为当我们存在时，死亡尚未到来；当死亡到来时，我们已不在。
+        attribution: 'Epicurus, Letter to Menoeceus, translated by Robert Drew Hicks'
+        locator: >-
+          Internet Classics Archive 公开 HTML（https://classics.mit.edu/Epicurus/menoec.html），译者在文首标明为 Robert Drew Hicks。同一 Hicks 译文亦见于英文维基文库 “Letter to Menoeceus”。斯坦福哲学百科引用同一封信时措辞不同（如 “when we are, death is not, and when death is present, then we are not”），不以 SEP 译文冒充 Hicks。
+        ref: 1
+      - text: >-
+          Look back: Nothing to us was all fore-passed eld / Of time the eternal, ere we had a birth. / And Nature holds this like a mirror up / Of time-to-be when we are dead and gone. / And what is there so horrible appears? / Now what is there so sad about it all?
+        text_zh: >-
+          回望吧：在我们出生之前，那已逝去的永恒时光对我们而言什么也不是。自然把一面镜子举到我们眼前，映出我们死后将至的时光。这里有什么显得如此可怕？这一切又有什么可悲哀的？
+        attribution: 'Lucretius, De Rerum Natura, Book III, translated by William Ellery Leonard (1916)'
+        locator: >-
+          Project Gutenberg EBook #785 HTML（https://www.gutenberg.org/files/785/785-h/785-h.htm），以及 Perseus 同一译本的第三卷卡片（https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0131:book=3:card=931），浏览栏将该卡片标为 lines 931–977；对称段落在该卡片末尾。Perseus 版权行作：Lucretius. De Rerum Natura. William Ellery Leonard. E. P. Dutton. 1916。斜线表示原诗换行。不使用 SEP 所引 1968 年译本（Book III [1968, 114]），该版本次未打开。
+        ref: 2
+    - position: >-
+        死亡可以是对死者的伤害，不是因为死亡状态有某种可被经验的正面恶，而是因为它剥夺了生命中那些本可继续的善
+      consensus_role: >-
+        斯坦福哲学百科将比较论的剥夺主义视为为伤害论题辩护的典型当代路径，并点名内格尔 1970 为早期代表；它在英语死亡哲学中影响极大，但关于「何时受害」以及「何种失去才算伤害」的细节仍有分歧
+      evidence:
+        label: 已打开的 1970 年论文全文，加上 SEP 对剥夺主义与比较论的综述
+        note: >-
+          内格尔原文与页码已按 Noûs 原刊扫描本核对。Feldman 1991、Quinn 1984、Pitcher 1984 等后来被 SEP 列为比较论／先前论相关文献的论文，本次未能打开全文，故不引其页码或未核原文。剥夺主义并不能推出「每一次死亡都是坏事」：SEP 明确给出继续活着会更糟因而早死总体上更好的例子。[3][4]
+      holders:
+      - name: Thomas Nagel
+        identity: >-
+          “Death”（Noûs, 1970）的作者。论文标题下的单位行作 Princeton University。不臆造其此后职务。[3]
+      - name: Steven Luper
+        identity: >-
+          斯坦福哲学百科「Death」条目作者；条目页脚将其联系邮箱指向 trinity.edu。不臆造其现职头衔。[4]
+      argument: >-
+        内格尔先把「死亡」限制为不附带任何意识残存的永久死亡，然后指出：若死亡是一种恶，它不可能出自死亡的正面特征，而只能出自它所剥夺的东西。生命中的善是活着、做某些事、有某些经验；与此不对称的是，若死亡可反对，可反对的是失去生命，而不是处于死亡或无意识之中。这一不对称带来他并不回避的难题：活着的好处可以归给生命中的各个时刻（巴赫比舒伯特活得更长，因而多得了这份好处），但若说莎士比亚到目前为止比普鲁斯特「分到了更大一份死亡之恶」，听起来就不对。伤害的时间不易指定。内格尔还用背叛、背后嘲笑、遗嘱被违背等例子反驳「你不知道就不能伤害你」：许多我们平常承认的不幸，并不要求受害者当时有相应的痛苦体验。关于卢克莱修的对称，他的答复是：出生前与死后虽然都是主体不存在的时间，但死后的时间是「若非那时死去他本会活着」的时间，因而可以说是死亡使之失去的；出生并不使一个已可识别的个体失去任何生命。文章结尾把人的经验描写为没有本质期限的开放未来，因而死亡无论何时到来，都像是对不确定范围之可能善的突然勾销——这是哲学论证，而不是对人类自然寿命的经验断定。[3][4]
+      quotes:
+      - text: >-
+          Clearly if death is an evil at all, it cannot be because of its positive features, but only because of what it deprives us of.
+        text_zh: >-
+          显然，若死亡竟是一种恶，那不可能是因为它具有某种正面的坏性质，而只能是因为它所剥夺的东西。
+        attribution: 'Thomas Nagel, “Death,” Noûs 4(1) (1970)'
+        locator: >-
+          Noûs, Vol. 4, No. 1 (February 1970), p. 74。页码与措辞按带 JSTOR 版权页的扫描 PDF 核对（https://static1.1.sqspcdn.com/static/f/1011404/27295252/1476812053617/Nagel_Death.pdf）；同一文章亦打开了 https://joelvelasco.net/teaching/2330/nagel70-death.pdf。
+        ref: 3
+      - text: >-
+          But if death is an evil, it is the loss of life, rather than the state of being dead, or non-existent, or unconscious, that is objectionable. [...] If death is a disadvantage, it is not easy to say when a man suffers it.
+        text_zh: >-
+          但若死亡是一种恶，可反对的是生命的丧失，而不是处于死亡、不存在或无意识之中的那种状态。[……] 若死亡是一种不利，却不容易说出一个人究竟在何时遭受它。
+        attribution: 'Thomas Nagel, “Death,” Noûs 4(1) (1970)'
+        locator: >-
+          Noûs 4(1) (1970), pp. 74–75。省略号处删去了关于不对称之重要性、以及「巴赫比舒伯特多得了活着的好处」的中间句，不改变前后两句的原文。页码来源同前一则引语。
+        ref: 3
+    open_parts: >-
+      即便接受剥夺说的大方向，关键细节仍未关闭。第一是时机难题：斯坦福哲学百科在并发论、先前论、随后论、不确定论与无时间论之间作了分节综述，没有宣布其中哪一种已经胜出；若坚持「从未使我们在某一时刻变得更糟的东西就不能算伤害」，伤害论题就会重新承压。[4]
+      第二是对称论证的现代形式：问题不再只是「出生前的虚无可不可怕」，而是「若生命既可以向未来延长、也可以在想象中向过去延长，我们重未来而轻过去是否理性」。内格尔给出了一种不对称的辩护，但 SEP 把它列为仍需讨论的保留意见。[3][4]
+      第三是死后伤害：死后发生的诋毁、愿望落空或子女不幸，能否算对死者的伤害，取决于人们是否接受不以当下内在状态为中心的伤害观；SEP 明确指出欲望论路径仍然有争议，并转述了认为这会依赖逆向因果、或要求欲望在事件发生时仍被持有等批评。Partridge 1981、Velleman 1991、Suits 2001 等被点名的论文本次未打开全文，细节以 SEP 综述为准。[4]
+      第四，死亡之恶有多大、是否「无论何时到来都是一种恶」，以及极端长寿或不死是否反而更好，涉及内格尔与（SEP 所介绍的）Williams 等人的后续争论；Williams 的原文本次未打开，故不引其页码。[3][4]
+    references:
+    - id: 1
+      citation: >-
+        Epicurus. Letter to Menoeceus. Translated by Robert Drew Hicks. Internet Classics Archive, MIT. https://classics.mit.edu/Epicurus/menoec.html . The same Hicks translation was also opened at English Wikisource, “Letter to Menoeceus,” https://en.wikisource.org/wiki/Letter_to_Menoeceus . Quotations follow Hicks’s wording.
+      url: https://classics.mit.edu/Epicurus/menoec.html
+    - id: 2
+      citation: >-
+        Lucretius (Titus Lucretius Carus). Of the Nature of Things (De Rerum Natura), Book III. A metrical translation by William Ellery Leonard. E. P. Dutton, 1916. Project Gutenberg EBook #785, HTML text: https://www.gutenberg.org/files/785/785-h/785-h.htm . The same wording of the prenatal/posthumous “Look back” passage was checked in the Perseus Digital Library card for Book III, lines 931–977: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0131:book=3:card=931 .
+      url: https://www.gutenberg.org/files/785/785-h/785-h.htm
+    - id: 3
+      citation: >-
+        Nagel, Thomas. (1970). Death. Noûs, 4(1), 73–80. https://www.jstor.org/stable/2214297 (JSTOR record printed on the scanned PDF). Page numbers and quotations were checked against the JSTOR-origin scan opened at https://static1.1.sqspcdn.com/static/f/1011404/27295252/1476812053617/Nagel_Death.pdf ; a teaching copy of the same article was also opened at https://joelvelasco.net/teaching/2330/nagel70-death.pdf . The 1970 byline gives the author’s affiliation as Princeton University.
+      url: https://static1.1.sqspcdn.com/static/f/1011404/27295252/1476812053617/Nagel_Death.pdf
+    - id: 4
+      citation: >-
+        Luper, Steven. “Death.” The Stanford Encyclopedia of Philosophy (Winter 2026 Edition, forthcoming archive), Edward N. Zalta & Uri Nodelman (eds.). Live entry opened at https://plato.stanford.edu/entries/death/ (first published 22 May 2002; substantive revision 28 July 2026; archinfo records last modification on 9 October 2026). Archinfo requests citation of https://plato.stanford.edu/archives/win2026/entries/death/ once archived. Used as a review, not as a substitute for the opened Epicurus, Lucretius, or Nagel texts.
+      url: https://plato.stanford.edu/entries/death/
+- id: 2026-12-07-psych-bystander
+  date: '2026-12-07'
+  category: psychology
+  title_zh: 为什么紧急情况下旁观者越多，人们反而越不一定伸出援手？（旁观者效应）
+  title_en: Why do people often fail to help in an emergency when others are present? (The bystander effect)
+  commentary: >-
+    紧急时刻「人多更安全」的直觉，与「人多反而不一定有人出手」的观察互相冲突。旁观者效应迫使人们把援助理解为一种社会情境中的决策，而不是单纯的性格或冷漠。
+  source_name: 'Darley & Latané, “Bystander Intervention in Emergencies: Diffusion of Responsibility” (1968)'
+  source_url: https://pdf.stafforini.com/darley-1968-bystander-intervention-emergencies.pdf
+  author: John M. Darley and Bibb Latané
+  source_type: curated
+  tags:
+  - 旁观者效应
+  - 责任分散
+  - 亲社会行为
+  - 社会心理
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-07'
+    consensus:
+      label: >-
+        在实验室与现场实验中，他人在场通常会降低单一个体伸出援手的可能性，这一「旁观者效应」已有大量重复证据；2011 年的元分析给出小到中等的总体效应，同时表明该效应并非在所有紧急情境中同样强，在某些明确危险、有加害者在场的情境中会减弱甚至方向反转。关于吉诺维斯案「38 名目睹而不作为的证人」的流行叙述，后来的档案研究认为得不到现有证据支持，但这一点并不自动推翻实验传统本身
+      note: >-
+        开创实验打开的是 John M. Darley 与 Bibb Latané, “Bystander Intervention in Emergencies: Diffusion of Responsibility,” Journal of Personality and Social Psychology 8(4) (1968): 377–383。已核对文首刊名、卷期与页码，确认其为该刊 1968 年文本；作者单位行为 New York University 与 Columbia University。关键百分数与表 1 已对照 PDF 原页目视核对，因文字提取对姓名有 OCR 误读（如把 Darley 认成 BARLEY），引语不以错误 OCR 为准。[1]
+        效应的范围与调节因素以 Peter Fischer、Joachim I. Krueger 等, “The Bystander-Effect: A Meta-Analytic Review on Bystander Intervention in Dangerous and Non-Dangerous Emergencies,” Psychological Bulletin 137(4) (2011): 517–537 为准。打开的是一篇完整的已发表论文副本（至参考文献与收稿日期），与 University of Regensburg 仓储记录中的书目与摘要一致；仓储页本身标注 full_text_status: none，未提供另一份官方 PDF。作者注中的单位已按原文抄录。[2]
+        关于吉诺维斯新闻故事的历史纠正，打开了 Rachel Manning、Mark Levine 与 Alan Collins, “The Kitty Genovese Murder and the Social Psychology of Helping: The Parable of the 38 Witnesses,” American Psychologist 62(6) (2007): 555–562。作者单位行为 University of the West of England, Bristol 与 Lancaster University。三人明确把「稳健的旁观者研究传统」与「38 名证人的故事」区分开来，并声明质疑该故事并不使干预实验传统失效。[3]
+    summary: >-
+        1968 年，Darley 与 Latané 报告了一项旨在把「紧急情境中他人在场如何改变援助」从道德责备改写成可检验机制的实验。被试是纽约大学导论心理学课的学生，他们以为自己在通过内部通话系统与一两名或四名其他同学讨论大学生活；实际上其他声音是录音。讨论中，一名「参与者」开始发出类似癫痫发作的呼救，随后被切断。操纵的自变量是被试以为还有多少人同时听见这次紧急情况；因变量是他们向实验者报告的速度。表 1 显示：在二人组（被试与「受害者」）中，13 名被试里有 85% 在发作被切断前作出报告，平均用时 52 秒；在三人组中，26 名被试里这一比例为 62%，平均 93 秒；在六人组（另有四名「旁观者」）中，13 名被试里只有 31% 在切断前报告，平均 166 秒。二人组中每个人后来都报告了；六人组中最终报告的也只有 62%。作者把这一模式解释为责任分散：只有一人在场时，帮助若要发生就必须来自他；他人在场则使责任、潜在责备以及「也许已有人去帮忙了」的推测被摊薄。[1]
+
+
+        2011 年，Fischer、Krueger 等人对 1960 年代至 2010 年的文献做了定量元分析（固定效应模型：105 个独立效应量，七千余名参与者），总体效应为 Hedges’ g = −0.35（95% 置信区间 [−0.40, −0.29]），随机效应模型为 −0.33，作者称之为小到中等。效应量显著异质，因而调节分析是必要的。一个关键结果是：旁观者效应在被知觉为危险的情境中减弱；在「恶徒行径」（villain acts）以及有加害者在场的编码类别中，点估计甚至转为正值（分别是 g = 0.29 与 g = 0.24），亦即他人在场并不抑制帮助、在这些子集中反而与更多帮助相连。对干预者而言代价是身体性的时候，抑制效应也接近消失（g = −0.06，报告为不显著）。这与作者所依据的唤醒—代价—报酬模型一致：危险事件更快、更清楚地被认作真正的紧急情况，从而提高唤醒并促进帮助；在某些情境中，其他在场者还会被看成可提供体力支援的资源。元分析还发现，真实的、未受「假装无动于衷」指令的旁观者，其抑制效应小于被动的同盟者或仅被暗示存在的旁观者；实验室研究的效应略大于现场研究。[2]
+
+
+        这一研究传统的公共起源，常被说成 1964 年 Kitty Genovese 在纽约遇刺、据称 38 名邻居目睹却无人干预。Darley 与 Latané 1968 年论文正是以《纽约时报》这一叙述开篇的（并引用 Rosenthal, 1964）。后来的研究提醒：不应把报纸故事当作已核实的事实。Manning、Levine 与 Collins（2007）根据庭审记录、相关法律文件以及地方史研究者 Joseph De May Jr. 的整理指出：并无证据支持「存在 38 名目击证人」「证人目睹了谋杀」或「证人一直没有行动」这些流行说法；他们同时强调，这并不使旁观者实验传统失效。Fischer 等人在脚注中也写明，吉诺维斯案中旁观者的确切人数、所见与解释「仍有争议」。[1][2][3]
+    definitions:
+    - term: 旁观者效应（bystander effect）
+      text: >-
+        Fischer 等人给出的操作性界定是：在临界情境中，若有被动旁观者在场，个体提供帮助的可能性会下降。该现象由 Darley 与 Latané 1968 年的实验传统确立，名称与教科书表述后来才固定下来。[1][2]
+    - term: 责任分散（diffusion of responsibility）
+      text: >-
+        Darley 与 Latané 用来解释其实验结果的核心机制：当若干观察者同时在场时，干预的责任被分摊，而不再单独落在任何一人身上，结果可能是谁也不上前。Fischer 等人转述后来更完整的过程清单时，还列入评价顾虑（evaluation apprehension）与多元无知（pluralistic ignorance）；后两者的原始表述见于本次未打开的 1970 年书，本题只按 2011 年元分析的转述使用，不引该书页码。[1][2]
+    - term: 唤醒—代价—报酬模型（arousal-cost-reward model）
+      text: >-
+        Fischer 等人用来解释「危险情境中旁观者效应减弱」的理论框架：危险紧急事件被更快、更清楚地识别为真正的紧急情况，从而引起更高的唤醒，并因此带来更多帮助；此时其他在场者还可能被看成体力上的支持，而不是单纯分摊责任的竞争对手。[2]
+    milestones:
+    - year: '1964'
+      name: 吉诺维斯遇刺与「38 名证人」新闻叙述
+      explanation: >-
+        Darley 与 Latané 1968 年论文以《纽约时报》对 Kitty Genovese 遇刺的报道为引入（称至少 38 名证人目睹攻击且无人试图干预，并引 Rosenthal, 1964）。Manning、Levine 与 Collins（2007）随后论证，这一作为现代寓言流传的故事得不到现有档案与庭审证据的支持。[1][3]
+    - year: '1968'
+      name: Darley 与 Latané 的癫痫发作实验
+      explanation: >-
+        “Bystander Intervention in Emergencies: Diffusion of Responsibility,” JPSP 8(4): 377–383。用内部通话、录音「发作」和操纵「以为在场的人数」，给出他人在场降低个体报告速度与可能性的实验证据，并提出责任分散解释。[1]
+    - year: '2007'
+      name: Manning、Levine 与 Collins 重审「38 名证人」故事
+      explanation: >-
+        American Psychologist 62(6): 555–562。文章区分稳健的旁观者研究传统与吉诺维斯案的流行叙述，认为后者在证人人数、是否目睹谋杀、是否始终不作为三点上均缺乏证据，但并不因此否定实验传统。[3]
+    - year: '2011'
+      name: Fischer 等人的元分析
+      explanation: >-
+        Psychological Bulletin 137(4): 517–537（Online First：2011-05-02）。综合至 2010 年的文献，报告总体 g ≈ −0.35，并系统检验危险程度、加害者在场、干预代价等调节因素，包括在部分危险情境中出现非负甚至方向相反的效应。[2]
+    views:
+    - position: >-
+        他人在场会通过责任分散降低个体在紧急情境中伸出援手的速度与可能性；旁观者的无动于衷不必解释成冷漠或人格缺陷
+      consensus_role: >-
+        这是该领域的经典起点，并在此后数十年的实验与教科书中被广泛接受；2011 年元分析仍然把它作为有待限定、而非废弃的总体现象
+      evidence:
+        label: 1968 年同行评议实验全文，样本与设计清楚，但生态效度与刺激的模拟性质需标明
+        note: >-
+          主比较的三人组样本来自纽约大学课程要求下的本科生；表 1 的三人组规模条件分别只有 13、26、13 人。紧急情况是录音模拟的「癫痫发作」，被试无法看到其他「旁观者」。作者在讨论中根据事后印象认为未报告者并非已经决定不帮忙，而仍处于冲突之中；这是质性印象，不是单独的统计检验。Latané 与 Darley 1970 年的书本次未打开，三阶段决策模型的细节不以该书页码引用。[1]
+      holders:
+      - name: John M. Darley
+        identity: >-
+          1968 年论文第一作者；文首单位行作 New York University。[1]
+      - name: Bibb Latané
+        identity: >-
+          1968 年论文第二作者；文首单位行作 Columbia University。姓名在原文中带锐音符（Latané）。[1]
+      argument: >-
+        实验的设计刻意去掉「看得见其他旁观者如何反应」这一因素：每个被试独自坐在隔间里，只能通过内部通话听见声音，且在「发作」开始后无法与他人通话。即便如此，仅仅以为还有别人也听见，就足以降低报告率、拖慢报告速度。二人组与六人组在「是否在切断前报告」上的差异达到作者报告的 χ² = 7.91，p < .02；速度分数的组效应为 F = 8.09，p < .01。作者反对用「冷漠、异化、失范」来概括真实紧急事件中的不作为，摘要的结束句把解释指向「旁观者对其他观察者的反应」，而不是对受害者的无动于衷。讨论部分补充：许多未报告的被试表现出紧张（手颤、出汗），并询问受害者是否已得到照料——若仅用冷漠，很难安置这些观察。[1]
+      quotes:
+      - text: >-
+          This experiment suggests that the explanation may lie more in the bystander's response to other observers than in his indifference to the victim.
+        text_zh: >-
+          本实验表明，解释可能更多地在于旁观者对其他观察者的反应，而不在于他对受害者的冷漠。
+        attribution: 'John M. Darley and Bibb Latané, “Bystander Intervention in Emergencies: Diffusion of Responsibility,” JPSP 8(4) (1968), abstract, p. 377'
+        locator: >-
+          Journal of Personality and Social Psychology, 1968, Vol. 8, No. 4, p. 377（文首摘要末句）。文字已对照打开的 PDF 第 1 页目视核对。PDF 来源：https://pdf.stafforini.com/darley-1968-bystander-intervention-emergencies.pdf 。
+        ref: 1
+      - text: >-
+          Every one of the subjects in the two-person groups, but only 62% of the subjects in the six-person groups, ever reported the emergency.
+        text_zh: >-
+          二人组中的每一名被试最终都报告了这一紧急情况，而六人组中这样做的只有 62%。
+        attribution: 'Darley and Latané, JPSP 8(4) (1968), Results, p. 380'
+        locator: >-
+          同刊 p. 380，表 1 下方正文首句。表 1 同时给出切断前的报告率：二人组 85%（N = 13，平均 52 秒），三人组 62%（N = 26，平均 93 秒），六人组 31%（N = 13，平均 166 秒）；注记为 χ² = 7.91，p < .02，速度分数 F = 8.09，p < .01。已对照 PDF 原页核对。
+        ref: 1
+    - position: >-
+        旁观者效应作为总体现象是存在的，但强度随情境而变：在明确危险、有加害者、干预具有身体代价、或其他在场者可被当作体力支援时，抑制效应会减弱，在部分子集中甚至反向
+      consensus_role: >-
+        这是 2011 年元分析的核心限定，被用来修正「他人在场总是抑制帮助」的简单教科书公式；它并不否认经典效应，而是给出其边界
+      evidence:
+        label: 覆盖至 2010 年、含 105 个独立效应量的同行评议元分析全文
+        note: >-
+          总体效应在固定与随机效应模型中接近（g = −0.35 与 −0.33），Trim-and-Fill 未再填补研究，作者认为发表偏倚不太可能扭曲主要结论；但他们也承认未能检索到大量未发表研究，对「废纸篓效应」的控制并不理想。危险、加害者在场、干预代价等调节变量彼此相关，作者用分层比较来检查混淆，并报告在所做的比较中，高危险情境的抑制效应一律小于低危险情境。实验室效应只是「边缘地」大于现场研究，不能把全部现象还原为实验室人工制品；即便如此，实验室与真实暴力现场仍有距离。[2]
+      holders:
+      - name: Peter Fischer
+        identity: >-
+          2011 年元分析的通讯作者。作者注作 Department of Psychology, University of Regensburg, Regensburg, Germany；通信地址作 Department of Experimental Psychology, Social and Organizational Psychology, University of Regensburg。[2]
+      - name: Joachim I. Krueger
+        identity: >-
+          2011 年元分析第二作者。作者注作 Department of Cognitive, Linguistic, and Psychological Sciences, Brown University。[2]
+      argument: >-
+        若只看总平均，他人在场仍然与更少的个体帮助相连。真正改变图景的是调节分析。按紧急危险编码：低危险／非紧急情境 g = −0.47（k = 22），「受害者处于危险」g = −0.30（k = 65），「恶徒行径」则转为 g = 0.29（k = 14）。按加害者是否在场：不在场 g = −0.41（k = 87），在场 g = 0.24（k = 18）。按干预者付出的代价：非身体性 g = −0.44（k = 79），身体性 g = −0.06（k = 20，报告为不显著）。作者的理论解释是：危险使情境更少歧义，从而提高唤醒、促进帮助；当干预需要体力时，其他在场的人可以被重新理解为支援而非责任的稀释剂。与此一致，真实、naive 的旁观者带来的抑制（g = −0.23）小于受命装成无动于衷的同盟者（g = −0.57）或仅仅被暗示存在的旁观者（g = −0.47）；在危险情境的进一步分析中，真实旁观者甚至与更多帮助相连（文中报告 g = 0.21）。这些数字描述的是已发表与部分未发表实验的加权平均，不是对某一现场案件的还原。[2]
+      quotes:
+      - text: >-
+          The bystander effect was attenuated when situations were perceived as dangerous (compared with non-dangerous), perpetrators were present (compared with non-present), and the costs of intervention were physical (compared with non-physical).
+        text_zh: >-
+          当情境被知觉为危险（相对于非危险）、有加害者在场（相对于不在场）、以及干预的代价是身体性的（相对于非身体性）时，旁观者效应减弱。
+        attribution: 'Fischer, Krueger, et al., Psychological Bulletin 137(4) (2011), abstract, p. 517'
+        locator: >-
+          Psychological Bulletin, 2011, Vol. 137, No. 4, p. 517 摘要。打开的完整论文副本：https://pressbooks.nebraska.edu/app/uploads/sites/601/2026/11/Fischer-et-al.-2011-The-bystander-effect-A-meta-analytic-review-on-bystander-interevention-in-dangerous-and-non-dangerous-emergencies.pdf （刊出信息与 DOI 10.1037/a0023304 与 University of Regensburg 记录 https://epub.uni-regensburg.de/64801/ 一致）。
+        ref: 2
+    - position: >-
+        吉诺维斯案中「38 名目睹谋杀却一直不作为的证人」这一流行故事缺乏证据；它作为现代寓言影响了公共想象和教科书，但与旁观者实验传统不是同一件事
+      consensus_role: >-
+        这是针对公共叙事与教科书引入语的历史纠正，不是对实验室效应的否定；Fischer 等人也把证人人数与所见当作仍有争议的问题来加注
+      evidence:
+        label: 2007 年《美国心理学家》论文全文，依据庭审记录与既有地方史研究
+        note: >-
+          Manning 等人自己的关键判断写在摘要里，并在正文中展开 De May 的若干具体订正（并非所有「38 人」都是目击证人、有证人称第一次袭击后已有人报警、可见时间只有片刻、袭击是两次而非三次、第二次发生在建筑物内等）。这些订正有一部分转述自 Joseph De May Jr. 的整理及后来的新闻报道，本题未再独立打开 1964 年的报纸原文或完整庭审档案，故不把未核页的档案细节写成已由我们直接读过的一手材料。作者明确拒绝由故事的不准确推出「旁观者效应不存在」。[3]
+      holders:
+      - name: Rachel Manning
+        identity: >-
+          2007 年论文第一作者、通讯作者。作者注作 School of Psychology, University of the West of England, Bristol, England。[3]
+      - name: Mark Levine
+        identity: >-
+          2007 年论文第二作者。作者注作 Department of Psychology, Lancaster University, Lancaster, England。[3]
+      - name: Alan Collins
+        identity: >-
+          2007 年论文第三作者。作者注同作 Department of Psychology, Lancaster University, Lancaster, England。[3]
+      argument: >-
+        Darley 与 Latané 的实验有其独立的程序与数据，并不逻辑上依赖于吉诺维斯案的每一个新闻细节。需要分开的是另一件事：那桩案件如何被写成「38 人在公寓里看完一场街上的谋杀、却无人报警」。Manning 等人检查了他们所能见到的庭审记录与法律文件，并借助 De May 对原报道措辞的校对，认为流行叙述的三个支柱——确有 38 名证人、他们目睹了谋杀、他们始终没有行动——都得不到现有证据的支持。例如，他们写到：庭审中从俯瞰 Austin Street 的公寓传召的证人是五名，其中三名是看见 Genovese 与袭击者在一起的目击证人；第二次也是致命的袭击发生在楼栋楼梯间，庭审证人都看不见。他们把这个故事称作限制了帮助研究想象空间的「现代寓言」，同时声明：发现故事与证据不合，既不使旁观者干预的研究传统失效，也不等于断言人们在本当且能够干预的严重事件中不会袖手旁观。[1][3]
+      quotes:
+      - text: >-
+          Using archive material, the authors show that there is no evidence for the presence of 38 witnesses, or that witnesses observed the murder, or that witnesses remained inactive.
+        text_zh: >-
+          借助档案材料，作者表明：并无证据支持存在 38 名证人，或证人目睹了谋杀，或证人一直没有行动。
+        attribution: 'Rachel Manning, Mark Levine, and Alan Collins, American Psychologist 62(6) (2007), abstract, p. 555'
+        locator: >-
+          American Psychologist, September 2007, Vol. 62, No. 6, p. 555 摘要。打开的 PDF：https://www.csun.edu/~drnancyb/Kitty%20Genovese.pdf 。Lancaster 仓储记录页（https://eprints.lancs.ac.uk/id/eprint/3591/）确认了期刊与页码，但该库本身不提供全文。
+        ref: 3
+    open_parts: >-
+      元分析已经表明「他人在场总是让人更不帮忙」过于简单，但调节效应的机制仍未完全分清。责任分散、评价顾虑与多元无知在不同危险程度中如何相对权重，2011 年的综述承认文献在过程理论上并不统一；Latané 与 Darley 1970 年的书本次未打开，不能当作已核对的过程模型原文。[2]
+      实验室与现场的差距也还在。Fischer 等人报告实验室效应只是边缘地更大，并强调高危险、需要体力干预的事件更难在实验室里真实再现；把元分析中「恶徒行径」子集的正向效应直接外推到所有真实暴力现场，证据并不够。[2]
+      未发表研究的数量仍然偏少，尽管 fail-safe N 与漏斗图没有给出发表偏倚的明确迹象。至于吉诺维斯案，Manning 等人提供的是对流行叙事的纠正，而不是一份已穷尽所有可能证人的新的法庭调查；案件的若干细节在他们自己的叙述中也仍依赖间接来源。[2][3]
+    references:
+    - id: 1
+      citation: >-
+        Darley, John M., and Bibb Latané. (1968). Bystander intervention in emergencies: Diffusion of responsibility. Journal of Personality and Social Psychology, 8(4), 377–383. The opened file is a scan of this JPSP article: https://pdf.stafforini.com/darley-1968-bystander-intervention-emergencies.pdf . Author affiliations on the first page are New York University (Darley) and Columbia University (Latané).
+      url: https://pdf.stafforini.com/darley-1968-bystander-intervention-emergencies.pdf
+    - id: 2
+      citation: >-
+        Fischer, Peter, Joachim I. Krueger, Tobias Greitemeyer, Claudia Vogrincic, Andreas Kastenmüller, Dieter Frey, Moritz Heene, Magdalena Wicher, and Martina Kainbacher. (2011). The bystander-effect: A meta-analytic review on bystander intervention in dangerous and non-dangerous emergencies. Psychological Bulletin, 137(4), 517–537. https://doi.org/10.1037/a0023304 . Online First 2 May 2011. Full published text opened from https://pressbooks.nebraska.edu/app/uploads/sites/601/2026/11/Fischer-et-al.-2011-The-bystander-effect-A-meta-analytic-review-on-bystander-interevention-in-dangerous-and-non-dangerous-emergencies.pdf . Bibliographic record (including abstract) also opened at the University of Regensburg repository, https://epub.uni-regensburg.de/64801/ , which lists full_text_status as none.
+      url: https://pressbooks.nebraska.edu/app/uploads/sites/601/2026/11/Fischer-et-al.-2011-The-bystander-effect-A-meta-analytic-review-on-bystander-interevention-in-dangerous-and-non-dangerous-emergencies.pdf
+    - id: 3
+      citation: >-
+        Manning, Rachel, Mark Levine, and Alan Collins. (2007). The Kitty Genovese murder and the social psychology of helping: The parable of the 38 witnesses. American Psychologist, 62(6), 555–562. https://doi.org/10.1037/0003-066X.62.6.555 . PDF opened at https://www.csun.edu/~drnancyb/Kitty%20Genovese.pdf . Author notes list the University of the West of England, Bristol (Manning) and Lancaster University (Levine and Collins).
+      url: https://www.csun.edu/~drnancyb/Kitty%20Genovese.pdf
+- id: 2026-12-07-psych-whorf
+  date: '2026-12-07'
+  category: psychology
+  title_zh: 我们所使用的语言，会决定或塑造我们的思维方式吗？（萨丕尔—沃尔夫假说）
+  title_en: Does the language we speak determine or shape how we think? (The Sapir–Whorf hypothesis)
+  commentary: >-
+    语言是最日常的认知工具，却很少被当成可能改变思维本身的东西。强决定论与弱相对论之争的价值，在于它把「范畴如何进入知觉与判断」变成可以检验的问题。
+  source_name: 'Whorf, “Science and Linguistics” (1940)'
+  source_url: https://web.mit.edu/allanmc/www/whorf.scienceandlinguistics.pdf
+  author: Benjamin Lee Whorf
+  source_type: curated
+  tags:
+  - 语言相对性
+  - 萨丕尔-沃尔夫
+  - 认知
+  - 颜色知觉
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-07'
+    consensus:
+      label: >-
+        「语言完全决定思想与行动」的强沃尔夫观点在领域内早已被放弃；语言在语义上的差异并非毫无约束。与此同时，较弱的语言相对论——语言范畴可以在线地、有条件地塑造知觉辨别、相似判断以及对空间、时间等域的习惯性思考——仍是活跃的实验研究方向，证据在颜色等域较为具体，但效应的范围、稳定性和机制仍有争议
+      note: >-
+        沃尔夫的原始表述打开的是 “Science and Linguistics” 的重印 PDF（文内注记：Reprinted from Technol. Rev., 42:229–231, 247–248, no. 6, April 1940）。该副本带有 “Figure 9” 等编号，版式与后来收入 John B. Carroll 所编 Language, Thought, and Reality 的篇目一致；引语按本次打开的文本逐字抄录，不借用 Kay 与 Kempton 所引 1956 年文集中与此略有出入的句子，也不使用本次未能清晰利用的 Internet Archive 扫描页码。[1]
+        经验研究与对假说的分拆，以 Paul Kay 与 Willett Kempton, “What Is the Sapir-Whorf Hypothesis?,” American Anthropologist 86(1) (1984): 65–79 为准。文末作者介绍：Kay 为 University of California, Berkeley 语言学系教授；Kempton 为 Michigan State University 人类学系兼职助理教授、Family Energy Project 研究助理（均为 1984 年所印）。Berlin 与 Kay 1969 年的《基本颜色词》本次未打开全书，只按该文对其结论的转述使用，不引 1969 年原书页码。[2]
+        百科综述打开了 Lera Boroditsky, “Linguistic Relativity,” Encyclopedia of Cognitive Science (Nature Publishing Group, 2003)，作者行作 Massachusetts Institute of Technology；打开了斯坦福课程副本与作者站点上的同一条目 PDF。[3]
+        更晚的颜色辨别实验打开了 Jonathan Winawer 等人, “Russian blues reveal effects of language on color discrimination,” PNAS 104(19) (2007): 7780–7785。作者单位按论文脚注抄录（MIT、UCLA、Smith-Kettlewell、Stanford 等）；完整 PDF 与 PMC 页面（PMC1876524）均已打开。论文侧栏中引用的批评性文字未在本次独立打开其原书，故不作为该批评者的直接引语。[4]
+    summary: >-
+        1940 年，Benjamin Lee Whorf 在《科学与语言学》中反对一种他称为「自然逻辑」的常识：语言只是把已经先于语言形成的思想表达出来，而思维的规律对一切观察者都相同。相反，他认为每种语言的语法不只是发声的工具，而是「塑造观念的东西」，是个人心智活动的程序与指南。我们是「沿着母语所划定的界线来分割自然的」；世界呈现为必须由心智——而且主要是由我们心智中的语言系统——加以组织的「万花筒式印象之流」。他由此提出一条「相对性」原则：若观察者的语言背景不同、又无法被校准，同一物理证据并不保证导向同一幅宇宙图景。[1]
+
+
+        后世所谓「萨丕尔—沃尔夫假说」并不是沃尔夫本人使用的固定公式。Kay 与 Kempton（1984）采用 Roger Brown 对 Eric Lenneberg 1953 年工作的概括，把争论拆成两条可被经验处理的命题：第一，语言系统的结构差异通常会伴随说话者在非语言认知上的某种差异；第二，母语结构强烈影响或完全决定学习者将获得的世界观。他们还指出，解释者常常默认第三条——不同语言的语义系统可以不受约束地变化。关于颜色词，他们接受 Kay 与 McDaniel（1978）一路的结论，认为 1969 年 Berlin 与 Kay 的《基本颜色词》之后，跨语言颜色分类受到视觉神经生理等约束，「不受约束的语义相对论」已被削弱。与此同时，他们报告了一项更敏感的检验：英语有基本的绿／蓝对立，北墨西哥的塔拉乌马拉语（Tarahumara）则用一个基本词覆盖「绿或蓝」。在三色比较任务中，5 名英语被试在 30 次「拉伸／压缩」预测里有 29 次符合「把词汇边界两侧的颜色主观拉远」的沃尔夫式预期；塔拉乌马拉语被试则为 13/24，接近对半。他们提出这可能是一种「命名策略」：当知觉上很难判断时，英语使用者会借助绿／蓝的标签。实验 2 用同一组色卡、21 名英语被试，但改变呈现方式以阻断命名策略，这一沃尔夫式效应便消失，主观距离重新跟随辨别距离。他们的收束判断是审慎的：语言在语义上有差异，但并非没有约束；语言差异可以引起非语言认知差异，但并非绝对到使普遍认知过程无法在适当情境中被恢复。[2]
+
+
+        此后的综述与实验大体沿着这条较弱的路线推进。Boroditsky 在 2003 年的百科条目中写明：思想与行动完全由语言决定的「强沃尔夫观点」在领域内早已被放弃；但要明确回答较弱的「语言是否塑造思维」，仍然非常困难。她回顾了空间（如 Tzeltal 的绝对参照与英语、荷兰语的相对参照）、时间（如英语多用前后、汉语普通话也可有垂直隐喻）以及物体与实体、语法性别等方面的研究，认为有证据表明语言会影响这些域中的表征，同时也列出给出相反证据的研究。Winawer 等人（2007）则把问题收窄到一个客观的、限时的知觉辨别任务：俄语必须区分较浅的蓝色（goluboy）与较深的蓝色（siniy），英语的 blue 则不必。26 名以俄语为母语者与 24 名以英语为母语者在波士顿地区招募、于 MIT 测试；按预先标准排除部分被试后，两组进入分析的各为 21 人。俄语使用者在跨范畴（一块是 siniy、一块是 goluboy）时比范畴内辨别更快，这一范畴优势被言语干扰消除、却不被空间干扰消除，并且在更困难（颜色更接近）的辨别上更强；英语使用者在相同刺激上未显示该优势。作者据此认为，语言范畴可以影响简单的知觉颜色任务，而且这种影响是在线的、可被言语干扰打断的，而不是对视知觉硬件的永久改造。[3][4]
+    definitions:
+    - term: 萨丕尔—沃尔夫假说（Sapir–Whorf hypothesis）
+      text: >-
+        后人对 Edward Sapir 与 Benjamin Lee Whorf 相关论述的习惯叫法，不是两人论文中的固定标题。Kay 与 Kempton 转述的一种标准分拆是：语言结构差异会伴随非语言认知差异（命题 I），以及母语强烈影响或完全决定世界观（命题 II）。「强」「弱」之分通常对应「决定」与「塑造／影响」。[1][2][3]
+    - term: 语言决定论（linguistic determinism）
+      text: >-
+        一种强主张：思想（有时还包括行动）由语言完全决定。Boroditsky 2003 年条目把它称作「强沃尔夫观点」，并写明这一观点在领域内早已被放弃。Kay 与 Kempton 也指出，把沃尔夫读成绝对决定论，并不符合他文本中另一些允许「打破习惯」的说法。[2][3]
+    - term: 语言相对论（linguistic relativity）
+      text: >-
+        较弱的主张：语言之间的范畴与语法差异，会塑造说话者如何划分经验、进行辨别或形成习惯性思考，但不使思维成为语言的囚徒。Whorf 1940 年文中已使用「相对性」一词；当代实验工作大多检验这一较弱版本。[1][3][4]
+    - term: 范畴优势（category advantage）
+      text: >-
+        Winawer 等人的操作性指标：跨语言范畴的颜色辨别反应时，短于范畴内的辨别反应时。若这一优势在言语干扰下消失、在空间干扰下仍在，便被他们解读为语言在任务进行过程中在线参与，而不是固定的知觉编码差异。[4]
+    milestones:
+    - year: '1940'
+      name: 沃尔夫发表《科学与语言学》
+      explanation: >-
+        “Science and Linguistics,” Technology Review 42(6): 229–231, 247–248（April 1940）。文中提出语法是观念的塑造者，以及「若语言背景不同则同一物理证据不必导向同一宇宙图景」的相对性原则。本题引语依据本次打开的重印本。[1]
+    - year: '1969'
+      name: Berlin 与 Kay《基本颜色词》（本次未打开原书）
+      explanation: >-
+        Kay 与 Kempton（1984）把 Berlin 与 Kay 1969 年的 Basic Color Terms 列为颜色词比较传统中的转折：1969 年以前的研究倾向支持「语义系统可不受约束地变化」，此后的研究则倾向否定它。本题只根据这篇 1984 年论文的转述提及，不引用未打开的 1969 年原书页码。[2]
+    - year: '1984'
+      name: Kay 与 Kempton 的绿／蓝实验
+      explanation: >-
+        American Anthropologist 86(1): 65–79。在英语与塔拉乌马拉语之间检验颜色主观距离，报告了一种可被「命名策略」阻断的沃尔夫式效应，并据此主张有限度的语言相对论。[2]
+    - year: '2007'
+      name: Winawer 等人的俄语蓝色辨别实验
+      explanation: >-
+        PNAS 104(19): 7780–7785（2007-05-08；communicated 2007-03-07）。用限时客观辨别任务表明，俄语的 siniy／goluboy 区分对应跨范畴的反应时优势，且该优势可被言语干扰消除。[4]
+    views:
+    - position: >-
+        语言不只是表达先已形成的思想，语法本身塑造观念；不同语言的说话者不必由同一物理证据得到同一幅世界图景
+      consensus_role: >-
+        这是沃尔夫 1940 年文章中的强表述，也是后来所谓「强决定论」最常被引用的来源之一；当代综述普遍把「完全决定思想与行动」视为已被放弃的极端读法，同时承认沃尔夫自己的文本并非只有这一种读法
+      evidence:
+        label: 已打开的 1940 年文章重印本；对其「绝对性」的限定来自后来打开的评论文献
+        note: >-
+          引语均来自本次打开的 “Science and Linguistics” 文本。Kay 与 Kempton 提醒：沃尔夫有时也写到习惯性思维可以打破，因而「绝对的语言相对论或绝对的语言决定论」并不是对他文本的唯一读法。Boroditsky 则代表 2003 年左右百科综述的判断：完全决定论早已被放弃。互联网档案馆上的 Language, Thought, and Reality 页面已打开，但 OCR 过差，不以该扫描页码引用。[1][2][3]
+      holders:
+      - name: Benjamin Lee Whorf
+        identity: >-
+          “Science and Linguistics”（Technology Review, April 1940）的作者。本题所据为该文的重印 PDF，未在该文件中另见机构署名，故不臆造其职衔。[1]
+      argument: >-
+        沃尔夫要推翻的，是「人人自幼会说话，因此人人都是思维过程的权威；语言只负责传达，观念的形成则是独立、理性、对一切语言都无所谓的过程」。他主张，一旦语言学家把参照系扩展到结构差异极大的语言，就会发现每种语言的语法是「塑造观念的东西」，是个人分析印象、综合心智存货的程序与指南。观念的形成「属于一种特定的语法」，并在不同语法之间有程度不等的差异。我们之所以如此切割自然、组织概念并赋予意义，是因为我们参加了一种在言语共同体中生效、并被编码进语言模式的协议；这一协议是隐含的，但其条款「绝对有约束力」——不接受它对数据的组织与分类，我们就根本无法说话。由此而来的相对性原则，针对的是观察与世界图景之间的关系，而不是一个已用现代实验程序写好的心理学假设。后人之所以还能讨论它，部分正是因为这些隐喻性、有时走得很远的句子需要被改写成可检验的命题。[1][2]
+      quotes:
+      - text: >-
+          We dissect nature along lines laid down by our native languages. The categories and types that we isolate from the world of phenomena we do not find there because they stare every observer in the face; on the contrary, the world is presented in a kaleidoscopic flux of impressions which has to be organized by our minds — and this means largely by the linguistic systems in our minds.
+        text_zh: >-
+          我们是沿着母语所划定的界线来分割自然的。我们从现象世界中分离出来的范畴与类型，并不是因为它们对每个观察者都一目了然才被我们发现的；相反，世界呈现为必须由我们的心智加以组织的万花筒式印象之流——而这在很大程度上是由我们心智中的语言系统来完成的。
+        attribution: 'Benjamin Lee Whorf, “Science and Linguistics” (1940)'
+        locator: >-
+          打开的重印 PDF（https://web.mit.edu/allanmc/www/whorf.scienceandlinguistics.pdf）正文；文内脚注作 Reprinted from Technol. Rev., 42:229–231, 247–248, no. 6 (April 1940)。该副本无清晰的文集页码，故不以 Kay 与 Kempton 所引的 1956 年本 p. 212 作为本次核对过的页码。破折号与「systems」（复数）按打开文本逐字抄录，与 1984 年论文中略有不同的引文措辞不是同一底本。
+        ref: 1
+      - text: >-
+          We are thus introduced to a new principle of relativity, which holds that all observers are not led by the same physical evidence to the same picture of the universe, unless their linguistic backgrounds are similar, or can in some way be calibrated.
+        text_zh: >-
+          于是我们被引向一条新的相对性原则：它主张，并非所有观察者都会被同一物理证据导向同一幅宇宙图景，除非他们的语言背景相似，或可以某种方式被校准。
+        attribution: 'Benjamin Lee Whorf, “Science and Linguistics” (1940)'
+        locator: >-
+          同一重印 PDF，紧接在「协议条款绝对有约束力」那段之后。来源同上。
+        ref: 1
+    - position: >-
+        语言差异可以引起可测量的、有时是在线的非语言认知差异，尤其是在颜色辨别与相似判断中；但语义差异并非没有约束，效应也可以被任务情境阻断，因而支持的是有限度的相对论，而不是强决定论
+      consensus_role: >-
+        这是当代实验文献中较有代表性的「弱相对论」立场：强决定论被放弃，但完全无关论也不再是默认结论；颜色域的证据相对具体，其他认知域的外推程度仍有分歧
+      evidence:
+        label: 1984 年人类学期刊实验、2003 年百科综述，以及 2007 年 PNAS 实验全文
+        note: >-
+          Kay 与 Kempton 的实验 1 英语样本只有 5 人（30 次预测中 29 次符合预期），塔拉乌马拉语一侧按试验次数计为 24 次、13 次符合「无沃尔夫式拉伸」的随机预期；他们自己也提醒，把 30 次当作独立二项试验「在技术上并不完全正当」。实验 2 有 21 名英语被试，设计是为了阻断命名策略。Winawer 等人招募 26 名俄语母语者与 24 名英语母语者，因试验缺失比例过高排除 5 名俄语与 3 名英语被试后，分析样本各 21 人；俄语使用者习得英语的年龄在 7 至 21 岁之间，不是单语比较。Boroditsky 2003 年条目综述了空间、时间、物体等研究，但其中许多被点名的论文（包括她自己的 2001 年时间研究、Levinson、Li 与 Gleitman、Heider 1972 等）本次未另开全文，细节不以未核页码的二手转述写成已读原实验。[2][3][4]
+      holders:
+      - name: Paul Kay
+        identity: >-
+          1984 年论文第一作者。文末介绍作 Professor, Department of Linguistics, University of California, Berkeley（1984 年所印）。[2]
+      - name: Willett Kempton
+        identity: >-
+          1984 年论文第二作者。文末介绍作 Adjunct Assistant Professor, Department of Anthropology, and Research Associate, Family Energy Project, Michigan State University（1984 年所印）。[2]
+      - name: Lera Boroditsky
+        identity: >-
+          2003 年《认知科学百科全书》「Linguistic Relativity」条目作者，条目署名 Massachusetts Institute of Technology；亦为 Winawer 等人 2007 年 PNAS 论文的共同作者，该文脚注将其列为 Stanford University, Department of Psychology。[3][4]
+      - name: Jonathan Winawer
+        identity: >-
+          2007 年 PNAS 论文第一作者。论文脚注将其同时联系于 MIT Department of Brain and Cognitive Sciences 与 Stanford University Department of Psychology。[4]
+      argument: >-
+        把沃尔夫改写成可检验命题之后，颜色成为关键试验场，正是因为它既有跨语言的词汇差异，又有相对独立的知觉度量。Kay 与 Kempton 并不否认颜色分类受到约束：他们明确拒绝「语义系统可自由变化」的命题 III，并把 1969 年以后的颜色词研究读作对这一命题的削弱。他们所捍卫的是命题 I 的一个有限度版本：在绿／蓝边界附近，英语的词汇区分似乎把主观距离拉大了；可当任务迫使被试同时把中间色卡既当作「更绿」、又当作「更蓝」来比较时，这一效应不再压过辨别距离。换言之，语言并没有改写英语使用者的视觉辨别阈值本身——那些阈值正是塔拉乌马拉语被试所追随、并且原本就在英语被试身上测得的。Winawer 等人把类似问题放到限时的客观辨别上，并加入双重任务：若范畴优势依赖于语言在任务进行时的在线参与，它就应当对言语干扰敏感、对空间干扰不敏感，并且不必出现在没有相应强制区分的英语被试身上。这正是他们报告的模式。Boroditsky 的综述把这类结果放进一条更宽的判断里：语言似乎是思维的一种有力工具，母语塑造习惯性思考，但并不在强沃尔夫的意义上完全决定思维，因为人还可以学会一种新的说法，并随之学会一种新的想法人。这些研究支持「语言能够进入知觉与判断」，不支持「语言囚禁思想」。[2][3][4]
+      quotes:
+      - text: >-
+          The case seems to be first, that languages differ semantically but not without constraint, and second, that linguistic differences may induce nonlinguistic cognitive differences but not so absolutely that universal cognitive processes cannot be recovered under appropriate contextual conditions.
+        text_zh: >-
+          情况似乎是：第一，语言在语义上有差异，但并非没有约束；第二，语言差异可以引起非语言的认知差异，但并非绝对到使普遍的认知过程无法在适当的情境条件中被恢复。
+        attribution: 'Paul Kay and Willett Kempton, “What Is the Sapir-Whorf Hypothesis?,” American Anthropologist 86(1) (1984), p. 77'
+        locator: >-
+          American Anthropologist, 86 (1984), p. 77，讨论部分末段。打开的作者页 PDF：https://linguistics.berkeley.edu/kay/Kay&Kempton.1984.pdf 。
+        ref: 2
+      - text: >-
+          This strong Whorfian view – that thought and action are entirely determined by language – has long been abandoned in the field. However, definitively answering less deterministic versions of the ‘does language shape thought’ question has proven to be a very difficult task.
+        text_zh: >-
+          这种强沃尔夫观点——即思想与行动完全由语言决定——在领域内早已被放弃。然而，要明确回答「语言是否塑造思维」这一不那么决定论的版本，事实证明是一项非常困难的任务。
+        attribution: 'Lera Boroditsky, “Linguistic Relativity,” Encyclopedia of Cognitive Science (2003), p. 917'
+        locator: >-
+          Encyclopedia of Cognitive Science, Nature Publishing Group, 2003, p. 917，右栏。破折号与单引号按打开的 PDF 原页目视核对。打开了 https://lera.ucsd.edu/papers/linguistic-relativity.pdf 与 https://web.stanford.edu/class/linguist156/Boroditsky_2003.pdf 。
+        ref: 3
+      - text: >-
+          These results demonstrate that (i) categories in language affect performance on simple perceptual color tasks and (ii) the effect of language is online (and can be disrupted by verbal interference).
+        text_zh: >-
+          这些结果表明：（i）语言中的范畴会影响简单知觉颜色任务上的表现；（ii）语言的效应是在线的（并且可被言语干扰打断）。
+        attribution: 'Winawer, Witthoft, Frank, Wu, Wade, and Boroditsky, PNAS 104(19) (2007), abstract'
+        locator: >-
+          Proceedings of the National Academy of Sciences, 104(19) (8 May 2007): 7780，摘要末句。打开了 https://langcog.stanford.edu/papers/winawer2007.pdf 、https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/2136/files/2017/01/winawer_witthoft_et_al_PNAS_2007.pdf ，以及 PMC 全文页 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1876524/ 。
+        ref: 4
+    open_parts: >-
+      弱相对论已被若干精心设计的实验支持，但外推仍受限。颜色是刺激控制最好的域之一，Kay 与 Kempton 的实验 1 样本很小，Winawer 等人的俄语被试都有英语习得史，范畴优势主要出现在更困难的辨别上；这些都使「语言重塑了基本视知觉」的强读法缺少依据。[2][4]
+      空间、时间、物体与语法性别等域，Boroditsky 2003 年的综述同时列出正反证据，并且其中不少关键论文本次未打开全文，不能在此给出已核对的效应量。习惯性思维能否通过学习另一种语言而被重新训练，是她根据已有研究提出的方向，本身仍需要更多直接检验。[3]
+      至于沃尔夫本人究竟主张多强的决定论，Kay 与 Kempton 已经指出其文本可以有多种读法，且「他们究竟怎么想」不如「事实如何」重要。强决定论作为经验学说已被放弃；较弱效应的边界——何时出现、在哪一加工阶段、是否依赖策略性的命名——仍是开放的研究问题。[1][2][3]
+    references:
+    - id: 1
+      citation: >-
+        Whorf, Benjamin Lee. (1940). Science and Linguistics. Technology Review, 42(6), 229–231, 247–248. The text opened for quotation is the reprint at https://web.mit.edu/allanmc/www/whorf.scienceandlinguistics.pdf , which identifies itself as reprinted from that Technology Review article and whose figure numbering matches the later collection Language, Thought, and Reality.
+      url: https://web.mit.edu/allanmc/www/whorf.scienceandlinguistics.pdf
+    - id: 2
+      citation: >-
+        Kay, Paul, and Willett Kempton. (1984). What is the Sapir-Whorf hypothesis? American Anthropologist, 86(1), 65–79. PDF opened from the first author’s page: https://linguistics.berkeley.edu/kay/Kay&Kempton.1984.pdf .
+      url: https://linguistics.berkeley.edu/kay/Kay&Kempton.1984.pdf
+    - id: 3
+      citation: >-
+        Boroditsky, Lera. (2003). Linguistic relativity. In Lynn Nadel (ed.), Encyclopedia of Cognitive Science, vol. 2, pp. 917–921. London: Nature Publishing Group. Author affiliation on the entry is Massachusetts Institute of Technology. PDFs opened at https://lera.ucsd.edu/papers/linguistic-relativity.pdf and https://web.stanford.edu/class/linguist156/Boroditsky_2003.pdf (the latter includes the encyclopedia front matter dated 2003).
+      url: https://lera.ucsd.edu/papers/linguistic-relativity.pdf
+    - id: 4
+      citation: >-
+        Winawer, Jonathan, Nathan Witthoft, Michael C. Frank, Lisa Wu, Alex R. Wade, and Lera Boroditsky. (2007). Russian blues reveal effects of language on color discrimination. Proceedings of the National Academy of Sciences, 104(19), 7780–7785. https://doi.org/10.1073/pnas.0701644104 . Communicated 7 March 2007; issue date 8 May 2007. PDFs opened at https://langcog.stanford.edu/papers/winawer2007.pdf and https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/2136/files/2017/01/winawer_witthoft_et_al_PNAS_2007.pdf ; HTML full text also opened at PMC, https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1876524/ (PMC1876524).
+      url: https://langcog.stanford.edu/papers/winawer2007.pdf

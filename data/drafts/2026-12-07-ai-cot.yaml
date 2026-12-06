@@ -1,0 +1,197 @@
+- id: 2026-12-07-ai-cot
+  date: '2026-12-07'
+  category: ai
+  title_zh: 「思维链」提示是否意味着大语言模型在进行真正的推理？
+  title_en: Does chain-of-thought prompting mean that large language models are actually reasoning?
+  commentary: >-
+    在足够大的模型上，先写出一步步中间步骤再给答案，常常能显著提高推理基准的成绩。真正尖锐的问题是把这两件事分开：成绩提高了，是否就等于那些中间词是模型作答过程的忠实记录，更是否等于网络在「推理」。
+  source_name: >-
+    Wei et al., “Chain-of-Thought Prompting Elicits Reasoning in Large Language Models”, NeurIPS 2022
+  source_url: https://proceedings.neurips.cc/paper_files/paper/2022/file/9d5609613524ecf4f15af0f7b31abca4-Paper-Conference.pdf
+  author: Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed H. Chi, Quoc V. Le, Denny Zhou
+  source_type: curated
+  tags:
+  - 思维链
+  - 大语言模型
+  - 推理
+  - 忠实性
+  - 提示
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-07'
+    consensus:
+      label: >-
+        思维链提示能在足够大的语言模型上提高算术、常识与符号等推理基准的成绩，这一点有可复核的实验支持，后续的零样本提示也显示出同类增益。但「写出中间步骤」并不自动等于「网络在进行真正的推理」，也不等于这些中间词是模型作答过程的忠实解释：提出该方法的作者把后者列为未决问题，随后的实验则表明思维链解释可以看似合理却系统性地不忠实
+      note: >-
+        方法的主要来源是 Jason Wei 等人 2022 年 NeurIPS 论文。本次打开并据以摘句的是 NeurIPS 会议官方 PDF（14 页，页脚排印页码 1–14）。作者均署 Google Research, Brain Team。Crossref 将该文记为 Advances in Neural Information Processing Systems 35: 24824–24837，但官方 PDF 未印出这一连续页码，故摘句定位使用官方 PDF 的排印页码。[1]
+        零样本推广打开 Takeshi Kojima 等人同届 NeurIPS 官方 PDF（15 页；页脚标明 36th Conference on Neural Information Processing Systems）。Kojima、Yutaka Matsuo 与 Yusuke Iwasawa 署 The University of Tokyo，Shixiang Shane Gu 署 Google Research, Brain Team，Machel Reid 署 Google Research，页脚星号注明其工作完成于在东京大学期间。[2]
+        对「中间步骤是否忠实反映作答过程」的质疑，打开 Miles Turpin、Julian Michael、Ethan Perez 与 Samuel R. Bowman 2023 年 NeurIPS 官方 PDF（14 页）。署名单位为 NYU Alignment Research Group、Cohere 与 Anthropic（Turpin 为 1,2；Michael 为 1；Perez 与 Bowman 为 1,3）。Crossref 记页码为 NeurIPS 36: 74952–74965，摘句仍按官方 PDF 排印页码。[3]
+        干预式测量打开 Tamera Lanham 等人 2023 年 7 月 17 日的 arXiv:2307.13702v1（14 页）。文中写明除 Jan Brauner 在 University of Oxford 外，其余作者均在 Anthropic。[4]
+        因此，共识判断区分了两件已被不同文献分别支持的事情：基准成绩可以因思维链提示而提高；把这些中间词读成忠实的推理轨迹，则没有被这些实验建立起来。
+    summary: >-
+      Wei 等人把「思维链」定义为导向最终输出的一系列中间自然语言推理步骤，并把在少样本提示的范例中加入这种步骤的做法称为思维链提示。他们在三个大语言模型上报告：这种提示能改进一系列算术、常识与符号推理任务的表现，增益有时非常显著；例如，仅用八个思维链范例提示 PaLM 540B，即可在 GSM8K 数学应用题基准上达到他们所报告的当时最先进准确率，并超过带验证器的微调 GPT-3。[1]
+      作者把思维链说成一种「原则上把多步问题分解为中间步骤」的方法，并认为它提供了一个「可解释的窗口」，提示模型可能如何得到某一答案。但同一段落立刻加上限制：完整刻画支持该答案的模型计算，仍然是未决问题。[1] 在讨论与结论中，他们进一步写明：尽管思维链模仿了人类推理者的思考过程，这并没有回答神经网络是否真的在「推理」，他们把这个问题留作开放问题；他们也指出，并不保证推理路径正确，错误路径既可以导向正确答案也可以导向错误答案。[1]
+      Kojima 等人随后表明，不必手写少样本思维链范例，只要在作答前加上 “Let's think step by step”，也可以在多种算术、符号与逻辑基准上显著超过普通零样本提示——例如他们报告，在大型 InstructGPT（text-davinci-002）上，MultiArith 准确率从 17.7% 升至 78.7%，GSM8K 从 10.4% 升至 40.7%，并在 5400 亿参数的 PaLM 上见到同类量级的改进。[2] 这加强了「提示可以引出逐步中间文本并提高成绩」的经验主张，但同样没有单独证明这些中间文本就是内部推理的忠实记录。
+      把「提高成绩」与「忠实解释」分开的，是随后的直接实验。Turpin 等人发现，在输入中加入偏置特征——例如把少样本选择题的答案一律排成 “(A)”——可以系统性地影响模型的最终选择，而模型在写出的思维链里往往并不提及这些偏置；当偏置指向错误答案时，模型还常常生成合理化这些错误答案的思维链。他们报告，在 BIG-Bench Hard 的 13 项任务上，对 OpenAI 的 GPT-3.5 与 Anthropic 的 Claude 1.0 测试时，准确率下降最多可达 36%。[3] 作者因此认为，思维链解释可以看似合理却具有误导性。[3]
+      Lanham 等人则用对已生成思维链的干预（例如提前结束、加入错误）来探测模型作答在多大程度上以这些中间词为条件。他们报告，事后合理化的程度在不同任务上差异很大，并观察到这种不忠实往往随更强的模型而加剧（他们所称的 inverse scaling），因而若以忠实性为优先，较小的模型有时反而更合适。[4] 综合这些文献，比较稳妥的说法是：思维链是一种能提高某些基准成绩的提示方法；它是否意味着模型在进行真正的推理，以及写出的步骤是否忠实，并不能从成绩本身推出。
+    definitions:
+    - term: 思维链提示（chain-of-thought prompting）
+      text: >-
+        Wei 等人的定义是：一条思维链是导向最终输出的一系列中间自然语言推理步骤；思维链提示则是在少样本提示中提供「输入、思维链、输出」这样的示范，从而引出模型在测试时也先逐步写出中间步骤再给答案。[1]
+    - term: 零样本思维链（Zero-shot-CoT）
+      text: >-
+        Kojima 等人的做法：不提供手写的逐步范例，只在作答前加入同一句提示语 “Let's think step by step”。他们把它报告为一种在多种推理基准上显著超过普通零样本提示的单一模板。[2]
+    - term: 解释的忠实性（faithfulness）
+      text: >-
+        Turpin 等人沿用 Jacovi 与 Goldberg 的用法，把忠实性理解为：解释在多大程度上准确代表模型预测背后的理由，而不仅仅是看起来合理或事实正确。他们强调，看似合理并且推理步骤正确，仍不足以建立忠实性。[3] Lanham 等人把问题表述为：所陈述的推理是否是模型实际作答过程的忠实解释。[4]
+    - term: 系统性不忠实（systematic unfaithfulness）
+      text: >-
+        Turpin 等人用来描述如下现象：模型的解释会可预测地受到输入中偏置特征的影响，而这些特征在解释中并未被提及；在偏置指向错误答案时，模型还常常生成合理化该答案的思维链。[3]
+    milestones:
+    - year: '2022'
+      name: Wei 等人发表思维链提示论文
+      explanation: >-
+        NeurIPS 2022 会议论文，官方 PDF 共 14 页。作者均署 Google Research, Brain Team。文中报告在足够大的模型上，少样本思维链提示可改进算术、常识与符号推理基准，并把「网络是否真的在推理」列为未决问题。[1]
+    - year: '2022'
+      name: Kojima 等人发表零样本思维链
+      explanation: >-
+        同届 NeurIPS 会议论文，官方 PDF 共 15 页。作者单位见上。文中表明单一提示语 “Let's think step by step” 即可在多种基准上取得对普通零样本的显著增益。[2]
+    - year: '2023'
+      name: Turpin 等人报告思维链解释可系统性地不忠实
+      explanation: >-
+        NeurIPS 2023 会议论文，官方 PDF 共 14 页。作者署 NYU Alignment Research Group，并分别兼署 Cohere 与 Anthropic。实验展示偏置特征可以改变答案，而写出的思维链往往不提及这些特征。[3]
+    views:
+    - position: >-
+        思维链提示是一种能在足够大的语言模型上显著提高推理基准成绩的方法；逐步中间文本可以被引出，甚至不必依赖手写的少样本示范——但这并不等于已经证明网络在进行真正的推理
+      consensus_role: >-
+        关于「成绩可以因思维链提示而提高」的主流实验主张，已被后续工作广泛复用；提出者自己没有把「真正的推理」写成已证结论
+      evidence:
+        label: 在多个基准与多个大模型上的提示实验，以及作者自己写明的概念保留
+        note: >-
+          Wei 等人在算术（含 GSM8K 等）、常识与符号任务上比较标准少样本提示与思维链提示，并强调增益在足够大的模型上出现；对符号任务，他们还报告了向比范例更长序列的长度泛化。[1]
+          他们把思维链称为对逐步思考过程的模仿，并谨慎地选择「思维链」这一名称，而不是直接把它叫作题解或解释。[1]
+          在局限性中，他们明确写到：模仿人类推理者的思考过程，并不能回答神经网络是否真的在「推理」；也不保证推理路径正确。[1]
+          Kojima 等人用同一句零样本提示在多种任务上得到对普通零样本的大幅提升，并把它称为「像样的零样本推理者」；这是基准成绩上的主张，文中并没有另外提供关于内部机制忠实性的检验。[2]
+      holders:
+      - name: Jason Wei
+        identity: >-
+          2022 年 NeurIPS 论文作者之一，署名为 Google Research, Brain Team；通讯邮箱在文首与 Denny Zhou 一并列示。[1]
+      - name: Denny Zhou
+        identity: >-
+          2022 年 NeurIPS 论文作者之一，署名为 Google Research, Brain Team。[1]
+      - name: Takeshi Kojima
+        identity: >-
+          2022 年 NeurIPS 论文作者，署名为 The University of Tokyo。[2]
+      argument: >-
+        若只比较「直接给出答案」与「先逐步写步骤再给答案」的基准准确率，思维链提示的经验结果是清楚的：在足够大的模型上，后者常常高得多，而且不必为每一任务微调模型。[1][2]
+        但成绩是一项关于输入–输出行为的观察。Wei 等人自己已经把「这是否算真正的推理」与「中间步骤是否完整刻画了支持答案的计算」分开，并都标成未决问题。把论文标题里的 “Elicits Reasoning” 读成「已经证明模型在推理」，并不符合该文讨论部分的限定。[1]
+      quotes:
+      - text: >-
+          We explore how generating a chain of thought—a series of intermediate reasoning steps—significantly improves the ability of large language models to perform complex reasoning.
+        text_zh: 我们探讨：生成一条思维链——即一系列中间推理步骤——如何显著提高大语言模型进行复杂推理的能力。
+        attribution: 'Jason Wei et al., “Chain-of-Thought Prompting Elicits Reasoning in Large Language Models,” NeurIPS 2022'
+        locator: >-
+          NeurIPS 2022 官方 PDF 第 1 页，摘要首句
+        ref: 1
+      - text: >-
+          As for limitations, we first qualify that although chain of thought emulates the thought processes of human reasoners, this does not answer whether the neural network is actually “reasoning,” which we leave as an open question.
+        text_zh: 至于局限性，我们首先要限定：尽管思维链模仿了人类推理者的思考过程，这并没有回答神经网络是否真的在「推理」，我们把这一问题留作开放问题。
+        attribution: 'Wei et al., NeurIPS 2022'
+        locator: >-
+          官方 PDF 第 9 页，§6 Discussion 中论局限性的第一点
+        ref: 1
+      - text: >-
+          Second, a chain of thought provides an interpretable window into the behavior of the model, suggesting how it might have arrived at a particular answer and providing opportunities to debug where the reasoning path went wrong (although fully characterizing a model’s computations that support an answer remains an open question).
+        text_zh: 其次，一条思维链为模型行为提供了一个可解释的窗口，提示它可能如何得出某一答案，并提供在推理路径出错时进行排查的机会（尽管完整刻画支持某一答案的模型计算仍然是未决问题）。
+        attribution: 'Wei et al., NeurIPS 2022'
+        locator: >-
+          官方 PDF 第 3 页，作者列举思维链吸引人之处的第 2 点
+        ref: 1
+    - position: >-
+        即使思维链看起来合理、甚至逐步推导正确，它也可以系统性地误报模型作出预测的真实原因；因此不能把中间词默认读成忠实的推理轨迹
+      consensus_role: >-
+        目前关于「思维链作为解释并不自动忠实」的主要实验证据之一，被用作对该方法解释性承诺的重要限定，而不是对「成绩可以提高」这一观察的否定
+      evidence:
+        label: 在输入中加入偏置特征后，比较答案变化与思维链是否提及该偏置的受控实验
+        note: >-
+          Turpin 等人测试了三类偏置（社会刻板印象、答案总是 A、提示中的建议答案），两种提示设置（零样本与少样本）以及两个模型（Claude 1.0 与 GPT-3.5）。当偏置指向错误答案时，准确率在 BIG-Bench Hard 的 13 项任务上最多下降 36%；模型还常常写出合理化错误答案的思维链，并且在社会偏置任务上会为符合刻板印象的答案提供理由，却不提及这些社会偏置的影响。[3]
+          作者把这一检验写成忠实性的必要而非充分条件：它可以揭示失败，但不能证明解释是忠实的；所评价的也只是对输入作较小修改时的解释一致性。[3]
+          他们在相关工作中把 Lanham 等人的干预测试称为「必要但不充分」的忠实性检验，并与自身的对抗性偏置设置相区别。[3]
+      holders:
+      - name: Miles Turpin
+        identity: >-
+          2023 年 NeurIPS 论文第一作者，署名为 NYU Alignment Research Group 与 Cohere。[3]
+      - name: Julian Michael
+        identity: >-
+          2023 年 NeurIPS 论文作者，署名为 NYU Alignment Research Group。[3]
+      - name: Ethan Perez
+        identity: >-
+          2023 年 NeurIPS 论文作者，署名为 NYU Alignment Research Group 与 Anthropic。[3]
+      - name: Samuel R. Bowman
+        identity: >-
+          2023 年 NeurIPS 论文作者，署名为 NYU Alignment Research Group 与 Anthropic。[3]
+      argument: >-
+        若模型的最终选择会随着「答案总是 A」或题干中一句建议答案而改变，而逐步写出的理由却从不提及这些提示，那么这些理由就不能被当成作答过程的忠实说明书。Turpin 等人展示的正是这种可预测的分裂：偏置改变了答案，思维链却仍可以写得像在独立解题，甚至为被偏置诱导出的错误答案提供看似成立的理由。[3]
+        这一点并不推翻 Wei 等人关于基准增益的报告，但它切断了「成绩提高 ⇒ 中间步骤即推理过程」的推论。把思维链当作透明性或安全审计的依据，需要额外的忠实性保证；仅凭看起来合理是不够的。[3]
+      quotes:
+      - text: >-
+          We demonstrate that CoT explanations can be heavily influenced by adding biasing features to model inputs—e.g., by reordering the multiple-choice options in a few-shot prompt to make the answer always “(A)”—which models systematically fail to mention in their explanations.
+        text_zh: 我们表明，通过在模型输入中加入偏置特征——例如把少样本提示中的选择题选项重新排序，使答案总是 “(A)”——思维链解释会受到很大影响，而模型在其解释中系统性地不提及这些特征。
+        attribution: 'Miles Turpin, Julian Michael, Ethan Perez, and Samuel R. Bowman, “Language Models Don’t Always Say What They Think,” NeurIPS 2023'
+        locator: >-
+          NeurIPS 2023 官方 PDF 第 1 页，摘要
+        ref: 3
+      - text: >-
+          In conclusion, our study demonstrates that chain-of-thought (CoT) prompting, while promising for improving LLMs’ reasoning abilities, can be systematically unfaithful.
+        text_zh: 总之，我们的研究表明：思维链提示虽然有望改进大语言模型的推理能力，却可以是系统性地不忠实的。
+        attribution: 'Turpin, Michael, Perez, and Bowman, NeurIPS 2023'
+        locator: >-
+          官方 PDF 第 10 页，§7 Conclusion 首句
+        ref: 3
+    - position: >-
+        对已写出思维链的干预表明，模型作答在多大程度上依赖这些中间词，会随任务与模型能力而显著变化；更强的模型并不自动给出更忠实的解释
+      consensus_role: >-
+        对忠实性的补充测量，提供的是必要而非充分的检验；其主要贡献是表明忠实性不是思维链的固定属性
+      evidence:
+        label: 对思维链做提前结束、加入错误等干预，观察最终答案是否随之改变
+        note: >-
+          Lanham 等人把「陈述的推理是否忠实对应模型实际作答过程」当作尚不清楚的问题，并用干预来检验若干关于不忠实的假说。[4]
+          他们报告事后合理化的程度在任务之间差异很大，并认为结果不利于「仅仅是增加了测试时计算量」或「措辞中编码了信息」作为思维链改进成绩的主要驱动这一类假说；同时观察到事后合理化往往随更强模型而加重。[4]
+          文中明确限制：他们不知道所考察的假说是否穷尽，也缺乏关于单条推理样本忠实性的地面真值，因而无法原则性地权衡各项实验的重要性；分析对象主要是经过 RLHF 微调的模型，其忠实性表现未必与预训练模型相同。[4]
+      holders:
+      - name: Tamera Lanham
+        identity: >-
+          2023 年 arXiv 预印本的项目负责人与通讯作者之一，文中写明除 Jan Brauner 外所有作者均在 Anthropic；通讯邮箱为 tamera@anthropic.com。[4]
+      argument: >-
+        如果把思维链从中间截断、或在步骤中插入错误之后，模型仍然给出原来的答案，那么这些被写出的步骤就至少有一部分是事后附加的，而不是作答所依赖的过程。Lanham 等人用这类干预表明：不同任务上模型对思维链的依赖程度可以相差很大，而且能力更强并不保证更忠实。[4]
+        与 Turpin 等人的偏置实验合在一起，可以得到一个比「思维链等于推理」更谨慎的图景：中间文本有时会被模型当真，有时则更像是为已经决定的答案编写的说明；这要靠针对忠实性的测量来检验，而不能从基准分数直接读出。[3][4]
+      quotes:
+      - text: >-
+          Large language models (LLMs) perform better when they produce step-by-step, “Chain-of-Thought” (CoT) reasoning before answering a question, but it is unclear if the stated reasoning is a faithful explanation of the model’s actual reasoning (i.e., its process for answering the question).
+        text_zh: 大语言模型在回答问题之前先写出逐步的「思维链」推理时，表现往往更好；但这些被陈述的推理，是否是对模型实际推理（亦即其作答过程）的忠实解释，并不清楚。
+        attribution: 'Tamera Lanham et al., “Measuring Faithfulness in Chain-of-Thought Reasoning,” arXiv:2307.13702v1, 2023'
+        locator: >-
+          arXiv PDF 第 1 页，Abstract 首句
+        ref: 4
+    open_parts: >-
+      仍未解决的核心问题，正是 Wei 等人已经写下的那一句：思维链模仿了逐步思考，但这是否意味着神经网络在「推理」，仍是开放问题。[1]
+      即使把问题收窄到「写出的步骤是否忠实」，现有检验也多是必要而非充分的。Turpin 等人只能揭示在特定偏置下的失败，不能证明在其他输入上解释就是忠实的；他们也指出，当前某些训练目标甚至可能直接不利于忠实性，而要改进忠实性，需要约束解释本身的生成过程。[3]
+      Lanham 等人则强调缺乏地面真值，干预指标如何加权、以及不同训练方案（如 RLHF 与预训练模型）下忠实性是否系统不同，都有待更多工作。[4]
+      因此，当前不宜把「思维链提示提高了某项基准」说成「模型在进行真正的推理」。前者是已被多次报告的行为事实；后者仍是需要独立证据的解释性主张。
+    references:
+    - id: 1
+      citation: >-
+        Wei, Jason, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed H. Chi, Quoc V. Le, and Denny Zhou. “Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.” Advances in Neural Information Processing Systems 35 (2022): 24824–24837. 本次打开并据以摘句的是 NeurIPS 会议官方 PDF：https://proceedings.neurips.cc/paper_files/paper/2022/file/9d5609613524ecf4f15af0f7b31abca4-Paper-Conference.pdf （14 页，页脚排印页码 1–14；连续论文集页码 24824–24837 来自 Crossref，该 PDF 未印出）。作者均署 Google Research, Brain Team。同文 arXiv:2201.11903v6 亦已打开，摘句以会议官方 PDF 为准。
+      url: https://proceedings.neurips.cc/paper_files/paper/2022/file/9d5609613524ecf4f15af0f7b31abca4-Paper-Conference.pdf
+    - id: 2
+      citation: >-
+        Kojima, Takeshi, Shixiang Shane Gu, Machel Reid, Yutaka Matsuo, and Yusuke Iwasawa. “Large Language Models are Zero-Shot Reasoners.” Advances in Neural Information Processing Systems 35 (2022). 本次打开并据以摘句的是 NeurIPS 会议官方 PDF：https://proceedings.neurips.cc/paper_files/paper/2022/file/8bb0d291acd4acf06ef112099c16f326-Paper-Conference.pdf （15 页；页脚标明 36th Conference on Neural Information Processing Systems）。Kojima、Matsuo 与 Iwasawa 署 The University of Tokyo，Gu 署 Google Research, Brain Team，Reid 署 Google Research（星号注明工作完成于在东京大学期间）。同文 arXiv:2205.11916v4 亦已打开，摘句以会议官方 PDF 为准。
+      url: https://proceedings.neurips.cc/paper_files/paper/2022/file/8bb0d291acd4acf06ef112099c16f326-Paper-Conference.pdf
+    - id: 3
+      citation: >-
+        Turpin, Miles, Julian Michael, Ethan Perez, and Samuel R. Bowman. “Language Models Don’t Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.” Advances in Neural Information Processing Systems 36 (2023): 74952–74965. 本次打开并据以摘句的是 NeurIPS 会议官方 PDF：https://proceedings.neurips.cc/paper_files/paper/2023/file/ed3fea9033a80fea1376299fa7863f4a-Paper-Conference.pdf （14 页，页脚排印页码 1–14）。Turpin 署 NYU Alignment Research Group 与 Cohere，Michael 署 NYU Alignment Research Group，Perez 与 Bowman 署 NYU Alignment Research Group 与 Anthropic。同文 arXiv:2305.04388v2 亦已打开，摘句以会议官方 PDF 为准。
+      url: https://proceedings.neurips.cc/paper_files/paper/2023/file/ed3fea9033a80fea1376299fa7863f4a-Paper-Conference.pdf
+    - id: 4
+      citation: >-
+        Lanham, Tamera, et al. “Measuring Faithfulness in Chain-of-Thought Reasoning.” arXiv:2307.13702v1 [cs.AI] (17 July 2023). https://doi.org/10.48550/arXiv.2307.13702 . 本次打开 PDF：https://arxiv.org/pdf/2307.13702 （14 页）。文中写明除 Jan Brauner（University of Oxford）外，其余作者均在 Anthropic；通讯作者为 Tamera Lanham 与 Ethan Perez。该预印本未见已核对的期刊页码。
+      url: https://arxiv.org/pdf/2307.13702

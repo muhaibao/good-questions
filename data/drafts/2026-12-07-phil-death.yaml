@@ -1,0 +1,155 @@
+- id: 2026-12-07-phil-death
+  date: '2026-12-07'
+  category: philosophy
+  title_zh: 死亡对死者本人是坏事吗？
+  title_en: Is death a harm to the person who dies?
+  commentary: >-
+    死亡把「伤害需要承受者」这条看似自明的要求推到极限：若死者已不存在，伤害还能落在谁身上、落在何时？这不是情绪问题，而是关于伤害、时间与主体的哲学问题。
+  source_name: 'Epicurus, Letter to Menoeceus (tr. Robert Drew Hicks)'
+  source_url: https://classics.mit.edu/Epicurus/menoec.html
+  author: Epicurus
+  source_type: curated
+  tags:
+  - 死亡
+  - 伊壁鸠鲁
+  - 伤害
+  - 剥夺说
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-07'
+    consensus:
+      label: >-
+        伊壁鸠鲁主张死亡「对我们而言什么也不是」，因为当我们存在时死亡尚未到来，死亡到来时我们已不在；当代讨论中，以内格尔 1970 年论文为标志的剥夺说／比较论则成为为「伤害论题」（死亡至少有时对死者是坏事）辩护的主流路径。这是规范性与形而上学争论，不存在实验结算；时机问题、对称论证与死后伤害仍无定论
+      note: >-
+        伊壁鸠鲁原文本次打开的是 Robert Drew Hicks 英译公开本：Internet Classics Archive（任务指定）与英文维基文库同一译本，引语按 Hicks 译文逐字抄录；斯坦福哲学百科「Death」条目中的伊壁鸠鲁引文措辞不同，不以彼冒充 Hicks。[1]
+        卢克莱修的对称论证打开了 William Ellery Leonard 的韵体英译（E. P. Dutton, 1916）：Project Gutenberg EBook #785 全文，以及 Perseus 第三卷对应卡片（标为 lines 931–977）。[2]
+        Thomas Nagel, “Death”, Noûs 4(1) (1970): 73–80 打开了两份 PDF：带 JSTOR 版权页与原刊页码的扫描本，以及 joelvelasco.net 的教学用副本；引语与页码以原刊页码本为准。文首作者行作 Princeton University，不外推其现职。[3]
+        后续图谱以 Steven Luper 撰写的斯坦福哲学百科「Death」为综述（首次发布 2002-05-22；页面标实质性修订 2026-07-28；archinfo 记最后修改 2026-10-09，并建议引用即将归档的 Winter 2026 版）。SEP 把「伤害论题」与剥夺主义、时机难题、卢克莱修对称论证和死后伤害分节处理；SEP 是综述，其伊壁鸠鲁／卢克莱修引文不代替已打开的公开译本。条目页脚将作者联系邮箱指向 trinity.edu，不臆造其现职头衔。[4]
+    summary: >-
+        伊壁鸠鲁在《致美诺凯信件》中要求读者习惯于相信「死亡对我们而言什么也不是」：善恶以觉知（Hicks 译作 awareness）为前提，而死亡是一切觉知的剥夺。因此，正确理解死亡并不会给生命添上无限的时间，而是去掉对不朽的渴求。他接着给出最常被引用的时态论证：死亡是最可怕的恶，却对我们无关，因为「当我们存在时，死亡尚未到来；当死亡到来时，我们已不在」。它对活着的人与已死的人同样不算什么——对前者它尚未发生，后者则已不再存在。[1]
+
+
+        这一论证预设了某种经验主义的伤害观：若一种状态不能被主体经验到，它就不能是对该主体的好坏。追随伊壁鸠鲁的卢克莱修在《物性论》第三卷里把这一思路延伸为对称论证：出生以前那一段永恒的已逝时光对我们什么也不是，自然把这面镜子举向我们死后的未来；既然后者与前者相仿佛，对死亡的恐惧便显得没有根据。[2]
+
+
+        内格尔 1970 年的短文《死亡》把讨论重新集中到一个他称为「自然」的看法上：死亡之所以是一种恶，不是因为死亡状态有什么正面的坏性质，而是因为它终止了生命所包含的那些善——知觉、欲望、活动与思想等如此一般，几乎构成了人的生活本身。恶在于失去生命，而不在于处于死亡、不存在或无意识之中。由此产生两个困难：伤害的主体是谁、它发生在何时；以及为何我们不对称地看待死后的不存在与出生前的不存在。内格尔承认这些困难，但拒绝把「未被经验到的损失就不算损失」当成一般原则。[3]
+
+
+        斯坦福哲学百科把「死亡至少有时对死者是坏事」称为伤害论题（harm thesis），并把为它辩护的比较论路径称为剥夺主义（deprivationism）：判断死亡对某人是好是坏，要比较其实际一生的福利水平与若未在那时死去本会有的一生福利水平。按此标准，死亡并非对每个死者都是坏事（若继续活着会过得更糟，早死甚至可以是总体上的好事）。与此同时，若无法指出死亡究竟在何时使我们变得比否则更糟，伤害论题就会再受压力。时机问题、对称论证的重新表述，以及死后事件能否伤害死者，构成当代文献中仍未关闭的主战场。本条目是哲学争论的地图，不是经验上的已决事实。[4]
+    definitions:
+    - term: 伤害论题（harm thesis）
+      text: >-
+        斯坦福哲学百科的用语，指「死亡至少有时对死者是坏事、并在此意义上伤害他们」。伊壁鸠鲁的论证是反对这一论题最有影响的古典案例；剥夺主义则是为它辩护的主要当代路径。[4]
+    - term: 剥夺说／剥夺主义（deprivationism）
+      text: >-
+        一种为伤害论题作辩护的比较论立场：当死亡对我们是坏事、却并不使我们承受疼痛之类内在恶时，它之所以坏，是因为它使我们无法得到若未死去本会得到的那些内在善。内格尔 1970 年的论文是这一思路的早期代表；名称与更形式的「一生福利水平」比较由后来的综述加以整理。[3][4]
+    - term: 时机难题（timing puzzle）
+      text: >-
+        若死亡对死者是一种伤害，这一伤害在何时使死者变得比否则更糟？斯坦福哲学百科称之为 timing question，并列出路途中的并发论、先前论、随后论、不确定论与无时间论等答复；它特别困扰那种不靠痛苦经验、而靠「失去本可拥有之善」来说明伤害的理论。[3][4]
+    - term: 对称论证（symmetry argument）
+      text: >-
+        卢克莱修提出的思想实验：出生前的不存在与死后的不存在在相关方面对称，而前者并不令我们恐惧，因此后者也不应被视为一种伤害。内格尔与后来的剥夺论者则强调时间方向：死后的时间是死亡使之无法度过的未来，出生并不会使一个已可识别的主体失去一段本属于他的生命。[2][3][4]
+    milestones:
+    - year: 前 4–3 世纪
+      name: 伊壁鸠鲁《致美诺凯信件》中的死亡论证
+      explanation: >-
+        斯坦福哲学百科标出伊壁鸠鲁的生卒年为前 341–前 270。在这封保存下来的信件里，他论证死亡是觉知的剥夺，因而「对我们而言什么也不是」；本题引语依据 Hicks 英译公开本，不把信件的准确写作年份当作已核实事实。[1][4]
+    - year: 前 1 世纪
+      name: 卢克莱修《物性论》第三卷的对称论证
+      explanation: >-
+        卢克莱修在第三卷（Leonard 译本题为 “Folly of the Fear of Death” 一节附近）以出生前的虚无镜像死后的虚无，要求读者承认其间并无可怕之处。本题所据为 Leonard 1916 年韵体英译，不引用本次未打开的 1968 年译本页码。[2]
+    - year: '1970'
+      name: 内格尔发表《死亡》
+      explanation: >-
+        Thomas Nagel, “Death,” Noûs 4(1): 73–80。文章把死亡之恶定位为对生命中诸善的剥夺，并系统讨论主体、时机与出生前／死后不存在的不对称；斯坦福哲学百科称之为关于伤害论题的一篇开创性论文（seminal essay）。[3][4]
+    views:
+    - position: >-
+        死亡对死者本人不是坏事：善恶系于觉知，而死亡到来之时主体已不在；出生前的虚无与死后的虚无相对称，对后者的恐惧没有根据
+      consensus_role: >-
+        这是古典享乐主义对伤害论题最有影响的否定；在当代哲学中它仍被认真讨论，但已不再是默认结论。斯坦福哲学百科把它作为必须回应的论证来重构，而不是当作已被普遍接受的定论
+      evidence:
+        label: 已打开的古典文本加上 SEP 对其前提的重构；不是现代经验研究
+        note: >-
+          伊壁鸠鲁与卢克莱修的原文／公开译本已打开。论证依赖「只有被经验到的苦乐才能构成内在的好坏」以及「主体与死亡在时间上不重叠」等前提；这些前提本身有争议。SEP 指出，若放弃内在享乐主义（例如改采欲望实现论），或承认一物也可以通过「阻止我们得到善」而成为外在的坏，伊壁鸠鲁式推理就会被截断。本次未打开古代评注的希腊原文校勘本，不以记忆补足希腊术语的页码。[1][2][4]
+      holders:
+      - name: Epicurus
+        identity: >-
+          《致美诺凯信件》的作者。本题所据为 Robert Drew Hicks 英译的公开文本（Internet Classics Archive 与 Wikisource）。[1]
+      - name: Lucretius
+        identity: >-
+          《物性论》（De Rerum Natura）作者。本题对称论证所据为 William Ellery Leonard 韵体英译（E. P. Dutton, 1916）。[2]
+      argument: >-
+        伊壁鸠鲁的关键步骤有两层。第一层是价值论的：善与恶「意味着觉知」，死亡则是「一切觉知的剥夺」，因此死亡本身既不是一种痛苦的状态，也不是一种可以落到某个仍能感受的主体身上的坏。第二层是时间上的不相交：当我们在，死亡尚未到来；死亡到来时，我们已不在。所以死亡既不能伤害活人（它还不在），也不能伤害死人（人已不在）。卢克莱修补充了一面镜子：出生以前那整段「已逝的永恒」同样是我们的不存在，却并不使任何人惊慌；若死后的虚无只是这面镜子里的像，把死亡单独说成可怕就失去了根据。需要强调的是，这一路论证针对的是「死亡对死者本人是否为害」，并不自动否认濒死的痛苦、也不否认亲友的悲伤。[1][2]
+      quotes:
+      - text: >-
+          Death, therefore, the most awful of evils, is nothing to us, seeing that, when we are, death is not come, and, when death is come, we are not.
+        text_zh: >-
+          因此，死亡——最可怕的恶——对我们而言什么也不是：因为当我们存在时，死亡尚未到来；当死亡到来时，我们已不在。
+        attribution: 'Epicurus, Letter to Menoeceus, translated by Robert Drew Hicks'
+        locator: >-
+          Internet Classics Archive 公开 HTML（https://classics.mit.edu/Epicurus/menoec.html），译者在文首标明为 Robert Drew Hicks。同一 Hicks 译文亦见于英文维基文库 “Letter to Menoeceus”。斯坦福哲学百科引用同一封信时措辞不同（如 “when we are, death is not, and when death is present, then we are not”），不以 SEP 译文冒充 Hicks。
+        ref: 1
+      - text: >-
+          Look back: Nothing to us was all fore-passed eld / Of time the eternal, ere we had a birth. / And Nature holds this like a mirror up / Of time-to-be when we are dead and gone. / And what is there so horrible appears? / Now what is there so sad about it all?
+        text_zh: >-
+          回望吧：在我们出生之前，那已逝去的永恒时光对我们而言什么也不是。自然把一面镜子举到我们眼前，映出我们死后将至的时光。这里有什么显得如此可怕？这一切又有什么可悲哀的？
+        attribution: 'Lucretius, De Rerum Natura, Book III, translated by William Ellery Leonard (1916)'
+        locator: >-
+          Project Gutenberg EBook #785 HTML（https://www.gutenberg.org/files/785/785-h/785-h.htm），以及 Perseus 同一译本的第三卷卡片（https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0131:book=3:card=931），浏览栏将该卡片标为 lines 931–977；对称段落在该卡片末尾。Perseus 版权行作：Lucretius. De Rerum Natura. William Ellery Leonard. E. P. Dutton. 1916。斜线表示原诗换行。不使用 SEP 所引 1968 年译本（Book III [1968, 114]），该版本次未打开。
+        ref: 2
+    - position: >-
+        死亡可以是对死者的伤害，不是因为死亡状态有某种可被经验的正面恶，而是因为它剥夺了生命中那些本可继续的善
+      consensus_role: >-
+        斯坦福哲学百科将比较论的剥夺主义视为为伤害论题辩护的典型当代路径，并点名内格尔 1970 为早期代表；它在英语死亡哲学中影响极大，但关于「何时受害」以及「何种失去才算伤害」的细节仍有分歧
+      evidence:
+        label: 已打开的 1970 年论文全文，加上 SEP 对剥夺主义与比较论的综述
+        note: >-
+          内格尔原文与页码已按 Noûs 原刊扫描本核对。Feldman 1991、Quinn 1984、Pitcher 1984 等后来被 SEP 列为比较论／先前论相关文献的论文，本次未能打开全文，故不引其页码或未核原文。剥夺主义并不能推出「每一次死亡都是坏事」：SEP 明确给出继续活着会更糟因而早死总体上更好的例子。[3][4]
+      holders:
+      - name: Thomas Nagel
+        identity: >-
+          “Death”（Noûs, 1970）的作者。论文标题下的单位行作 Princeton University。不臆造其此后职务。[3]
+      - name: Steven Luper
+        identity: >-
+          斯坦福哲学百科「Death」条目作者；条目页脚将其联系邮箱指向 trinity.edu。不臆造其现职头衔。[4]
+      argument: >-
+        内格尔先把「死亡」限制为不附带任何意识残存的永久死亡，然后指出：若死亡是一种恶，它不可能出自死亡的正面特征，而只能出自它所剥夺的东西。生命中的善是活着、做某些事、有某些经验；与此不对称的是，若死亡可反对，可反对的是失去生命，而不是处于死亡或无意识之中。这一不对称带来他并不回避的难题：活着的好处可以归给生命中的各个时刻（巴赫比舒伯特活得更长，因而多得了这份好处），但若说莎士比亚到目前为止比普鲁斯特「分到了更大一份死亡之恶」，听起来就不对。伤害的时间不易指定。内格尔还用背叛、背后嘲笑、遗嘱被违背等例子反驳「你不知道就不能伤害你」：许多我们平常承认的不幸，并不要求受害者当时有相应的痛苦体验。关于卢克莱修的对称，他的答复是：出生前与死后虽然都是主体不存在的时间，但死后的时间是「若非那时死去他本会活着」的时间，因而可以说是死亡使之失去的；出生并不使一个已可识别的个体失去任何生命。文章结尾把人的经验描写为没有本质期限的开放未来，因而死亡无论何时到来，都像是对不确定范围之可能善的突然勾销——这是哲学论证，而不是对人类自然寿命的经验断定。[3][4]
+      quotes:
+      - text: >-
+          Clearly if death is an evil at all, it cannot be because of its positive features, but only because of what it deprives us of.
+        text_zh: >-
+          显然，若死亡竟是一种恶，那不可能是因为它具有某种正面的坏性质，而只能是因为它所剥夺的东西。
+        attribution: 'Thomas Nagel, “Death,” Noûs 4(1) (1970)'
+        locator: >-
+          Noûs, Vol. 4, No. 1 (February 1970), p. 74。页码与措辞按带 JSTOR 版权页的扫描 PDF 核对（https://static1.1.sqspcdn.com/static/f/1011404/27295252/1476812053617/Nagel_Death.pdf）；同一文章亦打开了 https://joelvelasco.net/teaching/2330/nagel70-death.pdf。
+        ref: 3
+      - text: >-
+          But if death is an evil, it is the loss of life, rather than the state of being dead, or non-existent, or unconscious, that is objectionable. [...] If death is a disadvantage, it is not easy to say when a man suffers it.
+        text_zh: >-
+          但若死亡是一种恶，可反对的是生命的丧失，而不是处于死亡、不存在或无意识之中的那种状态。[……] 若死亡是一种不利，却不容易说出一个人究竟在何时遭受它。
+        attribution: 'Thomas Nagel, “Death,” Noûs 4(1) (1970)'
+        locator: >-
+          Noûs 4(1) (1970), pp. 74–75。省略号处删去了关于不对称之重要性、以及「巴赫比舒伯特多得了活着的好处」的中间句，不改变前后两句的原文。页码来源同前一则引语。
+        ref: 3
+    open_parts: >-
+      即便接受剥夺说的大方向，关键细节仍未关闭。第一是时机难题：斯坦福哲学百科在并发论、先前论、随后论、不确定论与无时间论之间作了分节综述，没有宣布其中哪一种已经胜出；若坚持「从未使我们在某一时刻变得更糟的东西就不能算伤害」，伤害论题就会重新承压。[4]
+      第二是对称论证的现代形式：问题不再只是「出生前的虚无可不可怕」，而是「若生命既可以向未来延长、也可以在想象中向过去延长，我们重未来而轻过去是否理性」。内格尔给出了一种不对称的辩护，但 SEP 把它列为仍需讨论的保留意见。[3][4]
+      第三是死后伤害：死后发生的诋毁、愿望落空或子女不幸，能否算对死者的伤害，取决于人们是否接受不以当下内在状态为中心的伤害观；SEP 明确指出欲望论路径仍然有争议，并转述了认为这会依赖逆向因果、或要求欲望在事件发生时仍被持有等批评。Partridge 1981、Velleman 1991、Suits 2001 等被点名的论文本次未打开全文，细节以 SEP 综述为准。[4]
+      第四，死亡之恶有多大、是否「无论何时到来都是一种恶」，以及极端长寿或不死是否反而更好，涉及内格尔与（SEP 所介绍的）Williams 等人的后续争论；Williams 的原文本次未打开，故不引其页码。[3][4]
+    references:
+    - id: 1
+      citation: >-
+        Epicurus. Letter to Menoeceus. Translated by Robert Drew Hicks. Internet Classics Archive, MIT. https://classics.mit.edu/Epicurus/menoec.html . The same Hicks translation was also opened at English Wikisource, “Letter to Menoeceus,” https://en.wikisource.org/wiki/Letter_to_Menoeceus . Quotations follow Hicks’s wording.
+      url: https://classics.mit.edu/Epicurus/menoec.html
+    - id: 2
+      citation: >-
+        Lucretius (Titus Lucretius Carus). Of the Nature of Things (De Rerum Natura), Book III. A metrical translation by William Ellery Leonard. E. P. Dutton, 1916. Project Gutenberg EBook #785, HTML text: https://www.gutenberg.org/files/785/785-h/785-h.htm . The same wording of the prenatal/posthumous “Look back” passage was checked in the Perseus Digital Library card for Book III, lines 931–977: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0131:book=3:card=931 .
+      url: https://www.gutenberg.org/files/785/785-h/785-h.htm
+    - id: 3
+      citation: >-
+        Nagel, Thomas. (1970). Death. Noûs, 4(1), 73–80. https://www.jstor.org/stable/2214297 (JSTOR record printed on the scanned PDF). Page numbers and quotations were checked against the JSTOR-origin scan opened at https://static1.1.sqspcdn.com/static/f/1011404/27295252/1476812053617/Nagel_Death.pdf ; a teaching copy of the same article was also opened at https://joelvelasco.net/teaching/2330/nagel70-death.pdf . The 1970 byline gives the author’s affiliation as Princeton University.
+      url: https://static1.1.sqspcdn.com/static/f/1011404/27295252/1476812053617/Nagel_Death.pdf
+    - id: 4
+      citation: >-
+        Luper, Steven. “Death.” The Stanford Encyclopedia of Philosophy (Winter 2026 Edition, forthcoming archive), Edward N. Zalta & Uri Nodelman (eds.). Live entry opened at https://plato.stanford.edu/entries/death/ (first published 22 May 2002; substantive revision 28 July 2026; archinfo records last modification on 9 October 2026). Archinfo requests citation of https://plato.stanford.edu/archives/win2026/entries/death/ once archived. Used as a review, not as a substitute for the opened Epicurus, Lucretius, or Nagel texts.
+      url: https://plato.stanford.edu/entries/death/

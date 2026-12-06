@@ -1,0 +1,133 @@
+- id: 2026-12-07-phil-newcomb
+  date: '2026-12-07'
+  category: philosophy
+  title_zh: 在纽科姆悖论里，你应该只拿一只箱子，还是两只都拿？
+  title_en: In Newcomb's problem, should you take only one box, or both?
+  commentary: >-
+    两个都极有吸引力的选择原则在同一个预测故事里互相拆台。问题的价值不在科幻箱子，而在于：当一个行动是好结果的证据、却不是它的原因时，理性究竟听哪一条原则。
+  source_name: 'Nozick, “Newcomb’s Problem and Two Principles of Choice”, in Essays in Honor of Carl G. Hempel (1969)'
+  source_url: https://danielhoek.com/wp-content/uploads/2020/02/Nozick-Newcombs-Problem-and-Two-Principles-of-Choice.pdf
+  author: Robert Nozick
+  source_type: curated
+  tags:
+  - 纽科姆悖论
+  - 决策论
+  - 因果决策
+  - 证据决策
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-07'
+    consensus:
+      label: >-
+        纽科姆问题把占优原则与期望效用原则的冲突变成了一个持久的分歧：因果决策理论通常支持拿两箱，证据决策理论通常支持只拿一箱。双方都有精致的形式化，但哪一种选择才是理性的，至今仍是决策论内部的未决争论，而不是已经有标准答案的谜题
+      note: >-
+        本题主文献为 Robert Nozick，《Newcomb's Problem and Two Principles of Choice》，收入 N. Rescher 等编 Essays in Honor of Carl G. Hempel（1969）。本次打开了两份内容一致的章节扫描 PDF：danielhoek.com 与 pdf.stafforini.com；二者均为 33 页，印刷页码为该文集第 114–146 页（第 2 页页眉为 115，第 1 页页脚标明 N. Rescher et al. (eds.), Essays in Honor of Carl G. Hempel）。引语按此文集页码，不以其他重印页码冒充。文末署 Harvard University；文中注 4 提到他 1963 年在 Princeton University 的未刊博士论文 The Normative Theory of Individual Choice。文首星号注记写明：问题由物理学家 William Newcomb（Livermore Radiation Laboratories, California）构造，Nozick 于 1963 年从其友人、Princeton University Department of Astrophysical Sciences 的 Martin David Kruskal 教授处首次听闻。[1]
+        因果决策理论的经典表述打开的是 David Lewis，《Causal Decision Theory》，Australasian Journal of Philosophy 第 59 卷第 1 期（1981 年 3 月）第 5–30 页；本次打开的是 andrewmbailey.com 提供的期刊扫描 PDF。文中未见作者机构行，故身份只写作该文作者。Lewis 明确把自己算作需要改进决策论的一方，并称与一箱论者的辩论「毫无希望地陷入僵局」。[2]
+        后续 CDT／EDT 争论以 Paul Weirich 撰写的斯坦福哲学百科「Causal Decision Theory」为综述。直播页已打开（首次发布 2008-10-25；实质性修订标为 2024-10-24）；archinfo 建议引用即将归档的 Fall 2026 版（minor correction；archinfo 记最后修改于 2026-07-15）。SEP 是综述，不当成 Nozick 或 Lewis 的原文；其中提到的 Joyce、Ahmed 等论文，除本次已打开者外，不另引未核页码。[3]
+        因此，共识判断依据的是提出该问题的原始论文、一篇把因果决策理论写成系统方案的经典论文，以及一篇权威综述所记录的持续异议。缺少的是能够把「该拿几只箱子」变成已结算事实的实验或定理；这是规范决策论内部的分歧。
+    summary: >-
+      Nozick 的设定是：你对某个存在者预测你选择的能力有极大信心；它过去对你和其他类似的人常常预测正确。面前有两只箱子：透明的（B1）里有 1000 美元；不透明的（B2）里或者有 100 万美元（记为 $M），或者什么也没有。若预测者预料你会两只都拿，它就不把那 100 万放进第二只箱子；若预料你只拿第二只，它就把 100 万放进去。预测先做出，然后你再选择。[1]
+      由此出现两个都显得很强的论证。第一：若我两只都拿，预测者几乎肯定已料到，第二只箱子是空的，我几乎只能得到 1000 美元；若我只拿第二只，它几乎肯定已放入 100 万。所以我应该只拿第二只。第二：预测已经做出，钱要么已经在里面，要么不在，这一事实已经固定。无论钱在不在，两只都拿都比只拿第二只多出那看得见的 1000 美元。所以我应该两只都拿。[1]
+      Nozick 说他把这个问题问过许多朋友和学生，几乎人人都觉得该怎么做「完全清楚明白」，可这些人几乎各占一半，并认为另一半只是在犯傻。他把两条原则分别叫作期望效用原则与占优原则：前者要求选择期望效用最大的行动，后者要求：若相对于世界状态的某个划分，行动 A 弱占优行动 B，则应选 A。纽科姆问题的尖锐处在于，预测与选择在概率上不独立，于是两条原则给出相反的推荐。他自己相信应当两只都拿，但也承认：至此提出的考虑还说服不了一箱论者，而一个充分的解决会比他在文中走得更深；文首注记甚至说，他对自己处理这个问题的尝试并不满意。[1]
+      后来的讨论把这一分歧写成两种决策理论。证据决策理论用给定行动的条件概率计算期望效用，因而在预测可靠时支持一箱；因果决策理论要求期望效用反映行动所引起的结果，而不是仅仅作为证据所指示的结果，因而支持两箱。Lewis 认为，非因果决策理论在纽科姆一类情形里给出了错误答案，它推荐的是一种不理性的「管理消息」政策：去获取关于你无法控制之事的好消息。他同时写明，许多同样理解问题的哲学家并不同意他关于哪一种选择才是理性的判断，而那场辩论「毫无希望地陷入僵局」。斯坦福哲学百科把这一反对意见概括为一箱论的主要理据——一箱者的处境更好——以及因果决策论者的典型回应：纽科姆问题是奖励非理性的特殊情形，一箱者即便致富，一箱本身仍是不理性的。分歧至今仍在。[2][3]
+    definitions:
+    - term: 纽科姆问题（Newcomb's problem）
+      text: >-
+        Nozick 采用并加以讨论的决策问题：一个可靠的预测者已根据对你选择的预测，决定是否在不透明箱子里放入大额款项；透明箱子里有一笔较小的、你可以清楚看见的款项；你必须在「只拿不透明箱子」与「两只都拿」之间选择。问题由 William Newcomb 构造，Nozick 用他的姓氏命名并首次作系统讨论。[1][3]
+    - term: 占优原则（dominance principle）
+      text: >-
+        Nozick 的表述是：若存在对世界状态的一个划分，使得相对于该划分，行动 A 弱占优行动 B，则应实施 A 而非 B。所谓弱占优，是指在每一状态下 A 的后果都不差于 B，并且至少在某一状态下严格更好。在纽科姆问题里，不论 100 万是否已被放入，两箱都比一箱多出那 1000 美元，故两箱占优。[1]
+    - term: 期望效用原则（expected utility principle）
+      text: >-
+        Nozick 的表述是：在可行行动中，人应当实施具有最大期望效用的行动。若用「给定我的选择、预测为真」的条件概率来加权，预测足够可靠时，只拿一箱的期望效用更高。[1]
+    - term: 因果决策理论与证据决策理论（CDT and EDT）
+      text: >-
+        据 SEP 的界定，因果决策理论在计算期望效用时，把行动与结果之间的依赖理解为因果依赖，而不是单纯的证据依赖；证据决策理论则用条件概率来反映一个行动作为证据所改变的期望。在标准的纽科姆问题上，前者支持两箱，后者支持一箱。[2][3]
+    milestones:
+    - year: '1969'
+      name: Nozick 发表对纽科姆问题的系统讨论
+      explanation: >-
+        收入 Essays in Honor of Carl G. Hempel，本次核对的印本为第 114–146 页。文中交代该问题由 William Newcomb 构造，Nozick 于 1963 年首次听闻，并把它写成期望效用原则与占优原则的冲突。[1]
+    - year: '1981'
+      name: Lewis 发表《Causal Decision Theory》
+      explanation: >-
+        Australasian Journal of Philosophy 59(1): 5–30。把纽科姆一类问题作为需要把因果区分写入决策论的理由，提出自己的因果决策理论版本，并记录与一箱论者的争论已陷入僵局。[2]
+    views:
+    - position: 应当两只箱子都拿：预测已经完成，箱子里的内容已经固定，两箱在每一种已经确定的状态下都多出 1000 美元；按因果决策理论，理性的期望效用必须跟踪行动所引起的结果，而不是行动作为证据所指示的结果
+      consensus_role: 因果决策理论中的主流推荐，也是 Nozick 本人明确采取的立场；但即便在充分理解该问题的哲学家中间，它也从未成为没有对手的共识
+      evidence:
+        label: 规范决策论中的原则论证与形式化，不是对人们实际如何选择的心理学结算
+        note: >-
+          Nozick 把「第二论证」写成：存在者已经做出预测，100 万或已放入或未放入，这一情形已经固定；无论钱在不在，两箱都比一箱多 1000 美元。他随后用占优原则的适用条件（状态是否已固定、是否与行动概率独立等）来隔离哪些占优推理合法。他声明「我相信应当拿两只箱子里的东西」，同时又说自己尚未给出令一箱论者信服的解决，并希望问题的发表能引出一个使他不必一再回头的答案。[1]
+          Lewis 把非因果决策理论在纽科姆问题上的推荐直接称为错误，并把它刻画为「管理消息」。他承认许多同行在理解问题之后仍然不同意哪一种选择是理性的，并拒绝在这篇论文里再进行那场「毫无希望地陷入僵局」的辩论。这本身就是分歧仍然存在的一手证据，而不是分歧已经结束的证据。[2]
+          SEP 综述了后来的异议：最常见的批评是 CDT 给出了错误选择；也有人试图在不引入因果原则的情况下仍然得到两箱，或主张培养一箱倾向是理性的、但一箱行动本身仍不理性。这些后来的细分，除已打开的文本外，不当作本题已核原文的独立论证。[3]
+      holders:
+      - name: Robert Nozick
+        identity: 本文作者；文末署 Harvard University。文中注 4 提到其 1963 年 Princeton University 未刊博士论文 The Normative Theory of Individual Choice，已讨论占优原则与期望效用原则的分歧。[1]
+      - name: David Lewis
+        identity: 1981 年 Australasian Journal of Philosophy 论文《Causal Decision Theory》的作者。该印本未见机构署名，故不补写未核的任职。[2]
+      argument: >-
+        两箱论证的力量，来自一个时间上的观察：当你伸手时，不透明箱子里有没有那 100 万，已经是既成事实。你不能通过现在的选择让已经放入的钱消失，也不能让未曾放入的钱出现——除非另外假定逆向因果，或假定预测者是在看你未来的行动（Nozick 说，若有人真这样相信，问题就不存在了，他会只拿第二只箱子）。在预测已经完成、内容已经确定的前提下，两箱相对于一箱是占优的。[1]
+        因果决策理论把这一点写成原则：理性评价的是行动倾向于引起什么，而不是行动预示着什么。Lewis 的诊断是，标准的非因果决策理论在纽科姆一类情形里推荐了一种不理性的政策——通过选择来「管理消息」，以便得到关于你无法控制之事的好消息。只拿一箱会使你更有理由相信「预测者当初把钱放进去了」，但这并不等于你的选择导致了那笔钱被放入。[2]
+        Nozick 自己站在这一边，可他并不把问题写成已经解决。他强调，两个论证的拉力都必须被认真对待，不能只是把其中一方大声再说一遍；他也记录了熟人中几乎对半分开的直觉分裂。因此，两箱论是一条有清楚原则支持的路线，而不是把争议取消掉的最后判决。[1]
+      quotes:
+      - text: >-
+          I believe that one should take what is in both boxes. I fear that the considerations I have adduced thus far will not convince those proponents of taking only what is in the second box. Furthermore I suspect that an adequate solution to this problem will go much deeper than I have yet gone or shall go in this paper.
+        text_zh: >-
+          我相信应当拿两只箱子里的东西。我担心，至此提出的那些考虑还说服不了主张只拿第二只箱子的人。而且我怀疑，对这个问题的一个充分解决，将会比我在本文中已经走到或将要走到的地方更深。
+        attribution: Robert Nozick, Newcomb's Problem and Two Principles of Choice
+        locator: Essays in Honor of Carl G. Hempel（本次打开的章节印本），第 135 页
+        ref: 1
+      - text: >-
+          In a class of somewhat peculiar cases, called Newcomb problems, this noncausal decision theory gives the wrong answer. It commends an irrational policy of managing the news so as to get good news about matters which you have no control over.
+        text_zh: >-
+          在一类相当特殊、被称为纽科姆问题的情形里，这种非因果决策理论给出了错误的答案。它推荐一种不理性的「管理消息」政策，以便获得关于那些你无法控制之事的好消息。
+        attribution: David Lewis, Causal Decision Theory
+        locator: Australasian Journal of Philosophy 59(1) (March 1981)，第 5 页
+        ref: 2
+    - position: 应当只拿不透明的那一只箱子：既然预测几乎肯定正确，只拿一箱几乎肯定得到 100 万，两只都拿则几乎肯定只剩 1000 美元；按以条件概率计算的期望效用，一箱是理性的选择
+      consensus_role: 证据决策理论及许多一箱论者的立场，与两箱论长期对峙；其直观力量来自「这类决策者实际得到的钱更多」，而其争议在于这是否把证据当成了因果
+      evidence:
+        label: 与两箱论同样属于规范论证；「一箱者最终更富」是该问题设定下的推论，不是独立的田野发现
+        note: >-
+          Nozick 把「第一论证」完整写出，并承认它具有很强的直观拉力。若预测者极其可靠，则「我两箱／一箱」与「箱子是空的／里面有 100 万」高度相关，用这些条件概率计算时，一箱的期望效用更高。他同时指出，若正确预测的概率低到例如 0.6，他推测读者仍会选择两箱，因此问题的尖锐性还依赖于「几乎肯定正确」这一设定；但这是用来隔离问题的观察，并不是他本人改持一箱论。[1]
+          SEP 将一箱论的主要理据概括为：一箱者的处境比两箱者更好。因果决策论者的标准回应是：纽科姆问题奖励非理性，一箱者即便成功，一箱本身仍不理性。SEP 也提到，有人主张在预测必然正确时一箱更明显，或试图调和「培养一箱倾向」与「行动时仍应两箱」。这些都表明一箱论不是边缘的口误，而是被持续辩护的一侧；本题不以未打开的 Horgan、Joyce、Ahmed 等论文的页码来加强或削弱它。[3]
+      holders:
+      - name: Robert Nozick
+        identity: 他在该文中系统陈述并认真对待一箱论证，但并不接受它作为自己的结论；此处把他列为论证的原始陈述者，而不是一箱论的代表人物。[1]
+      - name: Paul Weirich
+        identity: 斯坦福哲学百科「Causal Decision Theory」条目作者。直播页与 archinfo 均署此名，未见另附机构行，故不补写未核任职。本题用该条目作为对一箱论及其异议的综述，而不是把 Weirich 本人写成一箱论者。[3]
+      argument: >-
+        一箱论证不需要否认「现在已经无法改变已经放入或未放入的钱」。它要说的是：在你做选择之际，你关于「箱子里有什么」的合理置信，取决于你将如何选择，因为预测者过去一直能预见到与你类似的人会如何选择。若你是那种只拿一箱的人，你就有极强的理由认为 100 万已经在里面；若你是那种两只都拿的人，你就有极强的理由认为箱子是空的。于是，以这些条件概率加权的期望回报，一箱远高于两箱。[1]
+        用 Nozick 列出的原则来说，这正是期望效用原则在状态与行动不独立时给出的推荐。SEP 把它写成：由于预测可靠，给定「一箱」时「预测为一箱」的概率很高，给定「两箱」时「预测为两箱」的概率也很高，故以条件概率计算，一箱的期望效用超过两箱。[1][3]
+        这一论证的核心直觉，是把「哪一类人最终拿到更多的钱」当作理性的相关标准。两箱论者回答说，你无法通过现在的选择引起过去的预测，因此多出来的那 1000 美元是白拿的。一箱论者则认为，拒绝一箱就是拒绝一种几乎肯定让你成为百万富翁的策略，只为了在预测已经「对我们不利」的世界里多拿 1000 美元——而那正是几乎不会发生的世界。双方卡住的地方，正是「证据」与「原因」应在决策中占据何种地位；这个问题没有被 Nozick 的原文关掉，也被 Lewis 明确承认为僵局。[1][2]
+      quotes:
+      - text: >-
+          First Argument: If I take what is in both boxes, the being, almost certainly, will have predicted this and will not have put the $M in the second box, and so I will, almost certainly, get only $1000. If I take only what is in the second box, the being, almost certainly, will have predicted this and will have put the $M in the second box, and so I will, almost certainly, get $M. Thus, if I take what is in both boxes, I, almost certainly, will get $1000. If I take only what is in the second box, I, almost certainly, will get $M. Therefore I should take only what is in the second box.
+        text_zh: >-
+          第一论证：若我拿两只箱子里的东西，该存在者几乎肯定已经预见到这一点，并且不会把那 100 万放进第二只箱子，于是我几乎肯定只能得到 1000 美元。若我只拿第二只箱子里的东西，该存在者几乎肯定已经预见到这一点，并且已经把那 100 万放进第二只箱子，于是我几乎肯定得到 100 万。因此，若我拿两只，我几乎肯定得到 1000 美元；若我只拿第二只，我几乎肯定得到 100 万。所以我应当只拿第二只箱子里的东西。
+        attribution: Robert Nozick, Newcomb's Problem and Two Principles of Choice（陈述一箱论证，非其本人结论）
+        locator: Essays in Honor of Carl G. Hempel（本次打开的章节印本），第 115 页
+        ref: 1
+      - text: >-
+          To almost everyone it is perfectly clear and obvious what should be done. The difficulty is that these people seem to divide almost evenly on the problem, with large numbers thinking that the opposing half is just being silly.
+        text_zh: >-
+          对几乎每一个人来说，该怎么做都是完全清楚明白的。困难在于，这些人在这个问题上似乎几乎各占一半，并且有很多人认为对立的那一半只是在犯傻。
+        attribution: Robert Nozick, Newcomb's Problem and Two Principles of Choice
+        locator: Essays in Honor of Carl G. Hempel（本次打开的章节印本），第 117 页
+        ref: 1
+    open_parts: >-
+      纽科姆问题仍然开放，首先是因为双方接受的「理性」标准就不相同：一个要求行动的评价对已固定的因果结构敏感，一个要求评价对作为证据的条件概率敏感。Nozick 已经表明，若引入逆向因果、或把预测者写成直接看见未来，问题会溶解；标准争论恰好排除这些逃路。后来的文献还讨论医学纽科姆问题、与心理双胞胎进行的囚徒困境、决策不稳定、以及对行动本身赋予概率是否合法等变体——SEP 有综述，但其中多数原论文本次未打开，故不把某一变体写成已经取代了原初分歧。预测从「几乎肯定」变成「必然正确」、或从一次性行动变成「事先培养一种倾向」，也会改变某些人的判断；这些限定本身说明，争议并未收敛到单一答案。
+    references:
+    - id: 1
+      citation: >-
+        Nozick, Robert. “Newcomb's Problem and Two Principles of Choice.” In Essays in Honor of Carl G. Hempel, ed. N. Rescher et al., 114–146 (printed pages in the copies opened). 1969. 本次打开并核对的两份章节扫描 PDF 内容一致：（1）https://danielhoek.com/wp-content/uploads/2020/02/Nozick-Newcombs-Problem-and-Two-Principles-of-Choice.pdf ；（2）https://pdf.stafforini.com/nozick-1969-newcomb-problem-two.pdf 。第 1 页页脚作 “N. Rescher et al. (eds.), Essays in Honor of Carl G. Hempel. All rights reserved.” 引语按此文集页码。文末署 Harvard University.
+      url: https://danielhoek.com/wp-content/uploads/2020/02/Nozick-Newcombs-Problem-and-Two-Principles-of-Choice.pdf
+    - id: 2
+      citation: >-
+        Lewis, David. “Causal Decision Theory.” Australasian Journal of Philosophy 59, no. 1 (March 1981): 5–30. https://doi.org/10.1080/00048408112340011 . 本次打开并据以摘句的是 https://andrewmbailey.com/dkl/Causal_Decision_Theory.pdf （期刊扫描，页码 5–30）。该印本未见作者机构行。
+      url: https://andrewmbailey.com/dkl/Causal_Decision_Theory.pdf
+    - id: 3
+      citation: >-
+        Weirich, Paul. “Causal Decision Theory.” The Stanford Encyclopedia of Philosophy (Fall 2026 Edition, forthcoming archive), Edward N. Zalta & Uri Nodelman (eds.). Live entry opened at https://plato.stanford.edu/entries/decision-causal/ (first published 25 Oct 2008; substantive revision 24 Oct 2024). Archinfo requests citation of https://plato.stanford.edu/archives/fall2026/entries/decision-causal/ once archived, and records a last modification date of 15 Jul 2026. Used as a review of the later CDT vs. EDT debate, not as a substitute for Nozick or Lewis.
+      url: https://plato.stanford.edu/entries/decision-causal/

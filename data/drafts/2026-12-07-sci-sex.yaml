@@ -1,0 +1,202 @@
+- id: 2026-12-07-sci-sex
+  date: '2026-12-07'
+  category: science
+  title_zh: 面对无性繁殖大约两倍的代价，有性生殖为什么仍然如此普遍？
+  title_en: Why is sexual reproduction so common, given the twofold cost of sex?
+  commentary: >-
+    若有性相对无性真有接近两倍的繁殖劣势，它在真核生物中如此普遍就需要同样量级的补偿利益。问题的锋刃不在再列出一种「性的好处」，而在于两倍代价本身依赖哪些假设、以及现有假说各能解释到哪一步。
+  source_name: >-
+    Lehtonen, Jennions & Kokko, “The many costs of sex”, Trends in Ecology & Evolution 27(3), 2012
+  source_url: https://www.kokkonuts.org/wp-content/uploads/Lehtonen12b.pdf
+  author: Jussi Lehtonen, Michael D. Jennions, Hanna Kokko
+  source_type: curated
+  tags:
+  - 有性生殖
+  - 两倍代价
+  - 进化
+  - 红皇后
+  - 突变
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-07'
+    consensus:
+      label: >-
+        有性生殖在许多比较中确实承受一种可高达两倍的繁殖劣势，而性在真核生物中仍然极为普遍：这是进化生物学里一个被长期承认、至今尚未以单一机制结案的难题。关于代价的来源与是否恰好两倍，以及补偿利益来自变异重建、有害突变清除、寄生者共进化还是有限种群中的漂移，文献中并存多种假说，没有一种被综述作者写成已经单独解决了「性的悖论」
+      note: >-
+        本题原拟以 John Maynard Smith, The Evolution of Sex (Cambridge University Press, 1978) 为起点。Internet Archive 条目 https://archive.org/details/evolutionofsex0000mayn 已打开，但该扫描本为借阅受限（access-restricted / in-library、print-disabled），本次未能合法打开论「性的代价」的正文页，故不从记忆补写或摘句。相关观点仅按已打开综述对该书的引用关系来转述，并明确标出转述关系。[1]
+        写作的主要依据是本次打开的 Jussi Lehtonen、Michael D. Jennions 与 Hanna Kokko 2012 年发表于 Trends in Ecology & Evolution 第 27 卷第 3 期第 172–178 页的综述；打开的是作者站点提供的期刊排印 PDF（7 页，页脚为 172–178）。三位作者均署 Evolution, Ecology and Genetics, Research School of Biology, The Australian National University, Canberra, ACT 0200, Australia。澳大利亚国立大学仓储的另一副本本次下载因 SSL 中断失败，未使用。[1]
+        对「性之谜」的较全面理论梳理，打开 Sarah P. Otto 2009 年发表于 The American Naturalist 第 174 卷增刊第 S1–S14 页的综述，依据为作者在不列颠哥伦比亚大学网站提供的正式版 PDF。Otto 署 Department of Zoology, University of British Columbia。[2]
+        红皇后 / 寄生者思路打开的是 W. D. Hamilton、R. Axelrod 与 R. Tanese 1990 年 PNAS 文章的 PMC 页面与摘要（87(9): 3566–3573，PMC53943），全文 PDF 受 PMC 下载墙与欧洲 PMC 403 阻挡，故只使用摘要，不摘正文、不把 PMC 页面上未分列的单位块写成三位作者各自已核验的个人任职。[3]
+        有害突变思路打开的是 Alexey S. Kondrashov 1988 年 Nature 第 336 卷第 435–440 页的摘要与作者单位（Research Computer Center, Pushchino, Moscow Region, 142292, USSR）；全文为订阅墙，故只根据摘要陈述其核心条件，不补写未打开的模型细节。[4]
+    summary: >-
+      所谓「性的两倍代价」，并不是一条不依赖生物学细节的算术定律。Lehtonen 等人指出，教科书常把性说成对无性而言具有两倍代价，并常把这一代价归给雄性的产生或基因组稀释（genome dilution）；若代价真有这一量级，性要起源并维持，就需要同样大的补偿利益。他们同时强调，只盯住利益会把代价本身的问题挤到一边：两倍代价的来源究竟是雄性、基因组稀释还是二者？代价是否偏离两倍？还有哪些因素使性变得昂贵？这些必须先被澄清，才能知道需要多大的利益去解释性的起源与维持。[1]
+      在他们的工作定义里，「性的代价」是使有性个体不致被无性个体竞争淘汰所需的最小补偿利益的量级；若代价恰好两倍，利益至少也须两倍，性才能在与无性的竞争中维持。[1] 关于来源，他们区分 1970 年代的两条恰好给出两倍代价的理论：George Williams 诉诸基因组稀释，Maynard Smith 诉诸雄性的产生。他们写到，自 1970 年代末以来即已清楚，在雌雄异体物种中，两倍代价的来源并不是基因组稀释：决定生殖方式的基因只有在被编码无性的基因替换时才会被「稀释」，而交配双方都必须携带有性基因，这件事不容易发生；真正在资源换后代的意义上给出两倍劣势的，是把大约一半生殖资源投入到对后代直接投资很少的雄性——在「其他条件相同」且雄性对后代投资最小的假设下，无性把资源转化为后代的效率恰好是有性的两倍。[1] 本次未能打开 Maynard Smith 1978 年原书的对应页，上述关于「雄性代价」的表述以 Lehtonen 等人已打开的综述为准。
+      Otto 则把一种密切相关的劣势表述为传递劣势：有性亲本只把 50% 的基因传给下一代，无性亲本则为 100%；除非有性个体的后代数达到无性的两倍，有性就会在传递上吃亏，Bell（1982）把这一问题称为 cost of sex。[2] 她并列举寻找配偶、疾病、捕食与减数分裂本身的时间代价，以及有性会拆散已被选择建立的有利基因组合。尽管有这些「传奇式的代价」，她写到绝大多数真核生物至少偶尔进行有性生殖：在已命名的动物物种中，被认为完全无性的大约只有 0.1%；在约 25 万种被子植物中，被认为以无性为主的不到 1%，而且这些无性类群几乎都位于生命之树的末梢。[2]
+      至于为何性仍然普遍，并不存在已被单独证实的唯一答案。Otto 回顾了较早的「性为了产生变异」解释（可追溯到 Weismann），并指出这一论证有两个常被忽视的漏洞：性与重组并不总是增加后代变异，而且选择本身就可以建立遗传关联。更晚近的模型则在选择随时间或空间变化、个体间有性频率不同、以及种群有限等更现实的条件下，分别找出有利于性的机制，包括拆散已不再有利的基因组合、条件依赖的有性、有限种群中的 Hill–Robertson 效应，以及寄主–寄生者对抗所驱动的「红皇后」波动选择。[2] 突变清除的思路则由 Kondrashov 在 1988 年摘要中表述为：若每基因组每代的有害突变率大于 1，有性种群中对这些突变的更有效选择，可能是性及相关现象演化的原因；该文全文本次未能打开。[4] Otto 在讨论中写到：在均匀而静止、种群又停留在选择平衡的世界里，几乎可以肯定不会有性；但真实世界既非如此，种群也从来不是无穷大。她认为这些解释中每一种都可能有部分真实性，取决于具体生物，并明确说还需要更多自然种群中的经验数据，才能为解决「性的悖论」提供坚实基础。[2]
+    definitions:
+    - term: 性的代价（the costs of sex）
+      text: >-
+        Lehtonen 等人的工作定义：使有性个体不致被无性个体竞争淘汰所需的最小补偿利益的量级。若代价恰好两倍，则利益至少也须达到两倍，性才能在竞争中维持。[1]
+    - term: 雄性的代价（cost of males）
+      text: >-
+        在雌雄异配（anisogamy）下，雄性产生较小配子、雌性产生较大配子。Lehtonen 等人写到：若雌性把一半生殖资源投入雄性，而雄性对所产生的每个后代又投资极少，则在其他条件相同的情况下，无性把资源转化为后代的效率恰好是有性的两倍。这一代价甚至在「有性基因在有性谱系内得到完全维持、因而没有基因组稀释」时仍然成立。[1]
+    - term: 基因组稀释（genome dilution）
+      text: >-
+        无性后代的全部基因来自单一亲本，有性雌性的后代却只有一半基因来自母亲，因而母方基因的代表似乎每代减少 50%。Lehtonen 等人指出，在讨论生殖方式的入侵时，真正要紧的是决定生殖方式的那些基因；稀释基因组的其余部分在这一语境中是无关的，因而在有分明雌雄的物种里，把两倍代价归因于基因组稀释是错误的，尽管这一说法在文献中仍不时出现。[1]
+    - term: 红皇后假说（Red Queen hypothesis，在性的演化这一语境中）
+      text: >-
+        Otto 转述：由寄主与寄生者等拮抗物种之间的相互作用所诱发的、基因组合适合度的快速振荡，这一波动选择机制被称为性之演化的「红皇后」假说（她将这一命名归于 Bell 1982），其直观是物种必须不断进化，才能相对于其他物种保持原位。[2] Hamilton 等人 1990 年论文的摘要则主张：在雄性对后代很少或没有帮助时，有性亲本必须获得可高达两倍的额外平均适合度，性才能稳定；这一优势或许在于重组防御以战胜众多寄生者。该文全文本次未打开，以上仅据摘要。[3]
+    milestones:
+    - year: '1978'
+      name: Maynard Smith《性的演化》出版
+      explanation: >-
+        Cambridge University Press。Lehtonen 等人将该书（及其 1971 年文章）作为「因产生雄性而恰好有两倍代价」这一理论的文献来源。[1] 本次未能打开该书论代价的正文页，故不摘句、不补充未核到的页码或原文表述。
+    - year: '1988'
+      name: Kondrashov 提出以有害突变率条件解释性的维持
+      explanation: >-
+        Nature 第 336 卷第 435–440 页。本次只打开期刊摘要与作者单位（Pushchino 的 Research Computer Center）；摘要给出的核心条件是每基因组每代有害突变率大于 1。[4]
+    - year: '1990'
+      name: Hamilton、Axelrod 与 Tanese 综述寄生者共进化与性的维持
+      explanation: >-
+        PNAS 87(9): 3566–3573。本次只打开 PMC 页面上的摘要。摘要把可高达两倍的额外适合度需求与「重组防御以战胜寄生者」联系起来，并称其模型在若干苛刻条件下仍支持性的稳定；正文论证未打开。[3]
+    - year: '2009'
+      name: Otto 发表《性的演化之谜》综述
+      explanation: >-
+        The American Naturalist 第 174 卷增刊第 S1–S14 页，作者署 University of British Columbia 动物学系。文中系统回顾早期模型的漏洞，以及选择随时空变化、有限种群与红皇后等较新进路，并标明经验证据仍然不足。[2]
+    views:
+    - position: >-
+        「两倍代价」首先是一套有明确假设的比较：在雌雄异体、雄性对后代直接投资很少、且雄性之间近乎零和竞争父权等条件下，把资源转化为后代的效率可以恰好差两倍；一旦这些假设放松，代价可以明显高于或低于两倍，而其主要来源应是雄性的产生，而不是基因组稀释
+      consensus_role: >-
+        关于代价本身的主流澄清，已被后续讨论广泛采用；它说明的是需要被补偿的劣势有多大、从何而来，并不自动解释性为何仍普遍
+      evidence:
+        label: 对经典理论假设的概念辨析，辅以图式比较；不是一项新的野外实验测量
+        note: >-
+          Lehtonen 等人明确写到：雄性产生的代价并非总是两倍。「恰好两倍」假定雄性既不妨碍也不帮助雌性生产后代，并把全部生殖努力用于最大化受精次数；若生殖方式偏离这一图景，因雄性而来的代价可以显著偏离两倍。[1]
+          他们把性定义为两个配子与两套基因组的结合，从而也包括同形配子、没有雌雄之分的类群；并指出许多其他代价（重组打乱成功基因型、减数分裂的机制代价、交配失败等）可以在两倍之外叠加。[1]
+          Otto 给出的传递劣势（50% 对 100% 的基因传递）是另一条密切相关、但强调基因传递而非资源分配的表述，她将其标签归于 Bell 1982。[2]
+          Maynard Smith 1978 年原书与 Williams 1975 年原书本次均未打开正文，故不把未核原文的句子写成直接引语。
+      holders:
+      - name: Jussi Lehtonen
+        identity: >-
+          2012 年综述通讯作者，署名为 The Australian National University, Research School of Biology 的 Evolution, Ecology and Genetics；通讯邮箱为 jussi.lehtonen@iki.fi。[1]
+      - name: Michael D. Jennions
+        identity: >-
+          2012 年综述作者，单位同上。[1]
+      - name: Hanna Kokko
+        identity: >-
+          2012 年综述作者，单位同上。[1]
+      argument: >-
+        若不先问「两倍」依赖什么，就很难判断哪一种利益假说真的足够。Lehtonen 等人的澄清是：在许多有分明雌雄的动物里，真正给出那一个「大约两倍」的，是把资源投入很少直接生产后代的雄性；基因组稀释作为两倍代价来源的论证，在这一语境中是错误的，尽管它仍不时出现。[1]
+        与此同时，「恰好两倍」不是对所有生殖系统的默认值。雄性若提供亲代投资，或生殖周期、交配制度偏离零和的父权竞争，代价都可以偏离两倍；同形配子的类群甚至没有「雄性」这一项。代价被说清楚之后，性何以仍然普遍，才成为一个需要同等量级利益来回答的问题，而不是一句口号。[1][2]
+      quotes:
+      - text: >-
+          Explaining the evolution of sex is challenging for biologists. A ‘twofold cost’ compared with asexual reproduction is often quoted. If a cost of this magnitude exists, the benefits of sex must be large for it to have evolved and be maintained.
+        text_zh: 解释性的演化，对生物学家而言是一项挑战。相对于无性繁殖的「两倍代价」常被引用。若代价真有这一量级，性要演化出来并得到维持，其利益就必须很大。
+        attribution: 'Jussi Lehtonen, Michael D. Jennions, and Hanna Kokko, “The many costs of sex,” Trends in Ecology & Evolution 27(3), 2012'
+        locator: >-
+          作者提供的期刊排印 PDF 第 172 页，摘要首段
+        ref: 1
+      - text: >-
+          If a female invests half her reproductive resources into males that, in turn, invest minimally into each offspring sired then, all else being equal, asexuality is exactly twice as efficient at converting resources into descendants (Figure 1a versus 1c).
+        text_zh: 若雌性把一半生殖资源投入雄性，而雄性对所产生的每个后代又投资极少，则在其他条件相同的情况下，无性把资源转化为后代的效率恰好是有性的两倍（图 1a 对 1c）。
+        attribution: 'Lehtonen, Jennions, and Kokko, TREE 27(3), 2012'
+        locator: >-
+          第 173 页，论「雄性是否即（有时为）两倍代价的来源」一节
+        ref: 1
+      - text: >-
+          Twofoldness assumes that males neither hinder nor assist females in offspring production and invest all their reproductive effort into maximising their number of fertilisations. When males play a zero-sum game over paternity, the total number of eggs remains unchanged, no matter how males compete. The cost of sex owing to males can deviate substantially from twofold if reproduction differs from this picture.
+        text_zh: 「恰好两倍」假定雄性既不妨碍也不帮助雌性生产后代，并把全部生殖努力用于最大化受精次数。当雄性在父权上玩的是零和游戏时，无论雄性如何竞争，卵的总数不变。若生殖方式偏离这一图景，因雄性而来的性的代价可以显著偏离两倍。
+        attribution: 'Lehtonen, Jennions, and Kokko, TREE 27(3), 2012'
+        locator: >-
+          第 173 页，小标题 “Is the cost of male production always twofold? No.” 之后
+        ref: 1
+    - position: >-
+        性的主要补偿利益，可能来自在变化的或有限的种群中重建、重新组合可被选择利用的遗传变异——包括有害突变的更有效清除——但较早的「性为了产生变异」论证本身有漏洞，现有模型也尚未单独证明某一机制足以在普遍的两倍代价下维持高水平的性
+      consensus_role: >-
+        遗传与种群遗传进路中影响最大的家族之一，包含多个具体模型；综述的判断是「可能各有部分真实性」，而不是其中任何一个已经结案
+      evidence:
+        label: 理论模型的条件分析，加上有限的经验线索；关键定量条件仍有争议
+        note: >-
+          Otto 指出 Weismann 式论证的两个漏洞：性不必增加变异；选择本身可以建立遗传关联。她回顾：在突变–选择平衡等情形中，性与重组要演化到并维持在可观水平，往往要求适合度曲面具有特定的负曲率（协同上位等）；而现有证据与「负向且适度弯曲的相互作用占多数」并不一致。[2]
+          她随后讨论更现实的条件：选择随时间或空间变化、状态依赖的有性、以及有限种群中的漂移与选择（Hill–Robertson 效应）。在她给出的修饰基因模拟中，即使存在两倍代价、且不存在上位，使性上升到中等偏低频率的等位基因仍可能扩散；但只有两个被选择位点时，使性上升到更高水平的修饰基因，除非代价远小于两倍，否则并不扩散。她认为，若基因组范围内多种选择力叠加，高水平的性在可观代价下演化「看起来合理，但仍有待证明」。[2]
+          Kondrashov 1988 年摘要提出：若每基因组每代有害突变率大于 1，有性种群中更有效的选择可能解释性的演化。全文与该阈值在经验上是否成立，本次都未能从原文核实，故只把这一条件当作摘要中的假说陈述。[4]
+      holders:
+      - name: Sarah P. Otto
+        identity: >-
+          2009 年综述作者，署名为 University of British Columbia 动物学系，地址 6270 University Boulevard, Vancouver, British Columbia V6T 1Z4, Canada。[2]
+      - name: Alexey S. Kondrashov
+        identity: >-
+          1988 年 Nature 论文作者；期刊页面所列单位为 Research Computer Center, Pushchino, Moscow Region, 142292, USSR。本次只打开摘要，未打开全文。[4]
+      argument: >-
+        如果性的代价真有接近两倍，那么「产生变异」必须被说成一种足够强、且在正确方向上的利益。Otto 的分析表明，这件事并不自动成立：在某些适合度曲面上，有性反而减少当前可用的变异，或因打乱成功组合而带来重组负荷。[2]
+        把种群写有限、把选择写成在基因组的许多位点上同时进行，会使「把有利等位基因放到同一染色体、或把有害突变从较好的背景中清出去」变得更有力，这是漂移–选择类模型的吸引力所在。但 Otto 自己把「高水平的性是否因此就能在可观代价下演化」标成尚未证明；Kondrashov 摘要中的突变率阈值是否在自然种群中普遍大于 1，也超出了本次所能核对的范围。把这一家族说成「性的原因已经找到」，并不符合这些文本的限定。[2][4]
+      quotes:
+      - text: >-
+          A sexual parent transmits only 50% of its genes to the next generation, compared with 100% for an asexual parent. Thus, unless sexuals produce twice as many offspring per individual, sexuality suffers from a transmission disadvantage, a problem so acute that it has been labeled the cost of sex (Bell 1982).
+        text_zh: 有性亲本只把 50% 的基因传给下一代，无性亲本则为 100%。因此，除非有性个体的后代数达到无性的两倍，有性就会承受一种传递劣势；这一问题如此尖锐，以致被称作性的代价（Bell 1982）。
+        attribution: 'Sarah P. Otto, “The Evolutionary Enigma of Sex,” American Naturalist 174(S1), 2009'
+        locator: >-
+          作者提供的正式 PDF 第 S1 页，引言第二段
+        ref: 2
+      - text: >-
+          In a homogeneous and static world, where populations remain at stable equilibria under selection, there would almost certainly be no sex.
+        text_zh: 在一个均匀而静止、种群在选择下停留于稳定平衡的世界里，几乎可以肯定不会有性。
+        attribution: 'Otto, American Naturalist 174(S1), 2009'
+        locator: >-
+          第 S11 页，Discussion 首句
+        ref: 2
+      - text: >-
+          The origin and maintenance of sexual reproduction continues to be an important problem in evolutionary biology. If the deleterious mutation rate per genome per generation is greater than 1, then the greater efficiency of selection against these mutations in sexual populations may be responsible for the evolution of sex and related phenomena.
+        text_zh: 有性生殖的起源与维持，仍然是进化生物学中的一个重要问题。若每基因组每代的有害突变率大于 1，那么有性种群中对这些突变的更有效选择，就可能是性及相关现象演化的原因。
+        attribution: 'Alexey S. Kondrashov, “Deleterious mutations and the evolution of sexual reproduction,” Nature 336, 1988'
+        locator: >-
+          Nature 期刊页面上的 Abstract；全文为订阅墙，本次未打开
+        ref: 4
+    - position: >-
+        寄主与寄生者等拮抗物种之间的共进化，可以通过使基因组合的适合度不断翻转，从而选择能重组防御的有性繁殖；这是「红皇后」家族的核心主张，但其所需的选择强度与普遍性仍有限定
+      consensus_role: >-
+        生态与共进化进路中最有影响的假说之一，常被用来解释性在某些自然系统中的维持；综述作者将其列为有条件的机制，而不是已经单独解决悖论的答案
+      evidence:
+        label: 理论模型与综述性讨论；本次对经典 1990 年论文只核到摘要
+        note: >-
+          Otto 把由拮抗物种相互作用诱发的基因组合适合度快速振荡，称为性之演化的红皇后假说，并将这一名称归于 Bell 1982，文献上追溯到 Jaenike 1978、Hamilton 1980 与 Lloyd 1980 等。她同时给出限定：在单倍体模型中，要使连锁不平衡的符号快速循环，选择必须相当强；不过选择不必在两个物种中都强，寄生者中的强选择与寄主中的中等弱选择也可以产生有利于性的快速循环。[2]
+          Hamilton、Axelrod 与 Tanese 1990 年摘要主张，在雄性对后代很少或没有帮助时，有性必须提供可高达两倍的额外平均适合度才能稳定，这一优势或许在于重组防御以战胜众多寄生者；并称对文献的回顾表明，寄生者共进化的预测与已知的性之生态学相符。这些更强的陈述来自摘要，正文中的模型假设与文献回顾本次未能复核。[3]
+      holders:
+      - name: Sarah P. Otto
+        identity: >-
+          同上，University of British Columbia 动物学系。此处作为对红皇后假说条件与限度的综述者，而非该假说的提出者。[2]
+      - name: W. D. Hamilton
+        identity: >-
+          1990 年 PNAS 论文作者之一。本次只打开 PMC 文章页与摘要，未打开带有作者脚注的 PDF，故不写未经该 PDF 核验的个人任职。[3]
+      argument: >-
+        若适合度景观本身因寄生者而不断翻转，那么上一世代成功的基因组合，到下一世代就可能成为负担；能够把防御等位基因重新搭配的有性，便可能获得一种持续的利益。这是红皇后图景最吸引人的地方：它不要求世界在统计上永远「对变异友好」，只要求对抗关系使旧组合不断过时。[2][3]
+        但 Otto 已经指出，要把这种振荡写成足以维持高水平性的选择，对选择强度与位点结构都有要求，并不能从「寄主有寄生者」直接推出「所以性被维持」。Hamilton 等人摘要中的主张需要正文模型来支撑，而该正文本次未能打开。因此，红皇后是一个重要且仍在被检验的假说家族，不是已经结案的唯一答案。[2][3]
+      quotes:
+      - text: >-
+          Darwinian theory has yet to explain adequately the fact of sex. If males provide little or no aid to offspring, a high (up to 2-fold) extra average fitness has to emerge as a property of a sexual parentage if sex is to be stable. The advantage must presumably come from recombination but has been hard to identify. It may well lie in the necessity to recombine defenses to defeat numerous parasites.
+        text_zh: 达尔文理论尚未充分解释性这一事实。若雄性对后代很少或没有帮助，那么有性亲本必须作为一种性质而获得很高的（可高达两倍的）额外平均适合度，性才能稳定。这一优势想来应来自重组，却一直难以指认。它很可能在于：必须重组防御，才能战胜众多寄生者。
+        attribution: 'W. D. Hamilton, R. Axelrod, and R. Tanese, “Sexual reproduction as an adaptation to resist parasites (a review),” PNAS 87(9), 1990'
+        locator: >-
+          PMC 文章页 https://pmc.ncbi.nlm.nih.gov/articles/PMC53943/ 所载 Abstract 前四句；全文 PDF 本次未能打开
+        ref: 3
+    open_parts: >-
+      代价一侧，两倍只是在一组明确假设下的基准，而不是对所有生物的测量结果；不同交配制度、亲代投资与生殖周期会怎样改变总代价，仍需按系统分别估计。[1]
+      利益一侧，变异重建、有害突变清除、红皇后共进化、状态依赖的有性与有限种群中的漂移，都还是并存的假说家族。Otto 认为其中每一种都可能对某些生物为真，但自然种群中关于重组负荷与分离负荷符号、以及生物在多大程度上依自身状态改变有性投入的经验数据仍然太少，尚不足以下结「性的悖论」。[2]
+      本次未能打开 Maynard Smith 1978 年原书论代价的章节，也未能打开 Hamilton 1990 与 Kondrashov 1988 的全文，故这些经典文本中的模型细节与页码不能当作已核对事实。当前比较稳妥的判断是：性常常承受一种可观、有时接近两倍的代价，其维持是一个真正未决的进化问题，而不是某一条假说已经独自解答的问题。
+    references:
+    - id: 1
+      citation: >-
+        Lehtonen, Jussi, Michael D. Jennions, and Hanna Kokko. “The many costs of sex.” Trends in Ecology & Evolution 27, no. 3 (2012): 172–178. https://doi.org/10.1016/j.tree.2011.09.016 . 本次打开并据以摘句的是作者站点提供的期刊排印 PDF：https://www.kokkonuts.org/wp-content/uploads/Lehtonen12b.pdf （7 页，页脚为 172–178）。三位作者均署 Evolution, Ecology and Genetics, Research School of Biology, The Australian National University, Canberra, ACT 0200, Australia。ANU 仓储副本 https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/d0f2d503-0ff3-4af8-83f3-b20db012a343/content 本次因 SSL 中断未能下载。
+      url: https://www.kokkonuts.org/wp-content/uploads/Lehtonen12b.pdf
+    - id: 2
+      citation: >-
+        Otto, Sarah P. “The Evolutionary Enigma of Sex.” The American Naturalist 174, supplement (2009): S1–S14. https://doi.org/10.1086/599084 . 本次打开并据以摘句的是作者提供的正式出版 PDF：https://www.zoology.ubc.ca/~otto/Reprints/Otto2009.pdf （14 页，页码 S1–S14）。作者署 Department of Zoology, University of British Columbia。期刊官方 HTML 本次返回 403，未作为摘句依据。
+      url: https://www.zoology.ubc.ca/~otto/Reprints/Otto2009.pdf
+    - id: 3
+      citation: >-
+        Hamilton, W. D., R. Axelrod, and R. Tanese. “Sexual reproduction as an adaptation to resist parasites (a review).” Proceedings of the National Academy of Sciences 87, no. 9 (1990): 3566–3573. https://doi.org/10.1073/pnas.87.9.3566 . 本次只打开 PMC 文章页与摘要：https://pmc.ncbi.nlm.nih.gov/articles/PMC53943/ （PMC53943）。PNAS 官方 HTML 返回 403，PMC / Europe PMC 的 PDF 未能取得，故不摘正文、不使用未核验的个人单位。
+      url: https://pmc.ncbi.nlm.nih.gov/articles/PMC53943/
+    - id: 4
+      citation: >-
+        Kondrashov, Alexey S. “Deleterious mutations and the evolution of sexual reproduction.” Nature 336, no. 6198 (1988): 435–440. https://doi.org/10.1038/336435a0 . 本次打开的是 Nature 期刊页面上的摘要与作者单位：https://www.nature.com/articles/336435a0 （全文为订阅墙）。作者单位据该页为 Research Computer Center, Pushchino, Moscow Region, 142292, USSR。
+      url: https://www.nature.com/articles/336435a0

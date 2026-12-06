@@ -1,0 +1,168 @@
+- id: 2026-12-07-psych-bystander
+  date: '2026-12-07'
+  category: psychology
+  title_zh: 为什么紧急情况下旁观者越多，人们反而越不一定伸出援手？（旁观者效应）
+  title_en: Why do people often fail to help in an emergency when others are present? (The bystander effect)
+  commentary: >-
+    紧急时刻「人多更安全」的直觉，与「人多反而不一定有人出手」的观察互相冲突。旁观者效应迫使人们把援助理解为一种社会情境中的决策，而不是单纯的性格或冷漠。
+  source_name: 'Darley & Latané, “Bystander Intervention in Emergencies: Diffusion of Responsibility” (1968)'
+  source_url: https://pdf.stafforini.com/darley-1968-bystander-intervention-emergencies.pdf
+  author: John M. Darley and Bibb Latané
+  source_type: curated
+  tags:
+  - 旁观者效应
+  - 责任分散
+  - 亲社会行为
+  - 社会心理
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-07'
+    consensus:
+      label: >-
+        在实验室与现场实验中，他人在场通常会降低单一个体伸出援手的可能性，这一「旁观者效应」已有大量重复证据；2011 年的元分析给出小到中等的总体效应，同时表明该效应并非在所有紧急情境中同样强，在某些明确危险、有加害者在场的情境中会减弱甚至方向反转。关于吉诺维斯案「38 名目睹而不作为的证人」的流行叙述，后来的档案研究认为得不到现有证据支持，但这一点并不自动推翻实验传统本身
+      note: >-
+        开创实验打开的是 John M. Darley 与 Bibb Latané, “Bystander Intervention in Emergencies: Diffusion of Responsibility,” Journal of Personality and Social Psychology 8(4) (1968): 377–383。已核对文首刊名、卷期与页码，确认其为该刊 1968 年文本；作者单位行为 New York University 与 Columbia University。关键百分数与表 1 已对照 PDF 原页目视核对，因文字提取对姓名有 OCR 误读（如把 Darley 认成 BARLEY），引语不以错误 OCR 为准。[1]
+        效应的范围与调节因素以 Peter Fischer、Joachim I. Krueger 等, “The Bystander-Effect: A Meta-Analytic Review on Bystander Intervention in Dangerous and Non-Dangerous Emergencies,” Psychological Bulletin 137(4) (2011): 517–537 为准。打开的是一篇完整的已发表论文副本（至参考文献与收稿日期），与 University of Regensburg 仓储记录中的书目与摘要一致；仓储页本身标注 full_text_status: none，未提供另一份官方 PDF。作者注中的单位已按原文抄录。[2]
+        关于吉诺维斯新闻故事的历史纠正，打开了 Rachel Manning、Mark Levine 与 Alan Collins, “The Kitty Genovese Murder and the Social Psychology of Helping: The Parable of the 38 Witnesses,” American Psychologist 62(6) (2007): 555–562。作者单位行为 University of the West of England, Bristol 与 Lancaster University。三人明确把「稳健的旁观者研究传统」与「38 名证人的故事」区分开来，并声明质疑该故事并不使干预实验传统失效。[3]
+    summary: >-
+        1968 年，Darley 与 Latané 报告了一项旨在把「紧急情境中他人在场如何改变援助」从道德责备改写成可检验机制的实验。被试是纽约大学导论心理学课的学生，他们以为自己在通过内部通话系统与一两名或四名其他同学讨论大学生活；实际上其他声音是录音。讨论中，一名「参与者」开始发出类似癫痫发作的呼救，随后被切断。操纵的自变量是被试以为还有多少人同时听见这次紧急情况；因变量是他们向实验者报告的速度。表 1 显示：在二人组（被试与「受害者」）中，13 名被试里有 85% 在发作被切断前作出报告，平均用时 52 秒；在三人组中，26 名被试里这一比例为 62%，平均 93 秒；在六人组（另有四名「旁观者」）中，13 名被试里只有 31% 在切断前报告，平均 166 秒。二人组中每个人后来都报告了；六人组中最终报告的也只有 62%。作者把这一模式解释为责任分散：只有一人在场时，帮助若要发生就必须来自他；他人在场则使责任、潜在责备以及「也许已有人去帮忙了」的推测被摊薄。[1]
+
+
+        2011 年，Fischer、Krueger 等人对 1960 年代至 2010 年的文献做了定量元分析（固定效应模型：105 个独立效应量，七千余名参与者），总体效应为 Hedges’ g = −0.35（95% 置信区间 [−0.40, −0.29]），随机效应模型为 −0.33，作者称之为小到中等。效应量显著异质，因而调节分析是必要的。一个关键结果是：旁观者效应在被知觉为危险的情境中减弱；在「恶徒行径」（villain acts）以及有加害者在场的编码类别中，点估计甚至转为正值（分别是 g = 0.29 与 g = 0.24），亦即他人在场并不抑制帮助、在这些子集中反而与更多帮助相连。对干预者而言代价是身体性的时候，抑制效应也接近消失（g = −0.06，报告为不显著）。这与作者所依据的唤醒—代价—报酬模型一致：危险事件更快、更清楚地被认作真正的紧急情况，从而提高唤醒并促进帮助；在某些情境中，其他在场者还会被看成可提供体力支援的资源。元分析还发现，真实的、未受「假装无动于衷」指令的旁观者，其抑制效应小于被动的同盟者或仅被暗示存在的旁观者；实验室研究的效应略大于现场研究。[2]
+
+
+        这一研究传统的公共起源，常被说成 1964 年 Kitty Genovese 在纽约遇刺、据称 38 名邻居目睹却无人干预。Darley 与 Latané 1968 年论文正是以《纽约时报》这一叙述开篇的（并引用 Rosenthal, 1964）。后来的研究提醒：不应把报纸故事当作已核实的事实。Manning、Levine 与 Collins（2007）根据庭审记录、相关法律文件以及地方史研究者 Joseph De May Jr. 的整理指出：并无证据支持「存在 38 名目击证人」「证人目睹了谋杀」或「证人一直没有行动」这些流行说法；他们同时强调，这并不使旁观者实验传统失效。Fischer 等人在脚注中也写明，吉诺维斯案中旁观者的确切人数、所见与解释「仍有争议」。[1][2][3]
+    definitions:
+    - term: 旁观者效应（bystander effect）
+      text: >-
+        Fischer 等人给出的操作性界定是：在临界情境中，若有被动旁观者在场，个体提供帮助的可能性会下降。该现象由 Darley 与 Latané 1968 年的实验传统确立，名称与教科书表述后来才固定下来。[1][2]
+    - term: 责任分散（diffusion of responsibility）
+      text: >-
+        Darley 与 Latané 用来解释其实验结果的核心机制：当若干观察者同时在场时，干预的责任被分摊，而不再单独落在任何一人身上，结果可能是谁也不上前。Fischer 等人转述后来更完整的过程清单时，还列入评价顾虑（evaluation apprehension）与多元无知（pluralistic ignorance）；后两者的原始表述见于本次未打开的 1970 年书，本题只按 2011 年元分析的转述使用，不引该书页码。[1][2]
+    - term: 唤醒—代价—报酬模型（arousal-cost-reward model）
+      text: >-
+        Fischer 等人用来解释「危险情境中旁观者效应减弱」的理论框架：危险紧急事件被更快、更清楚地识别为真正的紧急情况，从而引起更高的唤醒，并因此带来更多帮助；此时其他在场者还可能被看成体力上的支持，而不是单纯分摊责任的竞争对手。[2]
+    milestones:
+    - year: '1964'
+      name: 吉诺维斯遇刺与「38 名证人」新闻叙述
+      explanation: >-
+        Darley 与 Latané 1968 年论文以《纽约时报》对 Kitty Genovese 遇刺的报道为引入（称至少 38 名证人目睹攻击且无人试图干预，并引 Rosenthal, 1964）。Manning、Levine 与 Collins（2007）随后论证，这一作为现代寓言流传的故事得不到现有档案与庭审证据的支持。[1][3]
+    - year: '1968'
+      name: Darley 与 Latané 的癫痫发作实验
+      explanation: >-
+        “Bystander Intervention in Emergencies: Diffusion of Responsibility,” JPSP 8(4): 377–383。用内部通话、录音「发作」和操纵「以为在场的人数」，给出他人在场降低个体报告速度与可能性的实验证据，并提出责任分散解释。[1]
+    - year: '2007'
+      name: Manning、Levine 与 Collins 重审「38 名证人」故事
+      explanation: >-
+        American Psychologist 62(6): 555–562。文章区分稳健的旁观者研究传统与吉诺维斯案的流行叙述，认为后者在证人人数、是否目睹谋杀、是否始终不作为三点上均缺乏证据，但并不因此否定实验传统。[3]
+    - year: '2011'
+      name: Fischer 等人的元分析
+      explanation: >-
+        Psychological Bulletin 137(4): 517–537（Online First：2011-05-02）。综合至 2010 年的文献，报告总体 g ≈ −0.35，并系统检验危险程度、加害者在场、干预代价等调节因素，包括在部分危险情境中出现非负甚至方向相反的效应。[2]
+    views:
+    - position: >-
+        他人在场会通过责任分散降低个体在紧急情境中伸出援手的速度与可能性；旁观者的无动于衷不必解释成冷漠或人格缺陷
+      consensus_role: >-
+        这是该领域的经典起点，并在此后数十年的实验与教科书中被广泛接受；2011 年元分析仍然把它作为有待限定、而非废弃的总体现象
+      evidence:
+        label: 1968 年同行评议实验全文，样本与设计清楚，但生态效度与刺激的模拟性质需标明
+        note: >-
+          主比较的三人组样本来自纽约大学课程要求下的本科生；表 1 的三人组规模条件分别只有 13、26、13 人。紧急情况是录音模拟的「癫痫发作」，被试无法看到其他「旁观者」。作者在讨论中根据事后印象认为未报告者并非已经决定不帮忙，而仍处于冲突之中；这是质性印象，不是单独的统计检验。Latané 与 Darley 1970 年的书本次未打开，三阶段决策模型的细节不以该书页码引用。[1]
+      holders:
+      - name: John M. Darley
+        identity: >-
+          1968 年论文第一作者；文首单位行作 New York University。[1]
+      - name: Bibb Latané
+        identity: >-
+          1968 年论文第二作者；文首单位行作 Columbia University。姓名在原文中带锐音符（Latané）。[1]
+      argument: >-
+        实验的设计刻意去掉「看得见其他旁观者如何反应」这一因素：每个被试独自坐在隔间里，只能通过内部通话听见声音，且在「发作」开始后无法与他人通话。即便如此，仅仅以为还有别人也听见，就足以降低报告率、拖慢报告速度。二人组与六人组在「是否在切断前报告」上的差异达到作者报告的 χ² = 7.91，p < .02；速度分数的组效应为 F = 8.09，p < .01。作者反对用「冷漠、异化、失范」来概括真实紧急事件中的不作为，摘要的结束句把解释指向「旁观者对其他观察者的反应」，而不是对受害者的无动于衷。讨论部分补充：许多未报告的被试表现出紧张（手颤、出汗），并询问受害者是否已得到照料——若仅用冷漠，很难安置这些观察。[1]
+      quotes:
+      - text: >-
+          This experiment suggests that the explanation may lie more in the bystander's response to other observers than in his indifference to the victim.
+        text_zh: >-
+          本实验表明，解释可能更多地在于旁观者对其他观察者的反应，而不在于他对受害者的冷漠。
+        attribution: 'John M. Darley and Bibb Latané, “Bystander Intervention in Emergencies: Diffusion of Responsibility,” JPSP 8(4) (1968), abstract, p. 377'
+        locator: >-
+          Journal of Personality and Social Psychology, 1968, Vol. 8, No. 4, p. 377（文首摘要末句）。文字已对照打开的 PDF 第 1 页目视核对。PDF 来源：https://pdf.stafforini.com/darley-1968-bystander-intervention-emergencies.pdf 。
+        ref: 1
+      - text: >-
+          Every one of the subjects in the two-person groups, but only 62% of the subjects in the six-person groups, ever reported the emergency.
+        text_zh: >-
+          二人组中的每一名被试最终都报告了这一紧急情况，而六人组中这样做的只有 62%。
+        attribution: 'Darley and Latané, JPSP 8(4) (1968), Results, p. 380'
+        locator: >-
+          同刊 p. 380，表 1 下方正文首句。表 1 同时给出切断前的报告率：二人组 85%（N = 13，平均 52 秒），三人组 62%（N = 26，平均 93 秒），六人组 31%（N = 13，平均 166 秒）；注记为 χ² = 7.91，p < .02，速度分数 F = 8.09，p < .01。已对照 PDF 原页核对。
+        ref: 1
+    - position: >-
+        旁观者效应作为总体现象是存在的，但强度随情境而变：在明确危险、有加害者、干预具有身体代价、或其他在场者可被当作体力支援时，抑制效应会减弱，在部分子集中甚至反向
+      consensus_role: >-
+        这是 2011 年元分析的核心限定，被用来修正「他人在场总是抑制帮助」的简单教科书公式；它并不否认经典效应，而是给出其边界
+      evidence:
+        label: 覆盖至 2010 年、含 105 个独立效应量的同行评议元分析全文
+        note: >-
+          总体效应在固定与随机效应模型中接近（g = −0.35 与 −0.33），Trim-and-Fill 未再填补研究，作者认为发表偏倚不太可能扭曲主要结论；但他们也承认未能检索到大量未发表研究，对「废纸篓效应」的控制并不理想。危险、加害者在场、干预代价等调节变量彼此相关，作者用分层比较来检查混淆，并报告在所做的比较中，高危险情境的抑制效应一律小于低危险情境。实验室效应只是「边缘地」大于现场研究，不能把全部现象还原为实验室人工制品；即便如此，实验室与真实暴力现场仍有距离。[2]
+      holders:
+      - name: Peter Fischer
+        identity: >-
+          2011 年元分析的通讯作者。作者注作 Department of Psychology, University of Regensburg, Regensburg, Germany；通信地址作 Department of Experimental Psychology, Social and Organizational Psychology, University of Regensburg。[2]
+      - name: Joachim I. Krueger
+        identity: >-
+          2011 年元分析第二作者。作者注作 Department of Cognitive, Linguistic, and Psychological Sciences, Brown University。[2]
+      argument: >-
+        若只看总平均，他人在场仍然与更少的个体帮助相连。真正改变图景的是调节分析。按紧急危险编码：低危险／非紧急情境 g = −0.47（k = 22），「受害者处于危险」g = −0.30（k = 65），「恶徒行径」则转为 g = 0.29（k = 14）。按加害者是否在场：不在场 g = −0.41（k = 87），在场 g = 0.24（k = 18）。按干预者付出的代价：非身体性 g = −0.44（k = 79），身体性 g = −0.06（k = 20，报告为不显著）。作者的理论解释是：危险使情境更少歧义，从而提高唤醒、促进帮助；当干预需要体力时，其他在场的人可以被重新理解为支援而非责任的稀释剂。与此一致，真实、naive 的旁观者带来的抑制（g = −0.23）小于受命装成无动于衷的同盟者（g = −0.57）或仅仅被暗示存在的旁观者（g = −0.47）；在危险情境的进一步分析中，真实旁观者甚至与更多帮助相连（文中报告 g = 0.21）。这些数字描述的是已发表与部分未发表实验的加权平均，不是对某一现场案件的还原。[2]
+      quotes:
+      - text: >-
+          The bystander effect was attenuated when situations were perceived as dangerous (compared with non-dangerous), perpetrators were present (compared with non-present), and the costs of intervention were physical (compared with non-physical).
+        text_zh: >-
+          当情境被知觉为危险（相对于非危险）、有加害者在场（相对于不在场）、以及干预的代价是身体性的（相对于非身体性）时，旁观者效应减弱。
+        attribution: 'Fischer, Krueger, et al., Psychological Bulletin 137(4) (2011), abstract, p. 517'
+        locator: >-
+          Psychological Bulletin, 2011, Vol. 137, No. 4, p. 517 摘要。打开的完整论文副本：https://pressbooks.nebraska.edu/app/uploads/sites/601/2026/11/Fischer-et-al.-2011-The-bystander-effect-A-meta-analytic-review-on-bystander-interevention-in-dangerous-and-non-dangerous-emergencies.pdf （刊出信息与 DOI 10.1037/a0023304 与 University of Regensburg 记录 https://epub.uni-regensburg.de/64801/ 一致）。
+        ref: 2
+    - position: >-
+        吉诺维斯案中「38 名目睹谋杀却一直不作为的证人」这一流行故事缺乏证据；它作为现代寓言影响了公共想象和教科书，但与旁观者实验传统不是同一件事
+      consensus_role: >-
+        这是针对公共叙事与教科书引入语的历史纠正，不是对实验室效应的否定；Fischer 等人也把证人人数与所见当作仍有争议的问题来加注
+      evidence:
+        label: 2007 年《美国心理学家》论文全文，依据庭审记录与既有地方史研究
+        note: >-
+          Manning 等人自己的关键判断写在摘要里，并在正文中展开 De May 的若干具体订正（并非所有「38 人」都是目击证人、有证人称第一次袭击后已有人报警、可见时间只有片刻、袭击是两次而非三次、第二次发生在建筑物内等）。这些订正有一部分转述自 Joseph De May Jr. 的整理及后来的新闻报道，本题未再独立打开 1964 年的报纸原文或完整庭审档案，故不把未核页的档案细节写成已由我们直接读过的一手材料。作者明确拒绝由故事的不准确推出「旁观者效应不存在」。[3]
+      holders:
+      - name: Rachel Manning
+        identity: >-
+          2007 年论文第一作者、通讯作者。作者注作 School of Psychology, University of the West of England, Bristol, England。[3]
+      - name: Mark Levine
+        identity: >-
+          2007 年论文第二作者。作者注作 Department of Psychology, Lancaster University, Lancaster, England。[3]
+      - name: Alan Collins
+        identity: >-
+          2007 年论文第三作者。作者注同作 Department of Psychology, Lancaster University, Lancaster, England。[3]
+      argument: >-
+        Darley 与 Latané 的实验有其独立的程序与数据，并不逻辑上依赖于吉诺维斯案的每一个新闻细节。需要分开的是另一件事：那桩案件如何被写成「38 人在公寓里看完一场街上的谋杀、却无人报警」。Manning 等人检查了他们所能见到的庭审记录与法律文件，并借助 De May 对原报道措辞的校对，认为流行叙述的三个支柱——确有 38 名证人、他们目睹了谋杀、他们始终没有行动——都得不到现有证据的支持。例如，他们写到：庭审中从俯瞰 Austin Street 的公寓传召的证人是五名，其中三名是看见 Genovese 与袭击者在一起的目击证人；第二次也是致命的袭击发生在楼栋楼梯间，庭审证人都看不见。他们把这个故事称作限制了帮助研究想象空间的「现代寓言」，同时声明：发现故事与证据不合，既不使旁观者干预的研究传统失效，也不等于断言人们在本当且能够干预的严重事件中不会袖手旁观。[1][3]
+      quotes:
+      - text: >-
+          Using archive material, the authors show that there is no evidence for the presence of 38 witnesses, or that witnesses observed the murder, or that witnesses remained inactive.
+        text_zh: >-
+          借助档案材料，作者表明：并无证据支持存在 38 名证人，或证人目睹了谋杀，或证人一直没有行动。
+        attribution: 'Rachel Manning, Mark Levine, and Alan Collins, American Psychologist 62(6) (2007), abstract, p. 555'
+        locator: >-
+          American Psychologist, September 2007, Vol. 62, No. 6, p. 555 摘要。打开的 PDF：https://www.csun.edu/~drnancyb/Kitty%20Genovese.pdf 。Lancaster 仓储记录页（https://eprints.lancs.ac.uk/id/eprint/3591/）确认了期刊与页码，但该库本身不提供全文。
+        ref: 3
+    open_parts: >-
+      元分析已经表明「他人在场总是让人更不帮忙」过于简单，但调节效应的机制仍未完全分清。责任分散、评价顾虑与多元无知在不同危险程度中如何相对权重，2011 年的综述承认文献在过程理论上并不统一；Latané 与 Darley 1970 年的书本次未打开，不能当作已核对的过程模型原文。[2]
+      实验室与现场的差距也还在。Fischer 等人报告实验室效应只是边缘地更大，并强调高危险、需要体力干预的事件更难在实验室里真实再现；把元分析中「恶徒行径」子集的正向效应直接外推到所有真实暴力现场，证据并不够。[2]
+      未发表研究的数量仍然偏少，尽管 fail-safe N 与漏斗图没有给出发表偏倚的明确迹象。至于吉诺维斯案，Manning 等人提供的是对流行叙事的纠正，而不是一份已穷尽所有可能证人的新的法庭调查；案件的若干细节在他们自己的叙述中也仍依赖间接来源。[2][3]
+    references:
+    - id: 1
+      citation: >-
+        Darley, John M., and Bibb Latané. (1968). Bystander intervention in emergencies: Diffusion of responsibility. Journal of Personality and Social Psychology, 8(4), 377–383. The opened file is a scan of this JPSP article: https://pdf.stafforini.com/darley-1968-bystander-intervention-emergencies.pdf . Author affiliations on the first page are New York University (Darley) and Columbia University (Latané).
+      url: https://pdf.stafforini.com/darley-1968-bystander-intervention-emergencies.pdf
+    - id: 2
+      citation: >-
+        Fischer, Peter, Joachim I. Krueger, Tobias Greitemeyer, Claudia Vogrincic, Andreas Kastenmüller, Dieter Frey, Moritz Heene, Magdalena Wicher, and Martina Kainbacher. (2011). The bystander-effect: A meta-analytic review on bystander intervention in dangerous and non-dangerous emergencies. Psychological Bulletin, 137(4), 517–537. https://doi.org/10.1037/a0023304 . Online First 2 May 2011. Full published text opened from https://pressbooks.nebraska.edu/app/uploads/sites/601/2026/11/Fischer-et-al.-2011-The-bystander-effect-A-meta-analytic-review-on-bystander-interevention-in-dangerous-and-non-dangerous-emergencies.pdf . Bibliographic record (including abstract) also opened at the University of Regensburg repository, https://epub.uni-regensburg.de/64801/ , which lists full_text_status as none.
+      url: https://pressbooks.nebraska.edu/app/uploads/sites/601/2026/11/Fischer-et-al.-2011-The-bystander-effect-A-meta-analytic-review-on-bystander-interevention-in-dangerous-and-non-dangerous-emergencies.pdf
+    - id: 3
+      citation: >-
+        Manning, Rachel, Mark Levine, and Alan Collins. (2007). The Kitty Genovese murder and the social psychology of helping: The parable of the 38 witnesses. American Psychologist, 62(6), 555–562. https://doi.org/10.1037/0003-066X.62.6.555 . PDF opened at https://www.csun.edu/~drnancyb/Kitty%20Genovese.pdf . Author notes list the University of the West of England, Bristol (Manning) and Lancaster University (Levine and Collins).
+      url: https://www.csun.edu/~drnancyb/Kitty%20Genovese.pdf

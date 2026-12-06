@@ -1,0 +1,160 @@
+- id: 2026-12-07-ai-descent
+  date: '2026-12-07'
+  category: ai
+  title_zh: 为什么机器学习模型在拟合训练数据之后，再变大反而会泛化得更好？（双重下降）
+  title_en: Why do modern machine-learning models generalize better in the overparameterized regime? (Double descent)
+  commentary: >-
+    经典教科书把「恰好拟合训练数据」画成 U 形曲线的谷底右侧，似乎再增大模型只会过拟合。现代实践却常常在插值阈值之后看到第二次性能下降——问题不在再讲一遍「大模型更好」，而在于这条双行曲线在什么条件下出现、它还不是一条已经闭合的自然定律。
+  source_name: >-
+    Belkin, Hsu, Ma & Mandal, “Reconciling modern machine-learning practice and the classical bias–variance trade-off”, PNAS 116(32), 2019
+  source_url: https://www.cs.columbia.edu/~djhsu/papers/biasvariance-pnas.pdf
+  author: Mikhail Belkin, Daniel Hsu, Siyuan Ma, Soumik Mandal
+  source_type: curated
+  tags:
+  - 双重下降
+  - 过参数化
+  - 偏差-方差
+  - 泛化
+  - 插值阈值
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-07'
+    consensus:
+      label: >-
+        「双重下降」作为一种在多种模型与数据集上反复出现的经验现象，已得到较广泛承认；它把经典 U 形偏差–方差权衡曲线与过参数化、可插值区间里测试风险再度下降的现象画在同一条曲线上。但它不是一条已获普遍证明的自然定律：峰的位置、是否出现、以及「更多数据是否会损害测试表现」，都依赖于训练是否走到插值、标签噪声或模型误设、以及是否使用最优早停等条件
+      note: >-
+        本题主文献为 Mikhail Belkin、Daniel Hsu、Siyuan Ma 与 Soumik Mandal 2019 年发表于 Proceedings of the National Academy of Sciences 第 116 卷第 32 期的论文。本次打开并据以摘句的是哥伦比亚大学 Daniel Hsu 主页提供的 PNAS 排印本 PDF（页脚为 “PNAS Latest Articles | N of 6”）；期刊卷期页码 116(32): 15849–15854、收稿日期与接受日期，以及作者单位，另行对照已打开的 PMC 文章页（PMC6689936）核对。PDF 未印出 15849 起的发行页码，故摘句定位使用该排印本的 “N of 6”，不把某一句强行对应到尚未在该 PDF 页脚出现的期刊页码。[1]
+        将现象推广到训练轮次与样本量、并提出「有效模型复杂度」假说的，是 Preetum Nakkiran 等人 2021 年发表于 Journal of Statistical Mechanics: Theory and Experiment 的正式版（文章编号 124003，DOI 10.1088/1742-5468/ac3a74；文中注明为 2020 年 ICLR 论文的更新版本）。本次打开并据以摘句的是 IOP 提供的正式 PDF（含封面共 33 页；正文排印页码印于页脚，封面为 PDF 第 1 页）。作者署名单位为 Harvard University 与 OpenAI。[2]
+        因此，共识判断所依据的是可复核的经验曲线、作者自己写明的机制性假说及其限制，而不是一条已经在任意架构与训练规程下被证明的定理。站点既有条目 2026-11-28-ai-generalization 讨论的是 Zhang 等人「随机标签仍可插值」实验；本题只讨论随后被明确命名的双重下降曲线，不重复该文未在本次打开的细节。
+    summary: >-
+      经典统计学习里的偏差–方差权衡，通常被画成一条关于模型容量的 U 形测试风险曲线：容量太小则欠拟合，容量太大则过拟合，模型选择的任务是找到中间的「甜区」。Belkin 等人指出，这一教科书推论的常见推论是：训练误差为零的模型「过拟合了训练数据，通常泛化会很差」；然而现代实践中，很大的神经网络和其他非线性预测器常常被训练到很低甚至为零的训练风险，却仍能在测试数据上取得高准确率。[1]
+      他们把这两段观察收进同一条「双重下降」风险曲线：在插值阈值（function class 的容量高到足以近乎完美拟合训练数据）之前，曲线仍呈现经典的 U 形；越过该阈值之后，继续增大容量，测试风险可以再次下降。他们为广泛的模型类别与数据集提供了这一模式的经验证据，并讨论其出现的机制，而不是宣称已经给出一条与训练细节无关的普遍定理。[1]
+      Nakkiran 等人把同一现象放到现代深度网络的多种任务、架构与优化方法上复现，并加以推广。他们定义训练规程的「有效模型复杂度」（EMC）为：该规程平均而言能把训练误差做到接近零的最大样本数；并提出一个非正式的广义双重下降假说——在 EMC 明显小于或明显大于训练样本数时，提高有效复杂度往往会降低测试误差，而在 EMC 与样本量接近的「临界」区，同样的扰动既可能变好也可能变坏。[2]
+      由此可以同时看待三种非单调性：随模型规模变化的 model-wise 双重下降、随训练轮次变化的 epoch-wise 双重下降，以及因插值峰随样本量右移而出现的 sample-wise 非单调性。后者意味着：在某些（尤其是训练到收敛的）设置里，把训练样本增加到原来的数倍，测试表现反而变差；他们强调这并不只属于深度网络，线性模型中也可以出现。[2]
+      两篇主文献都写明了重要限制。Belkin 等人指出，实践中常用的早停有很强的正则化效果，会使插值峰不易被观察到。[1] Nakkiran 等人进一步写到：许多他们强调的现象在使用最优早停时往往并不出现，这与广义假说一致——若早停阻止模型达到零训练误差，则 EMC 尚未达到样本量，便不必期待双重下降；他们也报告了至少一种「即使用最优早停仍可见 model-wise 双重下降」的设置，并明确说尚未观察到「在最优早停下更多数据仍会损害测试表现」的例子，但不知道有什么理由能排除这种可能，而把彻底理解最优早停下的行为列为未决问题。[2] 因此，双重下降是一条需要被解释、其边界条件仍在被刻画的经验–理论纲领，而不是「模型越大必定越好」或「数据越多必定越好」的定律。
+    definitions:
+    - term: 偏差–方差权衡与 U 形风险曲线（bias–variance trade-off / U-shaped risk curve）
+      text: >-
+        经典表述是：更复杂的模型偏差更低、方差更高；超过某一阈值后，方差项主导测试误差，再增加复杂度只会损害性能。Belkin 等人把它概括为在欠拟合与过拟合之间寻找「甜区」的教科书 U 形曲线；Nakkiran 等人把它称作经典统计学习理论中的基本观念，并用来对照现代过参数化网络的行为。[1][2]
+    - term: 插值阈值（interpolation threshold）
+      text: >-
+        Belkin 等人把函数类容量高到所学预测器能够（近乎）完美拟合训练数据、从而训练风险为零的分界，称作插值阈值。阈值左侧对应他们所说的「经典」区，阈值右侧是「现代」的插值区；图 1B 中阈值右侧的预测器具有零训练风险。[1]
+    - term: 双重下降风险曲线（double-descent risk curve）
+      text: >-
+        Belkin 等人的用语：一条把经典 U 形曲线与插值阈值之后测试风险再度下降的现象画在一起的统一性能曲线。容量在插值阈值以下时仍呈 U 形，越过阈值后再增大容量则改进性能。[1]
+    - term: 有效模型复杂度（effective model complexity, EMC）
+      text: >-
+        Nakkiran 等人给出的定义：就分布 D 与参数 ε>0 而言，训练规程 T 的 EMC 是使 T 在训练集上的平均误差不超过 ε 的最大样本量 n。它既依赖于真实标签的数据分布，也依赖于训练规程本身，而不仅仅是架构；因此可以同时讨论增大模型、延长训练或改变正则化等「提高有效复杂度」的扰动。[2] 作者写明这一假说在若干方面仍是非正式的，例如他们目前只是启发式地取 ε=0.1，并且还没有原则性的选择办法。[2]
+    milestones:
+    - year: '2019'
+      name: Belkin 等人在 PNAS 发表统一的双重下降风险曲线
+      explanation: >-
+        论文于 2019 年 2 月 21 日投稿，7 月 2 日接受，由 Peter J. Bickel 编辑；PMC 记期刊页为 116(32): 15849–15854，发行日期 2019 年 8 月 6 日。Belkin 署 Ohio State University 的计算机科学与工程系及统计系，Hsu 署 Columbia University 的计算机科学系与数据科学研究所，Ma 与 Mandal 署 Ohio State University 计算机科学与工程系。[1]
+    - year: '2021'
+      name: Nakkiran 等人发表广义双重下降的期刊正式版
+      explanation: >-
+        Journal of Statistical Mechanics: Theory and Experiment 文章编号 124003，2021 年 10 月 26 日收到，11 月 9 日接受，12 月 29 日发表。文首脚注写明该文是 2020 年 ICLR 论文的更新版。Nakkiran、Kaplun、Bansal、Yang 与 Barak 署 Harvard University，Sutskever 署 OpenAI；脚注说明 Nakkiran 部分工作完成于在 OpenAI 的实习期间，Kaplun 与 Bansal 贡献相等。[2]
+    views:
+    - position: >-
+        经典 U 形偏差–方差曲线只描述了插值阈值之前的「经典」区；把模型容量继续增大到可以插值之后，测试风险可以再次下降，从而与现代过参数化实践相容
+      consensus_role: >-
+        为「双重下降」命名并给出统一图式的开创性经验概括，随后被广泛引用；其核心是可观察的风险曲线，而不是已经完成的一般性证明
+      evidence:
+        label: 多种模型类与数据集上的经验曲线，辅以关于最小范数归纳偏置的机制讨论
+        note: >-
+          作者把神经网络与一系列数据集上反复见到的模式，总结为图 1B 的双重下降曲线，并分别讨论随机傅里叶特征、神经网络与随机森林等例子。[1]
+          关于机制，他们强调：在更大的函数类中，与数据相容的候选预测器更多，因而有可能找到范数更小、从而「更简单」的插值函数；对随机傅里叶特征，解是特征空间中的最小范数线性回归；对神经网络，归纳偏置来自具体训练程序（通常是 SGD），其行为尚未被完全理解。[1]
+          他们也指出实践限制：插值峰出现在较窄的参数范围内，采样若避开该范围，会造成「网络越大就越好」的印象；早停的正则化效果会掩盖插值峰。[1]
+          这些是作者自己的经验观察与机制性讨论，不是对任意损失、架构与优化器的普遍定理。
+      holders:
+      - name: Mikhail Belkin
+        identity: >-
+          2019 年论文通讯作者（署名标记为 1），单位为 The Ohio State University 计算机科学与工程系及统计系，Columbus, OH。[1]
+      - name: Daniel Hsu
+        identity: >-
+          2019 年论文作者，署名为 Columbia University 计算机科学系与数据科学研究所，New York, NY。[1]
+      - name: Siyuan Ma
+        identity: >-
+          2019 年论文作者，署名为 The Ohio State University 计算机科学与工程系。[1]
+      - name: Soumik Mandal
+        identity: >-
+          2019 年论文作者，署名为 The Ohio State University 计算机科学与工程系。[1]
+      argument: >-
+        若只记住 U 形曲线的右半支，就很难理解为什么把网络训练到零训练误差、甚至在标签被噪声破坏时，仍然可能得到接近最优的测试结果。Belkin 等人的要点不是否认经典区里的欠拟合–过拟合权衡，而是说这条权衡曲线在插值阈值处并不结束：阈值右侧是另一种制度，继续增大容量可以改进而不是损害测试风险。[1]
+        把「零训练误差等于过拟合、因而应当避免」当成一般规则，会与已经广泛使用的现代做法冲突；双重下降曲线的作用，是把这两段制度画在同一张图上，并迫使理论去解释第二次下降，而不是把现代实践斥为「还没有正则化好」。[1]
+      quotes:
+      - text: >-
+          This “double-descent” curve subsumes the textbook U-shaped bias–variance trade-off curve by showing how increasing model capacity beyond the point of interpolation results in improved performance.
+        text_zh: 这条「双重下降」曲线把教科书中的 U 形偏差–方差权衡曲线包含进来，表明在超过插值点之后继续增大模型容量，会带来性能的改进。
+        attribution: 'Mikhail Belkin, Daniel Hsu, Siyuan Ma, and Soumik Mandal, “Reconciling modern machine-learning practice and the classical bias–variance trade-off,” PNAS 116(32), 2019'
+        locator: >-
+          哥伦比亚大学提供的 PNAS 排印 PDF「1 of 6」页，摘要段；期刊页码范围据 PMC 为 15849–15854，该 PDF 页脚未印出发行页码
+        ref: 1
+      - text: >-
+          Finally, in practice, training of neural networks is typically stopped as soon as (an estimate of) the test risk fails to improve. This early stopping has a strong regularizing effect that, as discussed above, makes it difficult to observe the interpolation peak.
+        text_zh: 最后，实践中神经网络的训练通常会在（对）测试风险不再改进时停止。这种早停具有很强的正则化效果，如上文所述，使得插值峰难以被观察到。
+        attribution: 'Belkin, Hsu, Ma, and Mandal, PNAS 116(32), 2019'
+        locator: >-
+          同上排印 PDF「5 of 6」页，Outlook 之前论早停的段落
+        ref: 1
+    - position: >-
+        双重下降不仅随模型规模出现，也可以随训练轮次出现；若以有效模型复杂度来统一这些轴，则在临界区附近，甚至增加（乃至数倍增加）训练样本，也可能损害测试表现——但这些现象往往依赖于是否训练到插值，并不能无条件推广到最优早停
+      consensus_role: >-
+        对 Belkin 等人图式的重要经验推广，是目前讨论「更大模型 / 更多数据何时会变糟」时最常被引用的文献之一；作者将其表述为有待更完全理解的假说，而不是已关闭的定律
+      evidence:
+        label: 在多种深度网络设置上的系统性实验，加上一个非正式的广义假说及其作者自陈的限度
+        note: >-
+          正式版摘要即写明：随模型变大，性能先变差再变好；双重下降也作为训练轮次的函数出现；并且他们的复杂度概念能够标出某些「即使把训练样本增加到四倍也会损害测试表现」的区制。[2]
+          引言与第 7 节指出，由于测试误差在 EMC 与样本量相当处达到峰值，增加样本会把该峰向右推移，从而在某些模型尺度上造成「更多数据更糟」；他们并写明这一现象并非深度网络所独有。[2]
+          作者对假说的非正式性有清楚保留：ε 的选择尚无原则性办法（文中启发式地取 0.1）。关于早停，他们写明许多所强调的现象在最优早停下往往不出现，但又给出至少一种即使用最优早停仍可见 model-wise 双重下降的设置，并声明尚未观察到「最优早停下更多数据仍有害」的例子，同时不知道有何理由能排除这种可能。[2]
+          他们还报告，实验中双重下降在有标签噪声的设置里表现得最强，但认为这并不是本质上关于标签噪声，而更像是模型误设的代理。[2]
+      holders:
+      - name: Preetum Nakkiran
+        identity: >-
+          2021 年期刊文通讯作者，署名为 Harvard University；文首脚注写明部分工作完成于在 OpenAI 与 Ilya Sutskever 共事的实习期间。[2]
+      - name: Gal Kaplun
+        identity: >-
+          2021 年期刊文作者，署名为 Harvard University；文首脚注标明与 Yamini Bansal 贡献相等。[2]
+      - name: Yamini Bansal
+        identity: >-
+          2021 年期刊文作者，署名为 Harvard University；与 Gal Kaplun 贡献相等。[2]
+      - name: Tristan Yang
+        identity: >-
+          2021 年期刊文作者，署名为 Harvard University。[2]
+      - name: Boaz Barak
+        identity: >-
+          2021 年期刊文作者，署名为 Harvard University。[2]
+      - name: Ilya Sutskever
+        identity: >-
+          2021 年期刊文作者，署名为 OpenAI。[2]
+      argument: >-
+        若双重下降只被理解成「参数个数对测试误差的一条曲线」，就容易把它当成某种架构特有的怪癖。Nakkiran 等人的推进在于换一把尺子：不看名义参数量，而看训练规程实际上能插值多少样本。这样一来，加宽网络、训练更久或改变正则，都可以被看成对 EMC 的扰动；在 EMC 接近 n 的临界带里，对模型或训练作一点点改动，测试误差的方向可以出乎「越大越好 / 数据越多越好」的直觉。[2]
+        「更多数据也可能有害」是这一图景最容易被误读的推论。作者给出的机制是峰值随 n 右移，因而只在某些模型尺度、并且常常是在训练到完成时才会显现；他们同时把最优早停下的行为列为尚未闭合的问题。把双重下降写成一条不依赖训练规程的自然定律，并不符合这篇正式文本自己的限定。[2]
+      quotes:
+      - text: >-
+          We show that a variety of modern deep learning tasks exhibit a ‘double-descent’ phenomenon where, as we increase model size, performance first gets worse and then gets better. Moreover, we show that double descent occurs not just as a function of model size, but also as a function of the number of training epochs. We unify the above phenomena by defining a new complexity measure we call the effective model complexity and conjecture a generalized double descent with respect to this measure. Furthermore, our notion of model complexity allows us to identify certain regimes where increasing (even quadrupling) the number of train samples actually hurts test performance.
+        text_zh: 我们表明，多种现代深度学习任务都表现出一种「双重下降」现象：随着模型增大，性能先变差，然后再变好。而且，双重下降不仅作为模型规模的函数出现，也作为训练轮次的函数出现。我们通过定义一种称为有效模型复杂度的新复杂度度量来统一上述现象，并猜想相对于这一度量存在广义的双重下降。此外，我们的模型复杂度概念使我们能够识别出某些区制，在其中增加（甚至增加到四倍）训练样本实际上会损害测试性能。
+        attribution: 'Preetum Nakkiran et al., “Deep double descent: where bigger models and more data hurt,” J. Stat. Mech. (2021) 124003'
+        locator: >-
+          IOP 正式 PDF 第 2 页（排印正文第 1 页），Abstract 全文
+        ref: 2
+      - text: >-
+          We have not observed settings where more data hurts when optimal early-stopping is used. However, we are not aware of reasons which preclude this from occurring. We leave fully understanding the optimal early stopping behavior of double descent as an important open question for future work.
+        text_zh: 我们尚未观察到在使用最优早停时更多数据仍会带来损害的设置。然而，我们并不知道有什么理由能排除这种情况发生。我们把彻底理解双重下降在最优早停下的行为，留作未来工作的一个重要未决问题。
+        attribution: 'Nakkiran et al., J. Stat. Mech. (2021) 124003'
+        locator: >-
+          IOP 正式 PDF 第 16 页（排印正文第 15 页），§8「Early stopping」段
+        ref: 2
+    open_parts: >-
+      双重下降作为经验现象，已在随机特征、核方法、随机森林和多种深度网络设置中被观察到，但其「第二次下降」的一般机制仍未闭合。Belkin 等人讨论了最小范数与平滑性等归纳偏置，同时承认更一般神经网络中 SGD 的行为尚未被完全理解。[1]
+      Nakkiran 等人把临界区刻画为 EMC≈n，但 EMC 定义中的 ε 如何原则性地选取、广义假说如何写成可检验的形式定理，文中仍属非正式。[2] 最优早停会在多大程度上消除 model-wise、epoch-wise 以及「更多数据有害」等现象，作者自己列为未决问题；标签噪声或模型误设如何精确移动峰值，也仍待更系统的理论。[2]
+      因此，目前比较稳妥的说法是：经典 U 形曲线不能单独描述现代插值区的泛化；在过参数化并训练到接近插值时，更大的模型常常再次改进测试表现；但这条曲线的峰是否出现、出现在何处，取决于训练规程与数据，不能当成与早停、正则化和样本量无关的普遍定律。
+    references:
+    - id: 1
+      citation: >-
+        Belkin, Mikhail, Daniel Hsu, Siyuan Ma, and Soumik Mandal. “Reconciling modern machine-learning practice and the classical bias–variance trade-off.” Proceedings of the National Academy of Sciences 116, no. 32 (2019): 15849–15854. https://doi.org/10.1073/pnas.1903070116 . 本次打开并据以摘句的是作者之一 Daniel Hsu 提供的 PNAS 排印 PDF：https://www.cs.columbia.edu/~djhsu/papers/biasvariance-pnas.pdf （页脚为 “PNAS Latest Articles | N of 6”，未印 15849 起的发行页码）。期刊卷期页码、PMCID PMC6689936 与发表许可信息，据已打开的 PMC 文章页 https://pmc.ncbi.nlm.nih.gov/articles/PMC6689936/ 。Belkin 署 The Ohio State University Department of Computer Science and Engineering 及 Department of Statistics；Hsu 署 Columbia University Computer Science Department and Data Science Institute；Ma 与 Mandal 署 Ohio State University Department of Computer Science and Engineering。PNAS 官方 HTML 全文页本次返回 403，未作为摘句依据。
+      url: https://www.cs.columbia.edu/~djhsu/papers/biasvariance-pnas.pdf
+    - id: 2
+      citation: >-
+        Nakkiran, Preetum, Gal Kaplun, Yamini Bansal, Tristan Yang, Boaz Barak, and Ilya Sutskever. “Deep double descent: where bigger models and more data hurt.” Journal of Statistical Mechanics: Theory and Experiment 2021, no. 12 (2021): 124003. https://doi.org/10.1088/1742-5468/ac3a74 . 本次打开并据以摘句的是 IOP 正式 PDF：https://iopscience.iop.org/article/10.1088/1742-5468/ac3a74/pdf （含封面 33 页；排印页码印于页脚，封面为 PDF 第 1 页）。文首注明该文为 2020 年 ICLR 论文的更新版。Nakkiran、Kaplun、Bansal、Yang 与 Barak 署 Harvard University，Sutskever 署 OpenAI。同文的 arXiv:1912.02292v1 亦已打开，但摘句与页码均以期刊正式版为准。
+      url: https://iopscience.iop.org/article/10.1088/1742-5468/ac3a74/pdf

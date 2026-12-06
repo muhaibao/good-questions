@@ -1,0 +1,166 @@
+- id: 2026-12-07-psych-whorf
+  date: '2026-12-07'
+  category: psychology
+  title_zh: 我们所使用的语言，会决定或塑造我们的思维方式吗？（萨丕尔—沃尔夫假说）
+  title_en: Does the language we speak determine or shape how we think? (The Sapir–Whorf hypothesis)
+  commentary: >-
+    语言是最日常的认知工具，却很少被当成可能改变思维本身的东西。强决定论与弱相对论之争的价值，在于它把「范畴如何进入知觉与判断」变成可以检验的问题。
+  source_name: 'Whorf, “Science and Linguistics” (1940)'
+  source_url: https://web.mit.edu/allanmc/www/whorf.scienceandlinguistics.pdf
+  author: Benjamin Lee Whorf
+  source_type: curated
+  tags:
+  - 语言相对性
+  - 萨丕尔-沃尔夫
+  - 认知
+  - 颜色知觉
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-07'
+    consensus:
+      label: >-
+        「语言完全决定思想与行动」的强沃尔夫观点在领域内早已被放弃；语言在语义上的差异并非毫无约束。与此同时，较弱的语言相对论——语言范畴可以在线地、有条件地塑造知觉辨别、相似判断以及对空间、时间等域的习惯性思考——仍是活跃的实验研究方向，证据在颜色等域较为具体，但效应的范围、稳定性和机制仍有争议
+      note: >-
+        沃尔夫的原始表述打开的是 “Science and Linguistics” 的重印 PDF（文内注记：Reprinted from Technol. Rev., 42:229–231, 247–248, no. 6, April 1940）。该副本带有 “Figure 9” 等编号，版式与后来收入 John B. Carroll 所编 Language, Thought, and Reality 的篇目一致；引语按本次打开的文本逐字抄录，不借用 Kay 与 Kempton 所引 1956 年文集中与此略有出入的句子，也不使用本次未能清晰利用的 Internet Archive 扫描页码。[1]
+        经验研究与对假说的分拆，以 Paul Kay 与 Willett Kempton, “What Is the Sapir-Whorf Hypothesis?,” American Anthropologist 86(1) (1984): 65–79 为准。文末作者介绍：Kay 为 University of California, Berkeley 语言学系教授；Kempton 为 Michigan State University 人类学系兼职助理教授、Family Energy Project 研究助理（均为 1984 年所印）。Berlin 与 Kay 1969 年的《基本颜色词》本次未打开全书，只按该文对其结论的转述使用，不引 1969 年原书页码。[2]
+        百科综述打开了 Lera Boroditsky, “Linguistic Relativity,” Encyclopedia of Cognitive Science (Nature Publishing Group, 2003)，作者行作 Massachusetts Institute of Technology；打开了斯坦福课程副本与作者站点上的同一条目 PDF。[3]
+        更晚的颜色辨别实验打开了 Jonathan Winawer 等人, “Russian blues reveal effects of language on color discrimination,” PNAS 104(19) (2007): 7780–7785。作者单位按论文脚注抄录（MIT、UCLA、Smith-Kettlewell、Stanford 等）；完整 PDF 与 PMC 页面（PMC1876524）均已打开。论文侧栏中引用的批评性文字未在本次独立打开其原书，故不作为该批评者的直接引语。[4]
+    summary: >-
+        1940 年，Benjamin Lee Whorf 在《科学与语言学》中反对一种他称为「自然逻辑」的常识：语言只是把已经先于语言形成的思想表达出来，而思维的规律对一切观察者都相同。相反，他认为每种语言的语法不只是发声的工具，而是「塑造观念的东西」，是个人心智活动的程序与指南。我们是「沿着母语所划定的界线来分割自然的」；世界呈现为必须由心智——而且主要是由我们心智中的语言系统——加以组织的「万花筒式印象之流」。他由此提出一条「相对性」原则：若观察者的语言背景不同、又无法被校准，同一物理证据并不保证导向同一幅宇宙图景。[1]
+
+
+        后世所谓「萨丕尔—沃尔夫假说」并不是沃尔夫本人使用的固定公式。Kay 与 Kempton（1984）采用 Roger Brown 对 Eric Lenneberg 1953 年工作的概括，把争论拆成两条可被经验处理的命题：第一，语言系统的结构差异通常会伴随说话者在非语言认知上的某种差异；第二，母语结构强烈影响或完全决定学习者将获得的世界观。他们还指出，解释者常常默认第三条——不同语言的语义系统可以不受约束地变化。关于颜色词，他们接受 Kay 与 McDaniel（1978）一路的结论，认为 1969 年 Berlin 与 Kay 的《基本颜色词》之后，跨语言颜色分类受到视觉神经生理等约束，「不受约束的语义相对论」已被削弱。与此同时，他们报告了一项更敏感的检验：英语有基本的绿／蓝对立，北墨西哥的塔拉乌马拉语（Tarahumara）则用一个基本词覆盖「绿或蓝」。在三色比较任务中，5 名英语被试在 30 次「拉伸／压缩」预测里有 29 次符合「把词汇边界两侧的颜色主观拉远」的沃尔夫式预期；塔拉乌马拉语被试则为 13/24，接近对半。他们提出这可能是一种「命名策略」：当知觉上很难判断时，英语使用者会借助绿／蓝的标签。实验 2 用同一组色卡、21 名英语被试，但改变呈现方式以阻断命名策略，这一沃尔夫式效应便消失，主观距离重新跟随辨别距离。他们的收束判断是审慎的：语言在语义上有差异，但并非没有约束；语言差异可以引起非语言认知差异，但并非绝对到使普遍认知过程无法在适当情境中被恢复。[2]
+
+
+        此后的综述与实验大体沿着这条较弱的路线推进。Boroditsky 在 2003 年的百科条目中写明：思想与行动完全由语言决定的「强沃尔夫观点」在领域内早已被放弃；但要明确回答较弱的「语言是否塑造思维」，仍然非常困难。她回顾了空间（如 Tzeltal 的绝对参照与英语、荷兰语的相对参照）、时间（如英语多用前后、汉语普通话也可有垂直隐喻）以及物体与实体、语法性别等方面的研究，认为有证据表明语言会影响这些域中的表征，同时也列出给出相反证据的研究。Winawer 等人（2007）则把问题收窄到一个客观的、限时的知觉辨别任务：俄语必须区分较浅的蓝色（goluboy）与较深的蓝色（siniy），英语的 blue 则不必。26 名以俄语为母语者与 24 名以英语为母语者在波士顿地区招募、于 MIT 测试；按预先标准排除部分被试后，两组进入分析的各为 21 人。俄语使用者在跨范畴（一块是 siniy、一块是 goluboy）时比范畴内辨别更快，这一范畴优势被言语干扰消除、却不被空间干扰消除，并且在更困难（颜色更接近）的辨别上更强；英语使用者在相同刺激上未显示该优势。作者据此认为，语言范畴可以影响简单的知觉颜色任务，而且这种影响是在线的、可被言语干扰打断的，而不是对视知觉硬件的永久改造。[3][4]
+    definitions:
+    - term: 萨丕尔—沃尔夫假说（Sapir–Whorf hypothesis）
+      text: >-
+        后人对 Edward Sapir 与 Benjamin Lee Whorf 相关论述的习惯叫法，不是两人论文中的固定标题。Kay 与 Kempton 转述的一种标准分拆是：语言结构差异会伴随非语言认知差异（命题 I），以及母语强烈影响或完全决定世界观（命题 II）。「强」「弱」之分通常对应「决定」与「塑造／影响」。[1][2][3]
+    - term: 语言决定论（linguistic determinism）
+      text: >-
+        一种强主张：思想（有时还包括行动）由语言完全决定。Boroditsky 2003 年条目把它称作「强沃尔夫观点」，并写明这一观点在领域内早已被放弃。Kay 与 Kempton 也指出，把沃尔夫读成绝对决定论，并不符合他文本中另一些允许「打破习惯」的说法。[2][3]
+    - term: 语言相对论（linguistic relativity）
+      text: >-
+        较弱的主张：语言之间的范畴与语法差异，会塑造说话者如何划分经验、进行辨别或形成习惯性思考，但不使思维成为语言的囚徒。Whorf 1940 年文中已使用「相对性」一词；当代实验工作大多检验这一较弱版本。[1][3][4]
+    - term: 范畴优势（category advantage）
+      text: >-
+        Winawer 等人的操作性指标：跨语言范畴的颜色辨别反应时，短于范畴内的辨别反应时。若这一优势在言语干扰下消失、在空间干扰下仍在，便被他们解读为语言在任务进行过程中在线参与，而不是固定的知觉编码差异。[4]
+    milestones:
+    - year: '1940'
+      name: 沃尔夫发表《科学与语言学》
+      explanation: >-
+        “Science and Linguistics,” Technology Review 42(6): 229–231, 247–248（April 1940）。文中提出语法是观念的塑造者，以及「若语言背景不同则同一物理证据不必导向同一宇宙图景」的相对性原则。本题引语依据本次打开的重印本。[1]
+    - year: '1969'
+      name: Berlin 与 Kay《基本颜色词》（本次未打开原书）
+      explanation: >-
+        Kay 与 Kempton（1984）把 Berlin 与 Kay 1969 年的 Basic Color Terms 列为颜色词比较传统中的转折：1969 年以前的研究倾向支持「语义系统可不受约束地变化」，此后的研究则倾向否定它。本题只根据这篇 1984 年论文的转述提及，不引用未打开的 1969 年原书页码。[2]
+    - year: '1984'
+      name: Kay 与 Kempton 的绿／蓝实验
+      explanation: >-
+        American Anthropologist 86(1): 65–79。在英语与塔拉乌马拉语之间检验颜色主观距离，报告了一种可被「命名策略」阻断的沃尔夫式效应，并据此主张有限度的语言相对论。[2]
+    - year: '2007'
+      name: Winawer 等人的俄语蓝色辨别实验
+      explanation: >-
+        PNAS 104(19): 7780–7785（2007-05-08；communicated 2007-03-07）。用限时客观辨别任务表明，俄语的 siniy／goluboy 区分对应跨范畴的反应时优势，且该优势可被言语干扰消除。[4]
+    views:
+    - position: >-
+        语言不只是表达先已形成的思想，语法本身塑造观念；不同语言的说话者不必由同一物理证据得到同一幅世界图景
+      consensus_role: >-
+        这是沃尔夫 1940 年文章中的强表述，也是后来所谓「强决定论」最常被引用的来源之一；当代综述普遍把「完全决定思想与行动」视为已被放弃的极端读法，同时承认沃尔夫自己的文本并非只有这一种读法
+      evidence:
+        label: 已打开的 1940 年文章重印本；对其「绝对性」的限定来自后来打开的评论文献
+        note: >-
+          引语均来自本次打开的 “Science and Linguistics” 文本。Kay 与 Kempton 提醒：沃尔夫有时也写到习惯性思维可以打破，因而「绝对的语言相对论或绝对的语言决定论」并不是对他文本的唯一读法。Boroditsky 则代表 2003 年左右百科综述的判断：完全决定论早已被放弃。互联网档案馆上的 Language, Thought, and Reality 页面已打开，但 OCR 过差，不以该扫描页码引用。[1][2][3]
+      holders:
+      - name: Benjamin Lee Whorf
+        identity: >-
+          “Science and Linguistics”（Technology Review, April 1940）的作者。本题所据为该文的重印 PDF，未在该文件中另见机构署名，故不臆造其职衔。[1]
+      argument: >-
+        沃尔夫要推翻的，是「人人自幼会说话，因此人人都是思维过程的权威；语言只负责传达，观念的形成则是独立、理性、对一切语言都无所谓的过程」。他主张，一旦语言学家把参照系扩展到结构差异极大的语言，就会发现每种语言的语法是「塑造观念的东西」，是个人分析印象、综合心智存货的程序与指南。观念的形成「属于一种特定的语法」，并在不同语法之间有程度不等的差异。我们之所以如此切割自然、组织概念并赋予意义，是因为我们参加了一种在言语共同体中生效、并被编码进语言模式的协议；这一协议是隐含的，但其条款「绝对有约束力」——不接受它对数据的组织与分类，我们就根本无法说话。由此而来的相对性原则，针对的是观察与世界图景之间的关系，而不是一个已用现代实验程序写好的心理学假设。后人之所以还能讨论它，部分正是因为这些隐喻性、有时走得很远的句子需要被改写成可检验的命题。[1][2]
+      quotes:
+      - text: >-
+          We dissect nature along lines laid down by our native languages. The categories and types that we isolate from the world of phenomena we do not find there because they stare every observer in the face; on the contrary, the world is presented in a kaleidoscopic flux of impressions which has to be organized by our minds — and this means largely by the linguistic systems in our minds.
+        text_zh: >-
+          我们是沿着母语所划定的界线来分割自然的。我们从现象世界中分离出来的范畴与类型，并不是因为它们对每个观察者都一目了然才被我们发现的；相反，世界呈现为必须由我们的心智加以组织的万花筒式印象之流——而这在很大程度上是由我们心智中的语言系统来完成的。
+        attribution: 'Benjamin Lee Whorf, “Science and Linguistics” (1940)'
+        locator: >-
+          打开的重印 PDF（https://web.mit.edu/allanmc/www/whorf.scienceandlinguistics.pdf）正文；文内脚注作 Reprinted from Technol. Rev., 42:229–231, 247–248, no. 6 (April 1940)。该副本无清晰的文集页码，故不以 Kay 与 Kempton 所引的 1956 年本 p. 212 作为本次核对过的页码。破折号与「systems」（复数）按打开文本逐字抄录，与 1984 年论文中略有不同的引文措辞不是同一底本。
+        ref: 1
+      - text: >-
+          We are thus introduced to a new principle of relativity, which holds that all observers are not led by the same physical evidence to the same picture of the universe, unless their linguistic backgrounds are similar, or can in some way be calibrated.
+        text_zh: >-
+          于是我们被引向一条新的相对性原则：它主张，并非所有观察者都会被同一物理证据导向同一幅宇宙图景，除非他们的语言背景相似，或可以某种方式被校准。
+        attribution: 'Benjamin Lee Whorf, “Science and Linguistics” (1940)'
+        locator: >-
+          同一重印 PDF，紧接在「协议条款绝对有约束力」那段之后。来源同上。
+        ref: 1
+    - position: >-
+        语言差异可以引起可测量的、有时是在线的非语言认知差异，尤其是在颜色辨别与相似判断中；但语义差异并非没有约束，效应也可以被任务情境阻断，因而支持的是有限度的相对论，而不是强决定论
+      consensus_role: >-
+        这是当代实验文献中较有代表性的「弱相对论」立场：强决定论被放弃，但完全无关论也不再是默认结论；颜色域的证据相对具体，其他认知域的外推程度仍有分歧
+      evidence:
+        label: 1984 年人类学期刊实验、2003 年百科综述，以及 2007 年 PNAS 实验全文
+        note: >-
+          Kay 与 Kempton 的实验 1 英语样本只有 5 人（30 次预测中 29 次符合预期），塔拉乌马拉语一侧按试验次数计为 24 次、13 次符合「无沃尔夫式拉伸」的随机预期；他们自己也提醒，把 30 次当作独立二项试验「在技术上并不完全正当」。实验 2 有 21 名英语被试，设计是为了阻断命名策略。Winawer 等人招募 26 名俄语母语者与 24 名英语母语者，因试验缺失比例过高排除 5 名俄语与 3 名英语被试后，分析样本各 21 人；俄语使用者习得英语的年龄在 7 至 21 岁之间，不是单语比较。Boroditsky 2003 年条目综述了空间、时间、物体等研究，但其中许多被点名的论文（包括她自己的 2001 年时间研究、Levinson、Li 与 Gleitman、Heider 1972 等）本次未另开全文，细节不以未核页码的二手转述写成已读原实验。[2][3][4]
+      holders:
+      - name: Paul Kay
+        identity: >-
+          1984 年论文第一作者。文末介绍作 Professor, Department of Linguistics, University of California, Berkeley（1984 年所印）。[2]
+      - name: Willett Kempton
+        identity: >-
+          1984 年论文第二作者。文末介绍作 Adjunct Assistant Professor, Department of Anthropology, and Research Associate, Family Energy Project, Michigan State University（1984 年所印）。[2]
+      - name: Lera Boroditsky
+        identity: >-
+          2003 年《认知科学百科全书》「Linguistic Relativity」条目作者，条目署名 Massachusetts Institute of Technology；亦为 Winawer 等人 2007 年 PNAS 论文的共同作者，该文脚注将其列为 Stanford University, Department of Psychology。[3][4]
+      - name: Jonathan Winawer
+        identity: >-
+          2007 年 PNAS 论文第一作者。论文脚注将其同时联系于 MIT Department of Brain and Cognitive Sciences 与 Stanford University Department of Psychology。[4]
+      argument: >-
+        把沃尔夫改写成可检验命题之后，颜色成为关键试验场，正是因为它既有跨语言的词汇差异，又有相对独立的知觉度量。Kay 与 Kempton 并不否认颜色分类受到约束：他们明确拒绝「语义系统可自由变化」的命题 III，并把 1969 年以后的颜色词研究读作对这一命题的削弱。他们所捍卫的是命题 I 的一个有限度版本：在绿／蓝边界附近，英语的词汇区分似乎把主观距离拉大了；可当任务迫使被试同时把中间色卡既当作「更绿」、又当作「更蓝」来比较时，这一效应不再压过辨别距离。换言之，语言并没有改写英语使用者的视觉辨别阈值本身——那些阈值正是塔拉乌马拉语被试所追随、并且原本就在英语被试身上测得的。Winawer 等人把类似问题放到限时的客观辨别上，并加入双重任务：若范畴优势依赖于语言在任务进行时的在线参与，它就应当对言语干扰敏感、对空间干扰不敏感，并且不必出现在没有相应强制区分的英语被试身上。这正是他们报告的模式。Boroditsky 的综述把这类结果放进一条更宽的判断里：语言似乎是思维的一种有力工具，母语塑造习惯性思考，但并不在强沃尔夫的意义上完全决定思维，因为人还可以学会一种新的说法，并随之学会一种新的想法人。这些研究支持「语言能够进入知觉与判断」，不支持「语言囚禁思想」。[2][3][4]
+      quotes:
+      - text: >-
+          The case seems to be first, that languages differ semantically but not without constraint, and second, that linguistic differences may induce nonlinguistic cognitive differences but not so absolutely that universal cognitive processes cannot be recovered under appropriate contextual conditions.
+        text_zh: >-
+          情况似乎是：第一，语言在语义上有差异，但并非没有约束；第二，语言差异可以引起非语言的认知差异，但并非绝对到使普遍的认知过程无法在适当的情境条件中被恢复。
+        attribution: 'Paul Kay and Willett Kempton, “What Is the Sapir-Whorf Hypothesis?,” American Anthropologist 86(1) (1984), p. 77'
+        locator: >-
+          American Anthropologist, 86 (1984), p. 77，讨论部分末段。打开的作者页 PDF：https://linguistics.berkeley.edu/kay/Kay&Kempton.1984.pdf 。
+        ref: 2
+      - text: >-
+          This strong Whorfian view – that thought and action are entirely determined by language – has long been abandoned in the field. However, definitively answering less deterministic versions of the ‘does language shape thought’ question has proven to be a very difficult task.
+        text_zh: >-
+          这种强沃尔夫观点——即思想与行动完全由语言决定——在领域内早已被放弃。然而，要明确回答「语言是否塑造思维」这一不那么决定论的版本，事实证明是一项非常困难的任务。
+        attribution: 'Lera Boroditsky, “Linguistic Relativity,” Encyclopedia of Cognitive Science (2003), p. 917'
+        locator: >-
+          Encyclopedia of Cognitive Science, Nature Publishing Group, 2003, p. 917，右栏。破折号与单引号按打开的 PDF 原页目视核对。打开了 https://lera.ucsd.edu/papers/linguistic-relativity.pdf 与 https://web.stanford.edu/class/linguist156/Boroditsky_2003.pdf 。
+        ref: 3
+      - text: >-
+          These results demonstrate that (i) categories in language affect performance on simple perceptual color tasks and (ii) the effect of language is online (and can be disrupted by verbal interference).
+        text_zh: >-
+          这些结果表明：（i）语言中的范畴会影响简单知觉颜色任务上的表现；（ii）语言的效应是在线的（并且可被言语干扰打断）。
+        attribution: 'Winawer, Witthoft, Frank, Wu, Wade, and Boroditsky, PNAS 104(19) (2007), abstract'
+        locator: >-
+          Proceedings of the National Academy of Sciences, 104(19) (8 May 2007): 7780，摘要末句。打开了 https://langcog.stanford.edu/papers/winawer2007.pdf 、https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/2136/files/2017/01/winawer_witthoft_et_al_PNAS_2007.pdf ，以及 PMC 全文页 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1876524/ 。
+        ref: 4
+    open_parts: >-
+      弱相对论已被若干精心设计的实验支持，但外推仍受限。颜色是刺激控制最好的域之一，Kay 与 Kempton 的实验 1 样本很小，Winawer 等人的俄语被试都有英语习得史，范畴优势主要出现在更困难的辨别上；这些都使「语言重塑了基本视知觉」的强读法缺少依据。[2][4]
+      空间、时间、物体与语法性别等域，Boroditsky 2003 年的综述同时列出正反证据，并且其中不少关键论文本次未打开全文，不能在此给出已核对的效应量。习惯性思维能否通过学习另一种语言而被重新训练，是她根据已有研究提出的方向，本身仍需要更多直接检验。[3]
+      至于沃尔夫本人究竟主张多强的决定论，Kay 与 Kempton 已经指出其文本可以有多种读法，且「他们究竟怎么想」不如「事实如何」重要。强决定论作为经验学说已被放弃；较弱效应的边界——何时出现、在哪一加工阶段、是否依赖策略性的命名——仍是开放的研究问题。[1][2][3]
+    references:
+    - id: 1
+      citation: >-
+        Whorf, Benjamin Lee. (1940). Science and Linguistics. Technology Review, 42(6), 229–231, 247–248. The text opened for quotation is the reprint at https://web.mit.edu/allanmc/www/whorf.scienceandlinguistics.pdf , which identifies itself as reprinted from that Technology Review article and whose figure numbering matches the later collection Language, Thought, and Reality.
+      url: https://web.mit.edu/allanmc/www/whorf.scienceandlinguistics.pdf
+    - id: 2
+      citation: >-
+        Kay, Paul, and Willett Kempton. (1984). What is the Sapir-Whorf hypothesis? American Anthropologist, 86(1), 65–79. PDF opened from the first author’s page: https://linguistics.berkeley.edu/kay/Kay&Kempton.1984.pdf .
+      url: https://linguistics.berkeley.edu/kay/Kay&Kempton.1984.pdf
+    - id: 3
+      citation: >-
+        Boroditsky, Lera. (2003). Linguistic relativity. In Lynn Nadel (ed.), Encyclopedia of Cognitive Science, vol. 2, pp. 917–921. London: Nature Publishing Group. Author affiliation on the entry is Massachusetts Institute of Technology. PDFs opened at https://lera.ucsd.edu/papers/linguistic-relativity.pdf and https://web.stanford.edu/class/linguist156/Boroditsky_2003.pdf (the latter includes the encyclopedia front matter dated 2003).
+      url: https://lera.ucsd.edu/papers/linguistic-relativity.pdf
+    - id: 4
+      citation: >-
+        Winawer, Jonathan, Nathan Witthoft, Michael C. Frank, Lisa Wu, Alex R. Wade, and Lera Boroditsky. (2007). Russian blues reveal effects of language on color discrimination. Proceedings of the National Academy of Sciences, 104(19), 7780–7785. https://doi.org/10.1073/pnas.0701644104 . Communicated 7 March 2007; issue date 8 May 2007. PDFs opened at https://langcog.stanford.edu/papers/winawer2007.pdf and https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/2136/files/2017/01/winawer_witthoft_et_al_PNAS_2007.pdf ; HTML full text also opened at PMC, https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1876524/ (PMC1876524).
+      url: https://langcog.stanford.edu/papers/winawer2007.pdf

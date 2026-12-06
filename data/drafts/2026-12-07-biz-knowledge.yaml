@@ -1,0 +1,134 @@
+- id: 2026-12-07-biz-knowledge
+  date: '2026-12-07'
+  category: business
+  title_zh: 分散在无数个人手中的知识，为什么很难被中央计划者集中使用？（知识问题）
+  title_en: How can society use knowledge that is not given to anyone in its totality? (Hayek's knowledge problem)
+  commentary: >-
+    若经济计算被想像成「把全部已知数据交给一个头脑去做最优化」，真正的困难就会被假设掉。问题的锋刃不在计划或市场的口号，而在那些无法统计、又不断变化的具体知识，究竟怎样才能被用上。
+  source_name: 'Hayek, “The Use of Knowledge in Society”, American Economic Review 35(4), 1945'
+  source_url: https://www.aeaweb.org/aer/top20/35.4.519-530.pdf
+  author: F. A. Hayek
+  source_type: curated
+  tags:
+  - 知识问题
+  - 哈耶克
+  - 计划经济
+  - 价格机制
+  - 经济计算
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-07'
+    consensus:
+      label: >-
+        社会所必须利用的知识，并不以集中、完整的形式存在于任何单一头脑之中——这一点在后来的讨论中被广泛当作出发点；但由此是否推出「中央计划在原则上无法利用这些知识」，以及价格机制在何种制度条件下足以传递它们，则属于计算辩论及其后机制设计文献中的持续争议，而不是已经由一篇论文结算的结论
+      note: >-
+        本题主文献为 F. A. Hayek，《The Use of Knowledge in Society》，American Economic Review 第 35 卷第 4 期（1945 年 9 月）第 519–530 页。本次打开的是美国经济学会提供的官方抽印 PDF。文末作者注记写明：当时为 University of London（London School of Economics and Political Science）的 Tooke professor of political economy and statistics。第一页未印出「519」，但次页页眉为 520，与官方文件名 35.4.519-530 一致；引语按期刊页码标注。[1]
+        更早的社会主义计算论争，本次打开的是 Ludwig von Mises 1920 年德文论文的 S. Adler 英译。该译文本初刊于 F. A. Hayek 所编 Collectivist Economic Planning（London: George Routledge & Sons, 1935；Clifton, N.J.: Augustus M. Kelley, 1975 年重印）第 87–130 页；本次打开并据以摘句的是 Ludwig von Mises Institute 1990／2008 年单行本（ISBN 978-1-61016-550-1），引语页码为该单行本中 Mises 正文的内页（第 1 章起于第 1 页），不是 1935 年文集页码。单行本中 Maltsev、Kochanowicz 的前言与后出的 Postscript 不是 Mises 原文，本题不据以摘句或补写其身份。Mises 正文本身未附当时机构行。[2]
+        任务建议对照的 Lange 市场社会主义文本与 Hurwicz 的机制设计论文，本次未能打开可摘句的全文：Lange 1936 年 Part One 的候选 PDF 返回服务器错误；一份 UCLA 课程站点上的 Part Two 扫描 PDF 已下载但无文字层，亦未做可靠 OCR；leonidhurwicz.org 上的 1973 年 AER 论文在传输中失败。故不引用其页码或未核原文的命题。斯坦福哲学百科「Friedrich Hayek」条目（David Schmidtz 与 Peter Boettke；直播页已打开，archinfo 建议引用即将归档的 Fall 2026 版）可用作后续思想史的综述线索，但不代替 1945 年原文，本题也不把它当作对 Lange 或 Hurwicz 的一手续证。[3]
+        因此，共识判断依据的是两篇已核对的一手文本：一篇把经济问题重新定义为「如何利用并非完整给予任何人的知识」，一篇主张没有生产资料的自由市场与货币价格，便不可能有经济计算。对这两条论证的限定、计算与激励方面的后来形式化，因原典未打开而只在未决部分标明，不写成已核对的反对定理。
+    summary: >-
+      Hayek 一开篇就区分了两类问题。若我们已经拥有全部相关信息、一套给定的偏好和关于可用手段的完备知识，剩下的只是逻辑问题：最优配置必须满足任意两种商品或要素在一切不同用途上的边际替代率相等。他强调，这并不是社会所面对的经济问题。经济计算所由出发的「数据」，从来不是、也不可能作为整体被「给予」某个单一头脑。[1]
+      社会的经济问题，因此不是如何在一个头脑里配置「给定」资源，而是如何尽可能利用分别由社会成员所知的资源，去服务于其相对重要性也只有这些个人才知道的目的——简言之，是如何利用并非完整给予任何人的知识。这类知识并不等于科学的一般规则：每个人都拥有关于时间与地点之特殊情况的未组织知识，而只有把依赖这些知识的决策留给当事人或其积极合作，它们才能被用上。统计化的中央计划就其本性无法直接顾及这些差别，计划者必须把相应决策留给「现场的人」（man on the spot）。[1]
+      分散决策还只解决了一半：现场的人需要知道，自己有限视野之外的哪些变化与他有关。Hayek 认为，价格体系正是以极高的知识节约来传递这些信息的机制。某处出现新的用锡机会、或某一锡供给来源消失，大多数用锡的人不必知道原因，只须面对相对稀缺的变化并调整自己的计划；整个市场像一个市场那样运作，并不是因为有人俯瞰全局，而是因为有限的视野彼此重叠。他把价格体系比作登记变化的机器，或一套电信系统（a system of telecommunications）。这些调整在均衡分析的意义上大概从来都不「完美」，可真正值得惊讶的是：不必下达命令，也不必有超过一小撮人知道原因，成千上万的人就会朝着节约该材料的方向移动。[1]
+      这一知识论题有一个更早的计算论背景。Mises 在 1920 年的论文中主张：没有经济计算就没有经济；在他所说的社会主义国家里，若不能把生产资料的价值还原为货币价格，货币便无法在经济计算中起作用。他的表述是：「哪里没有自由市场，哪里就没有价格机制；没有价格机制，就没有经济计算。」Hayek 1945 年的文章并不是把这一结论再写一遍，而是把难点从「没有价格便无法计算」推进到「知识从未集中存在，价格是在利用分散知识」。两者都是理论论证；后来以试错定价、计算机或机制设计来回应的文献，需要各自的原文才能评价，不能从这两篇已经打开的文本里直接读出已经失败或已经成功。[1][2]
+    definitions:
+    - term: 知识问题（knowledge problem）
+      text: >-
+        Hayek 所说社会的经济问题：如何利用分别存在于许多个人之中、从未以集中或完整形式给予任一头脑的知识。它不是在已知全部数据之后求解一个最优规划，而是说明这些数据如何可能被使用。[1]
+    - term: 关于时间与地点之特殊情况的知识（knowledge of the particular circumstances of time and place）
+      text: >-
+        Hayek 用来与科学知识（关于一般规则的知识）相对的那一类未组织知识：例如某台机器未充分利用、某人的技能可改作他用、中断供应时可动用的存货，或船运、地产、套利中那些稍纵即逝的机会。他承认，就科学知识而言，适当选出的专家或许最能掌握现有的最好知识；但即便如此，这也只是更广泛问题的一小部分。[1]
+    - term: 价格机制（price system）
+      text: >-
+        在 Hayek 的用法里，价格是在知识分散于许多人之间时协调各自行动的指数：它把最必要的信息以符号形式只传给相关的人。他把它称作登记变化的机器，或使生产者只需观看少数指针即可调整活动的电信系统；并强调价格越僵硬，这一功能履行得越不完美。[1]
+    - term: 经济计算（economic calculation）
+      text: >-
+        Mises 指在货币交换与生产资料私有的条件下，把各种更高阶财货的重要性还原为统一的货币价格、从而比较不同生产途径的计算。他认为，一个不必完全废除货币、却无法用货币表达生产资料（包括劳动）价格的社会主义共同体，不能把货币用于这种计算。[2]
+    milestones:
+    - year: '1920'
+      name: Mises 发表论社会主义共同体中经济计算的德文论文
+      explanation: >-
+        原题 “Die Wirtschaftsrechnung im sozialistischen Gemeinwesen”，刊于 Archiv für Sozialwissenschaften 第 47 卷。本次核对的是 Adler 英译的 Mises Institute 单行本；其核心主张是：没有自由市场形成的价格机制，就没有经济计算。[2]
+    - year: '1945'
+      name: Hayek 发表《社会中知识的运用》
+      explanation: >-
+        American Economic Review 35(4): 519–530。把社会的经济问题重新定义为利用并非完整给予任何人的知识，并论证价格体系如何以极高的知识节约传递关于变化的信息。[1]
+    views:
+    - position: 社会的经济问题，是如何利用从未完整给予任一头脑的分散知识；能把关于时间与地点的具体知识用上的，是把最终决策留给现场的人、并以价格传递其余必要信息，而不是先把全部知识汇总到一个中央机构
+      consensus_role: 关于市场价格信息作用的经典表述，后来讨论几乎都从这里出发；它本身是知识论与制度论证，并不自动等于对任何具体计划实践的经验判决
+      evidence:
+        label: 一篇以概念区分和价格体系的思想实验为主的论文，不是对计划与市场绩效的计量比较
+        note: >-
+          Hayek 明确把「若全部数据已给予一个头脑则只剩逻辑问题」与「社会实际面对的问题」分开；锡的例子说明，多数参与者不必知道稀缺的原初原因，只要相对价格发生变化，调整就会沿重叠的视野扩散。[1]
+          他并不声称这些调整在均衡理论的意义上是完美的，并说自己使用「奇迹」（marvel）一词，是为了打破把这套机制视为理所当然的自满。论文也没有提供关于中央计划统计能力的新数据；其对统计学的批评是原则性的：中央当局所能使用的统计，恰恰要靠抽掉地点、质量等对具体决策可能至关重要的差别才能做成。[1]
+      holders:
+      - name: F. A. Hayek
+        identity: 1945 年 AER 论文作者；文末星号注记写明，当时为 University of London（London School of Economics and Political Science）的 Tooke professor of political economy and statistics。[1]
+      argument: >-
+        若把「合理的经济秩序」理解成在已知全部信息、偏好和手段之后求最优，那么问题确实只剩逻辑。Hayek 的关键一步，是指出这个假设把真正的问题取消了：经济计算所由出发的数据，从来不是对整个社会「给定」给某一个能推出全部含义的头脑，而且也不可能这样被给定。必须加以利用的关于环境的知识，从不以集中或整合的形式存在，而只作为分散、不完整、常常互相矛盾的片段，为各个个人所拥有。[1]
+        由此得到他对经济问题的重新表述：不是如何配置已给定给单一头脑的资源，而是如何最好地使用社会成员分别知道的资源，去服务于其相对重要性也只有这些个人才知道的目的。科学知识或许较适合于专家掌握，但此外还有大量关于时间与地点的特殊知识；中央计划若依靠统计，就无法直接处理这些差别，因而必须把依赖它们的决策留给现场的人。可现场的人只熟悉自己周围的事实，仍须知道更广阔的经济体系中哪些变化与他有关——而这正是价格作为「等价比率」或指数所做的事情。[1]
+        锡的例子把他的主张说具体了：无论是新的需求还是供给来源消失，对用锡的人来说重要的只是锡现在更稀缺、必须节约；多数促成替代的人甚至不必知道原初原因。价格体系的显著事实是它运作时的知识节约。Hayek 要人惊讶的不是「市场永不失误」，而是：在不断变化的世界里，不必发号施令，也不必先有一个知道全部原因的头脑，资源使用仍能朝着正确的方向调整。[1]
+      quotes:
+      - text: >-
+          The reason for this is that the “data” from which the economic calculus starts are never for the whole society “given” to a single mind which could work out the implications, and can never be so given.
+        text_zh: >-
+          原因在于，经济计算所由出发的「数据」，从来不是对整个社会「给定」给某一个能够推出其含义的单一头脑，而且也不可能这样被给定。
+        attribution: F. A. Hayek, The Use of Knowledge in Society
+        locator: American Economic Review 35(4) (September 1945)，第 519 页
+        ref: 1
+      - text: >-
+          Or, to put it briefly, it is a problem of the utilization of knowledge not given to anyone in its totality.
+        text_zh: 或者简要地说，这是一个如何利用并非完整给予任何人的知识的问题。
+        attribution: F. A. Hayek, The Use of Knowledge in Society
+        locator: American Economic Review 35(4) (September 1945)，第 520 页
+        ref: 1
+      - text: >-
+          It is more than a metaphor to describe the price system as a kind of machinery for registering change, or a system of telecommunications which enables individual producers to watch merely the movement of a few pointers, as an engineer might watch the hands of a few dials, in order to adjust their activities to changes of which they may never know more than is reflected in the price movement.
+        text_zh: >-
+          把价格体系描述为一种登记变化的机器，或一套电信系统——它使单个生产者只需观看少数指针的移动，正如工程师观看少数仪表的指针，以便使自己的活动适应那些他们所知可能仅限于价格变动所反映的变化——这并不只是一个比喻。
+        attribution: F. A. Hayek, The Use of Knowledge in Society
+        locator: American Economic Review 35(4) (September 1945)，第 527 页
+        ref: 1
+    - position: 在生产资料归公共所有、因而无法形成生产资料的市场货币价格的制度里，经济计算是不可能的；没有经济计算，就谈不上他所定义的那种经济
+      consensus_role: 社会主义计算辩论的开创性否定论证，为后来 Hayek 的知识问题提供了直接前史；其「不可能」是针对特定制度假设的理论结论，后来的市场社会主义与机制设计试图在其他假设下回应，但那些原文本次未能核对
+      evidence:
+        label: 一篇规范的理论论文，以制度假设下的概念论证为主，不是对某个历史计划体制的计量评估
+        note: >-
+          Mises 把经济计算的条件写成：必须能把无数更高阶财货的重要性纳入某种计算体系，并且事实上存在作为生产货物交换媒介的货币，从而把交换关系还原为共同尺度。在家庭内部的简单条件下，可以不用货币计算；但他认为这无法推广到复杂的社会化生产。[2]
+          「哪里没有自由市场，哪里就没有价格机制；没有价格机制，就没有经济计算」出现在他讨论能否让各生产部门在统一经济内部互相交换以模拟价格之时：即便作此设想，只要没有生产资料的私有，他也认为无法得到可作为计算基础的市场价格。他在结论中补充：认识到「社会主义共同体中不可能有理性的经济活动」，本身不能单独用作赞成或反对社会主义的论据——若有人在伦理或禁欲理由上接受产出下降，将不会被这一论证打动；但若期望社会主义给出理性的经济体系，就必须重新检查自己的看法。[2]
+      holders:
+      - name: Ludwig von Mises
+        identity: 1920 年德文论文作者；本次打开的是 S. Adler 的英译（据单行本版权页，该译文初刊于 Hayek 所编 1935 年文集）。Mises 正文未附当时任职机构，单行本中后人撰写的前言与 Postscript 不作其身份依据。[2]
+      argument: >-
+        Mises 关心的并不是消费品在成员之间如何分配的次要规则，而是生产资料一旦不进入市场，管理者还能否比较不同的生产途径。行政当局也许确切知道哪些消费品最迫切需要，但这只是经济计算的两个前提之一；另一个前提——对生产资料的估价——在他看来无法还原为竞争性经济中那种统一的货币价格。一个不必完全废除货币、却无法用货币表达生产资料（包括劳动）价格的共同体，不能把货币用于经济计算。[2]
+        他用修建新铁路作例：在竞争的货币经济里，这个问题由货币计算来回答；若只剩技术性的实物计算，就缺少把不同资源与迂回生产途径通约的尺度。更一般的表述是：没有经济计算就没有经济；若在社会主义国家中经济计算不可能，则在他所使用的意义上也就没有经济可言。琐碎的次要事项上，理性行为或仍可能，但一般不再能谈论理性的生产。[2]
+        与 Hayek 1945 年的论证相比，Mises 更强调计算的逻辑条件（市场与货币价格），而不是「现场知识无法统计化」这一信息论题。两者可以互相加强：若价格不仅是计算用的数字，也是把分散知识压缩成指数的手段，那么缺少生产资料价格，便同时失去计算尺度与知识传递。可「不可能」一词有多强，取决于能否在别的制度里生成可用于计算的指标——这正是本次未能打开的 Lange 与后继文献所争论的问题，不能在未核原文的情况下写成已经定论。[2][1]
+      quotes:
+      - text: >-
+          Moreover, the mind of one man alone—be it ever so cunning, is too weak to grasp the importance of any single one among the countlessly many goods of a higher order. No single man can ever master all the possibilities of production, innumerable as they are, as to be in a position to make straightway evident judgments of value without the aid of some system of computation.
+        text_zh: >-
+          而且，单凭一个人的头脑——无论它多么精明——也太弱，无法把握那无数更高阶财货中任何一种的重要性。没有一个人能够掌握全部生产可能性（它们是不可胜数的），以至于可以不借助某种计算体系就径直作出明白的价值判断。
+        attribution: Ludwig von Mises, Economic Calculation in the Socialist Commonwealth（S. Adler 英译）
+        locator: Ludwig von Mises Institute 单行本第 15 页（Mises 正文内页；非 1935 年文集页码）
+        ref: 2
+      - text: >-
+          Where there is no free market, there is no pricing mechanism; without a pricing mechanism, there is no economic calculation.
+        text_zh: 哪里没有自由市场，哪里就没有价格机制；没有价格机制，就没有经济计算。
+        attribution: Ludwig von Mises, Economic Calculation in the Socialist Commonwealth（S. Adler 英译）
+        locator: 同一单行本第 25 页
+        ref: 2
+    open_parts: >-
+      已打开的两篇原文把「知识分散」和「没有生产资料价格便无法计算」说得很清楚，但都没有封闭后继的问题：若允许计划者用试错来调整会计价格、或用计算机处理联立方程、或用机制设计来引出私人信息，知识问题是否只是被重新表述，而不是被取消？Oskar Lange 关于市场社会主义的论文、Leonid Hurwicz 关于资源配置机制设计的论文，是这条后继线索上常被点名的原典，本次均未能打开可摘句的全文，故不转述其未被核对的定理或数值主张。计算能力、激励相容与信息分散可以是不同的限制，把它们混成一句「计划一定失败」或「计划在原则上已可替代市场」，都超出了本次核对过的文本。Hayek 自己也提醒，价格机制的调整大概从来都不完美，而且价格越僵硬，其信息功能越弱；因此，即便接受其知识论题，制度细节（价格如何形成、能否被操纵、哪些知识仍无法被价格携带）仍然开放。
+    references:
+    - id: 1
+      citation: >-
+        Hayek, F. A. “The Use of Knowledge in Society.” American Economic Review 35, no. 4 (September 1945): 519–530. 本次打开的是美国经济学会提供的官方抽印 PDF：https://www.aeaweb.org/aer/top20/35.4.519-530.pdf 。作者当时署为 University of London（London School of Economics and Political Science）的 Tooke professor of political economy and statistics.
+      url: https://www.aeaweb.org/aer/top20/35.4.519-530.pdf
+    - id: 2
+      citation: >-
+        Mises, Ludwig von. “Economic Calculation in the Socialist Commonwealth.” Originally “Die Wirtschaftsrechnung im sozialistischen Gemeinwesen,” Archiv für Sozialwissenschaften 47 (1920). English translation by S. Adler, first published in F. A. Hayek, ed., Collectivist Economic Planning (London: George Routledge & Sons, 1935; reprint, Clifton, N.J.: Augustus M. Kelley, 1975), pp. 87–130. 本次打开并据以摘句的是 Ludwig von Mises Institute 单行本（copyright 1990 Mrs. Margit von Mises; reprinted 2008; ISBN 978-1-61016-550-1）：https://cdn.mises.org/economic_calculation_in_the_socialist_commonwealth.pdf 。引语页码为该单行本中 Mises 正文的内页。
+      url: https://cdn.mises.org/economic_calculation_in_the_socialist_commonwealth.pdf
+    - id: 3
+      citation: >-
+        Schmidtz, David, and Peter Boettke. “Friedrich Hayek.” The Stanford Encyclopedia of Philosophy (Fall 2026 Edition, forthcoming archive), Edward N. Zalta & Uri Nodelman (eds.). Live entry opened at https://plato.stanford.edu/entries/friedrich-hayek/ (first published 15 Sep 2012; substantive revision 28 Feb 2025; archinfo records last modification 5 Sep 2026). Archinfo requests citation of https://plato.stanford.edu/archives/fall2026/entries/friedrich-hayek/ once archived. Used only as a later review; not quoted, and not used as a substitute for Hayek 1945 or for unopened Lange / Hurwicz texts.
+      url: https://plato.stanford.edu/entries/friedrich-hayek/

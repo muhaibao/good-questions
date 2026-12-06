@@ -1,0 +1,199 @@
+- id: 2026-12-07-biz-money
+  date: '2026-12-07'
+  category: business
+  title_zh: 货币为什么会存在？它究竟解决了什么问题？
+  title_en: Why does money exist? What problem does it solve?
+  commentary: >-
+    货币看起来像是被发明出来的「中间商品」，可它要解决的，未必只是物物交换碰不上对的人。把「为什么会有货币」写成一个理论问题，才能看清交换媒介、信用记录和记忆之间到底差在哪里。
+  source_name: 'Menger, “On the Origins of Money”, The Economic Journal 2 (1892); 本次据以摘句的是 Ludwig von Mises Institute 2009 年单行重印本'
+  source_url: https://cdn.mises.org/On%20the%20Origins%20of%20Money_5.pdf
+  author: Carl Menger
+  source_type: curated
+  tags:
+  - 货币
+  - 交换媒介
+  - 物物交换
+  - 记忆
+  - 信用
+  answer:
+    format: scholarly
+    reviewed_at: '2026-12-07'
+    consensus:
+      label: >-
+        「货币至少解决了直接物物交换中的配对困难」是货币理论里流传最广的出发点；但货币究竟是自发涌现的高适销商品、是法定或国家承认的支付手段，还是对信用与交易历史的一种技术替代，并没有单一被民族志或实验室一锤定音的答案。它首先是一个有多种形式化的理论问题
+      note: >-
+        本题以 Carl Menger 1892 年发表于 The Economic Journal 第 2 卷第 239–255 页、C. A. Foley 英译的论文为古典起点。本次打开并据以摘句的是 Ludwig von Mises Institute 2009 年单行本（ISBN 978-1-933550-59-6，版权页写明该文首次刊于上述期刊，译文为 Foley 所译）；引语与页码均按此单行本内页，不把单行本页码写成 1892 年期刊页码。McMaster 大学 Archive for the History of Economic Thought 的纯文本亦已打开，用于核对同一篇 Foley 译文的文句，但不提供期刊页码。任务所列 Zenodo 记录与期刊 PDF 本次返回 HTTP 403，未能打开。[1]
+        现代搜寻／配对形式化打开的是 Nobuhiro Kiyotaki 与 Randall Wright，《On Money as a Medium of Exchange》，Journal of Political Economy 第 97 卷第 4 期（1989 年 8 月）第 927–954 页。任务原列的台湾大学课程 PDF 实为 2025 年 3 月的 Beamer 讲义，不是 JPE 原文，故不引用。实际摘句的是 Internet Archive 保存的 2009 年哈佛课程站点上的 JSTOR 扫描件（抓取于 2016-03-05）。作者当时分署 University of Wisconsin-Madison 与 University of Pennsylvania。[2]
+        「货币即记忆」打开的是 Narayana R. Kocherlakota，《Money Is Memory》，Journal of Economic Theory 第 81 卷（1998）第 232–251 页；作者当时署名为 Federal Reserve Bank of Minneapolis 研究部。明尼阿波利斯联储 Staff Report 218 的官方介绍页（标为 1996 年 10 月 1 日发布，后刊于 JET）亦已打开；该库提供的 Staff Report PDF 无文字层，故摘句与页码以 JET 排印本为准。[3]
+        对照的信用论打开的是 A. Mitchell Innes，《What is Money?》，文首标明转载自 The Banking Law Journal, May 1913。本次打开的是 cooperative-individualism.org 的重排 PDF，印刷页码为该重排本第 1 页起，不见原刊第 377–408 页，故引语只标重排本页码。[4]
+        因此，共识判断所依据的是一篇古典发生学论文、一个现代搜寻模型、一个机制等价命题，以及一篇以商业史与钱币学材料反驳「先有物物交换、再约定某种商品作媒介」故事的信用论；它们都是理论与历史论证，而不是对「货币起源」的单一田野证明。
+    summary: >-
+      直接物物交换要做成一笔买卖，往往要求双方恰好拥有对方所需要的东西。Menger 把这种困难写成原始交易的基本约束：每个人都只想换进自己直接需要的货物，而「A 需要 B 所有、B 需要 C 所有、C 需要 A 所有」这样的情形，在纯粹物物交换下通常做不成。他给出的出路不是立法指定一种货币，而是商品在「适销性」（saleableness，德文 Absatzfahigkeit，本次打开的单行本未印出变音符号）上本有程度之别；人们出于各自的利益，在不能直接换到所需之物时，先换进更易转手的货物，某些货物便逐渐成为普遍可接受的交换媒介。贵金属后来居上，在他看来是因为适销性特别高；法律与铸币只是随后完善了这一社会过程，而不是首先把货币创造出来。[1]
+      Kiyotaki 与 Wright 把同一条线索做成可以计算均衡的模型：专业化使人们并不消费自己生产的东西，随机配对又迫使交易必须是双边的、即时对等的，于是出现 Jevons 所谓「双重需求巧合」问题。某些商品会作为商品货币内生出现，其角色既取决于储藏性这类内在属性，也取决于外在信念；模型里也存在法定货币作为一般交换媒介流通的均衡。他们并指出，这些均衡一般并非帕累托最优，把法定货币引入商品货币经济，有时可以明确改善福利。[2]
+      另一条路线问的不是「哪种东西最容易转手」，而是「没有承诺能力时，社会靠什么记录谁付出过、谁还该得到回报」。Kocherlakota 证明：在一大类无法承诺的环境里，凡是单靠货币就能实施的配置，在「记忆」（对直接或间接接触过的交易对象之完整历史的知识）下也能实施；反之则不一定成立。因此，从技术角度看，货币等价于一种原始形式的记忆。[3]
+      Innes 则根本否定「原始人靠物物交换、后来共同约定一种商品作媒介」这一套被他称为近乎公理的理论。在他看来，销售是商品与信用的交换，而不是商品与某种中间商品的交换；「货币就是信用，而不是别的」。这一主张依赖他对商业史与钱币材料的解读，本身也是有争议的历史论证，但它清楚标出了本题不能只用「双需求巧合」一句带过：货币可能记录的是债务，而不只是方便转手的货物。[4]
+    definitions:
+    - term: 双重需求巧合（double coincidence of wants）
+      text: >-
+        直接物物交换要成立，相遇的双方必须恰好彼此需要对方所提供之物。Kiyotaki 与 Wright 把它回溯到 Jevons 1875 年的表述，并作为其随机配对模型里间接交换与交换媒介出现的驱动因素；Menger 虽未使用这一后来通用的术语，但已用「A 需 B、B 需 C、C 需 A」的例子说明纯粹物物交换何以经常做不成。[1][2]
+    - term: 适销性（saleableness）
+      text: >-
+        Menger 用来衡量一种商品能够按与总体经济状况相称的价格、在较短时间内找到买主的难易程度。货币几乎无限的适销性，在他看来只是一般商品适销性差异的一个程度特例；没有适销性理论，就无法说明交换媒介如何从商品中分化出来。[1]
+    - term: 交换媒介（medium of exchange）
+      text: >-
+        人们愿意接受、以便进一步换取自己真正需要之物的货物或符号。Menger 把它看作在扩展的交易中自发形成的一般可接受手段；Kiyotaki 与 Wright 则在均衡中区分由内在属性与信念共同决定的商品货币，以及本身进入效用或生产函数之外、却仍能流通的法定货币。[1][2]
+    - term: 记忆（memory）
+      text: >-
+        Kocherlakota 的技术定义是：一个行为人知道所有与自己过去有过直接或间接接触的行为人的完整历史。货币被定义为不进入效用或生产函数、且供给固定的对象。他的核心命题是：在所考察的环境里，货币能达到的激励可行配置，记忆也能达到。[3]
+    milestones:
+    - year: '1892'
+      name: Menger 发表论货币起源的英文论文
+      explanation: >-
+        Foley 英译本刊于 The Economic Journal 第 2 卷第 239–255 页。本次核对的是 Mises Institute 2009 年单行本；文中把货币的发生写成个人利益驱动下、无需约定或法律强制的社会过程，并区分国家后来对铸币的完善作用。[1]
+    - year: '1913'
+      name: Innes 发表《What is Money?》
+      explanation: >-
+        文首标明出自 The Banking Law Journal 1913 年 5 月号。他系统反驳「先有物物交换、再选定一种商品作货币、信用只是金属的替代」的标准叙事，主张销售是商品与信用的交换。[4]
+    - year: '1989'
+      name: Kiyotaki 与 Wright 发表搜寻模型中的交换媒介论文
+      explanation: >-
+        Journal of Political Economy 97(4): 927–954。在专业化与随机双边交易下，刻画商品货币与法定货币作为纳什均衡出现的条件，并讨论福利、流通速度与可接受性。[2]
+    - year: '1998'
+      name: Kocherlakota 论证「货币即记忆」
+      explanation: >-
+        Journal of Economic Theory 81: 232–251。更早的 Minneapolis Fed Staff Report 218 标为 1996 年 10 月 1 日；期刊版证明货币可行配置可被记忆复制，故从技术上把货币等同于一种原始记忆。[3]
+    views:
+    - position: 货币是在适销性差异之下自发涌现的交换媒介；它首先是一种社会过程，而不是法律的产物
+      consensus_role: 货币发生学中影响最大的古典表述之一，并为后来「交换媒介因双需求巧合而出现」的模型提供了概念背景；它并不自动回答法定货币或信用记录如何运作
+      evidence:
+        label: 一篇以理论推演和制度史观察为主的古典论文，不是对各地货币起源的抽样民族志
+        note: >-
+          Menger 把「几乎做不成的直接交换」与「先换成更适销货物」的利益计算连接起来，从而把交换媒介的出现写成无需约定、无需法律强制、甚至无需顾及共同利益的过程。[1]
+          他对国家作用的判断同样是概念性的：法律可以确认本位、规定比价、保障成色，但「所有这些措施并没有首先使贵金属成为货币，而只是完善了它们作为货币的功能」。这是发生学上的主张，不是对所有历史上的货币都未经法令而出现的证明；对照的信用论与国家理论若要检验这一点，需要独立的历史材料，不能从这篇论文内部读出。[1]
+      holders:
+      - name: Carl Menger
+        identity: 1892 年 The Economic Journal 论文作者，英译署 C. A. Foley。本次打开的 2009 年单行本未另附作者当时的机构行；单行本有 Douglas E. French 撰写的前言，不是 Menger 原文，本题不据该前言叙述其身份。[1]
+      argument: >-
+        Menger 首先把要解释的现象说清楚：人们愿意用自己的货物去换「看起来本身无用的小金属圆片」或代表它们的文书，这件事与日常「以有用换更有用」的直觉相反，以至 Savigny 也觉得「神秘」。形式（铸币或票据）并不是谜题的核心；即便回到未铸币的贵金属，或牛、皮、茶砖、盐块、贝壳，仍然要解释：为什么经济主体即使并不需要某种商品、或对它的需要已经满足，也愿意在市场上先接受它。[1]
+        他的关键步骤是指出商品的适销性本不相等。在原始交易里，人首先只换自己直接要用的东西，因此成交范围极窄；若没有适销性上的差别，这些困难会成为交通与为销售而生产的致命障碍。于是，带了不易脱手货物来到市场的人，若不能直接换到所需，便会先换成自己并不使用、但更好卖的货物——经由这种迂回，他比固守直接交换更有把握接近目标。随着对自身利益的认识扩展，某些在时间与空间上都特别适销的货物，便成为每个人都愿意接受的交换媒介。[1]
+        因此，在 Menger 的叙事里，货币存在是因为直接交换太难，而一种普遍可接受的媒介降低了这种困难。国家随后可以完善铸币与法偿安排，但「货币并非由法律产生；就其起源而论，它是社会的、而不是国家的制度」。[1]
+      quotes:
+      - text: >-
+          Men have been led, with increasing knowledge of their individual interests, each by his own economic interests, without convention, without legal compulsion, nay, even without any regard to the common interest, to exchange goods destined for exchange (their “wares”) for other goods equally destined for exchange, but more saleable.
+        text_zh: >-
+          人们随着对自身利益认识的增长，各各出于自己的经济利益，无需约定，无需法律强制，甚至无需顾及共同利益，就把注定用于交换的货物（他们的「商品」）换成同样注定用于交换、但更适销的其他货物。
+        attribution: Carl Menger, On the Origins of Money（C. A. Foley 英译）
+        locator: Ludwig von Mises Institute 2009 年单行本第 34 页（重印 The Economic Journal 1892 年 Foley 译文；非期刊原页码）
+        ref: 1
+      - text: >-
+          Money has not been generated by law. In its origin it is a social, and not a state institution.
+        text_zh: 货币并非由法律产生。就其起源而论，它是社会的、而不是国家的制度。
+        attribution: Carl Menger, On the Origins of Money（C. A. Foley 英译）
+        locator: Ludwig von Mises Institute 2009 年单行本第 51 页
+        ref: 1
+    - position: 在专业化与随机双边交易下，商品货币和法定货币都可以作为均衡中的交换媒介出现；引入法定货币有时能改善福利
+      consensus_role: 现代货币搜寻理论的奠基模型之一，把古典的「双需求巧合」写成可计算的策略均衡；它说明交换媒介如何可能出现，并不声称这就是历史上货币起源的唯一途径
+      evidence:
+        label: 一个高度程式化的一般均衡／搜寻模型，含理论命题与数值例子，不是历史复原
+        note: >-
+          模型的基本设定是：三类行为人、三种货物，行为人消费自己的类型货物、生产另一种货物，配对随机，交易必须双边且即时对等。文中明确把驱动力追溯到亚当·斯密关于专业化的想法，以及 Jevons 的双重需求巧合。[2]
+          作者强调，对象能否充当交换媒介，既取决于储藏性之类内在属性，也取决于行为人是否相信他人会接受它；法定货币的流通同样依赖于信念。均衡一般不是帕累托最优，以及「把法定货币引入商品货币经济可能明确改善福利」，是模型内部的福利比较，不能直接当成对现实货币改革的预测。[2]
+      holders:
+      - name: Nobuhiro Kiyotaki
+        identity: 该文共同作者，文首署名为 University of Wisconsin-Madison。[2]
+      - name: Randall Wright
+        identity: 该文共同作者，文首署名为 University of Pennsylvania。[2]
+      argument: >-
+        若货币的本质特征是「交换媒介」，就需要一个环境，在其中直接物物交换经常失败，而间接地接受自己并不消费的对象却可能成为均衡策略。Kiyotaki 与 Wright 构造的正是这样的环境：专业化意味着人们不消费自己的产品；随机相遇又排除了集中市场里的多边清算。当双方相遇时，你不但要有我想要的，还要想要我所有的——这就是他们所援引的 Jevons 问题，也是间接交易与交换媒介出现的背景。[2]
+        在这一结构里，某些货物会作为商品货币内生出现；是否如此，既看它们是否更容易储藏，也看人们是否预期他人会接受。模型还存在真正的法定货币作为一般交换媒介流通的均衡。作者同时指出，这些均衡通常不是帕累托最优，因此「货币存在」并不等于「所观察到的货币安排已经效率最优」；在某些情形下，引入法定货币可以明确改进福利。[2]
+        与 Menger 相比，这篇论文不再依靠适销性的文字描述，而是把「何种对象被接受为媒介」写成策略与信念的固定点。它回答的是「交换媒介如何可能在均衡中存在」，而把「货币是否还记录着某种信用或历史」留给后文的记忆进路。[2]
+      quotes:
+      - text: >-
+          This leads to Jevons's (1875) "double coincidence of wants" problem with direct barter—when we meet, you not only have to have what I want but also have to want what I have—which is behind the genesis of indirect trade and the use of media of exchange.
+        text_zh: >-
+          这就导向 Jevons（1875）所说直接物物交换中的「双重需求巧合」问题——当我们相遇时，你不但必须拥有我想要的东西，还必须想要我所有的东西——而这一问题正处在间接交易与交换媒介之发生的背后。
+        attribution: Nobuhiro Kiyotaki and Randall Wright, On Money as a Medium of Exchange
+        locator: Journal of Political Economy 97(4) (August 1989)，第 928 页
+        ref: 2
+      - text: >-
+          Certain goods emerge endogenously as media of exchange, or commodity money, depending both on their intrinsic properties and on extrinsic beliefs. There are also equilibria with genuine fiat currency circulating as the general medium of exchange. We find that equilibria are not generally Pareto optimal and that introducing fiat currency into a commodity money economy may unambiguously improve welfare.
+        text_zh: >-
+          某些货物会内生地成为交换媒介或商品货币，这既取决于它们的内在属性，也取决于外在信念。也存在真正的法定货币作为一般交换媒介流通的均衡。我们发现均衡一般并非帕累托最优，并且把法定货币引入商品货币经济，有时可以明确地改善福利。
+        attribution: Nobuhiro Kiyotaki and Randall Wright, On Money as a Medium of Exchange
+        locator: Journal of Political Economy 97(4) (August 1989)，第 927 页，摘要
+        ref: 2
+    - position: 从技术上看，货币等价于一种原始形式的记忆：凡是单靠货币能实施的配置，完整的交易历史记录也能实施
+      consensus_role: 现代货币理论中极有影响的等价命题，把「货币解决了什么」从「方便转手」转向「在不能承诺时提供一种历史记录的替代」；它并不否认货币在均衡中可以有价值，而是说明这种价值从何而来
+      evidence:
+        label: 一篇以激励可行配置集合的包含关系为中心的理论论文
+        note: >-
+          论文的环境特征是无法承诺，并据此改写可行性定义。记忆被定义为对直接或间接接触过的对象之完整历史的知识；货币被定义为不进入效用或生产函数、供给固定的对象。主要命题是：任何在货币环境中可行的配置，在相应的记忆环境中也可行；反之则依环境而定，未必成立。[3]
+          因此「等价」有明确方向：记忆至少不弱于货币，货币只相当于一种原始记忆。作者没有声称已经给出历史上货币如何替代口头记忆的经验度量；明尼阿波利斯联储官方介绍页上的摘要与期刊摘要一致，可用于核对该命题的表述，但不提供额外的经验检验。[3]
+      holders:
+      - name: Narayana R. Kocherlakota
+        identity: 该文作者，期刊文首署名为 Research Department, Federal Reserve Bank of Minneapolis, Minneapolis, Minnesota 55480；文中声明观点属于作者，不一定代表该联储或联邦储备体系。联储介绍页现将其写作 Consultant，那是站点上的当前标签，不是 1998 年论文里的署名，故不以该标签代替论文署名。[3]
+      argument: >-
+        法定货币的悖论在于：这些对象本身无用、也不进入生产，却使社会达到否则无法达到的配置。Kocherlakota 要找出它们究竟替代了哪种技术。如果系统里已经有一份关于谁付出过、谁曾经违约的历史记录，那么今天交出资源的人，不必再收下一张无用的代币，也可以在未来凭记录得到回报——模型中可以为记忆环境构造与货币环境相对应的策略。于是，货币能做到的，记忆也能做到。[3]
+        反过来却不一定：记忆可能支持货币无法支持的配置，因为记录可以比「是否持有一枚代币」更细。所以他的结论写得很克制：从技术观点看，货币等价于一种原始形式的记忆。这意味着，若问货币解决了什么问题，一个精确的回答是：在人们无法作出有约束力的承诺时，它提供了一种简陋的历史记录，使互惠的转移仍然可实施。[3]
+        这一命题与 Menger、Kiyotaki–Wright 并不必然互相取消。交换媒介故事解释的是「没有集中记录时，为何某种对象会被接受」；记忆命题解释的是「这种对象在激励意义上相当于什么」。若记录技术足够发达，货币作为记忆替代的必要性就会下降——这是该命题的推论方向，但如何在经验上度量「足够」，本论文并未给出。[3]
+      quotes:
+      - text: >-
+          The main proposition is that any allocation that is feasible in an environment with money is also feasible in the same environment with memory. Depending on the environment, the converse may or may not be true. Hence, from a technological point of view, money is equivalent to a primitive form of memory.
+        text_zh: >-
+          主要命题是：任何在有货币的环境中可行的配置，在同一环境若代以记忆也是可行的。视环境而定，逆命题未必成立。因此，从技术的观点看，货币等价于一种原始形式的记忆。
+        attribution: Narayana R. Kocherlakota, Money Is Memory
+        locator: Journal of Economic Theory 81 (1998)，第 232 页，摘要
+        ref: 3
+      - text: >-
+          At its heart, economic thinking about fiat money is paradoxical. Fiat money consists of intrinsically useless objects that do not enter utility or production functions. But at the same time, these barren tokens allow societies to achieve allocations that would otherwise not be achievable.
+        text_zh: >-
+          就其核心而言，关于法定货币的经济思考是悖论性的。法定货币由本身无用、也不进入效用或生产函数的对象构成。但与此同时，这些贫瘠的代币却使社会达到否则无法达到的配置。
+        attribution: Narayana R. Kocherlakota, Money Is Memory
+        locator: Journal of Economic Theory 81 (1998)，第 232 页，第 I 节开篇
+        ref: 3
+    - position: 标准的「先有物物交换、再共同选定一种商品作媒介、信用只是金属的替代」故事在历史上站不住；销售是商品与信用的交换，货币就是信用
+      consensus_role: 货币信用论／国家—债务传统中常被引用的早期英文表述，用来对质商品货币发生学；其历史判断在后来文献中既有回响也有批评，不能当作已结算的考古结论
+      evidence:
+        label: 一篇以商业史、殖民事例与钱币学讨论反驳教科书公理的长文，不是受控的经验检验
+        note: >-
+          Innes 开篇把「原始生活靠物物交换」「复杂化后共同选定一种普遍可接受的商品」「信用是为节省金属运送而在近代发展起来的替代」列为当时政治经济学的基本理论，并称在商业史、钱币学尤其是巴比伦发现的光照下，可以断定这些理论没有坚实的历史证据——「事实上它们是错误的」。[4]
+          他对亚当·斯密所举苏格兰钉子、纽芬兰干鳕等例子的驳斥，以及「销售是换取信用」的替代模型，都是解释性的历史论证。本次打开的是 1913 年文章的重排本，未见原刊页码，也未打开他所征引的 Playfair、Thomas Smith 等更早文献来逐条复核，故不把那些二手转述写成已独立核对的史实。[4]
+      holders:
+      - name: A. Mitchell Innes
+        identity: 《What is Money?》作者；本次打开的重排本仅署此名并标明文章出自 The Banking Law Journal 1913 年 5 月号，未附机构或职衔，故不另行补写。[4]
+      argument: >-
+        若货币的出现是为了克服物物交换的不便，那么历史上就应当先广泛存在没有信用的物物交换，再出现被大家同意接受的中间商品，最后才有作为金属替代的信用。Innes 认为这一序列既被当作几乎不必证明的公理，又缺少经得起检查的历史根据。他主张，一份被共同体承认的债务凭证本身就可以充当支付手段：屠夫不必先找到一种大家都愿意接受的中间商品，也可以收下面包师、酿酒人的确认，并在村中按通行的相对价值兑现。[4]
+        按这一理论，销售不是「商品换中间商品」，而是「商品换信用」。由此推出他的总公式：货币就是信用，不是别的；甲的货币是乙对甲的债务，债务一经清偿，甲的货币也就消失。银行的工作，是让不断产生的债权与债务互相抵消。金银在这套叙述里并不是货币的本质，而只是债务的一种可能代币。[4]
+        即便不完全接受他对史前与古代证据的解读，这条路线也改变了本题的问法：货币解决的也许不是「如何在没有记录的世界里找到一种好卖的货物」，而是「如何把债务作成可转让的承认」。它与 Kocherlakota 的「记忆」在精神上相近——都把货币看成一种记录——但 Innes 给出的是信用与法律义务的语言，而不是激励可行配置的包含关系。[4]
+      quotes:
+      - text: >-
+          A sale, according to this theory, is not the exchange of a commodity for some intermediate commodity called the "medium of exchange," but the exchange of a commodity for a credit.
+        text_zh: 按照这一理论，销售并不是以商品去交换某种被称为「交换媒介」的中间商品，而是以商品去交换一笔信用。
+        attribution: A. Mitchell Innes, What is Money?
+        locator: 本次打开的 The Banking Law Journal（1913 年 5 月）重排本第 16 页（该副本未印原刊页码）
+        ref: 4
+      - text: >-
+          Money, then, is credit and nothing but credit. A's money is B's debt to him, and when B pays his debt, A's money disappears. This is the whole theory of money.
+        text_zh: 所以，货币就是信用，而不是别的。甲的货币是乙对甲的债务；当乙清偿债务时，甲的货币即告消失。这就是货币的全部理论。
+        attribution: A. Mitchell Innes, What is Money?
+        locator: 同一重排本第 29 页
+        ref: 4
+    open_parts: >-
+      交换媒介理论说明了在缺少集中记录时，为何某种对象会被广泛接受；记忆与信用理论说明了这种对象在激励或法律上相当于何种记录。两端都还没有单独构成对「历史上的货币如何出现」的决定性证据：Menger 与 Kiyotaki–Wright 主要是理论机制，Innes 的历史反驳有待更专门的古代经济史研究来逐项裁定，而 Kocherlakota 的等价命题则取决于「记忆」被定义得多丰富。现实中的货币通常同时具有媒介、计价与支付手段等功能，并与银行、税收和法律规定缠在一起；本题打开的文本并没有给出一个把这些功能完全统一起来的经验结论。国家理论或图表主义（chartalism）的其他原典（例如 Knapp）本次未能打开可靠全文，故不把未核原文的命题写成已核对立场。
+    references:
+    - id: 1
+      citation: >-
+        Menger, Carl. “On the Origins of Money.” The Economic Journal 2 (1892): 239–255. Translated by C. A. Foley. 本次打开并据以摘句的是 Ludwig von Mises Institute 2009 年单行本 PDF（Auburn, Alabama; ISBN 978-1-933550-59-6；版权页写明该文首次刊于上述期刊）：https://cdn.mises.org/On%20the%20Origins%20of%20Money_5.pdf 。引语页码为该单行本内页（导论起于第 11 页），不是 1892 年期刊页码。另打开 McMaster 大学 Archive for the History of Economic Thought 的同一篇 Foley 译文纯文本以核对手稿用字：https://www.socsci.mcmaster.ca/~econ/ugcm/3ll3/menger/money.txt 。
+      url: https://cdn.mises.org/On%20the%20Origins%20of%20Money_5.pdf
+    - id: 2
+      citation: >-
+        Kiyotaki, Nobuhiro, and Randall Wright. “On Money as a Medium of Exchange.” Journal of Political Economy 97, no. 4 (August 1989): 927–954. https://doi.org/10.1086/261634 . 本次打开并据以摘句的是 Internet Archive 保存的 JSTOR 扫描 PDF（原置于哈佛大学课程站点，存档时间 2016-03-05）：https://web.archive.org/web/20160305012124/http://www.eecs.harvard.edu/cs286r/courses/fall09/papers/money.pdf 。作者当时分署 University of Wisconsin-Madison 与 University of Pennsylvania。
+      url: https://web.archive.org/web/20160305012124/http://www.eecs.harvard.edu/cs286r/courses/fall09/papers/money.pdf
+    - id: 3
+      citation: >-
+        Kocherlakota, Narayana R. “Money Is Memory.” Journal of Economic Theory 81, no. 2 (1998): 232–251. https://doi.org/10.1006/jeth.1997.2357 . 本次打开并据以摘句的期刊 PDF：https://cpb-us-w2.wpmucdn.com/sites.uwm.edu/dist/8/268/files/2019/01/Kocherlakota-1998-JET-11a7m8w.pdf 。作者当时署 Research Department, Federal Reserve Bank of Minneapolis。更早的 Staff Report 218 官方介绍页（Published October 1, 1996）亦已打开：https://www.minneapolisfed.org/research/staff-reports/money-is-memory ；该库 PDF https://researchdatabase.minneapolisfed.org/downloads/pr76f356g 已下载但无文字层，故不用其页码摘句。
+      url: https://cpb-us-w2.wpmucdn.com/sites.uwm.edu/dist/8/268/files/2019/01/Kocherlakota-1998-JET-11a7m8w.pdf
+    - id: 4
+      citation: >-
+        Innes, A. Mitchell. “What is Money?” The Banking Law Journal (May 1913). 本次打开的是 cooperative-individualism.org 提供的重排 PDF：https://cooperative-individualism.org/innes-a-mitchell_what-is-money-1913-may.pdf 。该副本文首标明出处为上述期刊 1913 年 5 月号，印刷页码自第 1 页起，未印原刊页码；引语按重排本页码标注。
+      url: https://cooperative-individualism.org/innes-a-mitchell_what-is-money-1913-may.pdf
